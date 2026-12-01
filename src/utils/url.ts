@@ -2,7 +2,7 @@
 
 type TrailingSlash = "always" | "never" | "ignore";
 
-const UPLOADER_URL = "https://pyqs-uploader.pages.dev/";
+const UPLOADER_URL = "https://uploadpyqs.gehu.in/";
 
 const EXTERNAL_LINK_ATTRIBUTES = { target: "_blank", rel: "noopener" } as const;
 
