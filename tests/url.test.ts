@@ -99,7 +99,7 @@ describe("uploaderUrl", () => {
 				"SEM 4 > RADIO & PODCAST",
 			),
 		);
-		expect(url.origin).toBe("https://pyqs-uploader.pages.dev");
+		expect(url.origin).toBe("https://uploadpyqs.gehu.in");
 		expect(url.searchParams.get("path")).toBe(
 			"/pyqs/ba jmc/sem 4/radio production & podcast/",
 		);
