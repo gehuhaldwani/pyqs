@@ -60,10 +60,12 @@
 
 @layer base {
 	/* touch-action removes the double-tap zoom delay. List items show their own pressed state, so the tap highlight is off. */
+	/* The scroll padding keeps elements reached by Tab or a #link clear of the sticky header and path crumbs below it. */
 	html {
 		color-scheme: light;
 		touch-action: manipulation;
 		-webkit-tap-highlight-color: transparent;
+		scroll-padding-top: calc(var(--header-h) + 4.5rem);
 	}
 
 	html.dark {

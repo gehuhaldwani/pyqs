@@ -28,12 +28,11 @@ const downloadUrl = githubRawUrl(
 {
 	file.kind === "file" && (
 		<Alert.Root variant="error">
-			<Alert.Title>Preview Not Supported</Alert.Title>
+			<Alert.Title>Download this file to open it</Alert.Title>
 			<Alert.Description>
 				<p>
-					Sorry, this file format (
-					<span class="font-mono font-bold">{file.extension}</span>) is
-					not supported for preview.
+					<span class="font-mono font-bold">{file.extension}</span> files can't
+					be previewed here.
 				</p>
 				<p>
 					<a href={downloadUrl} class="link-base text-primary underline">

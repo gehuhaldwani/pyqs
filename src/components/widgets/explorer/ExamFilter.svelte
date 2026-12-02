@@ -1,5 +1,6 @@
 <script lang="ts">
 // Filter chips for the paper list. The list stays server-rendered, so the island only hides papers by their data-exam.
+import { onMount } from "svelte";
 import type { Attachment } from "svelte/attachments";
 import {
 	ToggleGroup,
@@ -22,7 +23,24 @@ interface Props {
 const { chips }: Props = $props();
 
 // A single toggle group lets the pressed chip be released, which means no filter.
-let selected = $state("all");
+let value = $state<string[]>(["all"]);
+const selected = $derived(value[0] ?? "all");
+
+// The filter lives in ?exam= so a filtered list can be shared or reloaded.
+// It is read after mount, since the server renders every folder unfiltered.
+const PARAM = "exam";
+onMount(() => {
+	const exam = new URLSearchParams(location.search).get(PARAM);
+	if (exam && chips.some((chip) => chip.type === exam)) value = [exam];
+});
+
+function onValueChange(next: string[]) {
+	const url = new URL(location.href);
+	if (next[0] && next[0] !== "all") url.searchParams.set(PARAM, next[0]);
+	else url.searchParams.delete(PARAM);
+	// Keeps history.state, which the Astro router stores its own data in.
+	history.replaceState(history.state, "", url);
+}
 
 const filterList: Attachment<HTMLElement> = (node) => {
 	const list = node.closest("[data-paper-list]");
@@ -45,8 +63,8 @@ function chipColor(color: string) {
 
 <div class="mb-8" {@attach filterList}>
 	<ToggleGroup
-		defaultValue={["all"]}
-		onValueChange={(next) => (selected = next[0] ?? "all")}
+		bind:value
+		{onValueChange}
 		size="sm" class="flex-wrap" aria-label="Filter papers by exam">
 		<ToggleGroupItem
 			value="all"

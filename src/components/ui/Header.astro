@@ -24,8 +24,8 @@ const { class: className, ...props } = Astro.props;
 				class="grid size-9 -rotate-6 place-items-center rounded-xl bg-brand-yellow font-excalifont text-xl text-sticky-ink shadow-soft transition-transform motion-safe:group-hover:rotate-6"
 				aria-hidden="true">P</span
 			>
-			<span class="hidden text-lg font-extrabold tracking-tight whitespace-nowrap min-[400px]:inline md:text-xl">{siteConfig.site.title}</span>
-			<span class="sr-only min-[400px]:hidden">{siteConfig.site.title}</span>
+			<span translate="no" class="hidden text-lg font-extrabold tracking-tight whitespace-nowrap min-[400px]:inline md:text-xl">{siteConfig.site.title}</span>
+			<span translate="no" class="sr-only min-[400px]:hidden">{siteConfig.site.title}</span>
 		</a>
 
 		<div class="flex flex-row items-center gap-2">
@@ -55,7 +55,7 @@ const { class: className, ...props } = Astro.props;
 
 			<Dropdown.Root class="inline md:hidden">
 				<Dropdown.Trigger
-					class="flex size-10 items-center justify-center rounded-full bg-foreground text-background"
+					class="flex size-10 items-center justify-center rounded-full bg-foreground text-background hover:bg-foreground/85"
 					aria-label="Menu"
 				>
 					<Icon name="mdi:menu" class="size-5" aria-hidden="true" />

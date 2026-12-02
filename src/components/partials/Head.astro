@@ -41,16 +41,8 @@ const title = formatPageTitle(siteConfig.site.title, pageTitle);
 <meta charset="UTF-8" />
 <meta name="viewport" content={viewport} />
 
-<meta
-	name="theme-color"
-	content="#ffffff"
-	media="(prefers-color-scheme: light)"
-/>
-<meta
-	name="theme-color"
-	content="#17171a"
-	media="(prefers-color-scheme: dark)"
-/>
+<!-- The script after ThemeInitScript keeps this in step with the site's theme toggle. -->
+<meta name="theme-color" content="#ffffff" />
 
 <meta name="ads" content={ads ? "on" : "off"} />
 {ads && <link rel="preconnect" href="https://pagead2.googlesyndication.com" />}
@@ -87,6 +79,28 @@ const title = formatPageTitle(siteConfig.site.title, pageTitle);
 {transition && <ClientRouter fallback="none" />}
 
 <ThemeInitScript />
+
+<script is:inline>
+	// The browser bar matches --background, which the site's toggle sets through the .dark class rather than the OS.
+	// Each page swap brings a fresh meta with the light color, so it is synced again after every swap.
+	if (!window.__pyqsThemeColor) {
+		window.__pyqsThemeColor = true;
+		const sync = () => {
+			const color = document.documentElement.classList.contains("dark")
+				? "#17171a"
+				: "#ffffff";
+			for (const meta of document.querySelectorAll('meta[name="theme-color"]')) {
+				meta.content = color;
+			}
+		};
+		new MutationObserver(sync).observe(document.documentElement, {
+			attributes: true,
+			attributeFilter: ["class"],
+		});
+		document.addEventListener("astro:after-swap", sync);
+		sync();
+	}
+</script>
 
 <script>
 	import { base } from "astro:config/client";
