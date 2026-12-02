@@ -1,79 +1,95 @@
 {
-  "version": 2,
   "skills": {
+    "draw-icons": {
+      "commit": "7150588e31db913586bfe5a6ff4b8af09f2f027e",
+      "computedHash": "a86dcad4dfdb37e31a2c49af5ac20a83779fcfc9a595a6f18e5e4fee51dab383",
+      "installMode": "copy",
+      "skillPath": "skills/draw-icons/SKILL.md",
+      "source": "ronykax/skills",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "installMode": "copy",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
     "modern-javascript-patterns": {
-      "source": "wshobson/agents",
-      "sourceType": "github",
-      "skillPath": "plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md",
+      "commit": "9c61ab243def98f72da12abd41cfcf5bcd91af9d",
       "computedHash": "9b0a9226c7006b041f30969d055e1ed9ef8267cc1cf59819552503ff477cae36",
-      "commit": "9c61ab243def98f72da12abd41cfcf5bcd91af9d"
+      "skillPath": "plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
     },
     "modern-web-guidance": {
-      "source": "GoogleChrome/modern-web-guidance",
-      "commit": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
-      "sourceType": "github",
+      "commit": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+      "computedHash": "3bbe99737af239ef4acf33763f7cdf2c9695a0f9a46d07597908a264708d7002",
+      "installMode": "copy",
       "skillPath": "skills/modern-web-guidance/SKILL.md",
-      "computedHash": "1a97aea5d1c5abbf1b7b022ae7a2833a014627f741ba3cbd8cb6249a3ab359db",
-      "installMode": "copy"
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github"
     },
     "starwind-ui": {
-      "source": "starwind-ui/skills",
-      "sourceType": "github",
+      "commit": "f916642fcb05e1fbecd66492415fab6adf0c95ed",
+      "computedHash": "e4e616134c0a5a0ad9abf911a6e3c5a3e102eb97a0bda3a3b7f85c300610f9f3",
       "skillPath": "skills/starwind-ui/SKILL.md",
-      "computedHash": "eeea04198489e5d7a8f4f35c86acfa5c98bc593822d65a20279b18bb31ef11ce",
-      "commit": "8a94efac695650512e485cb9d061b9e47eab61dc"
+      "source": "starwind-ui/skills",
+      "sourceType": "github"
     },
     "svelte-code-writer": {
-      "source": "sveltejs/ai-tools",
       "commit": "f9d22f2f7f7cd5e4596eef5d108a69ac8f0dd48d",
-      "sourceType": "github",
-      "skillPath": "tools/skills/svelte-code-writer/SKILL.md",
       "computedHash": "8eccb2e23091d482aeaca1c95db6c5aa34d055ac2d0c9797efbbecbe5a8e4fd0",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "tools/skills/svelte-code-writer/SKILL.md",
+      "source": "sveltejs/ai-tools",
+      "sourceType": "github"
     },
     "svelte-core-bestpractices": {
-      "source": "sveltejs/ai-tools",
       "commit": "f9d22f2f7f7cd5e4596eef5d108a69ac8f0dd48d",
-      "sourceType": "github",
-      "skillPath": "tools/skills/svelte-core-bestpractices/SKILL.md",
       "computedHash": "32070b91f54f92dba3f6e1739d82bf944c14e7a4a75cfe609a59bf1117c34338",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "tools/skills/svelte-core-bestpractices/SKILL.md",
+      "source": "sveltejs/ai-tools",
+      "sourceType": "github"
     },
     "svelte-mcp-feedback": {
-      "source": "sveltejs/ai-tools",
       "commit": "f9d22f2f7f7cd5e4596eef5d108a69ac8f0dd48d",
-      "sourceType": "github",
-      "skillPath": "tools/skills/svelte-mcp-feedback/SKILL.md",
       "computedHash": "f2b1f2873f394611c8c39567e982523c6dbf9a018125f92a3fb501eeca027248",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "tools/skills/svelte-mcp-feedback/SKILL.md",
+      "source": "sveltejs/ai-tools",
+      "sourceType": "github"
     },
     "tailwind-design-system": {
-      "source": "wshobson/agents",
-      "sourceType": "github",
-      "skillPath": "plugins/frontend-mobile-development/skills/tailwind-design-system/SKILL.md",
+      "commit": "9c61ab243def98f72da12abd41cfcf5bcd91af9d",
       "computedHash": "c807f0c9619e8c389879f55846c2e395956f1073ab6d01a93fbb30b340015ab1",
-      "commit": "9c61ab243def98f72da12abd41cfcf5bcd91af9d"
+      "skillPath": "plugins/frontend-mobile-development/skills/tailwind-design-system/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
     },
     "typescript-advanced-types": {
-      "source": "wshobson/agents",
-      "sourceType": "github",
-      "skillPath": "plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md",
+      "commit": "9c61ab243def98f72da12abd41cfcf5bcd91af9d",
       "computedHash": "34c5b3863fde1fc85981ac583ecaf0140471b374d0b7002ac5bc0bea2cf38b24",
-      "commit": "9c61ab243def98f72da12abd41cfcf5bcd91af9d"
+      "skillPath": "plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
     },
     "unslop": {
-      "source": "cursor/plugins",
-      "sourceType": "github",
-      "skillPath": "pstack/skills/unslop/SKILL.md",
+      "commit": "e1cc03121a0e71129a4fb730d7c5528a0a3e43c8",
       "computedHash": "4bbcb6719a8f0f6f7fb46752e1c360791d7758a837708e300a06fc7d6907938c",
-      "commit": "e1cc03121a0e71129a4fb730d7c5528a0a3e43c8"
+      "skillPath": "pstack/skills/unslop/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github"
     },
     "web-design-guidelines": {
-      "source": "vercel-labs/agent-skills",
-      "sourceType": "github",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
       "skillPath": "skills/web-design-guidelines/SKILL.md",
-      "computedHash": "4f68ae07187fb0d1fb78c88b503d089da4cf5a9d9625d1f2e425b1590bf96d92",
-      "commit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62"
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
