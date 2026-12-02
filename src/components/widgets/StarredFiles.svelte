@@ -82,7 +82,7 @@ $effect(() => {
 			<AlertDialog>
 				<AlertDialogTrigger>
 					{#snippet child({ props })}
-						<Button {...props} variant="ghost" size="sm" class="rounded-full text-muted-foreground motion-safe:active:scale-95" {@attach haptic}>
+						<Button {...props} variant="ghost" size="sm" class="text-muted-foreground motion-safe:active:scale-95" {@attach haptic}>
 							Unstar all
 						</Button>
 					{/snippet}
@@ -98,8 +98,8 @@ $effect(() => {
 						</AlertDialogDescription>
 					</AlertDialogHeader>
 					<AlertDialogFooter>
-						<AlertDialogCancel class="rounded-full" {@attach haptic}>Cancel</AlertDialogCancel>
-						<AlertDialogAction variant="error" class="rounded-full" onclick={() => starred.clear()} {@attach haptic}>
+						<AlertDialogCancel {@attach haptic}>Cancel</AlertDialogCancel>
+						<AlertDialogAction variant="error" onclick={() => starred.clear()} {@attach haptic}>
 							Unstar all
 						</AlertDialogAction>
 					</AlertDialogFooter>

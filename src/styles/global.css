@@ -169,6 +169,15 @@ embedpdf-viewer::part(toolbar-button) {
 	display: none;
 }
 
+/* Every button on the site is a pill. It is set here through Starwind's data-slot parts so the generated source stays untouched, and it is unlayered so it wins over the component's rounded-md. */
+:where(
+	[data-slot="button"],
+	[data-slot="alert-dialog-action"],
+	[data-slot="alert-dialog-cancel"]
+) {
+	border-radius: 9999px;
+}
+
 /* NavLink applies this to every link, so hover and focus states are never missing. */
 @utility link-base {
 	@apply rounded-xs underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-outline;

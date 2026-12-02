@@ -142,7 +142,7 @@ function onstorage(event: StorageEvent) {
 	<Button
 		variant="ghost"
 		size="sm"
-		class="h-10 rounded-full border bg-card px-3 font-semibold shadow-soft motion-safe:active:scale-95 data-[phase=break]:bg-sticky-mint data-[phase=focus]:bg-sticky-coral data-phase:text-sticky-ink data-[phase=break]:hover:bg-sticky-mint/85 data-[phase=focus]:hover:bg-sticky-coral/85 data-phase:hover:text-sticky-ink"
+		class="h-10 border bg-card px-3 font-semibold shadow-soft motion-safe:active:scale-95 data-[phase=break]:bg-sticky-mint data-[phase=focus]:bg-sticky-coral data-phase:text-sticky-ink data-[phase=break]:hover:bg-sticky-mint/85 data-[phase=focus]:hover:bg-sticky-coral/85 data-phase:hover:text-sticky-ink"
 		data-phase={timer?.phase}
 		title="Focus timer: 25 min study, 5 min break"
 		aria-label={ariaLabel}
@@ -162,7 +162,7 @@ function onstorage(event: StorageEvent) {
 			<Button
 				variant="ghost"
 				size="icon-sm"
-				class="size-8 rounded-full text-muted-foreground motion-safe:active:scale-90"
+				class="size-8 text-muted-foreground motion-safe:active:scale-90"
 				aria-label="Reset focus timer"
 				title="Reset"
 				onclick={reset}

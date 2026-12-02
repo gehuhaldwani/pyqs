@@ -37,7 +37,7 @@ function toggle() {
 <Button
 	variant="ghost"
 	size="icon-sm"
-	class={["relative rounded-full text-muted-foreground hover:text-foreground", className]}
+	class={["relative text-muted-foreground hover:text-foreground", className]}
 	aria-pressed={isStarred}
 	aria-label={isStarred ? `Unstar ${title}` : `Star ${title}`}
 	title={isStarred ? "Unstar" : "Star"}

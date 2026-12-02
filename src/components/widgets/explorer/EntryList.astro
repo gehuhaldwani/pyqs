@@ -53,7 +53,7 @@ const examCounts = EXAM_TYPES.map((type) => ({
 })).filter(({ count }) => count > 0);
 ---
 
-<div class="space-y-12 select-none">
+<div class="flex flex-col gap-12 select-none">
 	{
 		dirs.length > 0 && (
 			<section aria-labelledby="folders-title" id="folders" class="scroll-mt-40">
@@ -98,7 +98,7 @@ const examCounts = EXAM_TYPES.map((type) => ({
 
 				{examCounts.length > 1 && <ExamFilter client:visible chips={examCounts} />}
 
-				<div class="space-y-8">
+				<div class="flex flex-col gap-8">
 					{years.map(({ year, papers }, index) => (
 						<>
 						{index === 1 && adAfterFirstYear && <EntryListContentBlock />}
