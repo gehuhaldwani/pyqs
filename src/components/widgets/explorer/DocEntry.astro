@@ -5,25 +5,18 @@ import { addForwardSlashAndBaseUrl } from "@/utils/site-url";
 
 interface Props {
 	entry: FileEntry;
-	// Its place in the list, which staggers its entrance.
-	index?: number;
 }
 
-const { entry, index = 0 } = Astro.props;
+const { entry } = Astro.props;
 ---
 
 <a
 	href={addForwardSlashAndBaseUrl(entry.path)}
 	data-astro-prefetch="viewport"
-	style={`--i: ${index}`}
-	class="group sticky-note note-hover focus-ring flex items-center gap-3 bg-sticky-lavender p-4 motion-safe:animate-rise"
+	class="group paper-sheet focus-ring flex items-center gap-3 p-4 pr-8 hover:-translate-y-1 focus-visible:-translate-y-1 active:translate-y-0 motion-safe:active:scale-[0.98]"
 >
-	<span class="grid size-11 shrink-0 place-items-center rounded-2xl bg-white/60">
+	<span class="grid size-11 shrink-0 place-items-center rounded-md bg-muted text-doc">
 		<Icon name="mdi:file-document-outline" class="size-6" aria-hidden="true" />
 	</span>
 	<span class="min-w-0 flex-1 font-semibold leading-snug hyphens-auto wrap-break-word">{displayName(entry)}</span>
-	<span
-		class="font-excalifont text-xl opacity-50 transition-transform group-hover:translate-x-1 group-hover:opacity-100"
-		aria-hidden="true">→</span
-	>
 </a>

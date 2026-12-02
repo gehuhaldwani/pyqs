@@ -41,16 +41,18 @@ const hasBody = Boolean(entry.rendered?.html);
 	back={!isHomePage}
 	crumbs={!isHomePage}
 	heading={!hasOwnHeading && !isHomePage}
+	banner={!isHomePage}
 >
-	{
-		isHomePage && (
-			<StarredFiles slot="hero" client:load>
-				<Doodle name="star" class="size-16 shrink-0 text-foreground" />
-			</StarredFiles>
-		)
-	}
-
-	<EntryList entry={dir} {path} {title} capitalize={isHomePage} />
+	<EntryList entry={dir} {path} {title} capitalize={isHomePage}>
+		{/* Starred sits under the program grid, so the grid never moves when stars load from storage. */}
+		{
+			isHomePage && (
+				<StarredFiles slot="after-folders" client:load>
+					<Doodle name="star" class="size-16 shrink-0 text-foreground" />
+				</StarredFiles>
+			)
+		}
+	</EntryList>
 
 	{
 		hasBody && (

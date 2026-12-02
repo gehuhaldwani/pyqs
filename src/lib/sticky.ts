@@ -1,5 +1,5 @@
 // Sticky-note colors for the whiteboard theme. Class names are written out in full so Tailwind finds them.
-import type { ExamType } from "@/lib/pyqs";
+import type { ExamType } from "@/lib/exam-types";
 
 const STICKY_COLORS = [
 	"bg-sticky-yellow",

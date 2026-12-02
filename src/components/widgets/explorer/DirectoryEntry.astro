@@ -10,9 +10,16 @@ interface Props {
 	capitalize?: boolean;
 	// Its place in the list, which staggers its entrance.
 	index?: number;
+	// Settles onto the board as the page loads. Only the home grid does this.
+	settle?: boolean;
 }
 
-const { entry: dir, capitalize = false, index = 0 } = Astro.props;
+const {
+	entry: dir,
+	capitalize = false,
+	index = 0,
+	settle = false,
+} = Astro.props;
 
 function getDirTitle(title: string, capitalize: boolean) {
 	return capitalize || ["OTHERS", "OLD", "END", "MID"].includes(title)
@@ -29,7 +36,8 @@ const isArchive = dir.name === "OTHERS" || dir.name === "OLD";
 	data-astro-prefetch="viewport"
 	style={`--i: ${index}`}
 	class:list={[
-		"group note-hover focus-ring flex min-h-28 flex-col justify-between gap-4 p-4 motion-safe:animate-rise sm:min-h-32 sm:p-5",
+		"group note-hover focus-ring flex min-h-16 items-center gap-3 p-4 sm:min-h-20 sm:p-5",
+		settle && "motion-safe:animate-rise",
 		isArchive
 			? "relative rounded-3xl border-2 border-dashed border-input bg-card text-muted-foreground transition-[translate,scale,box-shadow] duration-200"
 			: ["sticky-note", stickyColor(dir.name), stickyTilt(dir.name)],
@@ -43,20 +51,14 @@ const isArchive = dir.name === "OTHERS" || dir.name === "OLD";
 			/>
 		)
 	}
-	<!-- The arrow sits beside the icon, so the title gets the full width of narrow two-column notes. -->
-	<span class="flex items-center justify-between gap-2">
-		<Icon
-			name={isArchive ? "mdi:archive-outline" : "mdi:folder-outline"}
-			class="size-6 opacity-60"
-			aria-hidden="true"
-		/>
-		<span
-			class="font-excalifont text-xl leading-none opacity-50 transition-transform group-hover:translate-x-1 group-hover:opacity-100"
-			aria-hidden="true">→</span
-		>
-	</span>
+	<!-- Icon and title share one row, so more folders fit on a screen. Phones drop the icon so long titles get the full width. The whole note is the link, so it needs no arrow. -->
+	<Icon
+		name={isArchive ? "mdi:archive-outline" : "mdi:folder-outline"}
+		class="hidden size-6 shrink-0 opacity-60 sm:block"
+		aria-hidden="true"
+	/>
 	<span
-		class="min-w-0 text-base leading-tight font-bold hyphens-auto wrap-break-word sm:text-xl"
+		class="min-w-0 text-base leading-tight font-bold hyphens-auto wrap-break-word sm:text-lg"
 	>
 		{getDirTitle(dir.name.toUpperCase(), capitalize)}
 	</span>

@@ -22,40 +22,13 @@
 	--color-sticky-mint: var(--sticky-mint);
 	--color-sticky-lavender: var(--sticky-lavender);
 	--color-sticky-blue: var(--sticky-blue);
-	--color-sticky-ink: #1c1c1e;
-	--color-brand-yellow: #ffd02f;
+	--color-sticky-ink: var(--sticky-ink);
+	--color-brand-yellow: #ffe14a;
 	--color-marker: var(--marker);
+	--color-footer: var(--footer);
 
 	--shadow-soft: var(--shadow-soft-value);
 	--shadow-lift: var(--shadow-lift-value);
-}
-
-@theme {
-	--animate-bob: bob 6s ease-in-out infinite;
-	--animate-wiggle: wiggle 0.5s ease-in-out;
-
-	@keyframes bob {
-		0%,
-		100% {
-			transform: translateY(0) rotate(var(--tw-rotate, 0));
-		}
-		50% {
-			transform: translateY(-6px) rotate(var(--tw-rotate, 0));
-		}
-	}
-
-	@keyframes wiggle {
-		0%,
-		100% {
-			rotate: 0deg;
-		}
-		25% {
-			rotate: -6deg;
-		}
-		75% {
-			rotate: 6deg;
-		}
-	}
 }
 
 @layer base {
@@ -72,80 +45,89 @@
 		color-scheme: dark;
 	}
 
-	/* Overrides Starwind's generated tokens with the whiteboard palette. */
+	/* Overrides Starwind's generated tokens with the study-board palette in DESIGN.md: paper, graphite ink, ballpoint blue and highlighter yellow. */
 	:root {
 		--background: #ffffff;
-		--foreground: #1c1c1e;
+		--foreground: #22242a;
 		--card: #ffffff;
-		--card-foreground: #1c1c1e;
+		--card-foreground: #22242a;
 		--popover: #ffffff;
-		--popover-foreground: #1c1c1e;
-		--primary: #4262ff;
+		--popover-foreground: #22242a;
+		--primary: #2341c2;
 		--primary-foreground: #ffffff;
-		--muted: #f7f8fa;
-		--muted-foreground: #555a6a;
-		--accent: #eef0f3;
-		--accent-foreground: #1c1c1e;
-		--border: #e0e2e8;
-		--input: #c7cad5;
-		--outline: #4262ff;
+		--muted: #f6f6f3;
+		--muted-foreground: #5b5e68;
+		--accent: #efefeb;
+		--accent-foreground: #22242a;
+		--border: #e3e4e0;
+		--input: #c9cbc5;
+		--outline: #2341c2;
 		--radius: 1rem;
 		/* pt-3 plus the h-14 bar in Header.astro. */
 		--header-h: 4.25rem;
 
-		--canvas-dot: #d5d8e0;
-		--marker: #ffe58a;
-		--shadow-soft-value: 0 4px 12px 0 rgb(5 0 56 / 0.06);
-		--shadow-lift-value: 0 16px 36px -6px rgb(5 0 56 / 0.16);
+		--canvas-dot: #d8d9d4;
+		--marker: #fff09a;
+		--footer: #22242a;
+		--shadow-soft-value: 0 4px 12px 0 rgb(34 36 42 / 0.07);
+		--shadow-lift-value: 0 16px 36px -6px rgb(34 36 42 / 0.18);
+		/* drop-shadow() versions for paper-sheet, which has no spread. */
+		--sheet-shadow: 0 4px 6px rgb(34 36 42 / 0.08);
+		--sheet-shadow-lift: 0 12px 14px rgb(34 36 42 / 0.16);
 
-		--sticky-yellow: #fff1a8;
-		--sticky-rose: #ffd8f4;
-		--sticky-teal: #c3faf5;
-		--sticky-coral: #ffc6c6;
-		--sticky-orange: #ffe0bf;
-		--sticky-mint: #d3f8df;
-		--sticky-lavender: #e3e0ff;
-		--sticky-blue: #d6e2ff;
+		/* Text on notes stays dark in both themes. */
+		--sticky-ink: #22242a;
+		--sticky-yellow: #fff3a3;
+		--sticky-rose: #ffd6e6;
+		--sticky-teal: #c9f1ec;
+		--sticky-coral: #ffd1c9;
+		--sticky-orange: #ffe0c0;
+		--sticky-mint: #d4f5d6;
+		--sticky-lavender: #e5ddff;
+		--sticky-blue: #d3e3ff;
 
-		--folder: #f5b800;
+		--folder: #e0a800;
 		--folder-muted: var(--color-gray-500);
-		--pdf: var(--color-red-500);
-		--doc: var(--color-sky-500);
+		--pdf: var(--color-red-600);
+		--doc: var(--color-sky-600);
 		--support: var(--color-green-600);
 		--support-hover: var(--color-green-700);
 	}
 
 	/* The board dims at night, but the notes keep their colors so they stay easy to tell apart. */
 	.dark {
-		--background: #17171a;
-		--foreground: #f4f4f6;
-		--card: #222227;
-		--card-foreground: #f4f4f6;
-		--popover: #222227;
-		--popover-foreground: #f4f4f6;
-		--primary: #8b9dff;
-		--primary-foreground: #17171a;
-		--muted: #1f1f23;
-		--muted-foreground: #a5a8b5;
-		--accent: #2c2c34;
-		--accent-foreground: #f4f4f6;
-		--border: #33333b;
-		--input: #44444e;
-		--outline: #8b9dff;
+		--background: #18191c;
+		--foreground: #f2f2ee;
+		--card: #222328;
+		--card-foreground: #f2f2ee;
+		--popover: #222328;
+		--popover-foreground: #f2f2ee;
+		--primary: #9aaeff;
+		--primary-foreground: #18191c;
+		--muted: #1f2023;
+		--muted-foreground: #a7aab3;
+		--accent: #2c2d33;
+		--accent-foreground: #f2f2ee;
+		--border: #33343a;
+		--input: #45464d;
+		--outline: #9aaeff;
 
-		--canvas-dot: #2e2e35;
-		--marker: #6b5a12;
+		--canvas-dot: #2e2f35;
+		--marker: #5c4f10;
+		--footer: #101114;
 		--shadow-soft-value: 0 4px 12px 0 rgb(0 0 0 / 0.35);
 		--shadow-lift-value: 0 16px 36px -6px rgb(0 0 0 / 0.6);
+		--sheet-shadow: 0 4px 6px rgb(0 0 0 / 0.4);
+		--sheet-shadow-lift: 0 12px 14px rgb(0 0 0 / 0.6);
 
-		--sticky-yellow: #f3e08f;
-		--sticky-rose: #f0c6e4;
-		--sticky-teal: #ade9e3;
-		--sticky-coral: #f0b3b3;
-		--sticky-orange: #f0cfaa;
-		--sticky-mint: #bfe9cc;
-		--sticky-lavender: #cfcaf5;
-		--sticky-blue: #c2d0f5;
+		--sticky-yellow: #efe08e;
+		--sticky-rose: #ecc3d6;
+		--sticky-teal: #b5ddd8;
+		--sticky-coral: #ecbdb5;
+		--sticky-orange: #eccfae;
+		--sticky-mint: #bfe3c2;
+		--sticky-lavender: #d2c9f0;
+		--sticky-blue: #bccff0;
 
 		--support: var(--color-green-400);
 		--support-hover: var(--color-green-300);
@@ -178,6 +160,29 @@ embedpdf-viewer::part(toolbar-button) {
 	[data-slot="alert-dialog-cancel"]
 ) {
 	border-radius: 9999px;
+}
+
+/* Filter chips are Starwind toggle group items. Their colors come in as variables from ExamFilter.svelte.
+   Like the pill rule above, this is unlayered so it wins over the item's own group selectors without !important. */
+[data-slot="toggle-group-item"][data-chip] {
+	border: 1px solid var(--chip-border, transparent);
+	border-radius: 9999px;
+	background-color: var(--chip-bg);
+	color: var(--chip-fg);
+	padding-inline: 1rem;
+	transition-property: color, background-color, border-color, scale;
+}
+
+@media (hover: hover) {
+	[data-slot="toggle-group-item"][data-chip][data-state="off"]:hover {
+		background-color: color-mix(in oklab, var(--chip-bg) 88%, var(--chip-fg));
+	}
+}
+
+[data-slot="toggle-group-item"][data-chip][data-state="on"] {
+	border-color: var(--chip-fg);
+	background-color: var(--chip-on-bg, var(--chip-bg));
+	color: var(--chip-on-fg, var(--chip-fg));
 }
 
 /* NavLink applies this to every link, so hover and focus states are never missing. */
@@ -225,9 +230,59 @@ embedpdf-viewer::part(toolbar-button) {
 	@apply transition-transform duration-200 hover:-translate-y-1 has-focus-visible:-translate-y-1 active:translate-y-0 motion-safe:active:scale-[0.98];
 }
 
-/* White card for content that needs calm, such as papers and long text. */
+/* White panel for long text, such as markdown pages. */
 @utility paper-card {
-	@apply rounded-3xl border bg-card text-card-foreground shadow-soft;
+	@apply rounded-2xl border bg-card text-card-foreground shadow-soft;
+}
+
+/* A paper or doc in a list. Square corners and a folded top-right corner set it apart from folder notes, which are rounded and tilted.
+   The paper is drawn by ::before with its corner clipped away, so the board shows through the fold. The shadow is a drop-shadow filter
+   because it follows that clipped shape, where a box-shadow would outline the missing corner. It lifts when the sheet or its card group is hovered or focused. */
+@utility paper-sheet {
+	--fold: 1.125rem;
+	position: relative;
+	isolation: isolate;
+	color: var(--card-foreground);
+	filter: drop-shadow(var(--sheet-shadow));
+	transition-property: translate, scale, filter;
+	transition-duration: 200ms;
+
+	&::before {
+		content: "";
+		position: absolute;
+		inset: 0;
+		z-index: -1;
+		border: 1px solid var(--border);
+		border-radius: 0.375rem;
+		background-color: var(--card);
+		clip-path: polygon(
+			0 0,
+			calc(100% - var(--fold)) 0,
+			100% var(--fold),
+			100% 100%,
+			0 100%
+		);
+	}
+
+	/* The back of the folded corner. */
+	&::after {
+		content: "";
+		position: absolute;
+		top: 0;
+		right: 0;
+		width: var(--fold);
+		height: var(--fold);
+		border-bottom-left-radius: 0.25rem;
+		background: linear-gradient(45deg, var(--border) 50%, transparent 50%);
+		pointer-events: none;
+	}
+
+	&:hover,
+	&:focus-visible,
+	:where(.group\/card):hover &,
+	:where(.group\/card):has(:focus-visible) & {
+		filter: drop-shadow(var(--sheet-shadow-lift));
+	}
 }
 
 @utility pill-tag {
@@ -267,8 +322,8 @@ embedpdf-viewer::part(toolbar-button) {
 	}
 }
 
-/* A short fade up for content as it appears. In a list, set --i to the item's place so items arrive one after another, up to a dozen.
-   It's a utility rather than a theme animation so --i is read on each element, not once on :root. */
+/* Notes settling onto the board. DESIGN.md keeps this to one place, the home page's program grid.
+   Set --i to the item's place so items arrive one after another, up to a dozen. It's a utility rather than a theme animation so --i is read on each element. */
 @utility animate-rise {
 	animation: rise 360ms cubic-bezier(0.2, 0.7, 0.3, 1)
 		calc(min(var(--i, 0), 12) * 40ms) backwards;

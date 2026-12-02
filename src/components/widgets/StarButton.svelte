@@ -2,17 +2,18 @@
 // Stars or unstars a file. Starred files are kept on this device and listed on the home page.
 import { onMount } from "svelte";
 import { Button } from "@/components/starwind-svelte/button";
+import type { ExamTag } from "@/lib/exam-types";
 import { haptic } from "@/lib/haptics";
 import { starred } from "@/lib/starred.svelte";
 
 interface Props {
 	path: string;
 	title: string;
-	detail?: string;
+	exam?: ExamTag;
 	class?: string;
 }
 
-const { path, title, detail, class: className }: Props = $props();
+const { path, title, exam, class: className }: Props = $props();
 
 // The server renders every file unstarred, so stars show once the island mounts.
 let mounted = $state(false);
@@ -30,7 +31,7 @@ const SPARKS = [0, 60, 120, 180, 240, 300];
 
 function toggle() {
 	motion = isStarred ? "unstar" : "star";
-	starred.toggle({ path, title, detail });
+	starred.toggle({ path, title, exam });
 }
 </script>
 

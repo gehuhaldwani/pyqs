@@ -3,9 +3,9 @@ import { Icon } from "astro-icon/components";
 import type { PyqFileEntry } from "@/lib/content/schema";
 import {
 	formatPyqDate,
-	formatPyqDetail,
 	formatPyqExam,
 	formatPyqSubjects,
+	pyqExamTag,
 } from "@/lib/pyqs";
 import { EXAM_TYPE_COLORS } from "@/lib/sticky";
 import { addForwardSlashAndBaseUrl } from "@/utils/site-url";
@@ -13,11 +13,9 @@ import StarButton from "../StarButton.svelte";
 
 interface Props {
 	entry: PyqFileEntry;
-	// Its place in the list, which staggers its entrance.
-	index?: number;
 }
 
-const { entry, index = 0 } = Astro.props;
+const { entry } = Astro.props;
 const { pyq } = entry;
 const title = formatPyqSubjects(pyq);
 const exam = formatPyqExam(pyq);
@@ -26,17 +24,16 @@ const date = formatPyqDate(pyq);
 
 <!-- The star sits beside the link, since a button can't go inside one. -->
 <div
-	class="group/card note-hover-group relative motion-safe:animate-rise"
-	style={`--i: ${index}`}
+	class="group/card note-hover-group relative"
 	data-exam={pyq.type}
 >
 	<a
 		href={addForwardSlashAndBaseUrl(entry.path)}
 		data-astro-prefetch="hover"
-		class="group paper-card focus-ring flex h-full items-center gap-4 p-4 pr-14 transition-shadow group-hover/card:shadow-lift focus-visible:shadow-lift"
+		class="group paper-sheet focus-ring flex h-full items-center gap-4 p-4 pr-14"
 	>
 		<span
-			class="grid size-12 shrink-0 place-items-center rounded-2xl bg-muted text-pdf transition-transform motion-safe:group-hover/card:-rotate-6"
+			class="grid size-12 shrink-0 place-items-center rounded-md bg-muted text-pdf"
 		>
 			<Icon name="pdf" class="size-7" aria-hidden="true" />
 		</span>
@@ -53,6 +50,6 @@ const date = formatPyqDate(pyq);
 		</span>
 	</a>
 	<div class="absolute top-1/2 right-3 -translate-y-1/2">
-		<StarButton client:visible path={entry.path} {title} detail={formatPyqDetail(pyq)} />
+		<StarButton client:visible path={entry.path} {title} exam={pyqExamTag(pyq)} />
 	</div>
 </div>

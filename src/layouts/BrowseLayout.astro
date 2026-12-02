@@ -17,6 +17,8 @@ interface Props {
 	// The crumbs are the visible heading, so the page's <h1> is for screen readers only.
 	// Set to false when the content already has its own <h1>.
 	heading?: boolean;
+	// False on the home page, which opens with the program grid and has an ad right after it instead.
+	banner?: boolean;
 }
 
 const {
@@ -26,6 +28,7 @@ const {
 	crumbs = true,
 	current,
 	heading = true,
+	banner = true,
 } = Astro.props;
 ---
 
@@ -47,9 +50,7 @@ const {
 
 	{heading && <h1 class="sr-only">{title}</h1>}
 
-	<slot name="hero" />
-
-	<EntryListContentBlock format="banner" class="mb-10" />
+	{banner && <EntryListContentBlock format="banner" class="mb-10" />}
 
 	<slot />
 </PageLayout>

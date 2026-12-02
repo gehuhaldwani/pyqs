@@ -3,7 +3,7 @@ import FocusTimer from "@/components/widgets/FocusTimer.astro";
 import PdfViewer from "@/components/widgets/PdfViewer.svelte";
 import siteConfig from "@/configs/site.config";
 import { displayName, type FileEntry } from "@/lib/content/schema";
-import { formatPyqDetail, formatPyqSubjects, formatPyqTitle } from "@/lib/pyqs";
+import { formatPyqSubjects, formatPyqTitle, pyqExamTag } from "@/lib/pyqs";
 import { githubRawUrl, pdfThumbnailPath } from "@/utils/url";
 import BaseLayout from "./BaseLayout.astro";
 
@@ -25,7 +25,7 @@ const pageTitle = entry.name.toUpperCase().split("_").join(" ");
 const title = entry.pyq ? formatPyqTitle(entry.pyq) : displayName(entry);
 // The star saves the same text a paper's card shows in a folder.
 const starTitle = entry.pyq ? formatPyqSubjects(entry.pyq) : displayName(entry);
-const starDetail = entry.pyq ? formatPyqDetail(entry.pyq) : undefined;
+const starExam = entry.pyq ? pyqExamTag(entry.pyq) : undefined;
 ---
 
 <BaseLayout
@@ -41,7 +41,7 @@ const starDetail = entry.pyq ? formatPyqDetail(entry.pyq) : undefined;
         {src}
         path={entry.path}
         title={starTitle}
-        detail={starDetail}
+        exam={starExam}
         client:load
     />
 

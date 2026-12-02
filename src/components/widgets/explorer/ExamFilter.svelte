@@ -22,7 +22,7 @@ interface Props {
 
 const { chips }: Props = $props();
 
-// A single toggle group lets the pressed chip be released, which means no filter.
+// One chip is always pressed. Releasing a chip goes back to All.
 let value = $state<string[]>(["all"]);
 const selected = $derived(value[0] ?? "all");
 
@@ -35,6 +35,8 @@ onMount(() => {
 });
 
 function onValueChange(next: string[]) {
+	// The group writes the empty value after this runs, so All is pressed again on the next tick.
+	if (next.length === 0) queueMicrotask(() => (value = ["all"]));
 	const url = new URL(location.href);
 	if (next[0] && next[0] !== "all") url.searchParams.set(PARAM, next[0]);
 	else url.searchParams.delete(PARAM);
@@ -53,8 +55,7 @@ const filterList: Attachment<HTMLElement> = (node) => {
 	}
 };
 
-// Toggle group items set background and hover colors through group selectors that outrank plain utilities.
-// So chip colors use important utilities, and the color comes in as a variable.
+// The chip rule in global.css reads its colors from variables.
 // The theme is inline, so bg-sticky-yellow has no --color-* variable and this reads --sticky-yellow instead.
 function chipColor(color: string) {
 	return `var(--${color.replace(/^bg-/, "")})`;
@@ -68,7 +69,9 @@ function chipColor(color: string) {
 		size="sm" class="flex-wrap" aria-label="Filter papers by exam">
 		<ToggleGroupItem
 			value="all"
-			class="rounded-full border bg-card! px-4 text-foreground! transition-[color,background-color,border-color,box-shadow,scale] motion-safe:active:scale-95 data-[state=off]:hover:bg-muted! data-[state=on]:border-foreground data-[state=on]:bg-foreground! data-[state=on]:text-background!"
+			data-chip
+			class="motion-safe:active:scale-95"
+			style="--chip-bg: var(--card); --chip-fg: var(--foreground); --chip-border: var(--border); --chip-on-bg: var(--foreground); --chip-on-fg: var(--background)"
 			{@attach haptic}
 		>
 			All
@@ -76,8 +79,9 @@ function chipColor(color: string) {
 		{#each chips as chip (chip.type)}
 			<ToggleGroupItem
 				value={chip.type}
-				class="rounded-full border border-transparent bg-(--chip)! px-4 text-sticky-ink! transition-[color,background-color,border-color,box-shadow,scale] motion-safe:active:scale-95 hover:bg-(--chip)/85! data-[state=on]:border-sticky-ink data-[state=on]:shadow-soft"
-				style="--chip: {chipColor(chip.color)}"
+				data-chip
+				class="motion-safe:active:scale-95"
+				style="--chip-bg: {chipColor(chip.color)}; --chip-fg: var(--sticky-ink)"
 				{@attach haptic}
 			>
 				{chip.label}

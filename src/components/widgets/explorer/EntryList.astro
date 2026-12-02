@@ -1,5 +1,4 @@
 ---
-import Doodle from "@/components/ui/Doodle.astro";
 import {
 	type DirEntry,
 	displayName,
@@ -54,74 +53,111 @@ const examCounts = EXAM_TYPES.map((type) => ({
 ---
 
 <div class="flex flex-col gap-12 select-none">
-	{
-		dirs.length > 0 && (
-			<section aria-labelledby="folders-title" id="folders" class="scroll-mt-40">
+	{dirs.length > 0 && (
+		<section
+			aria-labelledby="folders-title"
+			id="folders"
+			class="scroll-mt-40"
+		>
+			{capitalize ? (
+				// On the home page the program grid is the first thing on screen, so its heading is the page's h1.
+				<div class="mb-8">
+					<h1
+						id="folders-title"
+						class="text-4xl leading-[1.05] font-extrabold tracking-tight text-balance sm:text-5xl"
+					>
+						Pick your program
+					</h1>
+					<p class="mt-3 text-lg text-muted-foreground">
+						Student contributed repo of GEHU previous year papers.
+					</p>
+				</div>
+			) : (
 				<div class="mb-6 flex flex-wrap items-baseline gap-x-3 gap-y-1">
 					<h2 id="folders-title" class="section-title">
-						{capitalize ? "Program" : "Pick a folder"}
+						Pick a folder
 					</h2>
 				</div>
-				<div
-					class:list={[
-						"grid gap-x-4 gap-y-6 sm:grid-cols-3 sm:gap-x-6 lg:grid-cols-4",
-						capitalize ? "grid-cols-2" : "grid-cols-1 min-[360px]:grid-cols-2",
-					]}
-				>
-					{dirs.map((dir, index) => <DirectoryEntry entry={dir} {capitalize} {index} />)}
-				</div>
-				{adAfterFolders && <EntryListContentBlock class="mt-10" />}
-			</section>
-		)
-	}
+			)}
+			<div
+				class:list={[
+					"grid gap-x-4 gap-y-6 sm:grid-cols-3 sm:gap-x-6 lg:grid-cols-4",
+					capitalize
+						? "grid-cols-2"
+						: "grid-cols-1 min-[360px]:grid-cols-2",
+				]}
+			>
+				{dirs.map((dir, index) => (
+					<DirectoryEntry
+						entry={dir}
+						{capitalize}
+						{index}
+						settle={capitalize}
+					/>
+				))}
+			</div>
+			<slot name="after-folders" />
+			{adAfterFolders && <EntryListContentBlock class="mt-10" />}
+		</section>
+	)}
 
-	{
-		docs.length > 0 && (
-			<section aria-labelledby="docs-title">
-				<h2 id="docs-title" class="section-title mb-6">Notes &amp; guides</h2>
-				<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-					{docs.map((doc, index) => <DocEntry entry={doc} {index} />)}
-				</div>
-			</section>
-		)
-	}
+	{docs.length > 0 && (
+		<section aria-labelledby="docs-title">
+			<h2 id="docs-title" class="section-title mb-6">
+				Notes &amp; guides
+			</h2>
+			<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+				{docs.map((doc) => (
+					<DocEntry entry={doc} />
+				))}
+			</div>
+		</section>
+	)}
 
-	{
-		pdfs.length > 0 && (
-			<section aria-labelledby="papers-title" data-paper-list>
-				<div class="mb-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-					<h2 id="papers-title" class="section-title">
-						Papers
-						<span class="pill-tag bg-foreground text-sm text-background">{pdfs.length}</span>
-					</h2>
-				</div>
+	{pdfs.length > 0 && (
+		<section aria-labelledby="papers-title" data-paper-list>
+			<div class="mb-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+				<h2 id="papers-title" class="section-title">
+					Papers
+					<span class="pill-tag bg-foreground text-sm text-background">
+						{pdfs.length}
+					</span>
+				</h2>
+			</div>
 
-				{examCounts.length > 1 && <ExamFilter client:visible chips={examCounts} />}
+			{examCounts.length > 1 && (
+				<ExamFilter client:visible chips={examCounts} />
+			)}
 
-				<div class="flex flex-col gap-8">
-					{years.map(({ year, papers }, index) => (
-						<>
-						{index === 1 && adAfterFirstYear && <EntryListContentBlock />}
+			<div class="flex flex-col gap-8">
+				{years.map(({ year, papers }, index) => (
+					<>
+						{index === 1 && adAfterFirstYear && (
+							<EntryListContentBlock />
+						)}
 						<div data-year-group>
 							<h3 class="mb-3 flex items-center gap-3">
 								<span class="-rotate-2 rounded-lg bg-brand-yellow px-3 py-0.5 font-excalifont text-xl text-sticky-ink shadow-soft">
 									{year}
 								</span>
-								<span class="h-px flex-1 border-t-2 border-dashed border-border" aria-hidden="true" />
+								<span
+									class="h-px flex-1 border-t-2 border-dashed border-border"
+									aria-hidden="true"
+								/>
 							</h3>
 							<div class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-								{papers.map((pdf, i) => <PdfEntry entry={pdf} index={i} />)}
+								{papers.map((pdf) => (
+									<PdfEntry entry={pdf} />
+								))}
 							</div>
 						</div>
-						</>
-					))}
-				</div>
+					</>
+				))}
+			</div>
 
-				<EntryListContentBlock class="mt-10" />
-			</section>
-		)
-	}
+			<EntryListContentBlock class="mt-10" />
+		</section>
+	)}
 
 	{pdfs.length > 0 && <UploadButton title={title} path={path} />}
 </div>
-

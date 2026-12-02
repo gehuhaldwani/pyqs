@@ -1,5 +1,11 @@
 import { z } from "astro/zod";
 import { toTitleCase } from "@/utils/string";
+import {
+	EXAM_TYPE_LABELS,
+	EXAM_TYPES,
+	type ExamTag,
+	type ExamType,
+} from "./exam-types";
 
 const MONTHS = [
 	"jan",
@@ -16,18 +22,8 @@ const MONTHS = [
 	"dec",
 ];
 
-const EXAM_TYPES = ["midsem", "endsem", "sessional"] as const;
-
-type ExamType = (typeof EXAM_TYPES)[number];
-
 // Order used when two papers share the same date.
 const EXAM_TYPE_ORDER: ExamType[] = ["sessional", "midsem", "endsem"];
-
-const EXAM_TYPE_LABELS: Record<ExamType, string> = {
-	midsem: "Mid Sem",
-	endsem: "End Sem",
-	sessional: "Sessional",
-};
 
 const PYQ_NAME_PATTERN =
 	/^(?<subjects>(?:(?:[a-z]+[A-Z0-9]+)_(?:(?:[A-Z0-9]+)_)?)+)(?<type>(?:midsem)|(?:endsem)|(?:sessional))_(?:(?<no>[0-9])_)?(?:(?<back>back)_)?(?<year>20[0-9]{2})(?:_(?<month>(?:jan)|(?:feb)|(?:mar)|(?:apr)|(?:may)|(?:jun)|(?:jul)|(?:aug)|(?:sep)|(?:oct)|(?:nov)|(?:dec)))?(?:_(?<date>[0-9]{1,2}))?(?:_set(?<set>[A-Z0-9]+))?$/;
@@ -102,9 +98,13 @@ function formatPyqExam(pyq: PyqData): string {
 		.join(" ");
 }
 
-// The exam and date, such as "End Sem • 2024 Dec", as starred cards show them.
-function formatPyqDetail(pyq: PyqData): string {
-	return `${formatPyqExam(pyq)} • ${formatPyqDate(pyq)}`;
+// The exam tag a paper's card shows, which a star also saves.
+function pyqExamTag(pyq: PyqData): ExamTag {
+	return {
+		type: pyq.type,
+		label: formatPyqExam(pyq),
+		date: formatPyqDate(pyq),
+	};
 }
 
 function formatPyqTitle(pyq: PyqData): string {
@@ -175,11 +175,11 @@ export {
 	EXAM_TYPE_LABELS,
 	EXAM_TYPES,
 	formatPyqDate,
-	formatPyqDetail,
 	formatPyqExam,
 	formatPyqSubjects,
 	formatPyqTitle,
 	PYQ_NAME_PATTERN,
 	parsePyqName,
 	pyqDataSchema,
+	pyqExamTag,
 };

@@ -8,6 +8,7 @@ import type {
 } from "@embedpdf/viewer-svelte";
 import { PDFViewer } from "@embedpdf/viewer-svelte";
 import { onMount } from "svelte";
+import type { ExamTag } from "@/lib/exam-types";
 import { type AnnotationApi, keepAnnotations } from "@/lib/pdf-annotations";
 import { starred } from "@/lib/starred.svelte";
 
@@ -16,10 +17,10 @@ interface Props {
 	// What the star saves: the page's site path and the text its card shows on the home page.
 	path: string;
 	title: string;
-	detail?: string;
+	exam?: ExamTag;
 }
 
-const { src, path, title, detail }: Props = $props();
+const { src, path, title, exam }: Props = $props();
 
 const CLOSE_COMMAND_ID = "site:close";
 const STAR_COMMAND_ID = "site:star";
@@ -30,7 +31,7 @@ type AppState = { starred: boolean; toggleStar: () => void };
 let mounted = $state(false);
 const appState: AppState = $derived({
 	starred: mounted && starred.has(path),
-	toggleStar: () => starred.toggle({ path, title, detail }),
+	toggleStar: () => starred.toggle({ path, title, exam }),
 });
 
 // Tabler's star. The fill only draws while the accent is set, so the outline is its own path and always shows.
@@ -61,7 +62,7 @@ const commands: CommandDefinition<AppState>[] = [
 		}),
 		icon: "star",
 		iconAccent: ({ appState }) =>
-			appState.starred ? { secondary: "#ffd02f" } : null,
+			appState.starred ? { secondary: "#ffe14a" } : null,
 		run: ({ appState }) => {
 			appState.toggleStar();
 		},

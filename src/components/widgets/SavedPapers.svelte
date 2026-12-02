@@ -46,9 +46,9 @@ $effect(() => {
 
 {#if papers && papers.length > 0}
 	<ul class="grid gap-3 sm:grid-cols-2">
-		{#each papers as paper, i (paper.href)}
-			<li class="motion-safe:animate-rise" style:--i={i}>
-				<a href={paper.href} class="paper-card note-hover focus-ring flex flex-col gap-1 p-4 text-left">
+		{#each papers as paper (paper.href)}
+			<li>
+				<a href={paper.href} class="paper-sheet focus-ring flex flex-col gap-1 p-4 pr-8 text-left hover:-translate-y-1 focus-visible:-translate-y-1 active:translate-y-0 motion-safe:active:scale-[0.98]">
 					<span class="font-bold break-words">{paper.name}</span>
 					<span class="text-sm text-muted-foreground capitalize">{paper.where}</span>
 				</a>
@@ -56,7 +56,7 @@ $effect(() => {
 		{/each}
 	</ul>
 {:else if papers}
-	<p class="scribble text-lg motion-safe:animate-rise">
+	<p class="scribble text-lg">
 		nothing saved yet. open a paper while online and it'll be here next time.
 	</p>
 {/if}
