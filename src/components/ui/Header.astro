@@ -4,7 +4,6 @@ import type { HTMLAttributes } from "astro/types";
 import { Icon } from "astro-icon/components";
 import Dropdown from "@/components/starwind/dropdown";
 import ThemeToggle from "@/components/starwind/theme-toggle/ThemeToggle.astro";
-import FocusTimer from "@/components/widgets/FocusTimer.astro";
 import siteConfig from "@/configs/site.config";
 import { linkAttributes } from "@/utils/site-url";
 import NavLink from "./NavLink.astro";
@@ -42,8 +41,6 @@ const { class: className, ...props } = Astro.props;
 					))
 				}
 			</nav>
-
-			<FocusTimer />
 
 			<ThemeToggle
 				variant="outline"

@@ -1,5 +1,4 @@
 ---
-import FocusTimer from "@/components/widgets/FocusTimer.astro";
 import PaperPanel from "@/components/widgets/PaperPanel.astro";
 import PdfViewer from "@/components/widgets/PdfViewer.svelte";
 import siteConfig from "@/configs/site.config";
@@ -60,12 +59,9 @@ const starExam = entry.pyq ? pyqExamTag(entry.pyq) : undefined;
     </PdfViewer>
 
     <div
-        class="fixed right-4 bottom-[calc(1rem+env(safe-area-inset-bottom))] z-50 flex items-center gap-2 max-[400px]:bottom-[calc(4.5rem+env(safe-area-inset-bottom))]"
+        class="fixed right-4 bottom-[calc(1rem+env(safe-area-inset-bottom))] z-50 max-[400px]:bottom-[calc(4.5rem+env(safe-area-inset-bottom))]"
     >
         <PaperPanel summary={meta.description} {crumbs} related={entry.related} downloadUrl={src} />
-        <div transition:name="focus-timer">
-            <FocusTimer />
-        </div>
     </div>
     </main>
 </BaseLayout>

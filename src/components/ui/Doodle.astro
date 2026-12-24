@@ -11,8 +11,7 @@ type DoodleName =
 	| "pencil"
 	| "pin"
 	| "eraser"
-	| "papers"
-	| "tomato";
+	| "papers";
 
 interface Props extends HTMLAttributes<"svg"> {
 	name: DoodleName;
@@ -32,7 +31,6 @@ const viewBoxes: Record<DoodleName, string> = {
 	pin: "0 0 32 32",
 	eraser: "0 0 320 220",
 	papers: "0 0 120 120",
-	tomato: "0 0 48 48",
 };
 ---
 
@@ -177,15 +175,6 @@ const viewBoxes: Record<DoodleName, string> = {
 				<path d="M22 28h62v86H22z" fill="var(--card)" />
 				<path d="M34 46h38M34 60h30M34 74h38M34 88h22" />
 				<path d="M72 96l6 6 12-14" stroke="var(--support)" stroke-width="3.5" />
-			</>
-		)
-	}
-	{
-		name === "tomato" && (
-			<>
-				<circle cx="24" cy="27" r="16" fill="#ff8a7a" />
-				<path d="M24 11c-2-4-6-5-9-4 3 1 5 3 6 5M24 11c2-4 7-5 10-3-3 1-6 3-7 5M24 11V5" />
-				<path d="M16 22c1-3 3-5 6-6" stroke="#fff" opacity="0.8" />
 			</>
 		)
 	}

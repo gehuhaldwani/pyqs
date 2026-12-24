@@ -34,6 +34,8 @@ type AppState = { starred: boolean; toggleStar: () => void };
 // The picture also goes after a while on its own, so it can't cover the viewer's message when a paper fails to open.
 const PREVIEW_MS = 12_000;
 let opening = $state(true);
+let element = $state<HTMLElement | null>(null);
+let viewerReady = $state(false);
 
 // The server renders the paper unstarred, so the star shows once the island mounts.
 let mounted = $state(false);
@@ -148,7 +150,24 @@ onMount(() => {
 	};
 });
 
+// On narrow screens the viewer hides some modes behind an arrow button that has no name for screen readers.
+// It adds and removes that button as the toolbar resizes, so the name is set again on each change.
+$effect(() => {
+	const root = element?.shadowRoot;
+	if (!viewerReady || !root) return;
+	const nameModeMenu = () => {
+		root
+			.querySelector('[part~="mode-tab"][aria-haspopup]:not([aria-label])')
+			?.setAttribute("aria-label", "More modes");
+	};
+	nameModeMenu();
+	const observer = new MutationObserver(nameModeMenu);
+	observer.observe(root, { childList: true, subtree: true });
+	return () => observer.disconnect();
+});
+
 function onready(viewer: Viewer) {
+	viewerReady = true;
 	// The annotation plugin belongs to the document, so it appears once the PDF has opened.
 	// Saving starts when its status is ready, which is after every annotation in the PDF has loaded.
 	let attached = false;
@@ -168,6 +187,7 @@ function onready(viewer: Viewer) {
 
 <div class="relative">
 <PDFViewer
+    bind:element
     {src}
     {features}
     {commands}

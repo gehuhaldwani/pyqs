@@ -1,9 +1,0 @@
----
-// Wraps the Svelte island so callers keep one import, and passes in the Astro-rendered icon.
-import Doodle from "@/components/ui/Doodle.astro";
-import FocusTimer from "./FocusTimer.svelte";
----
-
-<FocusTimer client:load>
-	<Doodle name="tomato" class="size-5 shrink-0" stroke-width="2" />
-</FocusTimer>

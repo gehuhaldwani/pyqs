@@ -57,7 +57,7 @@ flowchart TD
 
 `BrowseLayout` is the shared frame for folder and doc pages. It shows an ad slot, the path crumbs and the page content. `ExplorerLayout` adds the entry list and the folder's `index.md`. `DocLayout` adds the rendered markdown.
 
-`PdfLayout` uses `BaseLayout` without the header and footer. It embeds the [EmbedPDF](https://www.embedpdf.com/) viewer, which loads the PDF from `raw.githubusercontent.com`, and floats the focus timer and `PaperPanel` in the bottom-right corner. The panel links to the folders above and to the `related` papers, and its links are in the HTML even while it is closed. The paper's thumbnail covers the canvas until the PDF opens.
+`PdfLayout` uses `BaseLayout` without the header and footer. It embeds the [EmbedPDF](https://www.embedpdf.com/) viewer, which loads the PDF from `raw.githubusercontent.com`, and floats `PaperPanel` in the bottom-right corner. The panel links to the folders above and to the `related` papers, and its links are in the HTML even while it is closed. The paper's thumbnail covers the canvas until the PDF opens.
 
 `PdfViewer.svelte` maps the viewer's theme colors to the site's CSS variables and uses the site font. The theme option only covers colors, so a small stylesheet adopted into the viewer's open shadow root adds the dotted canvas and pill buttons. Annotations and panels are on, and panels are needed for the annotation style panel.
 
@@ -89,7 +89,7 @@ Use the `NavLink` component for links. It adds the base path to site paths, and 
 The site uses Astro's `ClientRouter`, so page changes happen without full reloads.
 
 - **Prefetching.** Links prefetch on hover by default. Folder and doc links prefetch when they scroll into view, because their pages are light. Chrome prerenders prefetched pages because of the `clientPrerender` flag.
-- **Svelte islands.** Interactive widgets are Svelte 5 components hydrated as Astro islands: `FocusTimer`, `ReadingProgress`, `ExamFilter`, `StarButton`, `StarredFiles`, `SavedPapers`, `PdfViewer`, and the footer's `FooterBuildTime` and `FooterSocials`. Islands that wrap Astro-only markup, such as icons, take it as children. Scripts that must run before paint or once per visit stay in `Head.astro`.
+- **Svelte islands.** Interactive widgets are Svelte 5 components hydrated as Astro islands: `ReadingProgress`, `ExamFilter`, `StarButton`, `StarredFiles`, `SavedPapers`, `PdfViewer`, and the footer's `FooterBuildTime` and `FooterSocials`. Islands that wrap Astro-only markup, such as icons, take it as children. Scripts that must run before paint or once per visit stay in `Head.astro`.
 - **Footer refresh.** Incremental builds can reuse a page's HTML from an older build. The `FooterBuildTime` and `FooterSocials` islands fetch `/build-info.json` once per visit (`src/lib/load-build-info.ts`), which every build regenerates, and show its build time and social links.
 - **Ads.** An inline loader in `Head.astro` loads AdSense once per visit, on the first page whose `<meta name="ads">` is `on`. It fills each slot shortly before it scrolls into view, filling earlier slots first because AdSense fills them in page order. PDF pages set the meta to `off`. Slots come from `EntryListContentBlock.astro`: a short banner above the content, an in-feed slot in lists of six or more, and one at the end of papers and docs. Slots AdSense leaves unfilled are hidden.
 - **Path crumbs.** `BrowseLayout` pins the crumbs right under the fixed-height header (`--header-h`), with nothing above them. They sit at the same spot on every page, so their view transition only morphs the width instead of sliding from the old page's scroll position.
@@ -114,9 +114,9 @@ Each cache drops its oldest entries past a limit (papers keep 60). Lookups ignor
 
 Tailwind CSS 4 and [Starwind UI](https://starwind.dev) components. The Starwind CLI generates `src/components/starwind/` (Astro), `src/components/starwind-svelte/` (Svelte, beta), `src/styles/starwind.css` and `src/lib/utils/starwind/`, so edit them through the CLI.
 
-Motion stays small and skips users who ask for reduced motion. Cards fade up with `animate-rise` (set `--i` for a staggered list, which also replays when the exam filter shows a card again), cards and buttons press down slightly with `active:scale-*`, and islands use Svelte transitions or the Web Animations API for state changes, such as the star pop and the timer's tomato wiggle.
+Motion stays small and skips users who ask for reduced motion. Cards fade up with `animate-rise` (set `--i` for a staggered list, which also replays when the exam filter shows a card again), cards and buttons press down slightly with `active:scale-*`, and islands use Svelte transitions or the Web Animations API for state changes, such as the star pop.
 
-Toggles in islands (stars, exam chips, the focus timer, Unstar all) tick on tap through the `haptic` attachment in `src/lib/haptics.ts`. Astro elements, such as the theme toggle, opt in with a `data-haptic` attribute, which a script in `Header.astro` picks up after each page load. On iOS it uses `ios-haptics`, which lays an invisible label over the control that forwards the tap to a hidden native switch, and on Android it calls `navigator.vibrate`. The iOS tick needs a real tap, so it can't be fired from code, and it doesn't suit links, since a label inside an `<a>` is invalid.
+Toggles in islands (stars, exam chips, Unstar all) tick on tap through the `haptic` attachment in `src/lib/haptics.ts`. Astro elements, such as the theme toggle, opt in with a `data-haptic` attribute, which a script in `Header.astro` picks up after each page load. On iOS it uses `ios-haptics`, which lays an invisible label over the control that forwards the tap to a hidden native switch, and on Android it calls `navigator.vibrate`. The iOS tick needs a real tap, so it can't be fired from code, and it doesn't suit links, since a label inside an `<a>` is invalid.
 
 `src/styles/global.css` holds the site's own color tokens (`pdf`, `doc`, `support`, `brand-yellow`) and utilities for class combinations used in several places, such as `link-base`, `press` and `empty-slot`.
 
@@ -126,7 +126,6 @@ The default share image, `public/og.png`, comes from `scripts/og-image/banner.ht
 
 Study helpers aimed at short attention spans:
 
-- `FocusTimer` in the header runs 25 minute focus rounds and 5 minute breaks, kept in `localStorage` so it survives page changes.
 - Folder pages group papers by year and offer exam-type filter chips.
 - Doc and post pages show a `ReadingProgress` bar.
 - Papers can be starred from their card in a folder (`StarButton`) or from the PDF viewer's toolbar. The home page lists them where the hero used to be (`StarredFiles`), with an empty card when there are none. Stars live in `localStorage` under `pyqs-starred`, so they stay on one device. `src/lib/starred.ts` holds the pure list logic and `src/lib/starred.svelte.ts` the store every island shares, synced across tabs.
