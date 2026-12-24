@@ -22,8 +22,8 @@ const exam = formatPyqExam(pyq);
 const date = formatPyqDate(pyq);
 ---
 
-<!-- The star sits beside the link, since a button can't go inside one. -->
-<div
+<!-- A list item, so the exam filter hides the whole entry. The star sits beside the link, since a button can't go inside one. -->
+<li
 	class="group/card note-hover-group relative"
 	data-exam={pyq.type}
 >
@@ -49,7 +49,7 @@ const date = formatPyqDate(pyq);
 			</span>
 		</span>
 	</a>
-	<div class="absolute top-1/2 right-3 -translate-y-1/2">
+	<div class="absolute top-1/2 right-2 -translate-y-1/2">
 		<StarButton client:visible path={entry.path} {title} exam={pyqExamTag(pyq)} />
 	</div>
-</div>
+</li>

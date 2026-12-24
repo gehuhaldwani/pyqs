@@ -6,7 +6,7 @@ description: The GEHU PYQs Archive is a study board for the night before an exam
 colors:
   paper: "#ffffff"
   ink: "#22242a"
-  graphite: "#5b5e68"
+  graphite: "#4c4f5a"
   dot: "#d8d9d4"
   rule: "#e3e4e0"
   rule-strong: "#c9cbc5"
@@ -25,12 +25,11 @@ colors:
   note-coral: "#ffd1c9"
   note-ink: "#22242a"
   kind-pdf: "#dc2626"
-  kind-folder: "#e0a800"
   kind-doc: "#0284c7"
   board-night: "#18191c"
   sheet-night: "#222328"
   chalk: "#f2f2ee"
-  graphite-night: "#a7aab3"
+  graphite-night: "#b8bbc3"
   ballpoint-night: "#9aaeff"
   marker-night: "#5c4f10"
   footer: "#22242a"
@@ -202,14 +201,14 @@ The palette is the site's own. It replaces values copied from Miro's brand (`#42
 - **Ballpoint** `{colors.ballpoint}`: links, focus rings, and the primary action when one action leads a screen.
 - **Highlighter** `{colors.highlighter}`: the site mark, year tabs and the reading-progress bar. **Marker** `{colors.marker}`: the stroke behind text that marks "you are here" or "this matters", and text selection.
 - **Notes:** eight pastels for folders (`--sticky-*` in `global.css`). Text on a note is always `{colors.note-ink}`, in both themes.
-- **Kinds:** `{colors.kind-pdf}`, `{colors.kind-folder}`, `{colors.kind-doc}` for file-kind icons only.
+- **Kinds:** `{colors.kind-pdf}` and `{colors.kind-doc}` for file-kind icons only.
 
 Color carries meaning or memory, never decoration:
 - Exam types have fixed colors, used the same way in filters and on sheets.
 - Folder colors come from a hash of the name, so a student learns "Python is the lavender one".
 - Highlighter yellow appears at most once or twice per screen.
 
-**Night:** the board dims to `{colors.board-night}` and sheets to `{colors.sheet-night}`. Notes keep their colors, slightly dimmed, so they stay easy to tell apart. Ink, ballpoint and marker switch to their `-night` values. All text pairs meet WCAG AAA (7:1) in both themes.
+**Night:** the board dims to `{colors.board-night}` and sheets to `{colors.sheet-night}`. Notes keep their colors, slightly dimmed, so they stay easy to tell apart. Ink, ballpoint and marker switch to their `-night` values. Text on the board, sheets and muted surfaces meets WCAG AAA (7:1) in both themes. Check a new pair before using it.
 
 ## Typography
 
@@ -283,11 +282,17 @@ Phone density matters most: a note is one row of icon and title. Aim for at leas
 - Everything respects `prefers-reduced-motion`. Tilts straighten on hover only when motion is allowed.
 - Durations 150 to 450ms, ease-out for entering, ease-in-out for feedback.
 
+## Focus and touch
+
+- Every control shows a solid ballpoint outline on keyboard focus. Sheets and notes use the `focus-ring` utility. Starwind controls get theirs from the `data-slot` rule in `global.css`, because their own ring is half transparent.
+- Controls are at least 44px tall and wide, even when the icon inside is smaller. Links inside text and footer lists are the exception.
+
 ## Components
 
 - **Header:** floating pill with the site mark (a tilted highlighter-yellow "P" tab), title, nav links, focus timer and theme toggle. On phones the nav moves into a menu.
 - **Folder note:** icon and title on one row; phones drop the icon so long subject names wrap cleanly. The whole note is the link, so there is no arrow glyph. Tape strip on top.
 - **Paper sheet:** subject code as the title, exam tag, date, star button beside it (never inside the link).
+- **Paper page:** the viewer fills the screen. "More papers" sits beside the focus timer and opens a sheet with the folder path and the newest papers in that folder. A picture of the first page shows until the PDF opens.
 - **Year tab:** highlighter-yellow tab in Excalifont, then a dashed rule to the edge.
 - **Filter chips:** a single-select group with one chip always pressed. Releasing a chip returns to All. Selection is kept in `?exam=`.
 - **Starred list:** sheets in the same shape as paper sheets, with the folder trail in small graphite text. Exam and date use the exam tag, not a dotted string. A star saves the tag as `exam`; stars saved before that keep a `detail` string, which `starredExam()` reads.
@@ -317,5 +322,4 @@ Don't:
 
 The site follows this spec as of the change that introduced it. Still open:
 
-- The OG image (`scripts/og-image/banner.html`) and app icons (`scripts/icons/icon.html`) use the old Miro colors. Update their colors and re-render with `bun run og` and `bun run icons`.
 - Icons come from several libraries. A custom set drawn in the doodle style would finish the look.

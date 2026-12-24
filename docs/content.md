@@ -47,9 +47,11 @@ Folders list papers newest first. For papers from the same date, end sem comes b
 
 ## Folder names
 
-Folder pages use the folder name in their title. A few names get special handling in `ExplorerLayout.astro` and `DirectoryEntry.astro`:
+Page titles in search results come from the folder path, such as `Data Science and NLP Question Papers, MTech Sem 2`. `src/lib/seo.ts` holds the program names and the folder names that sort papers (`mid`, `end`, `old`, `others`, `common`) instead of naming a subject. Words without vowels and one-word names of up to three letters are treated as abbreviations.
 
-- `MID`, `END`, `OTHERS` and names containing `YEAR ` add the parent folder to the page title, such as `btech > Year 1`.
+A few names get special handling in `ExplorerLayout.astro` and `DirectoryEntry.astro`:
+
+- `MID`, `END`, `OTHERS` and names containing `YEAR ` add the parent folder to the title on the upload prompt, such as `btech > Year 1`.
 - `OLD` and names containing `SEM ` add the two parent folders.
 - `OTHERS` and `OLD` get a gray folder icon.
 
@@ -91,4 +93,4 @@ The PDFs in this list don't follow the naming scheme. Renaming them puts them, a
 
 ## Thumbnails
 
-The `thumb.yml` workflow on `main` keeps the `thumbnails` branch in sync with the PDFs. It renders the first page of each new or changed PDF as a WebP image, 512 pixels on its longest side, and deletes thumbnails whose PDF is gone. PDF pages use the thumbnail as their link preview image.
+The `thumb.yml` workflow on `main` keeps the `thumbnails` branch in sync with the PDFs. It renders the first page of each new or changed PDF as a WebP image, 512 pixels on its longest side, and deletes thumbnails whose PDF is gone. PDF pages use the thumbnail as their link preview image and show it while the PDF opens.

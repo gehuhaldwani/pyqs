@@ -12,6 +12,14 @@ const baseSchema = z.object({
 // Loader rules set the kind. "file" is the fallback, and its page is a download link.
 export const FILE_KINDS = ["file", "pdf", "doc"] as const;
 
+// Another file to read next, with just enough to link to it.
+const relatedFileSchema = z.object({
+	name: z.string(),
+	path: z.string(),
+	title: z.string().optional(),
+	pyq: pyqDataSchema.optional(),
+});
+
 const fileSchema = baseSchema.extend({
 	type: z.literal("file"),
 	kind: z.enum(FILE_KINDS),
@@ -20,6 +28,8 @@ const fileSchema = baseSchema.extend({
 	title: z.string().optional(),
 	// Set for files whose name follows the PYQ naming scheme.
 	pyq: pyqDataSchema.optional(),
+	// Set by the loader's related rule on the file's own page, not in its folder's listing.
+	related: z.array(relatedFileSchema).optional(),
 });
 
 // How a parent directory lists a child, without the child's contents.
@@ -39,6 +49,7 @@ export const fsEntrySchema = z.discriminatedUnion("type", [
 
 export type FileKind = (typeof FILE_KINDS)[number];
 export type FileEntry = z.infer<typeof fileSchema>;
+export type RelatedFile = z.infer<typeof relatedFileSchema>;
 export type DirSummary = z.infer<typeof dirSummarySchema>;
 export type DirEntry = z.infer<typeof dirSchema>;
 export type FsEntry = z.infer<typeof fsEntrySchema>;
@@ -48,6 +59,6 @@ export function isPyqFile(file: FileEntry): file is PyqFileEntry {
 	return file.pyq !== undefined;
 }
 
-export function displayName(file: FileEntry): string {
+export function displayName(file: Pick<FileEntry, "name" | "title">): string {
 	return file.title ?? file.name;
 }

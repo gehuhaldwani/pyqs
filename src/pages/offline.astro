@@ -14,11 +14,12 @@ const papersPrefix = githubRawUrl(githubRepo, contentBranch, "/");
 <PageLayout
 	title="Offline"
 	description="You are offline. Papers you opened before still work."
+	noindex
 	ads={false}
 >
 	<div class="mx-auto flex max-w-2xl flex-col items-center py-6 text-center">
 		<Doodle name="board" class="w-full max-w-sm text-foreground" />
-		<h1 class="mt-6 text-4xl font-extrabold tracking-tight text-balance sm:text-5xl">
+		<h1 class="page-title mt-6">
 			You're offline.
 		</h1>
 		<p class="mt-4 text-lg text-muted-foreground">
@@ -27,7 +28,7 @@ const papersPrefix = githubRawUrl(githubRepo, contentBranch, "/");
 		</p>
 		<Button
 			size="lg"
-			class="mt-8 motion-safe:active:scale-95"
+			class="press mt-8"
 			onclick="location.reload()"
 		>
 			Try again

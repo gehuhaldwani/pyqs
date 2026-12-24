@@ -7,7 +7,9 @@ import type {
 	Viewer,
 } from "@embedpdf/viewer-svelte";
 import { PDFViewer } from "@embedpdf/viewer-svelte";
-import { onMount } from "svelte";
+import { onMount, type Snippet } from "svelte";
+import { prefersReducedMotion } from "svelte/motion";
+import { fade } from "svelte/transition";
 import type { ExamTag } from "@/lib/exam-types";
 import { type AnnotationApi, keepAnnotations } from "@/lib/pdf-annotations";
 import { starred } from "@/lib/starred.svelte";
@@ -18,14 +20,20 @@ interface Props {
 	path: string;
 	title: string;
 	exam?: ExamTag;
+	// A picture of the first page, shown until the paper opens.
+	children?: Snippet;
 }
 
-const { src, path, title, exam }: Props = $props();
+const { src, path, title, exam, children }: Props = $props();
 
 const CLOSE_COMMAND_ID = "site:close";
 const STAR_COMMAND_ID = "site:star";
 
 type AppState = { starred: boolean; toggleStar: () => void };
+
+// The picture also goes after a while on its own, so it can't cover the viewer's message when a paper fails to open.
+const PREVIEW_MS = 12_000;
+let opening = $state(true);
 
 // The server renders the paper unstarred, so the star shows once the island mounts.
 let mounted = $state(false);
@@ -62,7 +70,7 @@ const commands: CommandDefinition<AppState>[] = [
 		}),
 		icon: "star",
 		iconAccent: ({ appState }) =>
-			appState.starred ? { secondary: "#ffe14a" } : null,
+			appState.starred ? { secondary: "var(--brand-yellow)" } : null,
 		run: ({ appState }) => {
 			appState.toggleStar();
 		},
@@ -131,7 +139,13 @@ onMount(() => {
 	sync();
 	const observer = new MutationObserver(sync);
 	observer.observe(root, { attributes: true, attributeFilter: ["class"] });
-	return () => observer.disconnect();
+	const previewTimeout = setTimeout(() => {
+		opening = false;
+	}, PREVIEW_MS);
+	return () => {
+		observer.disconnect();
+		clearTimeout(previewTimeout);
+	};
 });
 
 function onready(viewer: Viewer) {
@@ -144,6 +158,7 @@ function onready(viewer: Viewer) {
 			const api = viewer.tryGet("annotation");
 			if (status !== "ready" || !api || attached) return;
 			attached = true;
+			opening = false;
 			keepAnnotations(api as unknown as AnnotationApi, src);
 		},
 		{ immediate: true },
@@ -151,6 +166,7 @@ function onready(viewer: Viewer) {
 }
 </script>
 
+<div class="relative">
 <PDFViewer
     {src}
     {features}
@@ -163,3 +179,14 @@ function onready(viewer: Viewer) {
     warnBeforeLeaving={false}
     class="bg-canvas w-full h-dvh pt-[env(safe-area-inset-top)] pr-[env(safe-area-inset-right)] pb-[env(safe-area-inset-bottom)] pl-[env(safe-area-inset-left)]"
 />
+{#if opening && children}
+	<!-- Starts below the viewer's 56px toolbar and lets taps through to the viewer. -->
+	<div
+		class="pointer-events-none absolute inset-x-0 top-[calc(3.5rem+env(safe-area-inset-top))] bottom-0 p-3"
+		aria-hidden="true"
+		out:fade={{ duration: prefersReducedMotion.current ? 0 : 200 }}
+	>
+		{@render children()}
+	</div>
+{/if}
+</div>

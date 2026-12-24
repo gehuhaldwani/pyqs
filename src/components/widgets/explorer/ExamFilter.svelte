@@ -70,7 +70,7 @@ function chipColor(color: string) {
 		<ToggleGroupItem
 			value="all"
 			data-chip
-			class="motion-safe:active:scale-95"
+			class="press h-11! text-sm"
 			style="--chip-bg: var(--card); --chip-fg: var(--foreground); --chip-border: var(--border); --chip-on-bg: var(--foreground); --chip-on-fg: var(--background)"
 			{@attach haptic}
 		>
@@ -80,12 +80,12 @@ function chipColor(color: string) {
 			<ToggleGroupItem
 				value={chip.type}
 				data-chip
-				class="motion-safe:active:scale-95"
+				class="press h-11! text-sm"
 				style="--chip-bg: {chipColor(chip.color)}; --chip-fg: var(--sticky-ink)"
 				{@attach haptic}
 			>
 				{chip.label}
-				<span class="opacity-60">{chip.count}</span>
+				<span class="opacity-75">{chip.count}</span>
 			</ToggleGroupItem>
 		{/each}
 	</ToggleGroup>

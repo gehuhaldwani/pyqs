@@ -6,12 +6,8 @@
 	--font-sans: var(--font-figtree);
 
 	/* Starwind's status colors are meant for backgrounds, so text colors live here. */
-	--color-folder: var(--folder);
-	--color-folder-muted: var(--folder-muted);
 	--color-pdf: var(--pdf);
 	--color-doc: var(--doc);
-	--color-support: var(--support);
-	--color-support-hover: var(--support-hover);
 
 	/* Sticky-note pastels. Text on them always uses sticky-ink, in both themes. */
 	--color-sticky-yellow: var(--sticky-yellow);
@@ -23,7 +19,7 @@
 	--color-sticky-lavender: var(--sticky-lavender);
 	--color-sticky-blue: var(--sticky-blue);
 	--color-sticky-ink: var(--sticky-ink);
-	--color-brand-yellow: #ffe14a;
+	--color-brand-yellow: var(--brand-yellow);
 	--color-marker: var(--marker);
 	--color-footer: var(--footer);
 
@@ -56,7 +52,7 @@
 		--primary: #2341c2;
 		--primary-foreground: #ffffff;
 		--muted: #f6f6f3;
-		--muted-foreground: #5b5e68;
+		--muted-foreground: #4c4f5a;
 		--accent: #efefeb;
 		--accent-foreground: #22242a;
 		--border: #e3e4e0;
@@ -75,6 +71,9 @@
 		--sheet-shadow: 0 4px 6px rgb(34 36 42 / 0.08);
 		--sheet-shadow-lift: 0 12px 14px rgb(34 36 42 / 0.16);
 
+		/* The site mark, year tabs, stars and reading progress. The same in both themes. */
+		--brand-yellow: #ffe14a;
+
 		/* Text on notes stays dark in both themes. */
 		--sticky-ink: #22242a;
 		--sticky-yellow: #fff3a3;
@@ -86,12 +85,9 @@
 		--sticky-lavender: #e5ddff;
 		--sticky-blue: #d3e3ff;
 
-		--folder: #e0a800;
-		--folder-muted: var(--color-gray-500);
 		--pdf: var(--color-red-600);
 		--doc: var(--color-sky-600);
 		--support: var(--color-green-600);
-		--support-hover: var(--color-green-700);
 	}
 
 	/* The board dims at night, but the notes keep their colors so they stay easy to tell apart. */
@@ -105,7 +101,7 @@
 		--primary: #9aaeff;
 		--primary-foreground: #18191c;
 		--muted: #1f2023;
-		--muted-foreground: #a7aab3;
+		--muted-foreground: #b8bbc3;
 		--accent: #2c2d33;
 		--accent-foreground: #f2f2ee;
 		--border: #33343a;
@@ -130,7 +126,6 @@
 		--sticky-blue: #bccff0;
 
 		--support: var(--color-green-400);
-		--support-hover: var(--color-green-300);
 	}
 
 	body {
@@ -162,6 +157,20 @@ embedpdf-viewer::part(toolbar-button) {
 	border-radius: 9999px;
 }
 
+/* Starwind's focus rings are half transparent, which is too faint on this palette. This outline matches the one on links. */
+:where(
+	[data-slot="button"],
+	[data-slot="toggle"],
+	[data-slot="theme-toggle"],
+	[data-slot="toggle-group-item"],
+	[data-slot="dropdown-trigger"],
+	[data-slot="alert-dialog-action"],
+	[data-slot="alert-dialog-cancel"]
+):focus-visible {
+	outline: 2px solid var(--outline);
+	outline-offset: 2px;
+}
+
 /* Filter chips are Starwind toggle group items. Their colors come in as variables from ExamFilter.svelte.
    Like the pill rule above, this is unlayered so it wins over the item's own group selectors without !important. */
 [data-slot="toggle-group-item"][data-chip] {
@@ -190,22 +199,9 @@ embedpdf-viewer::part(toolbar-button) {
 	@apply rounded-xs underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-outline;
 }
 
-@utility link-muted {
-	@apply text-muted-foreground hover:text-foreground;
-}
-
 /* The Footer's client script also adds this class. */
 @utility social-icon {
 	@apply size-7 transition-transform hover:-translate-y-0.5;
-}
-
-@utility link-support {
-	@apply text-support underline hover:text-support-hover;
-}
-
-/* Pressed state for list items that render as links. */
-@utility item-link {
-	@apply [a]:active:bg-accent/50;
 }
 
 /* The dotted whiteboard behind every page. */
@@ -228,6 +224,21 @@ embedpdf-viewer::part(toolbar-button) {
 /* note-hover for a card with controls laid over it, such as a star. Put it on a wrapper that holds both, so they lift together. */
 @utility note-hover-group {
 	@apply transition-transform duration-200 hover:-translate-y-1 has-focus-visible:-translate-y-1 active:translate-y-0 motion-safe:active:scale-[0.98];
+}
+
+/* Lifts and presses a paper-sheet that is a link on its own. Use note-hover-group when controls sit over it. */
+@utility sheet-hover {
+	@apply hover:-translate-y-1 focus-visible:-translate-y-1 active:translate-y-0 motion-safe:active:scale-[0.98];
+}
+
+/* Pressed state for buttons and chips. */
+@utility press {
+	@apply motion-safe:active:scale-95;
+}
+
+/* Dashed outline where something will go, such as starred papers or the upload prompt. */
+@utility empty-slot {
+	@apply rounded-3xl border-2 border-dashed border-input bg-card/70;
 }
 
 /* White panel for long text, such as markdown pages. */
@@ -301,8 +312,14 @@ embedpdf-viewer::part(toolbar-button) {
 	-webkit-box-decoration-break: clone;
 }
 
+/* Don't add outline-none here. It sets the outline style for focus-visible too, which hides the ring. */
 @utility focus-ring {
-	@apply outline-none focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-outline;
+	@apply focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-outline;
+}
+
+/* The visible <h1> of a page without path crumbs. */
+@utility page-title {
+	@apply text-4xl leading-[1.05] font-extrabold tracking-tight text-balance sm:text-5xl;
 }
 
 /* Section title with a count, such as "Papers 12". */

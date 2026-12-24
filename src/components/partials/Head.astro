@@ -2,13 +2,18 @@
 import { ClientRouter } from "astro:transitions";
 import { ThemeInitScript } from "@starwind-ui/astro/theme";
 import siteConfig from "@/configs/site.config";
-import { addBaseUrl } from "@/utils/site-url";
+import { breadcrumbList, type Crumb, toJsonLd } from "@/lib/seo";
+import { addBaseUrl, addForwardSlashAndBaseUrl } from "@/utils/site-url";
 import { formatPageTitle } from "@/utils/string";
 import Fonts from "./Fonts.astro";
 
 interface Props {
 	title?: string;
 	description?: string;
+	// Keeps pages with nothing to find, such as the 404 page, out of search results.
+	noindex?: boolean;
+	// Folders down to the page, for breadcrumbs in search results.
+	crumbs?: Crumb[];
 	ogImageUrl?: URL;
 	transition?: boolean;
 	// Disables pinch-zoom on pages with their own zoom controls, such as the PDF viewer.
@@ -29,13 +34,19 @@ const {
 	lockZoom = false,
 	preconnect = [],
 	ads = true,
+	noindex = false,
+	crumbs = [],
 } = Astro.props;
 
 const viewport = lockZoom
 	? "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
 	: "width=device-width, initial-scale=1.0";
 
-const title = formatPageTitle(siteConfig.site.title, pageTitle);
+const title = formatPageTitle(siteConfig.site.titleSuffix, pageTitle);
+
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const crumbUrl = (path: string) =>
+	new URL(addForwardSlashAndBaseUrl(path), Astro.site).href;
 ---
 
 <meta charset="UTF-8" />
@@ -50,8 +61,8 @@ const title = formatPageTitle(siteConfig.site.title, pageTitle);
 
 <title>{title}</title>
 <meta name="description" content={description} />
-<meta name="url" content={Astro.url.href} />
-<meta name="robots" content="index,follow" />
+{!noindex && <link rel="canonical" href={canonical} />}
+<meta name="robots" content={noindex ? "noindex,follow" : "index,follow"} />
 <meta name="language" content="EN" />
 
 <link rel="sitemap" href={addBaseUrl("/sitemap-index.xml")} />
@@ -60,7 +71,7 @@ const title = formatPageTitle(siteConfig.site.title, pageTitle);
 <meta property="og:title" content={title} />
 <meta property="og:site_name" content={siteConfig.site.title} />
 <meta property="og:type" content="website" />
-<meta property="og:url" content={Astro.url.href} />
+<meta property="og:url" content={canonical} />
 <meta property="og:description" content={description} />
 <meta property="og:image" content={ogImageUrl} />
 <meta property="og:image:alt" content={description} />
@@ -68,6 +79,16 @@ const title = formatPageTitle(siteConfig.site.title, pageTitle);
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={ogImageUrl} />
+
+{
+	crumbs.length > 1 && (
+		<script
+			is:inline
+			type="application/ld+json"
+			set:html={toJsonLd(breadcrumbList(crumbs, crumbUrl))}
+		/>
+	)
+}
 
 <link rel="icon" type="image/png" href={addBaseUrl(siteConfig.site.favicon)} />
 

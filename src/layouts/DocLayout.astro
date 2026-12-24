@@ -5,6 +5,7 @@ import Prose from "@/components/partials/Prose.astro";
 import EntryListContentBlock from "@/components/widgets/explorer/EntryListContentBlock.astro";
 import ReadingProgress from "@/components/widgets/ReadingProgress.svelte";
 import { displayName, type FileEntry } from "@/lib/content/schema";
+import { fileMeta } from "@/lib/seo";
 import { addForwardSlashAndBaseUrl } from "@/utils/site-url";
 import BrowseLayout from "./BrowseLayout.astro";
 
@@ -23,6 +24,8 @@ const hasOwnHeading = headings.some((heading) => heading.depth === 1);
 
 <BrowseLayout
 	{title}
+	meta={fileMeta(doc)}
+	folderPath={doc.parentPath}
 	path={addForwardSlashAndBaseUrl(doc.path)}
 	current={title}
 	heading={!hasOwnHeading}

@@ -37,10 +37,10 @@ function toggle() {
 
 <Button
 	variant="ghost"
-	size="icon-sm"
+	size="icon"
 	class={["relative text-muted-foreground hover:text-foreground", className]}
 	aria-pressed={isStarred}
-	aria-label={isStarred ? `Unstar ${title}` : `Star ${title}`}
+	aria-label={`Star ${title}`}
 	title={isStarred ? "Unstar" : "Star"}
 	onclick={toggle}
 	{@attach haptic}

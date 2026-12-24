@@ -5,7 +5,9 @@ import Prose from "@/components/partials/Prose.astro";
 import Doodle from "@/components/ui/Doodle.astro";
 import EntryList from "@/components/widgets/explorer/EntryList.astro";
 import StarredFiles from "@/components/widgets/StarredFiles.svelte";
+import siteConfig from "@/configs/site.config";
 import type { DirEntry } from "@/lib/content/schema";
+import { dirMeta } from "@/lib/seo";
 import { addForwardSlashAndBaseUrl } from "@/utils/site-url";
 import BrowseLayout from "./BrowseLayout.astro";
 
@@ -29,6 +31,13 @@ if (["MID", "END", "OTHERS"].includes(title) || title.includes("YEAR ")) {
 	title = pathList.splice(-3).join(" > ");
 }
 
+const meta = isHomePage
+	? {
+			title: siteConfig.site.homeTitle,
+			description: siteConfig.site.description,
+		}
+	: dirMeta(dir);
+
 const { Content, headings } = await render(entry);
 
 const hasOwnHeading = headings.some((heading) => heading.depth === 1);
@@ -36,7 +45,9 @@ const hasBody = Boolean(entry.rendered?.html);
 ---
 
 <BrowseLayout
-	{title}
+	title={meta.title}
+	{meta}
+	folderPath={dir.path}
 	{path}
 	back={!isHomePage}
 	crumbs={!isHomePage}

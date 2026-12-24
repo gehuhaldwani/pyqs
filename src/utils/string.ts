@@ -5,8 +5,9 @@ function toTitleCase(str: string): string {
 	);
 }
 
+// The page comes first, since tabs and search results cut off the end.
 function formatPageTitle(siteTitle: string, pageTitle?: string): string {
-	return pageTitle ? `${siteTitle} | ${pageTitle}` : siteTitle;
+	return pageTitle ? `${pageTitle} | ${siteTitle}` : siteTitle;
 }
 
 export { formatPageTitle, toTitleCase };

@@ -28,6 +28,9 @@ Every entry has a `type` of `dir` or `file`, and a `path` that is also its URL, 
 | `kind`                 | `file` | How the file is listed and shown: `pdf`, `doc`, or `file` as the fallback      |
 | `pyq`                  | `file` | Details parsed from a paper's file name, such as subjects, exam type and year  |
 | `title`                | `file` | A display name, taken from a markdown file's frontmatter                       |
+| `related`              | `file` | Up to eight other papers in the folder, on the file's own page only            |
+
+`related` comes from the `related` rule. It is part of the digest, so adding a paper also rebuilds the pages of the papers beside it.
 
 The loader also:
 
@@ -50,9 +53,11 @@ flowchart TD
     D --> B
 ```
 
+`src/lib/seo.ts` builds each page's title, description and breadcrumbs from its entry. `Head.astro` prints them with a canonical link and `BreadcrumbList` data. The 404 and offline pages set `noindex`.
+
 `BrowseLayout` is the shared frame for folder and doc pages. It shows an ad slot, the path crumbs and the page content. `ExplorerLayout` adds the entry list and the folder's `index.md`. `DocLayout` adds the rendered markdown.
 
-`PdfLayout` uses `BaseLayout` without the header and footer. It embeds the [EmbedPDF](https://www.embedpdf.com/) viewer, which loads the PDF from `raw.githubusercontent.com`, and floats the focus timer in the bottom-right corner.
+`PdfLayout` uses `BaseLayout` without the header and footer. It embeds the [EmbedPDF](https://www.embedpdf.com/) viewer, which loads the PDF from `raw.githubusercontent.com`, and floats the focus timer and `PaperPanel` in the bottom-right corner. The panel links to the folders above and to the `related` papers, and its links are in the HTML even while it is closed. The paper's thumbnail covers the canvas until the PDF opens.
 
 `PdfViewer.svelte` maps the viewer's theme colors to the site's CSS variables and uses the site font. The theme option only covers colors, so a small stylesheet adopted into the viewer's open shadow root adds the dotted canvas and pill buttons. Annotations and panels are on, and panels are needed for the annotation style panel.
 
@@ -113,7 +118,7 @@ Motion stays small and skips users who ask for reduced motion. Cards fade up wit
 
 Toggles in islands (stars, exam chips, the focus timer, Unstar all) tick on tap through the `haptic` attachment in `src/lib/haptics.ts`. Astro elements, such as the theme toggle, opt in with a `data-haptic` attribute, which a script in `Header.astro` picks up after each page load. On iOS it uses `ios-haptics`, which lays an invisible label over the control that forwards the tap to a hidden native switch, and on Android it calls `navigator.vibrate`. The iOS tick needs a real tap, so it can't be fired from code, and it doesn't suit links, since a label inside an `<a>` is invalid.
 
-`src/styles/global.css` holds the site's own color tokens (`folder`, `pdf`, `doc`, `support`) and utilities for class combinations used in several places, such as `link-base` and `item-link`.
+`src/styles/global.css` holds the site's own color tokens (`pdf`, `doc`, `support`, `brand-yellow`) and utilities for class combinations used in several places, such as `link-base`, `press` and `empty-slot`.
 
 The look follows [DESIGN.md](../DESIGN.md): a dotted whiteboard canvas (`bg-canvas`), pastel sticky notes (`sticky-note` with a `bg-sticky-*` color), white `paper-card`s and black pill buttons. `global.css` overrides Starwind's tokens instead of editing `starwind.css`. `src/lib/sticky.ts` picks a note color from a folder's name, so a folder keeps its color on every page. Illustrations are inline SVGs in `src/components/ui/Doodle.astro`.
 

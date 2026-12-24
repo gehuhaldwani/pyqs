@@ -1,8 +1,11 @@
-import { parsePyqName } from "@/lib/pyqs";
+import { comparePyqs, parsePyqName } from "@/lib/pyqs";
 import type { LoaderRules } from "./rules";
+import { isPyqFile } from "./schema";
 
 // README.md documents the content repository and is not archive content.
 const HIDDEN_MARKDOWN = new Set(["readme"]);
+
+const MAX_RELATED = 8;
 
 // Keeps PDFs that follow the naming scheme, and every markdown file except README as a doc.
 // Everything else is skipped.
@@ -18,4 +21,13 @@ export const pyqRules: LoaderRules = {
 				: { ...entry, kind: "doc" },
 		"*": () => null,
 	},
+	// The newest other papers in the folder.
+	related: (entry, siblings) =>
+		isPyqFile(entry)
+			? siblings
+					.filter(isPyqFile)
+					.toSorted((a, b) => comparePyqs(b.pyq, a.pyq))
+					.slice(0, MAX_RELATED)
+					.map(({ name, path, pyq }) => ({ name, path, pyq }))
+			: [],
 };

@@ -10,7 +10,8 @@ const { format = "auto", class: className } = Astro.props;
 const banner = format === "banner";
 ---
 
-<aside class:list={["ad-slot", className]} aria-label="Advertisement">
+<!-- Not an <aside>, since several landmarks with the same name clutter screen reader navigation. The label below names the ad. -->
+<div class:list={["ad-slot", className]}>
 	<p class="scribble mb-1 text-sm">advertisement</p>
 	<!-- Reserved height keeps the content below from jumping when the ad loads. -->
 	<!-- A responsive unit with a CSS height and no data-ad-format fits that height, so the banner can't grow tall on phones. -->
@@ -23,4 +24,4 @@ const banner = format === "banner";
 		data-ad-slot="7953820280"
 		data-ad-format={banner ? undefined : "auto"}
 		data-full-width-responsive={banner ? "false" : "true"}></ins>
-</aside>
+</div>

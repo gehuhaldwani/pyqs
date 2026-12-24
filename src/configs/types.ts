@@ -7,6 +7,9 @@ interface NavigationEntry {
 interface SiteConfig {
 	site: {
 		title: string;
+		// Ends every page's <title>. Shorter than the site title, since search results cut long ones.
+		titleSuffix: string;
+		homeTitle: string;
 		description: string;
 		url: string;
 		githubRepo: string;

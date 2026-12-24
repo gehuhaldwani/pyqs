@@ -2,6 +2,7 @@
 
 layout: "@/layouts/PostLayout.astro"
 title: Contribute
+description: How to scan, name and submit a GEHU question paper so other students can use it.
 ---
 
 # How to contribute?
@@ -9,11 +10,11 @@ title: Contribute
 **NOTE: Please check if the question paper is already available on the website
 before submitting.**
 
-### From Haldwani Campus?
+## From Haldwani Campus?
 
 Submit your question paper directly to me.
 
-# Scan Guide
+## Scan guide
 
 ### On Mobile
 
@@ -23,7 +24,7 @@ Submit your question paper directly to me.
 
 - Scan ONE page at a time.
 
-- Septate the pages / removing the stapler pins before scanning.
+- Separate the pages by removing the stapler pins before scanning.
 
 ### On PC / laptop with physical scanner
 
@@ -68,7 +69,7 @@ Note:
 - Use `_` underscore to separate words.
 - Use `setA`, `setB`, `setC` etc. for different sets of the same exam.
 
-# Submit
+## Submit
 
 ### Via social media
 
@@ -78,16 +79,16 @@ Send me the pdf file on message.
 - [WhatsApp](https://wa.me/9412130016)
 - [email](mailto:lakshyajeetjalal@duck.com)
 
-### Via Github Issue
+### Via GitHub issue
 
-[Github Repo](https://github.com/gehuhaldwani/pyqs)
+[GitHub repo](https://github.com/gehuhaldwani/pyqs)
 
 Only do this if you are familiar with github.
 
 - Create a new issue.
 - Upload the file as attachment.
 
-### Via Github PR
+### Via GitHub PR
 
 Only do this if you are familiar with git and github.
 

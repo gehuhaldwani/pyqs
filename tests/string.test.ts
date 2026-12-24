@@ -10,9 +10,9 @@ describe("toTitleCase", () => {
 });
 
 describe("formatPageTitle", () => {
-	test("appends the page title", () => {
+	test("puts the page title first", () => {
 		expect(formatPageTitle("PYQs Archive", "About")).toBe(
-			"PYQs Archive | About",
+			"About | PYQs Archive",
 		);
 	});
 

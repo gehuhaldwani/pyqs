@@ -82,7 +82,7 @@ $effect(() => {
 			<AlertDialog>
 				<AlertDialogTrigger>
 					{#snippet child({ props })}
-						<Button {...props} variant="ghost" size="sm" class="text-muted-foreground motion-safe:active:scale-95" {@attach haptic}>
+						<Button {...props} variant="ghost" size="sm" class="press text-muted-foreground" {@attach haptic}>
 							Unstar all
 						</Button>
 					{/snippet}
@@ -110,7 +110,7 @@ $effect(() => {
 		</div>
 
 		{#if !mounted}
-			<div class="h-32 rounded-3xl border-2 border-dashed border-input bg-card/70" aria-hidden="true"></div>
+			<div class="empty-slot h-32" aria-hidden="true"></div>
 		{:else if starred.files.length > 0}
 		<ul
 			class="grid gap-4 md:grid-cols-2 xl:grid-cols-3"
@@ -151,7 +151,7 @@ $effect(() => {
 							</span>
 						</span>
 					</a>
-					<div class="absolute top-1/2 right-3 -translate-y-1/2">
+					<div class="absolute top-1/2 right-2 -translate-y-1/2">
 						<StarButton path={file.path} title={file.title} exam={exam ?? undefined} />
 					</div>
 				</li>
@@ -159,7 +159,7 @@ $effect(() => {
 		</ul>
 		{:else}
 			<div
-				class="flex w-full flex-col items-center gap-4 rounded-3xl border-2 border-dashed border-input bg-card/70 p-6 text-center sm:flex-row sm:text-left"
+				class="flex w-full flex-col items-center gap-4 empty-slot p-6 text-center sm:flex-row sm:text-left"
 				in:fold={{
 					duration: hadFiles ? motionMs(FOLD_MS) : 0,
 					delay: hadFiles ? motionMs(STAR_MS + FOLD_MS) : 0,

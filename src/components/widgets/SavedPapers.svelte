@@ -48,7 +48,7 @@ $effect(() => {
 	<ul class="grid gap-3 sm:grid-cols-2">
 		{#each papers as paper (paper.href)}
 			<li>
-				<a href={paper.href} class="paper-sheet focus-ring flex flex-col gap-1 p-4 pr-8 text-left hover:-translate-y-1 focus-visible:-translate-y-1 active:translate-y-0 motion-safe:active:scale-[0.98]">
+				<a href={paper.href} class="paper-sheet focus-ring flex flex-col gap-1 p-4 pr-8 text-left sheet-hover">
 					<span class="font-bold break-words">{paper.name}</span>
 					<span class="text-sm text-muted-foreground capitalize">{paper.where}</span>
 				</a>

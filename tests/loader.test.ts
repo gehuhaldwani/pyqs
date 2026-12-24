@@ -432,6 +432,37 @@ describe("empty directories", () => {
 	});
 });
 
+describe("related papers", () => {
+	test("link a paper's page to the others in its folder", async () => {
+		const { context, dir, file } = createContext();
+		await loader().load(context);
+
+		expect(
+			file("/bca/sem 1/tcs101_midsem_2023.pdf")?.related?.map((f) => f.path),
+		).toEqual(["/bca/sem 1/tcs101_endsem_2023_may.PDF"]);
+		// A paper alone in its folder has none, and listings leave them out.
+		expect(
+			file("/ba jmc/radio production & podcast/tcs101_midsem_2024.pdf")
+				?.related,
+		).toBeUndefined();
+		expect(dir("/bca/sem 1/")?.files.some((f) => f.related)).toBe(false);
+	});
+
+	// Incremental builds reuse a page while its digest is the same.
+	test("a new paper changes its siblings' digests", async () => {
+		const id = "/bca/sem 1/tcs101_midsem_2023.pdf";
+		const first = createContext();
+		await loader().load(first.context);
+		await writeTree(root, ["bca/sem 1/tcs101_midsem_2025.pdf"]);
+		const second = createContext();
+		await loader().load(second.context);
+
+		expect(first.entries.get(id)?.digest).not.toBe(
+			second.entries.get(id)?.digest,
+		);
+	});
+});
+
 describe("stored file paths", () => {
 	test("use forward slashes on every OS", async () => {
 		const { context, entries } = createContext();

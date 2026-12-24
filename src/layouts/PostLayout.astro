@@ -3,9 +3,15 @@ import Prose from "@/components/partials/Prose.astro";
 import Doodle from "@/components/ui/Doodle.astro";
 import ReadingProgress from "@/components/widgets/ReadingProgress.svelte";
 import PageLayout from "./PageLayout.astro";
+
+interface Props {
+	frontmatter: { title: string; description?: string };
+}
+
+const { frontmatter } = Astro.props;
 ---
 
-<PageLayout title={Astro.props.frontmatter.title}>
+<PageLayout title={frontmatter.title} description={frontmatter.description}>
 	<ReadingProgress client:idle />
 	<div class="relative mx-auto max-w-3xl">
 		<Doodle

@@ -29,10 +29,10 @@ function iconMarkup(svg: string) {
 }
 </script>
 
-<div class="mt-6 flex gap-4 text-white/80">
+<div class="mt-4 -ml-2 flex flex-wrap text-white/80">
 	{#if socials.length > 0}
 		{#each socials as social (social.url)}
-			<a href={social.url} {...EXTERNAL_LINK_ATTRIBUTES} aria-label={social.name}>
+			<a href={social.url} {...EXTERNAL_LINK_ATTRIBUTES} class="link-base p-2" aria-label={social.name}>
 				{@html iconMarkup(social.svg)}
 			</a>
 		{/each}

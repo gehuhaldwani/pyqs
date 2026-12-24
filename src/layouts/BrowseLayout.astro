@@ -2,10 +2,16 @@
 // Shared frame for folder and doc pages. It pins the path crumbs under the header and puts an ad above the content.
 import EntryListContentBlock from "@/components/widgets/explorer/EntryListContentBlock.astro";
 import PathCrumbs from "@/components/widgets/explorer/PathCrumbs.astro";
+import { folderCrumbs, type PageMeta } from "@/lib/seo";
 import PageLayout from "./PageLayout.astro";
 
 interface Props {
+	// The page's <h1>.
 	title: string;
+	// Title and description for search results.
+	meta: PageMeta;
+	// Entry path of the folder the page is or sits in, for breadcrumbs in search results.
+	folderPath: string;
 	// Page URL including the base, such as "/pyqs/bca/sem 1/".
 	path: string;
 	// False on the home page, which has no parent folder.
@@ -23,6 +29,8 @@ interface Props {
 
 const {
 	title,
+	meta,
+	folderPath,
 	path,
 	back = true,
 	crumbs = true,
@@ -32,7 +40,7 @@ const {
 } = Astro.props;
 ---
 
-<PageLayout {title}>
+<PageLayout {...meta} crumbs={folderCrumbs(folderPath)}>
 	{
 		crumbs && (
 			// Nothing sits above the crumbs, so they are at the same spot on every page, scrolled or not.

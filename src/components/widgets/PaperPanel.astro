@@ -1,0 +1,88 @@
+---
+// Folders above a paper and other papers beside it. The viewer fills the screen, so the panel opens from a floating button.
+// The links are in the HTML either way, so search engines can follow them.
+import { Icon } from "astro-icon/components";
+import { Button } from "@/components/starwind/button";
+import NavLink from "@/components/ui/NavLink.astro";
+import { displayName, type RelatedFile } from "@/lib/content/schema";
+import { formatPyqDate, formatPyqExam, formatPyqSubjects } from "@/lib/pyqs";
+import type { Crumb } from "@/lib/seo";
+import { EXAM_TYPE_COLORS } from "@/lib/sticky";
+
+interface Props {
+	summary: string;
+	crumbs: Crumb[];
+	related?: RelatedFile[];
+	downloadUrl: string;
+}
+
+const { summary, crumbs, related = [], downloadUrl } = Astro.props;
+---
+
+<Button
+	popovertarget="paper-panel"
+	variant="ghost"
+	size="sm"
+	class="press h-11 border bg-card px-3 font-semibold shadow-soft"
+>
+	<Icon name="mdi:folder-outline" class="size-5" aria-hidden="true" />
+	More papers
+</Button>
+
+<div
+	id="paper-panel"
+	popover
+	role="dialog"
+	aria-label="More papers"
+	class="fixed inset-auto right-4 bottom-20 m-0 max-h-[70dvh] w-[min(24rem,calc(100vw-2rem))] overflow-y-auto rounded-2xl border bg-popover p-5 text-popover-foreground shadow-lift max-[400px]:bottom-32"
+>
+	<p class="text-sm text-muted-foreground">{summary}</p>
+	<nav aria-label="Folders" class="mt-3">
+		<ol class="flex flex-wrap items-center gap-x-2 text-sm">
+			{
+				crumbs.map(({ name, path }, index) => (
+					<li class="flex items-center gap-x-2">
+						{index > 0 && <span aria-hidden="true" class="text-muted-foreground">/</span>}
+						<NavLink href={path} class="inline-block py-1.5 font-semibold text-primary">
+							{name}
+						</NavLink>
+					</li>
+				))
+			}
+		</ol>
+	</nav>
+	{
+		related.length > 0 && (
+			<>
+				<h2 class="mt-4 text-lg font-bold">In this folder</h2>
+				<ul class="mt-1 -mx-2">
+					{related.map((file) => (
+						<li>
+							<NavLink
+								href={file.path}
+								class="flex min-h-11 flex-wrap items-center gap-x-2 gap-y-1 rounded-xl px-2 py-1.5 hover:bg-accent hover:no-underline"
+							>
+								{file.pyq ? (
+									<>
+										<span class="font-semibold" translate="no">{formatPyqSubjects(file.pyq)}</span>
+										<span class:list={["pill-tag text-sticky-ink", EXAM_TYPE_COLORS[file.pyq.type]]}>
+											{formatPyqExam(file.pyq)}
+										</span>
+										<span class="text-sm text-muted-foreground">{formatPyqDate(file.pyq)}</span>
+									</>
+								) : (
+									displayName(file)
+								)}
+							</NavLink>
+						</li>
+					))}
+				</ul>
+			</>
+		)
+	}
+	<p class="mt-3 text-sm">
+		<NavLink href={downloadUrl} external class="inline-block py-1.5 font-semibold text-primary">
+			Open the original PDF
+		</NavLink>
+	</p>
+</div>

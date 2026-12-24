@@ -48,7 +48,7 @@ const builtAt = new Date();
 				<FooterSocials client:idle>
 					{
 						SOCIALS.map((social) => (
-							<NavLink href={social.url} external aria-label={social.name}>
+							<NavLink href={social.url} external class="p-2" aria-label={social.name}>
 								<Icon name={social.iconify} class="social-icon" aria-hidden="true" />
 							</NavLink>
 						))

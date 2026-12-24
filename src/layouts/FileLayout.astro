@@ -3,7 +3,10 @@ import type { CollectionEntry } from "astro:content";
 import Alert from "@/components/starwind/alert";
 import siteConfig from "@/configs/site.config";
 import type { FileEntry } from "@/lib/content/schema";
+import { fileMeta } from "@/lib/seo";
+import { addForwardSlashAndBaseUrl } from "@/utils/site-url";
 import { githubRawUrl } from "@/utils/url";
+import BrowseLayout from "./BrowseLayout.astro";
 import DocLayout from "./DocLayout.astro";
 import PdfLayout from "./PdfLayout.astro";
 
@@ -27,7 +30,13 @@ const downloadUrl = githubRawUrl(
 
 {
 	file.kind === "file" && (
-		<Alert.Root variant="error">
+		<BrowseLayout
+			title={file.name}
+			meta={fileMeta(file)}
+			folderPath={file.parentPath}
+			path={addForwardSlashAndBaseUrl(file.path)}
+		>
+		<Alert.Root>
 			<Alert.Title>Download this file to open it</Alert.Title>
 			<Alert.Description>
 				<p>
@@ -41,5 +50,6 @@ const downloadUrl = githubRawUrl(
 				</p>
 			</Alert.Description>
 		</Alert.Root>
+		</BrowseLayout>
 	)
 }

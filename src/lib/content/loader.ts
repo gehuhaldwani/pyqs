@@ -1,8 +1,18 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import type { Loader, LoaderContext } from "astro/loaders";
-import { acceptDirectory, type LoaderRules, processFile } from "./rules";
-import { type DirEntry, type FsEntry, fsEntrySchema } from "./schema";
+import {
+	acceptDirectory,
+	type LoaderRules,
+	processFile,
+	withRelated,
+} from "./rules";
+import {
+	type DirEntry,
+	type FileEntry,
+	type FsEntry,
+	fsEntrySchema,
+} from "./schema";
 
 type LoadState = {
 	// Entry ids stored in this load. Anything else in the store is stale.
@@ -189,6 +199,8 @@ async function processDirectory({
 		}
 
 		let index: Markdown | undefined;
+		const files: { data: FileEntry; filePath: string; markdown?: Markdown }[] =
+			[];
 
 		for (const entry of visibleEntries.filter((e) => e.isFile())) {
 			const filePath = path.join(dirPath, entry.name);
@@ -233,9 +245,14 @@ async function processDirectory({
 
 			directoryEntry.files.push(fileEntry);
 
+			files.push({ data: fileEntry, filePath, markdown });
+		}
+
+		// Related files are part of the data, so adding a paper changes its siblings' digests and rebuilds their pages.
+		for (const { data, filePath, markdown } of files) {
 			await storeEntry(context, state, {
-				id: fileRelativePath,
-				data: fileEntry,
+				id: data.path,
+				data: withRelated(data, directoryEntry.files, rules),
 				filePath,
 				markdown,
 			});

@@ -12,7 +12,7 @@ const { path, title } = Astro.props;
 ---
 
 <div
-	class="flex w-full flex-col items-center gap-4 rounded-3xl border-2 border-dashed border-input bg-card/70 p-6 text-center sm:flex-row sm:text-left"
+	class="flex w-full flex-col items-center gap-4 empty-slot p-6 text-center sm:flex-row sm:text-left"
 >
 	<Doodle name="papers" class="size-20 shrink-0 text-foreground" />
 	<div class="flex-1">
@@ -25,7 +25,7 @@ const { path, title } = Astro.props;
 		href={uploaderUrl(path, title)}
 		{...EXTERNAL_LINK_ATTRIBUTES}
 		variant="default"
-		class="h-auto min-h-11 px-6 py-2 motion-safe:active:scale-95"
+		class="h-auto min-h-11 px-6 press py-2"
 	>
 		<span class="whitespace-normal text-center">
 			Upload to <span class="font-excalifont">“{title}”</span>

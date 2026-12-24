@@ -3,6 +3,8 @@ import type { SiteConfig, Social } from "./types";
 const siteConfig: SiteConfig = {
 	site: {
 		title: "PYQs Archive",
+		titleSuffix: "GEHU PYQs",
+		homeTitle: "Previous Year Question Papers",
 		description:
 			"A collection of student contributed previous year question papers for Graphic Era Hill University semester examinations.",
 		url: "https://haldwani.gehu.in/pyqs",
