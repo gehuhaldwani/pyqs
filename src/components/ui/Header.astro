@@ -4,6 +4,7 @@ import type { HTMLAttributes } from "astro/types";
 import { Icon } from "astro-icon/components";
 import Dropdown from "@/components/starwind/dropdown";
 import ThemeToggle from "@/components/starwind/theme-toggle/ThemeToggle.astro";
+import SiteSearch from "@/components/widgets/SiteSearch.svelte";
 import siteConfig from "@/configs/site.config";
 import { linkAttributes } from "@/utils/site-url";
 import NavLink from "./NavLink.astro";
@@ -41,6 +42,8 @@ const { class: className, ...props } = Astro.props;
 					))
 				}
 			</nav>
+
+			<SiteSearch client:load />
 
 			<ThemeToggle
 				variant="outline"

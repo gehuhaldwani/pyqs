@@ -6,10 +6,12 @@ const SHELL = `pyqs-shell-${VERSION}`;
 const ASSETS = "pyqs-assets";
 const PAGES = "pyqs-pages";
 const PAPERS = "pyqs-papers";
+const DATA = "pyqs-data";
 const OFFLINE_URL = `${BASE}offline/`;
+const SEARCH_INDEX_URL = `${BASE}search-index.json`;
 
 // Oldest entries go first once a cache passes its limit. Papers are large, so fewer of them are kept.
-const LIMITS = { [ASSETS]: 400, [PAGES]: 200, [PAPERS]: 60 };
+const LIMITS = { [ASSETS]: 400, [PAGES]: 200, [PAPERS]: 60, [DATA]: 5 };
 
 // Responses can vary on headers such as Origin, which differ between the request that cached a file and later ones.
 // Cached entries are fixed assets or whole pages, so the lookup ignores Vary.
@@ -61,7 +63,9 @@ self.addEventListener("fetch", (event) => {
 		if (url.pathname.startsWith(`${BASE}_astro/`)) {
 			event.respondWith(cacheFirst(request, ASSETS));
 		} else if (isPage(request, url)) {
-			event.respondWith(networkFirstPage(event));
+			event.respondWith(networkFirst(event, PAGES));
+		} else if (url.pathname === SEARCH_INDEX_URL) {
+			event.respondWith(networkFirst(event, DATA));
 		}
 		// Other files, such as build-info.json and this worker, always come from the network.
 		return;
@@ -99,13 +103,13 @@ async function cacheFirst(request, cacheName) {
 	return response;
 }
 
-async function networkFirstPage(event) {
+async function networkFirst(event, cacheName) {
 	const { request } = event;
-	const cache = await caches.open(PAGES);
+	const cache = await caches.open(cacheName);
 	const network = fetch(request).then(async (response) => {
 		if (response.ok) {
 			await cache.put(request, response.clone());
-			trim(PAGES);
+			trim(cacheName);
 		}
 		return response;
 	});
@@ -128,6 +132,7 @@ async function networkFirstPage(event) {
 	} catch {
 		const cached = await cache.match(request, MATCH);
 		if (cached) return cached;
+		if (cacheName !== PAGES) return Response.error();
 		const offline = await caches.match(OFFLINE_URL);
 		return offline ?? Response.error();
 	}

@@ -289,7 +289,7 @@ Phone density matters most: a note is one row of icon and title. Aim for at leas
 
 ## Components
 
-- **Header:** floating pill with the site mark (a tilted highlighter-yellow "P" tab), title, nav links and theme toggle. On phones the nav moves into a menu.
+- **Header:** floating pill with the site mark (a tilted highlighter-yellow "P" tab), title, nav links, search and theme toggle. On phones the nav moves into a menu.
 - **Folder note:** icon and title on one row; phones drop the icon so long subject names wrap cleanly. The whole note is the link, so there is no arrow glyph. Tape strip on top.
 - **Paper sheet:** subject code as the title, exam tag, date, star button beside it (never inside the link).
 - **Paper page:** the viewer fills the screen. "More papers" floats in the bottom-right corner and opens a sheet with the folder path and the newest papers in that folder. A picture of the first page shows until the PDF opens.
