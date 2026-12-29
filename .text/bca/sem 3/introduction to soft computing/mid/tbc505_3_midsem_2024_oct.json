@@ -1,0 +1,329 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/introduction to soft computing/mid/tbc505_3_midsem_2024_oct.pdf",
+  "sha256": "9f6129a0f41ab7b3970e0d9ad64cd88695db95ef409a9726ab75fc9d84f19db5",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC 505(3)",
+  "subject": "Soft Computing",
+  "course": "BCA",
+  "semester": 5,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5-hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Soft Computing. How is it different from Hard Computing? Why is Soft Computing important? Illustrate the Various applications of Soft Computing with relevant examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Hebb's learning rule for a neural network. Implement AND function using bipolar inputs and targets using The Hebb rule method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Perceptron Learning. Find the weights required to perform the following classifications using the perceptron network: The vectors (1, 1, 1, 1) and (-1,1, -1, -1) belong to a class having target value 1. The vectors (1, 1, 1, -1) and (1, -1, 1, 1) are belonging to a class having target value -1. Assume the learning rate is 1 and the initial weights as 0."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Implement AND function using McCulloch-Pitts neuron (use binary data representation)."
+        },
+        {
+         "label": "(ii)",
+         "md": "Obtain the output of the neuron for a network with inputs given as $[x1, x2] = [0.7, 0.8]$, and the weights are $[w1, w2] = [0.2, 0.3]$ with bias $= 0.9$. Use Binary sigmoidal activation and Bipolar sigmoid activation function."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "or": true,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The architecture and functioning of the Hopfield Network."
+        },
+        {
+         "label": "(ii)",
+         "md": "Need for Sof Computing"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use the Adaline network to train AND function with bipolar inputs and targets. Calculate the total mean error after one epoch of training. The weights and bias initially assumed a random value, say 0.2. The learning rate is also set to 0.2."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the activation function? Explain the several activation functions used in ANNs."
+        },
+        {
+         "label": "(ii)",
+         "md": "Compare and contrast biological and artificial neural networks."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the architecture and training algorithm of the Back Propagation network. Describe the various terminologies used in the algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short note on:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain the concept of Self-Organizing Feature Maps (SOFM)."
+        },
+        {
+         "label": "(ii)",
+         "md": "Discuss the Radial Basis Function Network (RBFN)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Bidirectional Associative Memory (BAM)? Train a BAM network to store the input vectors $s = (s1, s2, s3, s4)$ to the output vector $t = (t1, t2)$. The training input-target output vector pairs are in binary form. The vector pairs are given in the table"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Input/Target",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "t1",
+        "t2"
+       ],
+       "rows": [
+        [
+         "1",
+         "1",
+         "0",
+         "0",
+         "0",
+         "0",
+         "1"
+        ],
+        [
+         "2",
+         "1",
+         "1",
+         "0",
+         "0",
+         "0",
+         "1"
+        ],
+        [
+         "3",
+         "0",
+         "0",
+         "0",
+         "1",
+         "1",
+         "0"
+        ],
+        [
+         "4",
+         "0",
+         "0",
+         "1",
+         "1",
+         "1",
+         "0"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [
+   "question marks add up to 40, paper says 50",
+   "Oracle read this but Helium did not: p2: Scanner"
+  ],
+  "digest": "3f169beb35e307b75e5bacd515bd4d287fdef043dc9def002ce8314b83a9139e"
+ }
+}

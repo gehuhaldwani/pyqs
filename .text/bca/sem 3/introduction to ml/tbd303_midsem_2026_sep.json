@@ -1,0 +1,507 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/introduction to ml/tbd303_midsem_2026_sep.pdf",
+  "sha256": "1badf22450874da5cb4bb086f7b62b02de518e4af863bd835f5b7fbf8e5c2944",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBD-303",
+  "subject": "Introduction to Machine Learning",
+  "course": "BCA AI&DS",
+  "semester": 3,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ’s. Attempt any 5. Each question carries 1 mark."
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 sub-question out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following best describes Machine Learning?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "A technique used only for database management"
+        },
+        {
+         "label": "B.",
+         "md": "A method that enables computers to learn patterns from data"
+        },
+        {
+         "label": "C.",
+         "md": "A programming language used for numerical computation"
+        },
+        {
+         "label": "D.",
+         "md": "A method used only for designing websites"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which type of Machine Learning uses labelled data for training?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "Unsupervised Learning"
+        },
+        {
+         "label": "B.",
+         "md": "Reinforcement Learning"
+        },
+        {
+         "label": "C.",
+         "md": "Supervised Learning"
+        },
+        {
+         "label": "D.",
+         "md": "Semi-supervised Learning"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which Python library is primarily used for numerical and array-based computations in Machine Learning?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "NumPy"
+        },
+        {
+         "label": "B.",
+         "md": "Flask"
+        },
+        {
+         "label": "C.",
+         "md": "Tkinter"
+        },
+        {
+         "label": "D.",
+         "md": "BeautifulSoup"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following is an example of a regression problem?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "Predicting whether an email is spam or not"
+        },
+        {
+         "label": "B.",
+         "md": "Grouping customers into different segments"
+        },
+        {
+         "label": "C.",
+         "md": "Predicting the price of a house"
+        },
+        {
+         "label": "D.",
+         "md": "Classifying an image as a cat or dog"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In Linear Regression, the dependent variable is generally represented as a function of:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "Independent variable(s)"
+        },
+        {
+         "label": "B.",
+         "md": "Clusters only"
+        },
+        {
+         "label": "C.",
+         "md": "Class labels only"
+        },
+        {
+         "label": "D.",
+         "md": "Rewards only"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which algorithm is commonly used for classification based on the nearest training examples?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "k-Nearest Neighbors"
+        },
+        {
+         "label": "B.",
+         "md": "K-Means"
+        },
+        {
+         "label": "C.",
+         "md": "PCA"
+        },
+        {
+         "label": "D.",
+         "md": "Apriori"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "g",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which algorithm classifies an observation based on the classes of its nearest neighbours?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "Linear Regression"
+        },
+        {
+         "label": "B.",
+         "md": "k-Nearest Neighbors"
+        },
+        {
+         "label": "C.",
+         "md": "Polynomial Regression"
+        },
+        {
+         "label": "D.",
+         "md": "SVM"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "h",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following is a supervised classification algorithm?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "K-Means"
+        },
+        {
+         "label": "B.",
+         "md": "PCA"
+        },
+        {
+         "label": "C.",
+         "md": "Decision Tree"
+        },
+        {
+         "label": "D.",
+         "md": "Apriori"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [],
+   "attempt": 5,
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Machine Learning and explain its scope. Discuss Supervised, Unsupervised, Semi-supervised, and Reinforcement Learning with suitable examples."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the major applications of Machine Learning in different domains such as healthcare, finance, education, recommendation systems, and cybersecurity."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the role of Python, NumPy, Pandas, and Scikit-learn in developing a Machine Learning project. Also, briefly discuss TensorFlow/Keras."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Supervised Learning and Unsupervised Learning on the basis of training data, objective, output, algorithms, and applications."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "section": "C",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Linear Regression with its mathematical equation. Describe the meaning of dependent variable, independent variable, slope, and intercept with a suitable example."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Polynomial Regression? Explain how polynomial regression differs from linear regression and give a suitable application example."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Logistic Regression and describe the role of the sigmoid function in binary classification."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of k-Nearest Neighbors (k-NN). Discuss the effect of the value of $k$ on classification performance with a suitable example."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "38436979ed30b5e8f630f8e6e48628d366374fc4ad1737c9be91a3e549dbd077"
+ }
+}

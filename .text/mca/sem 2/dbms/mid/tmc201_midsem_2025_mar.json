@@ -1,0 +1,453 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/dbms/mid/tmc201_midsem_2025_mar.pdf",
+  "sha256": "a4ceb4d43f1f8166ae8b5e9d3de80af8b3a1c8c0fa7acc41dae739a2498da6de",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-201",
+  "subject": "Advance Database Management System",
+  "course": "MCA",
+  "semester": 2,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1-1/2 Hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions.",
+  "Each question carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a University domain which keeps information about Students, Faculty, Classes, and Enrolment etc. They maintain all the information in spreadsheets."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "As a database expert, point out the drawbacks of using this system. Highlight the advantages of migrating to a relational database model.",
+         "marks": 5
+        },
+        {
+         "label": "ii.",
+         "md": "Discuss the people who work behind the scene to maintain the database environment.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between internal, conceptual and external schemas. How are these different schemas layer related to the concept of logical and physical data independency?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the component module of DBMS and their interaction, with the help of diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of generalization and specialization. Define the various constraints that can be specified while using generalization."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a)",
+         "md": "As per the rules of the company, how can you limit the entry of such ambiguous data in to the table at the database level? Illustrate with Constraints for the following statements"
+        },
+        {
+         "label": "i.",
+         "md": "Every supplier should have a name."
+        },
+        {
+         "label": "ii.",
+         "md": "Every supplier should have a supplier code that is distinct, and the length of the supplier code should be equal to six digits."
+        },
+        {
+         "label": "iii.",
+         "md": "Quantity of product supplied should be greater than zero and less than 200."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Iv. Order date should be less than the current date."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "b)",
+         "md": "What are the responsibilities of a DBA? If we assume that the DBA is never interested in running his or her own queries, does the DBA still need to understand query optimization?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following terms:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Schema and Instances"
+        },
+        {
+         "label": "2.",
+         "md": "Controlled redundancy"
+        },
+        {
+         "label": "3.",
+         "md": "Domain Integrity Constraints"
+        },
+        {
+         "label": "4.",
+         "md": "Referential Integrity Constraint"
+        },
+        {
+         "label": "5.",
+         "md": "Relational algebra set operations"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare primary key, candidate key, super key, alternate key and minimal super key. From the below tables identify primary key, candidate key, super key, alternate key and minimal super key and justify."
+      },
+      {
+       "type": "text",
+       "md": "STUDENT"
+      },
+      {
+       "type": "table",
+       "head": [
+        "STUD_NO",
+        "STUD_NAME",
+        "STUD_PHONE",
+        "STUD_STATE",
+        "STUD_COUNTRY",
+        "STUD_AGE"
+       ],
+       "rows": [
+        [
+         "1",
+         "RAM",
+         "9716271721",
+         "Haryana",
+         "India",
+         "20"
+        ],
+        [
+         "2",
+         "RAM",
+         "9898291281",
+         "Punjab",
+         "India",
+         "19"
+        ],
+        [
+         "3",
+         "SUJIT",
+         "7898291981",
+         "Rajsthan",
+         "India",
+         "18"
+        ],
+        [
+         "4",
+         "SURESH",
+         "",
+         "Punjab",
+         "India",
+         "21"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Table 1"
+      },
+      {
+       "type": "text",
+       "md": "STUDENT_COURSE"
+      },
+      {
+       "type": "table",
+       "head": [
+        "STUD_NO",
+        "COURSE_NO",
+        "COURSE_NAME"
+       ],
+       "rows": [
+        [
+         "1",
+         "C1",
+         "DBMS"
+        ],
+        [
+         "2",
+         "C2",
+         "Computer Networks"
+        ],
+        [
+         "1",
+         "C2",
+         "Computer Networks"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Table 2"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Students are assigned to mentors. Every mentor can be assigned maximum of 20 students. Every student should have a guardian. Guardians are allowed to register multiple phone numbers. Students should register for courses. Every course should have a slot and venue allocated to it."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a)",
+         "md": "Identify entities, attributes and relationships giving functionalities and draw E-R diagram for the system."
+        },
+        {
+         "label": "b)",
+         "md": "Convert this to relational tables explaining logic involved."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the relation Employee(eid, ename, city, dname) with some tuples given below:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Discuss and provide the solution for the various anomalies with respect to the operations like insertion, deletion and updation which will reduce the redundancy and complexity of data."
+        },
+        {
+         "label": "ii.",
+         "md": "Check if this relation is in 1NF, if not change it to 1NF."
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Eid",
+        "Ename",
+        "City",
+        "Dname"
+       ],
+       "rows": [
+        [
+         "101",
+         "Smith",
+         "Dehradun",
+         "Sales, Marketing"
+        ],
+        [
+         "102",
+         "Clark",
+         "Delhi",
+         "Marketing"
+        ],
+        [
+         "103",
+         "Jone",
+         "Chennai",
+         "HR"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write SQL queries for following"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Create table EMP with following attributes using suitable data types and constraints(Eno, Ename, Deptno, Salary, designation, Joining Date)"
+        },
+        {
+         "label": "ii)",
+         "md": "Insert a row in the table."
+        },
+        {
+         "label": "iii)",
+         "md": "Display names of employee who are working in deptno 10, 20 or 30"
+        },
+        {
+         "label": "iv)",
+         "md": "Display names of employees who joined in the month of April."
+        },
+        {
+         "label": "v)",
+         "md": "Display the information of employees whose salary do not lies in the range of 20000 to 10000."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "7901a225665f28422537f6ae3249095284355844a9922f94b6b4bb2fe452337b"
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 4/graphics and visual computing/mid/tmc401_midsem_2022_apr.pdf",
+  "sha256": "9aafd1e617db7c14f13a2ae536d3ef1873e8d02bb0ecf63749d664f7ca9ba262",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMC-401",
+  "subject": "Graphics and Visual Computing",
+  "course": "M. C. A.",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, April/May, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any *one* of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the pixel positions along a straight line between A $(10, 12)$ and B $(20, 20)$ using DDA algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive midpoint circle algorithm and apply that algorithm to find the pixel values of the circle whose radius $r = 4$ and center of circle $(0, 0)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe how to clip the given lines using Cohen-Sutherland line clipping algorithm. Explain the above with suitable examples and equations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the flood fill algorithm for a polygon with suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that two successive reflection about either of the coordinate axis is equivalent to single rotation about the coordinate origin."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on parallel projection and perspective projection with suitable diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the write the generalized Bresenham’s line drawing algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Sutherland-Hodgeman polygon clipping algorithm in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the composition of two rotation is additive by concatenating the matrix representation for $R(\\alpha).R(\\beta) = R(\\alpha + \\beta)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive a general form for 3-D rotation about the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$x$-axis"
+        },
+        {
+         "label": "(ii)",
+         "md": "$y$-axis"
+        },
+        {
+         "label": "(iii)",
+         "md": "$z$-axis"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "eefdd407a011d7235ecc76ea15e9cec0c6717a600273632f45676b5c0deae2bf"
+ }
+}

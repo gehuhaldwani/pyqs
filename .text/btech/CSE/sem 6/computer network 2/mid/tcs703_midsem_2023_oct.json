@@ -1,0 +1,319 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/computer network 2/mid/tcs703_midsem_2023_oct.pdf",
+  "sha256": "e3691df480c93064d29554b996379d0d71cd8bd49602b0e92ad07ccbf9f51d9c",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-703",
+  "subject": "Computer Networks–ii",
+  "course": "B. TECH. (CSE)",
+  "semester": 7,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Compare static and dynamic routing. (CO1)"
+        },
+        {
+         "label": "(ii)",
+         "md": "Compare Intradomain and Interdomain routings. (CO1)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "How is the count-to-infinity problem addressed in link state routing protocol ? For the following subnet, distance vector routing is used and the vectors that have just come in to router C : from B : (5, 0, 8, 12, 6, 2); from D : (16, 12, 6, 0, 9, 10); and from E : (7, 6, 3, 9, 0, 4). The measured delays to B, D and E are 6, 3 and 5 respectively. What is C’s new routing table ? Give both the outgoing line to use and the expected delay. (CO)"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        546,
+        168,
+        902,
+        705
+       ],
+       "alt": "weighted undirected network graph with nodes A, B, C, D, E, F",
+       "image": "tcs703_midsem_2023_oct-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Complete the final routing table at node A using RIP protocol for the following network. Assume the cost of hop count :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        260,
+        160,
+        491,
+        842
+       ],
+       "alt": "unweighted undirected network graph with nodes A, B, C, D, E, F, G",
+       "image": "tcs703_midsem_2023_oct-fig2.webp"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Distance",
+        "Cost",
+        "Next Hop"
+       ],
+       "rows": [
+        [
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the difference between BGP and OSPF protocols ? Discuss. (CO1)"
+        },
+        {
+         "label": "(ii)",
+         "md": "Discuss the Spanning Tree Broadcast method and IGMP using multicast."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What are the different types of error detection methods ? (CO2)"
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain CSMA/CD and CSMA/CA with diagram. (CO2)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "State the requirements of CRC. Explain the CRC error detection technique using generator polynomial $x^4+x^3+1$ and data 11100011."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare ALOHA with slotted ALOHA. An Aloha network user 19.2 Kbps channel for sending message packets of 100-bit long size. Calculate the maximum throughout for pure ALOHA network."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A slotted ALOHA network transmits 400-bit frames on a shared channel of"
+      },
+      {
+       "type": "text",
+       "md": "400 Kbps. What is the throughput if the system (all stations together) produces :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "1000 frames per second"
+        },
+        {
+         "label": "(ii)",
+         "md": "500 frames per second"
+        },
+        {
+         "label": "(iii)",
+         "md": "250 frames per second"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how do ARP and RARP map IP addresses onto data link layer such as Ethernet."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the throughput of Network using slotted ALOHA can be given as :"
+      },
+      {
+       "type": "math",
+       "tex": "S = Ge^{-G}"
+      },
+      {
+       "type": "text",
+       "md": "where $G$ is the load and $S$ is throughput."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "c075c54667aa75a7594bc6bba873efa60c5d4285f9a47967ff792f5091dff0ac"
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/OTHERS/graph theory/mid/tcs304_midsem_2018.pdf",
+  "sha256": "2881dfbbea42ee2ad51b36f2dfd23210f9f764ec09cda7bc46ac73eba042b92f",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-304",
+  "subject": "Graph Theory",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, 2018",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Total number of edges in a complete graph is ............... ."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The sum of degrees of all vertices is ............... ."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The number of labelled trees with $n$ vertices is ............... ."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Complete bipartite graph is represented as ............... ."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A tree with $n$ vertices has ............... edges."
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Fill in the blanks :"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define walk, path, circuit and trail."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a graph which is Euler but not Hamiltonian and Vice Versa."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Travelling Salesman problem."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the following graph :"
+      },
+      {
+       "type": "text",
+       "md": "$K_6$ and $W_9$."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a bipartite graph ? Explain with example."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are centre, radius and diameter of a tree ?"
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts :"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that a given connected graph is Euler if and only if all vertices are of even degree."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the number of vertices of odd degree in a graph is always even."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the union, intersection, ring sum and complement of the graphs given below :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        680,
+        180,
+        907,
+        820
+       ],
+       "alt": "two labeled undirected graphs",
+       "image": "tcs304_midsem_2018-fig1.webp"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that every tree has one or two centres."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that in a full binary tree with $n$ vertices, the number of pendant vertices is $\\frac{n + 1}{2}$."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the minimal spanning for the graph given below :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        417,
+        197,
+        617,
+        805
+       ],
+       "alt": "weighted undirected graph",
+       "image": "tcs304_midsem_2018-fig2.webp"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that a non-trivial tree has two or more pendant vertices."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a tree with $n_1$ vertices of degree 1, 4 vertices of degree 2, 5 vertices of degree 3 and 6 vertices of degree 4. Find $n_1$."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the maximum flow in the network given below :"
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        139,
+        206,
+        468,
+        863
+       ],
+       "alt": "directed flow network with edge capacities",
+       "image": "tcs304_midsem_2018-fig3.webp"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [
+   "A.Q2d: mentions a figure but none was marked",
+   "B.Q3a: mentions a figure but none was marked"
+  ],
+  "digest": "07f37353b2074c1c25a54a2666e45fc60dbcb32054546a7612efcd37e13e3df5"
+ }
+}

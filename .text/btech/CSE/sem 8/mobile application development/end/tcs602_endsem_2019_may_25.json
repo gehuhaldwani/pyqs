@@ -1,0 +1,302 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 8/mobile application development/end/tcs602_endsem_2019_may_25.pdf",
+  "sha256": "35407f4ade732efe0092325c299ae17473b776fde9ff142411377d84a5276cf1",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-602",
+  "subject": "Mobile Application Development",
+  "course": "B. Tech. (CSE)",
+  "semester": 6,
+  "title": "END SEMESTER EXAMINATION, 2019",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2019,
+  "month": "may",
+  "day": 25,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Android Studio ? What are the different tools in studio bundle that developers use to create apps for Android phones ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Distinguish among the following terminologies and explain each of them in detail :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "ADB vs. Emulator"
+        },
+        {
+         "label": "(ii)",
+         "md": "NIJK vs. JDK"
+        },
+        {
+         "label": "(iii)",
+         "md": "Android OS vs. IOS (iphone)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the android SDK tools and platform tools ? Explain project structure of any Android project."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Linux kernel offers COW policy that helps Android OS to reduce time and space usage . Explain how ? Also elucidate the Android OS Architecture in brief."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the boot process of Android OS on a device. Explain in detail each step and emphasize on the importance of these steps."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by System server process ? How does a system server handles various android services ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Services in Android ? Write a suitable code to create a messenger based service."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a basic code to update a textview element in activity from a background service using a local broadcast receiver. Create all three components activity, started service and broadcast receiver."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the Android app components ? Discuss the life cycle of started and bounded services displaying certain life cycle callbacks."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Executor framework or otherwise, create a Java solution for the following problem :"
+      },
+      {
+       "type": "text",
+       "md": "Consider an array list of three other array lists of numbers. Now, sort every list on a separate CPU and then find the average among all the three lists conjoined."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the differences between Context Menu and Options Menu ? What are the differences between a Dialog and Toast ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "How to use a Listview or a Gridview ? Create a simple application in android displaying several texts from an array."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is SQLite and why is it used in Android applications ? Can it be used in creating applications which stores data in a distributed manner ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are JDBC Open Helper classes and DBAdapters in context of SQLite ? Why do programmers use them against ordinary fetch and write code as done in databases ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a Quiz app in android where questions and their options and answers will be picked from a local database. Try to create a suitable and minimal user interface."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "the PDF has its pages in the wrong order: the text runs 1, 3, 2"
+  ],
+  "digest": "be46237a435ddca10465a64238a3c9644e675ae0e0b747c4e00215921571ac32"
+ }
+}

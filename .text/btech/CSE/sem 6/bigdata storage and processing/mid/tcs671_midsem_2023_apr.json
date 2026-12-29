@@ -1,0 +1,235 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/bigdata storage and processing/mid/tcs671_midsem_2023_apr.pdf",
+  "sha256": "2ddf449924302b33062a956257d5cece5d984a0427319957c993d93586fcf6ce",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-671",
+  "subject": "Bigdata Storage and Processing",
+  "course": "B. TECH. (CS)",
+  "semester": 6,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Summarize the characteristics of Bigdata giving real life examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "It is said that almost 70% work of any Bigdata project is the (Pre) Processing step. Summarize the different types of tasks that are done in this step."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the evolution of Storage starting from RDBMS to Data Lakes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Standalone file system and Distributed file system. What is a node and what is a cluster ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List the different components of the Hadoop Ecosystem. Explain the HDFS component in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Is Apache Spark a part of Hadoop ecosystem ? Explain the Spark architecture in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Name Node and Data Node ? Compile the roles of Name Node and Data Node in Hadoop."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Provide a comprehensive description of the following components of Hadoop : YARN, MapReduce, HBASE"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Say you are building a Recommender system to recommend some product. Construct the Oozie workflow for the same."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Say you have recently joined an organization based in New Delhi that distributes sports drinks as a bigdata scientist. The organization is 5 years old, it has two branch offices in Mumbai and Chennai. It has collected data from around 300 sportsmen, what sports they play and what are their favorite sports drinks."
+      },
+      {
+       "type": "text",
+       "md": "Since the data is fairly small, it is stored in an excel sheet. As a big data scientist you are entrusted with researching the question : What are the three most popular sports drinks in the four metros of India (Delhi, Chennai, Mumbai and Kolkata) ? Devise a strategy in terms of the five steps of data science."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "d3813c65c8feee3e724560694e9a8ece6ba9e89bac44bee1a3a61ae0a4bbee0e"
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 4/data analytics using python/end/tbc401_endsem_2024_jun.pdf",
+  "sha256": "a5045298f7014c876170feb137c5324db53460964313eea83d8feee612329e2c",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-401",
+  "subject": "Data Analytics using Python",
+  "course": "BCA",
+  "semester": 4,
+  "title": "End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory.",
+  "Answer any two sub questions among a,b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by data science and data analytics? Discuss the various areas where data analytics is applied."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by data analysis? Why is it important? Explain its types and data analysis process in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by data and information? Define types of data with suitable examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following data set of experience and salary of five employees. Compute the y-intersect and slope of the best-fitting line for linear regression:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Experience",
+        "Salary"
+       ],
+       "rows": [
+        [
+         "10",
+         "21"
+        ],
+        [
+         "14",
+         "33"
+        ],
+        [
+         "12",
+         "27"
+        ],
+        [
+         "10",
+         "22"
+        ],
+        [
+         "8",
+         "23"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is sample, population and sampling? Explain sampling techniques in detail with the help of examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A rowing team consists of four rowers who weigh 152,156,160 and 164 pounds. Find all possible random samples with replacement of size two and compute the sample mean for each one. Use them to find the probability distribution, the mean and the standard deviation of the sample mean."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is tuple and dictionary? Write a python program to calculate salary of a person based on number of days and salary per day. Also deduct 5% PF from salary."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are mutable and immutable data types in python? Write a python program to change $n^{th}$ element of list with $n+1^{th}$ element."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by operators? Explain different types of operators. Also write the operator’s precedence from highest to lowest."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "How we can create a class and make its object in python. Why ‘self’ is used with every method of a class. Discuss the importance of init() constructor in python programming."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "How a lambda function is different from a user-defined function. Explain the concept and usage of following functions: map, reduce and filter."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the concept behind using a loop? In how many ways we can use a loop in python. Explain the Indentation Error occurred in a python program."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are pandas in python? How data frames are created in python. Explain with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain indexing and slicing in a NumPy 1D and 2D array with an example."
+      },
+      {
+       "type": "text",
+       "md": "Write the output for the following:"
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "import numpy as np"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "import numpy as np\narr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]]])\n  for x in arr:\n    print(x)"
+      },
+      {
+       "type": "text",
+       "md": "(iii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "import numpy as np\narr = np.array([[1, 2, 3, 4], [5, 6, 7, 8]])\n  for x in np.nditer(arr[:, ::2]):\n    print(x)"
+      },
+      {
+       "type": "text",
+       "md": "(iv)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "import numpy as np\narr = np.array([1, 2, 3, 4, 5, 6])\nnewarr = np.array_split(arr, 4)\nprint(newarr)"
+      },
+      {
+       "type": "text",
+       "md": "(v)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "import numpy as np\narr = np.array([1, 3, 5, 7])\nx = np.searchsorted(arr, [2, 4, 6])\nprint(x)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the need of visualization? How visualization takes place in Python? Explain in detail with the help of suitable functions."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "09f43eff88523cd75d874fbd122f31a777d0b13f3aa50e9d1c01a209643ceb54"
+ }
+}

@@ -1,0 +1,364 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/optimization techniques/mid/tbc503_midsem_2023_oct.pdf",
+  "sha256": "bc9e928b1654da68367d4bf69b6608a3dbd9afe17d7f4d574506bfd523e847e9",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TBC-503",
+  "subject": "Optimization Techniques",
+  "course": "B. C. A.",
+  "semester": 5,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by optimization techniques ? Describe various features of operations research."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the methodology of solving operations research problems by defining each step using suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss five different operations research models in real life."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the three different phases of operations research approach to problem solving."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss two applications of Operations Research in detail by describing the problems and nature of solution through Operations Research. Also discuss the role of computers in Operations Research."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "An electric company produces two products P1 and P2. Products are produced and sold on a weekly basis. The weekly production cannot exceed 25 for product P1 and 35 for product P2 because of limited available facilities. The company can employes maximum of 60 workers. Product P1 requires 2 man per week of labour, while P2 requires one man per week of labour. Profit margin on P1 is ₹ 60 and profit margin on P2 is ₹ 40. Formulate this problem as an LP problem and solve that using graphical method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following LPP using simplex method :"
+      },
+      {
+       "type": "text",
+       "md": "Maximize :"
+      },
+      {
+       "type": "math",
+       "tex": "Z = 4x_1 + 10x_2"
+      },
+      {
+       "type": "text",
+       "md": "Subject to the constraints :"
+      },
+      {
+       "type": "math",
+       "tex": "2x_1 + x_2 \\le 50"
+      },
+      {
+       "type": "math",
+       "tex": "2x_1 + 5x_2 \\le 100"
+      },
+      {
+       "type": "math",
+       "tex": "2x_1 + 3x_2 \\le 90"
+      },
+      {
+       "type": "math",
+       "tex": "x_1, x_2 \\ge 0."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following LPP using Big M method :"
+      },
+      {
+       "type": "text",
+       "md": "Maximize :"
+      },
+      {
+       "type": "math",
+       "tex": "Z = 3x_1 + 2x_2"
+      },
+      {
+       "type": "text",
+       "md": "Subject to the constraints :"
+      },
+      {
+       "type": "math",
+       "tex": "2x_1 + x_2 \\le 2"
+      },
+      {
+       "type": "math",
+       "tex": "3x_1 + 4x_2 \\ge 12"
+      },
+      {
+       "type": "math",
+       "tex": "x_1, x_2 \\ge 0"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find initial basic feasible solution of the following transportation problem using Vogel's approximation method :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Factory",
+        "Warehouse: W1",
+        "Warehouse: W2",
+        "Warehouse: W3",
+        "Warehouse: W4",
+        "Supply"
+       ],
+       "rows": [
+        [
+         "F1",
+         "19",
+         "30",
+         "50",
+         "10",
+         "7"
+        ],
+        [
+         "F2",
+         "70",
+         "30",
+         "40",
+         "60",
+         "9"
+        ],
+        [
+         "F3",
+         "40",
+         "8",
+         "70",
+         "20",
+         "18"
+        ],
+        [
+         "Demand",
+         "5",
+         "8",
+         "7",
+         "14",
+         "34"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A project has four subtasks. Each subtask has to be performed by a student. The following table shows the time taken (in hours) by different students for different subtasks. How the sutasks should be allocated to the students to minimize the total hours :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Subtasks",
+        "Student: S1",
+        "Student: S2",
+        "Student: S3",
+        "Student: S4"
+       ],
+       "rows": [
+        [
+         "A",
+         "8",
+         "26",
+         "17",
+         "11"
+        ],
+        [
+         "B",
+         "13",
+         "28",
+         "4",
+         "26"
+        ],
+        [
+         "C",
+         "38",
+         "19",
+         "18",
+         "15"
+        ],
+        [
+         "D",
+         "19",
+         "26",
+         "24",
+         "10"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "3d45cf61f1105081fd46a655f005901ee76ab5126b810f3a0b46f3a3ed25d9cb"
+ }
+}

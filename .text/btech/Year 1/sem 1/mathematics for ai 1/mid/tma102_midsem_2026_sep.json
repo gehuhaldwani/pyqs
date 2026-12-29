@@ -1,0 +1,582 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/mathematics for ai 1/mid/tma102_midsem_2026_sep.pdf",
+  "sha256": "8efe9cc3ef5e73a367bdbd14023d090f118d1ac9f7fe21c5bd96f7165bb2c384",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-102",
+  "subject": "Mathematics for AI-I",
+  "course": "B.Tech.",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This Question Paper has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any **2** question out of given 4 questions. Each question carries **5** marks."
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any **2** question out of given 4 questions. Each question carries **5** marks."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A square matrix $A$ satisfies the condition $A^T = A$. What type of matrix is $A$?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Skew-symmetric matrix"
+        },
+        {
+         "label": "(ii)",
+         "md": "Hermitian matrix"
+        },
+        {
+         "label": "(iii)",
+         "md": "Symmetric matrix"
+        },
+        {
+         "label": "(iv)",
+         "md": "Orthogonal matrix"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If a matrix $A$ is orthogonal, which of the following statements is true regarding its inverse $A^{-1}$?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A^{-1} = -A$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$A^{-1} = A^T$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$A^{-1} = A$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$A^{-1}$ does not exist"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "According to the Cayley-Hamilton Theorem, every square matrix satisfies:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Its own trace equation"
+        },
+        {
+         "label": "(ii)",
+         "md": "Its own characteristic equation"
+        },
+        {
+         "label": "(iii)",
+         "md": "Its transpose property"
+        },
+        {
+         "label": "(iv)",
+         "md": "The Singular Value Decomposition condition"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The equation $\\det(A - \\lambda I) = 0$ is used to determine which of the following?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Singular values in SVD"
+        },
+        {
+         "label": "(ii)",
+         "md": "The characteristic equation and eigenvalues of matrix $A$"
+        },
+        {
+         "label": "(iii)",
+         "md": "The linear dependence of tensor spaces"
+        },
+        {
+         "label": "(iv)",
+         "md": "The inverse matrix via Gaussian elimination"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What property must a matrix possess to be diagonalizable using a diagonalizing matrix $P$ such that $PA^{-1}P = D$ ?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "It must have $n$ linearly independent eigenvectors (for an $n \\times n$ matrix)"
+        },
+        {
+         "label": "(ii)",
+         "md": "It must be a skew-symmetric matrix"
+        },
+        {
+         "label": "(iii)",
+         "md": "It must be a skew-symmetric matrix"
+        },
+        {
+         "label": "(iv)",
+         "md": "It must consist entirely of scalar quantities"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "f",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The symbol $p \\to q$ represents:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Conjunction"
+        },
+        {
+         "label": "(ii)",
+         "md": "Disjunction"
+        },
+        {
+         "label": "(iii)",
+         "md": "Implication"
+        },
+        {
+         "label": "(iv)",
+         "md": "Negation"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "g",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If $A = \\{1, 2, 3\\}$, which of the following is a subset of A?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$\\{1, 4\\}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\{2, 3\\}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$\\{3, 5\\}$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$\\{0, 1\\}$"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "h",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For a given eigenvalue $\\lambda$ of a matrix $A$, how many eigen vectors exist?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "0"
+        },
+        {
+         "label": "(ii)",
+         "md": "2"
+        },
+        {
+         "label": "(iii)",
+         "md": "3"
+        },
+        {
+         "label": "(iv)",
+         "md": "Infinite"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ's. Attempt any **5**. Each question carries 1 mark."
+    }
+   ],
+   "attempt": 5,
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "By using elementary row transformations, find the inverse of matrix"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 1 & 3 & 3 \\\\ 1 & 4 & 3 \\\\ 1 & 3 & 4 \\end{bmatrix}."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the eigen values of the matrix"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 1 & 0 & -1 \\\\ 1 & 2 & 1 \\\\ 2 & 2 & 3 \\end{bmatrix}."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find a matrix $P$ which diagonalizes the matrix $A = \\begin{bmatrix} 4 & 1 \\\\ 2 & 3 \\end{bmatrix}$."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Is the system of vectors $X_1 = (2, 2, 1), X_2 = (1, 3, 1), X_3 = (1, 2, 2)$ linearly dependent?"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "section": "C",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In a class of 50 students, 30 students like Mathematics, 25 like Physics, and 15 like both. Find the number of students who like:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Mathematics or Physics"
+        },
+        {
+         "label": "(ii)",
+         "md": "Mathematics only"
+        },
+        {
+         "label": "(iii)",
+         "md": "Physics only"
+        },
+        {
+         "label": "(iv)",
+         "md": "Neither Mathematics nor Physics"
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $A = \\{1, 2, 3, 4, 5, 6\\}$ and $B = \\{2, 4, 6, 8, 10\\}$."
+      },
+      {
+       "type": "text",
+       "md": "Find: $A \\cup B, A \\cap B, A - B, B - A$"
+      },
+      {
+       "type": "text",
+       "md": "Also verify that $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of truth tables prove that:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$p \\vee q = \\sim(\\sim p \\wedge \\sim q)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\sim(p \\wedge q) = \\sim p \\vee \\sim q$"
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $p$ be *“It is a hot day”* and $q$ *“The temperature is $45^\\circ C$”*. Write in simple sentences the meaning of following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$\\sim p$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\sim(p \\vee q)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$\\sim(\\sim p)$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(p \\vee q)$"
+        },
+        {
+         "label": "(v)",
+         "md": "$(p \\wedge q)$"
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "94cc77db18b521306e07dd7bfd389abe0b42110f07ae9241cd8cc85895db1e52"
+ }
+}

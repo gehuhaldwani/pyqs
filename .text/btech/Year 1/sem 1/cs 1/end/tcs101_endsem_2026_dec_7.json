@@ -1,0 +1,389 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/end/tcs101_endsem_2026_dec_7.pdf",
+  "sha256": "c87f5cdcf9a525e90391790d130eeddf04a48f3a3ab2e67b5aae518921cf939c",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamentals of Computer and Introduction to Programming",
+  "course": "B.Tech",
+  "semester": 1,
+  "title": "End Term (Odd Semester) Regular/Back Examination December 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "dec",
+  "day": 7,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All main questions are compulsory.",
+  "For each main question, answer any two sub questions out of a, b and c.",
+  "Each main question carries 20 marks.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Von Neumann architecture with a neat block diagram. Describe the functions of its major components."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A university is setting up a smart computer laboratory where several computers are connected to a central server. Students need to access shared resources, exchange data and use multiple applications simultaneously. Explain the type of Computer Network setup required to manage computer resources and facilitate communication in this environment. Also, list the essential functions of Operating System."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A software developer has written a C program by adding comments and a pre-define constant **#define PI**, in the source file declared before the **main** function. Identify and explain the functions of the stage of compilation responsible for compiling this **#define** symbol. Explain explicit and implicit typecasting with an appropriate example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to find sum of following series:"
+      },
+      {
+       "type": "text",
+       "md": "$1 + (1 + 2) + (1 + 2 + 3) + (1 + 2 + 3 + 4) + \\dots\\dots\\dots\\dots\\dots\\dots$ n terms."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to pass a positive integer number into a function and function will return ‘S’ if it is a single digit number, return ‘T’ if it is a two-digit number and return ‘M’ if it is more than two-digit number."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart that accept two integers, x and y, representing a coordinate point (x, y) in the 2D cartesian coordinate system, and determine which quadrant the point lies in."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss l-values and r-values, operator precedence, and associativity in C with examples. Explain why the condition a < b < c does not reliably test whether b lies strictly between a and c, and write the corrected condition."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A transport service determines passenger fares according to the following rules:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Passenger Age",
+        "Fare"
+       ],
+       "rows": [
+        [
+         "0–5 years",
+         "Free"
+        ],
+        [
+         "6–17 years",
+         "₹50"
+        ],
+        [
+         "18–59 years",
+         "₹100"
+        ],
+        [
+         "60 years and above",
+         "₹60"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Develop a C program using an if-else-if ladder to accept a passenger's age and display the applicable fare. The program must reject negative ages as invalid input."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to check whether a given positive integer is a Strong Number or not. Implement a separate user-defined function to calculate the factorial of a digit."
+      },
+      {
+       "type": "text",
+       "md": "**Hint:** $1! + 4! + 5! = 145$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Predict the output of the following C program. Trace the execution of the loop and explain the effect of the continue statement."
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\n\nint main(void) {\n    int i = 1, sum = 0;\n\n    while (i <= 5) {\n        if (i == 3) {\n            i++;\n            continue;\n        }\n        sum += i;\n        i++;\n    }\n\n    printf(\"%d\", sum);\n    return 0;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Determine the output of the following C program. Explain the roles of the symbolic constant, bitwise operator, conditional operator and explicit type casting in obtaining the result."
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\n#define OFFSET 1\n\nint main(void) {\n    int x = 7, y = 3;\n\n    printf(\"%d \", x & y);\n    printf(\"%d \", (x > y) ? x - y : y - x);\n    printf(\"%.2f\", (float)(x + OFFSET) / y);\n\n    return 0;\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Break and continue"
+        },
+        {
+         "label": "(ii)",
+         "md": "Static and external storage class"
+        },
+        {
+         "label": "(iii)",
+         "md": "Advantages and limitation of recursion"
+        },
+        {
+         "label": "(iv)",
+         "md": "Syntax and semantic errors"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a C code to display the following pattern for N rows. Also explain the role of the outer and inner loops."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "1\n0 1\n1 0 1\n0 1 0 1\n1 0 1 0 1"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Mission control needs a launch countdown. Write a recursive function void countdown(int n) that prints the numbers from n down to 1 on one line, then prints Liftoff!. Do not use loops."
+      },
+      {
+       "type": "text",
+       "md": "Input: One integer n"
+      },
+      {
+       "type": "text",
+       "md": "Output: The countdown, then Liftoff!"
+      },
+      {
+       "type": "text",
+       "md": "Sample Input:"
+      },
+      {
+       "type": "text",
+       "md": "5"
+      },
+      {
+       "type": "text",
+       "md": "Sample Output:"
+      },
+      {
+       "type": "text",
+       "md": "5 4 3 2 1 Liftoff!"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "A positive integer is repeatedly reduced by adding its individual digits until a single-digit result is obtained. For example:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "Input: 9875\n9 + 8 + 7 + 5 = 29\n2 + 9 = 11\n1 + 1 = 2\nFinal Output: 2"
+      },
+      {
+       "type": "text",
+       "md": "Organize the solution using a user-defined function int repeatedDigitSum(int n). Include its function prototype and demonstrate its invocation from main()."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define function. Explain various advantages of using functions while writing the code. Describe call by value with proper example. Also explain the term actual parameter and formal parameter."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "2325cde3c24f13506effe2967a27e78c5d24aaf7af29a3819ad0d89b4d5fcaa3"
+ }
+}

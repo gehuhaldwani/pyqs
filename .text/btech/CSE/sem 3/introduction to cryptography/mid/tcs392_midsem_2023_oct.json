@@ -1,0 +1,239 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/introduction to cryptography/mid/tcs392_midsem_2023_oct.pdf",
+  "sha256": "d7339387a198e72e2522155492d212c65c724251720581cf63c96083ea295f3f",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-392",
+  "subject": "Introduction to Cryptography",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement Playfair Cipher technique and find out the value of cipher text, where plaintext is \"graphicerahilluniversity\" and Key is \"algorithms\" ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the OSI security Architecture and how does it provide security for networks ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Encrypt the message \"meet me at the usual place at ten rather than eight oclock\" using the Hill cipher with the key $\\begin{pmatrix} 9 & 4 \\\\ 5 & 7 \\end{pmatrix}$. Show the calculation for the corresponding decryption of the cipher text to recover the original plaintext."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the Vigenere cipher, Decrypt the word \"ZICVTWQNGRZGVTWAVZHCQYGLMGJ\" using the key : \"deceptive\"."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the round keys K1, K2 from the key K= 10001101 Using S-DES algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the RC4 algorithm and how does it work in cryptography ?"
+      },
+      {
+       "type": "text",
+       "md": "Given S=[0 1 2 3 4 5 6 7],"
+      },
+      {
+       "type": "text",
+       "md": "K= [ 1 2 3 6] and"
+      },
+      {
+       "type": "text",
+       "md": "Plain text P = [ 1 2 2 2] and find out the cipher text using RC4 algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Triple DES (DES3), and how does it enhance the security of the original DES algorithm ? What is the block size used in DES, DES2, and DES3 ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the fundamental difference between truly random numbers and pseudorandom numbers in the context of cryptography ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of the steganography and types also discuss the various other techniques have been used historically, Also discuss the Shannon's theory."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the DES algorithm and its use in symmetric encryption methods. Mention the strengths and weakness of DES algorithm and discuss Avalanche effect."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "d4c5ccf93e6b4a8d1a419183c12e1cb56bc83ad593f85a3bcebc98c0d03acc8e"
+ }
+}

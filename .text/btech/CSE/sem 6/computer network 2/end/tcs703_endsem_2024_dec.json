@@ -1,0 +1,305 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/computer network 2/end/tcs703_endsem_2024_dec.pdf",
+  "sha256": "4b9412281dca777797b14e8dfb5011c5e23681a9f6d4e35f88a8ee05bcb57236",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-703",
+  "subject": "Computer Networks-II",
+  "course": "B.Tech",
+  "semester": 7,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3-hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "The total mark for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the need for routing protocols. Consider the following network. With the indication link costs, use LS algorithm to compute the shortest path from node ‘A’ to all network nodes. Explain global knowledge."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        459,
+        167,
+        595,
+        608
+       ],
+       "alt": "weighted network graph",
+       "image": "tcs703_endsem_2024_dec-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze Global and Centralized routing protocol. Apply DV routing protocols on given diagram and calculate modified routing table at node ‘A’."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        627,
+        173,
+        766,
+        550
+       ],
+       "alt": "weighted network graph",
+       "image": "tcs703_endsem_2024_dec-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the maximum frame rate a node on Ethernet (assume 10mbps link).Consider a CSMA/CD network that transmit data at a rate of 100 Mbps over a 1 km cable with no repeaters. If the minimum frame size required for this network is 1250 byte, What is the signal speed in the cable?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss primary services provided by link layer in the OSI model? Discuss the concept of VLAN and types f VLAN membership."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate maximum efficiency for slotted ALOHA. A slotted ALOHA network transmits 200 bits frames using a shared channel with a 200-kbps bandwidth. Find the throughput of the system, if the system (all station put together) produces 250 frames per second."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the steps used in CRC for error detection. Suppose the original data is 11100 and divisor is 1001. What CRC generator and CRC receiver will do to check the error."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Realize issues for supporting real time and multimedia traffic over public network and Discuss their roles in Video Conferencing. Discuss RTP packet header fields. How are RTP and RTCP packets (as part of the same session) distinguished?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Enumerate, how RTSP is like HTTP."
+        },
+        {
+         "label": "(ii)",
+         "md": "Briefly discuss Multimedia networking"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the key differences between SIP and H.323 protocols. Describe the process of session establishment and termination in SIP and H.323."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of generalized forwarding in the context of SDN. How does SDN enable network programmability and flexibility?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discusses the key functions of an SDN controller? How do SDN controllers enhance network security?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the separation of control and data planes in OpenFlow. How does the OpenFlow protocol facilitate communication between the controller and switches?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate on the difference between TCP and UDP protocols working strategy. Discuss the purpose of the bind function in socket programming?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss elementary UDP sockets and UDP echo server. Explain raise condition Write about lack of flow control with UDP."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze the implementation process of creating a TCP socket in a network application. Show the sequence of operations for a TCP server to accept a client connection."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "5daf6ceeeb1f3a4a4b1851de6f2264a6ff65f9d5aceaa6a62b94281c792bed12"
+ }
+}

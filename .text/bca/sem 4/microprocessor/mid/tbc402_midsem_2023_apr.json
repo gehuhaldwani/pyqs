@@ -1,0 +1,264 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 4/microprocessor/mid/tbc402_midsem_2023_apr.pdf",
+  "sha256": "1d86d97348a5af3e51b15e5a1a4aac6cccc1da542a5005edab150f6e26cd0212",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBC-402",
+  "subject": "Microprocessors",
+  "course": "B. C. A.",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the classification and evolution of Intel microprocessors."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the functions of the following pins of 8085 :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "READY"
+        },
+        {
+         "label": "(ii)",
+         "md": "HLDA"
+        },
+        {
+         "label": "(iii)",
+         "md": "INTR"
+        },
+        {
+         "label": "(iv)",
+         "md": "TRAP"
+        },
+        {
+         "label": "(v)",
+         "md": "ALE"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following registers of microprocessor 8085 :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "General purpose registers"
+        },
+        {
+         "label": "(ii)",
+         "md": "Stack pointer and program counter."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain briefly about bus structure of 8085 with diagram of external system bus architecture."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the execution time required for instruction MVI A, 32H in microprocessor 8085."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and explain the timing diagram of instruction STA 3200H."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the Internal Architecture of 8085 microprocessor with neat diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the flag register of microprocessor 8085."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the address range of RAM size 16 kbyte interfaced with microprocessor 8085."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain how addresses are calculated in I/O interfacing."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "6432007195b3ed9b3e6c256190e89d1a8d82264b30ddf518521606ede1619780"
+ }
+}

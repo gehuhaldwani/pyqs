@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/data structures/end/tmc201_endsem_2023_jun.pdf",
+  "sha256": "218fc668d2ca2622a8cbe4371284818d951aebddb2755307e522872355903b16",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMC-201",
+  "subject": "Data Structure and File organization using 'C' language",
+  "course": "MCA",
+  "semester": 2,
+  "title": "END SEMESTER Examination 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b & c in each main question."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO3",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write advantages of an AVL tree. Draw an AVL tree with following keys:"
+      },
+      {
+       "type": "text",
+       "md": "4, 6, 9, 16, 7, 1, 5, 8, 10, 20, 25"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function to sort a sequence of string using quick sort technique."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a single linked list and a key value. First node of linked list is pointed by a pointer P. Write a C function to print the nodes having information multiple of the key value in the linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain sequential file organization and index sequential file organization with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Huffman's algorithm. Apply Huffman's algorithm to draw Huffman's tree, also find minimum weighed path length using following data."
+      },
+      {
+       "type": "text",
+       "md": "eearebcbddfebdfecbf"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a 'C' function to create a binary search tree and write another function to print the node having smallest information in the tree (do not use global variables)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO4",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is hashing? Give the characteristics of hash function. Explain any three hash functions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write applications of B+ tree. Draw a B-tree of order 4 with following keys:"
+      },
+      {
+       "type": "text",
+       "md": "9, 6, 7, 10, 12, 4, 14, 3, 20, 25, 11, 13, 2."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give linked representation and memory representation of following graph"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        260,
+        160,
+        525,
+        719
+       ],
+       "alt": "undirected graph with vertices A, B, C, D, E, F, G",
+       "image": "tmc201_endsem_2023_jun-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the binary search tree given below:"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        616,
+        140,
+        837,
+        703
+       ],
+       "alt": "binary search tree",
+       "image": "tmc201_endsem_2023_jun-fig2.webp"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write preorder of the tree"
+        },
+        {
+         "label": "(ii)",
+         "md": "Write in-order of the tree"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a single linked list. First node of the linked list pointed by pointer P. Write a C function to delete second last node in the linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following infix expression into postfix expression using stack (Show all steps)."
+      },
+      {
+       "type": "text",
+       "md": "$(P-Q*R)/S-T*(U*V)\\%W+X$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give name and apply a graph traversal technique on the given graph, so that the number of nodes between A to P, are minimum."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        301,
+        131,
+        515,
+        627
+       ],
+       "alt": "undirected graph with vertices A to P",
+       "image": "tmc201_endsem_2023_jun-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain minimal spanning tree. Find minimal spanning tree of following graph, using Kurskal's algorithm."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        577,
+        156,
+        822,
+        616
+       ],
+       "alt": "weighted undirected graph with vertices V1 to V6",
+       "image": "tmc201_endsem_2023_jun-fig4.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a double linked list, first node of the list is pointed by pointer P, write a C function to insert a node before the last node in the list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Helium did not: p1: NSTRUCTIONS TO STUDENTS"
+  ],
+  "digest": "3fa468968339abeb67d0f4a7ae5024891f4c1d66fec07d3cb9aab7c046194c97"
+ }
+}

@@ -1,0 +1,320 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/end/OLD/tcs501_endsem_back_2017.pdf",
+  "sha256": "1571bab68522df5b2a1afa515c3acefeac3c9ce7a536e25d3d6ad4427cbb5b36",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-501",
+  "subject": "Theory of Computation",
+  "course": "B Tech CSE",
+  "semester": 5,
+  "title": "End Term Back Examination 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by set? Explain all the types of set operations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by graph? Explain all the types of graph."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Chomsky Classification of language? Explain with example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Finite Automata? How many types of FA? Explain with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give the grammar to represent the language $L(G)$ with words consisting of following language over $\\Sigma = \\{a,b\\}$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "At least one occurrence of $aaa$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Palindromes of odd length"
+        },
+        {
+         "label": "(iii)",
+         "md": "Odd length of $a$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Moore machine. Design a Moore machine for 1’s complement of binary numbers."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of pumping lemma for regular language. Prove that the language $L=\\{a^i b^i: i\\geq 1\\}$ is not regular."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct the DFA equivalent to the following NFA"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        615,
+        75,
+        838,
+        866
+       ],
+       "alt": "state diagram of an NFA",
+       "image": "tcs501_endsem_back_2017-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct the leftmost and rightmost derivation and parse tree for the following grammar:"
+      },
+      {
+       "type": "text",
+       "md": "$S\\to aB\\mid bA$,"
+      },
+      {
+       "type": "text",
+       "md": "$A\\to aS\\mid bAA\\mid a$,"
+      },
+      {
+       "type": "text",
+       "md": "$B\\to bS\\mid aBB\\mid b$ which accept the string $aaabbabbba$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design the PDA accepting $\\{a^m b^m c^n\\mid m,n\\geq 1\\}$ by empty store."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the use of Arden’s Theorem? Prove that $R = QP^*$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a PDA to accept the language $L=\\{ww^R: w\\in\\{a,b\\}^*\\}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by CHURCH-TURING’s thesis? Explain in brief."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain all the types of Turing machine."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Turing Machine to accept a language $L=\\{0^n1^n\\mid n\\geq 1\\}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "6372905b73f1b201b6ac7c8846a3a44edbd9dbcbc585abbcec4eba73e767e2da"
+ }
+}

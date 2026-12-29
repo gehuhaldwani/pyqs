@@ -1,0 +1,232 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/security audit and compliance 2/mid/tcs695_midsem_2026_feb_23.pdf",
+  "sha256": "f308532e38a47f76db250b664de3c1af6fdaeab191a609f66f6c29279f677db1",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-695",
+  "subject": "Security Audit & Compliance- II",
+  "course": "BTech",
+  "semester": 6,
+  "title": "Term Evaluation Theory (Even) Semester Regular Examination February 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "feb",
+  "day": 23,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Zero Trust Security Model in detail. How does it differ from the traditional perimeter-based security architecture? Illustrate your answer with a real-world enterprise implementation example, and draw a diagram showing how Zero Trust enforces continuous authentication and authorization."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the Public Key Infrastructure (PKI). Explain its use in SSL/TLS communication, Digital Signature, and Digital Certificate, and discuss how they ensure authenticity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between the OSI Model and the TCP/IP Model with the help of a neat comparison table. Also, explain the concept of logical addressing at the Network Layer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the major web security threats, including SQL Injection, Cross-Site Scripting (XSS), Cross-Site Request Forgery (CSRF), and session hijacking. Explain the security measures and best practices that can be implemented to secure web applications."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the ITU Security Architecture and its key components. Discuss how ITU standards, such as X.800 and X.805, assist in designing secure communication networks."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the role of Next Generation Firewalls (NGFWs) in defending against modern threats such as encrypted malware traffic and lateral movement attacks."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a scenario where an organization is under a DDoS attack. Explain how IDS/IPS, Firewall rules, and Rate-Limiting VPN gateways work together to mitigate the attack."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a firewall, explain its primary purpose in network security, and compare a Packet Filtering Firewall with an Application Layer Firewall by listing any three differences."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of a VPN and its importance in secure communication. Discuss the types of VPNs, including Remote Access and Site-to-Site, with practical examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of IPSec and its two modes (Tunnel and Transport). Discuss SSL/TLS VPN and compare it with IPSec VPN."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "4a2e296f8d2879eedad7ea1881bf3505423a1c4aa62c3de16bce173f7c586df9"
+ }
+}

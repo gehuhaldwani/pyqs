@@ -1,0 +1,376 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/mid/tcs402_midsem_2022_apr.pdf",
+  "sha256": "bbbdb4b5727ecdb54da7a48e6214b77d26e72e74b7cef460d9b2a0525f76427b",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-402",
+  "subject": "Finite Automata and Formal Language",
+  "course": "B. TECH.",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, April/May, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Construct a DFA recognizing the following language (or strings) : $\\{a^n b^m|n$ is divisible by 3 and $m$ is divisible by 2 or $n-m\\geq 1\\}$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find a DFA machine that accepts the language which has either odd number of 0’s or even number of 1’s but not both together over alphabet $\\Sigma=\\{0,1\\}$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a minimum state automaton equivalent to the finite automaton given in the following table :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "State",
+        "Input [$\\Sigma$] →: a",
+        "Input [$\\Sigma$] →: b"
+       ],
+       "rows": [
+        [
+         "→ q0",
+         "q0",
+         "q3"
+        ],
+        [
+         "q1",
+         "q2",
+         "q5"
+        ],
+        [
+         "q2",
+         "q3",
+         "q4"
+        ],
+        [
+         "q3",
+         "q0",
+         "q5"
+        ],
+        [
+         "q4",
+         "q0",
+         "q6"
+        ],
+        [
+         "q5",
+         "q1",
+         "q4"
+        ],
+        [
+         "(q6)",
+         "q1",
+         "q3"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Kleene Closures"
+        },
+        {
+         "label": "(ii)",
+         "md": "Generalized Transition Graph"
+        },
+        {
+         "label": "(iii)",
+         "md": "Applications and Limitations of FA"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the finite state machine with the help of an appropriate example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain CHOMSKY classification of languages with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design DFA for a Language of string 0 and 1 that :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "ending with 10"
+        },
+        {
+         "label": "(ii)",
+         "md": "ending with 11"
+        },
+        {
+         "label": "(iii)",
+         "md": "ending with 1"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State Arden’s theorem. Consider a DFA machine, $M = (\\{q1,q2,q3\\},\\{0,1\\}\\ \\delta,q1,\\{q1\\})$, where the transition function is defined as following :"
+      },
+      {
+       "type": "math",
+       "tex": "\\delta(q1,0)=q1,\\quad \\delta(q1,1)=q2,"
+      },
+      {
+       "type": "math",
+       "tex": "\\delta(q2,0)=q3,\\quad \\delta(q2,1)=q2,"
+      },
+      {
+       "type": "math",
+       "tex": "\\delta(q3,0)=q1,\\quad \\delta(q3,1)=q2"
+      },
+      {
+       "type": "text",
+       "md": "Find a regular expression ‘r’ such that $L(r)=L(M)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the statement of Pumping Lemma for regular languages. Show that $L=\\{a^n:n >= 2,\\text{ is a prime number}\\}$ is not a regular language over $\\Sigma=\\{a\\}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the Mealy machine described by the trasition table given in table. Construct a Moore machine which is equivalent to the Mealy machine."
+      },
+      {
+       "type": "table",
+       "head": [
+        "P. State",
+        "Input a = 0: State",
+        "Output",
+        "Input a = 1: State"
+       ],
+       "rows": [
+        [
+         "q1",
+         "q3",
+         "0",
+         "q2"
+        ],
+        [
+         "q2",
+         "q1",
+         "1",
+         "q4"
+        ],
+        [
+         "q3",
+         "q2",
+         "1",
+         "q1"
+        ],
+        [
+         "q4",
+         "q4",
+         "1",
+         "q3"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the NFA for the regular expression $(a|b)^*abb$ with $\\epsilon$ move. Convert this NFA to DFA using $\\epsilon$ closure method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "f4a44ff8b780475744a719525fd0bac2823d7d0ba3cc8dac988d2421e5218485"
+ }
+}

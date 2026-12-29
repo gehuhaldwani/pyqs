@@ -1,0 +1,275 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/microprocessors/end/tcs403_endsem_back_2024_dec.pdf",
+  "sha256": "8a5af23e642d7a9daaffbe02012e54c01eea26363292b0ba5eb8cdcd2cd0c430",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-403",
+  "subject": "Microprocessors",
+  "course": "B.Tech.",
+  "semester": 4,
+  "title": "Back Odd End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Attempt any 2 sub-parts from a, b, c option given below."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "With suitable diagram, explain how the Address/Data bus (AD0-AD7) of 8085 microprocessor is de-multiplexed."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between memory mapped I/O and I/O mapped I/O"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the architectural diagram of 8085 microprocessor and list out the following (i) General Purpose Registers (ii) Special Purpose registers with their functions (iii)Flags in the flag register with required explanation"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10X2=2",
+   "co": [
+    "CO2",
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are vectored interrupts? How is the address of the Interrupt Service routine calculated in vectored interrupts? Explain with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the purpose of the following signals in 8085 (i) READY (ii) AD0-AD7 (iii)HOLD (iv) IO/ M (v) INTR"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an addressing mode? With suitable example, explain any 4 addressing modes in 8085."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 2,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO3",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the architectural diagram of 8086 microprocessor"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define logical and effective address. Describe physical address generation process in 8086.Calculate physical address by taking suitable DS, CS and IP."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe any two Rotate instructions with example. Write an ALP to divide two 8 bit signed numbers."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between Mode 0, Mode 1 and Mode 2 operations of 8255?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define stack? What are subroutine? Give some ex of input devices to microprocessor-based systems"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is DMA? Which hardware pins are used for DMA control? Draw and explain the architecture of DMA controller."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an USART. Draw the functional block diagram of it."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different types of ADC? Differentiate between ADC and DAC."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the functional block diagram of 8259 Programmable interrupt controller."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q2: printed marks 10X2=2 do not multiply out",
+   "question marks add up to 82, paper says 100"
+  ],
+  "digest": "1a04cb2c862036bc9f354f214914d752360f095d555a2764d235da9a5e2e4099"
+ }
+}

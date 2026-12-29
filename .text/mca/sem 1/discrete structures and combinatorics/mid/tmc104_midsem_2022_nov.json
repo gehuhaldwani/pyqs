@@ -1,0 +1,269 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/discrete structures and combinatorics/mid/tmc104_midsem_2022_nov.pdf",
+  "sha256": "c28ab4791dd519eefe5f8c3eacdb2445146e9f893184e9afc34e0ebff457ef76",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-104",
+  "subject": "Discrete Structure and Combinatorics",
+  "course": "M. C. A.",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Nov., 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the Hasse diagram for the poset $(P(S),\\subseteq)$, where $S=\\{1,2,3,4\\}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine whether the relation with directed graphs is an equivalence relation."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        96,
+        220,
+        455,
+        778
+       ],
+       "alt": "two directed graphs",
+       "image": "tmc104_midsem_2022_nov-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove the De Morgan’s laws using truth table."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the following statement is a tautology :"
+      },
+      {
+       "type": "math",
+       "tex": "(\\sim P\\land(P\\to Q))\\to\\sim Q"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the inverse of a function. When does a function have an inverse ? Does the function $f(n)=10-n$ from the set of integers to the set of integers have an inverse ? If so, what is it ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $f:R^+\\to R^+$ and $g:R^+\\to R^+$ be function defined by $f(x)=\\sqrt{x}$ and $g(x)=3x+1$ for all $x\\in R^+$, find $f\\circ g$ and $g\\circ f$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove or disprove the validity of the following arguments using the rules of inference."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "All men are fallible"
+        },
+        {
+         "label": "(ii)",
+         "md": "All kings are men"
+        },
+        {
+         "label": "(iii)",
+         "md": "Therefore, all kings are fallible"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define logical implication. Also show that $((P\\lor Q)\\land\\neg Q)\\to P$ is a logical implication."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Use the Principle of Mathematical Induction to verify that, for $n$ any positive integers $6^n-1$ is divisible by 5."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write converse and contrapositive of the following statement :\nIndian teams win whenever match is played in Kolkata, hometown of Ganguly."
+        },
+        {
+         "label": "(ii)",
+         "md": "Write the Disjunctive normal form of $Q\\lor(P\\land R)\\land\\neg((P\\lor R)\\land Q)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "87197627c14f7b446dd639b39a07b615bc9dcefddf6c370dbe7572a69e573268"
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/data structures/mid/tmc201_midsem_2023_apr.pdf",
+  "sha256": "86a4f6919436a81575d76b54893660ab9f4bfc7869933007dffbfa886f40221c",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-201",
+  "subject": "Data Structure and file organization using C language",
+  "course": "MCA",
+  "semester": 2,
+  "title": "Mid Semester Examination 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1:30 Hrs",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Each question carries two parts a or b. Attempt either parts a or b of each question.",
+  "Total marks assigned to each question are ten."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following infix expression into postfix expression using stack (Show all steps)."
+      },
+      {
+       "type": "math",
+       "tex": "(A*B)/C+D*(G-H)+I/K"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assuming that you have two single linked lists. Write c function to connect them one after the other. First linked list is pointed by a pointer S and the second list is pointed by pointer Q."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a singly linked list. First node is pointed by pointer Ptr. Write a C function to delete second last node of the linked list."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        730,
+        196,
+        798,
+        938
+       ],
+       "alt": "singly linked list diagram",
+       "image": "tmc201_midsem_2023_apr-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a singly linked list. First node is pointed by pointer Ptr. Write a C function to delete alternate nodes in the linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following circular linked list, first node of the linked list is pointed by a pointer Ptr. Write a C function to delete a node in the linked list(Consider all the possibilities)."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        189,
+        101,
+        265,
+        931
+       ],
+       "alt": "circular linked list diagram",
+       "image": "tmc201_midsem_2023_apr-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the following post fix expression suing stack(show all the steps)."
+      },
+      {
+       "type": "text",
+       "md": "$9, 2, *, 6, 3, -, 2, 3, +, *, +, 7, 2, /, -, 2, 3, \\mathbin{\\hat{}}, +$ (Here comma (,) is a separator)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a double linked list, first node of the list is pointed by pointer Ptr, write a C function to insert a node after the last node in the list."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        466,
+        113,
+        561,
+        937
+       ],
+       "alt": "doubly linked list diagram",
+       "image": "tmc201_midsem_2023_apr-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assuming that you have a singly linked list with a pointer Ptr at first node. Write a C function to count nodes having information, multiple of 4 in the linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a single linked list and a key. First of the first linked list is pointed by a pointer P. Write a C function to print the node having information smaller than key value in the linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have two singly linked lists. Pointers P and Q are pointing to first node of the linked lists respectively. Write a C function to print dissimilar nodes from both the linked lists."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "81da6a9ccaa44ac079f6a301c279b9d3392b77e2954e948593234c8063c0e165"
+ }
+}

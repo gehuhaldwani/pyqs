@@ -1,0 +1,418 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/cs 2/mid/tcs201_midsem_2022.pdf",
+  "sha256": "f2285c3ab182f71bad8ff3ab111f5988bbeef69c86b946f891c67d89c942a4c1",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-201",
+  "subject": "Programming for Problem Solving",
+  "course": "B. TECH. (CSE)",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, 2021-22",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Given are three vectors : 10"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$V_1 \\{1, 3, 6, 7, 8, 9, 10, 12, 14, 15\\}$,"
+      },
+      {
+       "type": "text",
+       "md": "$V_2 = \\{1, 0, 1, 0, 1, 0, 1, 0, 1, 0\\}$"
+      },
+      {
+       "type": "text",
+       "md": "$V_3 = \\{1, 1, 1, 1, 1, 1, 1, 1, 1, 1\\}$."
+      },
+      {
+       "type": "text",
+       "md": "Design a C program using appropriate data types to add these three vectors and display their final sum by multiplying each element of the resultant vector by 2 to the console. 5"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Accept a sentence from the user and find the frequency of vowels present in it. Write the algorithm for the same and implement a C program us in appropriate data types to store the sentence. Program must have a check on characters read i.e. should allow only the alphabets to be processed. 5"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Draw a flowchart and write the corresponding C program to accept N non-zero elements of a matrix of order M × N and replace all the elements on both its diagonals by zero. Display the modified matrix to the console. 5"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Sample input :"
+      },
+      {
+       "type": "text",
+       "md": "Enter the order : 33"
+      },
+      {
+       "type": "text",
+       "md": "Enter the elements :"
+      },
+      {
+       "type": "text",
+       "md": "55 29 77 88 11 88 54 39 99"
+      },
+      {
+       "type": "text",
+       "md": "55 29 77"
+      },
+      {
+       "type": "text",
+       "md": "88 11 88"
+      },
+      {
+       "type": "text",
+       "md": "54 39 99"
+      },
+      {
+       "type": "text",
+       "md": "Output : After swapping"
+      },
+      {
+       "type": "text",
+       "md": "0 29 0"
+      },
+      {
+       "type": "text",
+       "md": "88 0 88"
+      },
+      {
+       "type": "text",
+       "md": "0 39 0"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Illustrate the concept of row-major addressing in C language using an appropriate example to store and"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "[illegible]"
+      },
+      {
+       "type": "text",
+       "md": "OR"
+      },
+      {
+       "type": "text",
+       "md": "[illegible]n a function BSort( ) that sorts"
+      },
+      {
+       "type": "text",
+       "md": "[illegible] BubbleSorting technique and"
+      },
+      {
+       "type": "text",
+       "md": "[illegible]s the elements in ascending"
+      },
+      {
+       "type": "text",
+       "md": "[illegible] Implement a C program to"
+      },
+      {
+       "type": "text",
+       "md": "[illegible]t the N elements in the main"
+      },
+      {
+       "type": "text",
+       "md": "program and display the sorted"
+      },
+      {
+       "type": "text",
+       "md": "elements to the console. 5"
+      },
+      {
+       "type": "text",
+       "md": "[illegible]ate the meaning of segmentation"
+      },
+      {
+       "type": "text",
+       "md": "[illegible] with appropriate example. Does"
+      },
+      {
+       "type": "text",
+       "md": "[illegible]ompiler have an ability of"
+      },
+      {
+       "type": "text",
+       "md": "[illegible]lary checking ? Explain. 5"
+      },
+      {
+       "type": "text",
+       "md": "(CO1)"
+      },
+      {
+       "type": "text",
+       "md": "Demonstrate the difference between"
+      },
+      {
+       "type": "text",
+       "md": "[illegible] by value and call by reference"
+      },
+      {
+       "type": "text",
+       "md": "[illegible] a C program. 5"
+      },
+      {
+       "type": "text",
+       "md": "[illegible] a flowchart and write a C"
+      },
+      {
+       "type": "text",
+       "md": "[illegible]"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "\"Pointers can be added and subtracted.\" Justify the statement with an appropriate example in C.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain the following associated with a pointer with an example for each :",
+         "marks": 5
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Dangling Pointer, Wild Pointer and Void Pointer"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the purpose of Dynamic Memory Allocation functions available in C with an example for each. Which header file must be included by a C program to use these functions ? When does a memory leak problem arise ? What precaution must a programmer practice to avoid it ?"
+      },
+      {
+       "type": "text",
+       "md": "[illegible]ure template in with appropriate"
+      },
+      {
+       "type": "text",
+       "md": "[illegible]ypes for each of the attributes"
+      },
+      {
+       "type": "text",
+       "md": "mentioned : 5"
+      },
+      {
+       "type": "text",
+       "md": "[illegible]xample :"
+      },
+      {
+       "type": "text",
+       "md": "[illegible] Title : Programming in"
+      },
+      {
+       "type": "text",
+       "md": "Author : E. Balagurusamy"
+      },
+      {
+       "type": "text",
+       "md": "Publisher : BPB"
+      },
+      {
+       "type": "text",
+       "md": "[illegible]on : 2021"
+      },
+      {
+       "type": "text",
+       "md": "[illegible] : ₹ 344.99"
+      },
+      {
+       "type": "text",
+       "md": "Differentiate between union and"
+      },
+      {
+       "type": "text",
+       "md": "structure with an appropriate example"
+      },
+      {
+       "type": "text",
+       "md": "[illegible]ach. 5."
+      },
+      {
+       "type": "text",
+       "md": "(CO3, CO4)"
+      },
+      {
+       "type": "text",
+       "md": "[illegible] a C program to store N students"
+      },
+      {
+       "type": "text",
+       "md": "[illegible] such as student name, roll number,"
+      },
+      {
+       "type": "text",
+       "md": "[illegible]"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "2½ each",
+     "co": [
+      "CO3",
+      "CO4"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output the following code"
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main( )\n{ char name [20] = \"graphic\";\n  puts(name+3);\n  puts(\"graphic\"+2);\n  return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main( )\n{ int arr[ ] = {1, 2, 3, 4, 5};"
+      },
+      {
+       "type": "text",
+       "md": "[illegible]"
+      },
+      {
+       "type": "text",
+       "md": "(iii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main( )\n{ char str1[20] = \"Hello\";\n  char *str2;\n  str2 = str1;\n  str2[4] ='O';\n  *str1='O';\n  printf(\"%s\", str2);\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iv)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "//Input String : Graphic Era\n#include<stdio.h>\nint main( )\n{\n  char name[50];\n  scanf(\"%s\", name);\n  printf(\"%s\", name);\n  return 0\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "question marks add up to 20, paper says 50",
+   "question numbers are not in order: 1, 4",
+   "25 place(s) marked illegible"
+  ],
+  "digest": "be65ddb44619429c01a84e65ef583da1c9cfb0902e2e75d5bea14015765a3063"
+ }
+}

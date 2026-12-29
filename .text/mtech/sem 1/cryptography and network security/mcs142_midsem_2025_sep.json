@@ -1,0 +1,222 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mtech/sem 1/cryptography and network security/mcs142_midsem_2025_sep.pdf",
+  "sha256": "e61ac05958820c690de8fc687702bd36946f15757c9e540d9550a04c167d0c84",
+  "pages": 2
+ },
+ "paper": {
+  "code": "MCS-142",
+  "subject": "Cryptography and Network Security",
+  "course": "MTech CSE",
+  "semester": 1,
+  "title": "Term Evaluation (ODD) Semester Examination Sep 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using **Play Fair** cipher Encrypt the plaintext “**ATTACK AT TWO**” The keyword is “**PLAYFAIR**”. Perform Decryption also"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Encrypt and decrypt the following using the **Vigenère cipher (modulo 26 arithmetic)**:"
+      },
+      {
+       "type": "text",
+       "md": "Given Plaintext: ATTACK AT TWO Keyword: GRAPH"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the value of Private and public key pair using RSA algorithm, given that p=13; q=17. Also show the Encryption and decryption steps using the plain text value of M=10. Write all the steps involved."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how plain text is converted into Cipher text in DES block symmetric algorithm. Explain how the round keys are calculated."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with suitable diagram the Key distribution scenario in Symmetric key distribution using symmetric encryption."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the process of generating and verifying a digital signature. How does public key cryptography ensure authentication and integrity in this process?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Block Cipher Mode of Operation in Cryptography? Explain about any two popular block cipher modes with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Message Authentication? Explain how confidentiality and authentication is achieved in Message authentication using suitable block diagrams."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate with a diagram the lifecycle of certificate management in a Public Key Infrastructure (PKI), including certificate issuance, renewal, revocation, and trust establishment."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the values of sub key K1 and K2 using SDES algorithm , given the value of main key K = 1111010101 , P10= {3,5,2,7,4,10, 1,9,8,6} and P8={6,3,7,4,8,5,10, 9}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "346f1088fb7db2999a718c512a9310891b16f1062eaee23c4fc0d07958294391"
+ }
+}

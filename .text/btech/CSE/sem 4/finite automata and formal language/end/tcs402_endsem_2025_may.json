@@ -1,0 +1,416 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/end/tcs402_endsem_2025_may.pdf",
+  "sha256": "140c734207ebb84584b22b29f85150c7809a1822c37fe5520060398fb0ab385c",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-402",
+  "subject": "Finite Automata and Formal Languages",
+  "course": "B.Tech (CSE)",
+  "semester": 4,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a DFA that accepts all the strings over the alphabet $\\Sigma = \\{0,1,2\\}$ such that the “number of 1's in the accepted string is a multiple of 4”."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a DFA that accepts all the strings over the alphabet $\\Sigma = \\{a,b\\}$ such that the accepted string does not contains “aab” or “abb” as a substring."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Myhill-Nerode theorem to minimize the given DFA:"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        471,
+        235,
+        682,
+        753
+       ],
+       "alt": "State diagram of a DFA",
+       "image": "tcs402_endsem_2025_may-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Arden’s theorem to find the equivalent regular expression for the given finite automata"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        715,
+        286,
+        955,
+        766
+       ],
+       "alt": "State diagram of a finite automaton",
+       "image": "tcs402_endsem_2025_may-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Mealy Machine that takes a binary number over the $\\Sigma = \\{0,1\\}$ as the input and finds the 2's complement as the output. Further, convert the resultant Mealy machine to Moore machine."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define ε-closure. Convert the given ε-NFA to equivalent DFA."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        217,
+        220,
+        471,
+        740
+       ],
+       "alt": "State diagram of an ε-NFA",
+       "image": "tcs402_endsem_2025_may-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the given CFG to CNF, where $V = \\{S,A,B\\}$ and $T = \\{a,b\\}$:"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to abAB"
+      },
+      {
+       "type": "math",
+       "tex": "A \\to bAB \\mid \\varepsilon"
+      },
+      {
+       "type": "math",
+       "tex": "B \\to BAa \\mid A \\mid \\varepsilon"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following CFG:"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to aA \\mid aBB"
+      },
+      {
+       "type": "math",
+       "tex": "A \\to aaA \\mid \\varepsilon"
+      },
+      {
+       "type": "math",
+       "tex": "B \\to bB \\mid bbC"
+      },
+      {
+       "type": "math",
+       "tex": "C \\to B"
+      },
+      {
+       "type": "text",
+       "md": "What language does the simplified grammar generates?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply pumping lemma for CFL to prove that the given language L is not a context free language:"
+      },
+      {
+       "type": "math",
+       "tex": "L = \\{a^n b^n c^m \\mid m = 2n\\}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following CFG to PDA:"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to aAB \\mid bBA"
+      },
+      {
+       "type": "math",
+       "tex": "A \\to bS \\mid a"
+      },
+      {
+       "type": "math",
+       "tex": "B \\to aS \\mid b"
+      },
+      {
+       "type": "text",
+       "md": "Also, test whether the string “abbaaabbbbab” would be accepted/rejected by the resultant PDA?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a PDA that recognizes strings from the given language:"
+      },
+      {
+       "type": "math",
+       "tex": "L = \\{0^m 1^n 2^n 3^m \\mid m >= 1 \\text{ and } n >= 0\\}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a PDA that recognizes the following language by final state or by empty stack:"
+      },
+      {
+       "type": "math",
+       "tex": "L = \\{w a^n w^R \\mid w \\in (a,b)^* \\text{ and } n >= 0, w^R \\text{ is the reverse of } w\\}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on any two:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Turing-Church Thesis"
+        },
+        {
+         "label": "(ii)",
+         "md": "Variants of Turing machine"
+        },
+        {
+         "label": "(iii)",
+         "md": "Post correspondence problem (PCP)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a Turing Machine for the given language over the $\\Sigma = \\{0,1\\}$:"
+      },
+      {
+       "type": "math",
+       "tex": "L = \\{WW \\mid \\text{where, } W \\text{ is } (0+1)^*\\}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a Turing Machine that works as a copier. It takes a string W as the input and generates WcW as the output, where W is $(a,b)^*$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "bb997639f05c0a52b9db1ac91221853ad3ea550c62f4139cd55231d3db92e6c6"
+ }
+}

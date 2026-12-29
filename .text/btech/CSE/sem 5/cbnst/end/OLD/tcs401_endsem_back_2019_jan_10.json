@@ -1,0 +1,470 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/cbnst/end/OLD/tcs401_endsem_back_2019_jan_10.pdf",
+  "sha256": "dd7a167b763ec4bb3d4f8718a5d553125a1604c9ad919e0f5fd71cc2baaaa82a",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-401",
+  "subject": "Computer Based Numerical and Statistical Techniques",
+  "course": "B.Tech (CS)",
+  "semester": 4,
+  "title": "END Semester Back paper Examination December- 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2019,
+  "month": "jan",
+  "day": 10,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All Questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10 X 2= 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm to find roots of a quadratic equation, and find the product of two with all the possible conditions. Example: $F(x) = x^2 + 5x + 6$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe how the rate of convergence of two methods be compared, explain by comparing Bisection and Regula-falsi method for finding the roots of an equation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Types of errors."
+        },
+        {
+         "label": "ii)",
+         "md": "Underflow and overflow conditions of error in floating point addition and subtraction."
+        },
+        {
+         "label": "iii)",
+         "md": "Rounding off error"
+        },
+        {
+         "label": "iv)",
+         "md": "Propagation of error"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10 X 2= 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The following table gives the marks obtained by students in Statistics"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Marks",
+        "Number of students"
+       ],
+       "rows": [
+        [
+         "10-20",
+         "128"
+        ],
+        [
+         "20-40",
+         "144"
+        ],
+        [
+         "40-50",
+         "110"
+        ],
+        [
+         "50-60",
+         "116"
+        ],
+        [
+         "60-70",
+         "172"
+        ],
+        [
+         "70-80",
+         "189"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Use Newton's forward formula to find the number of students who got more than or equal to 70 marks."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the root of the equation $F(x)$: $x^3 - x - 1 = 0$, lies in the interval $(1, 2)$. Perform three iterations of the bisection method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the root of the equation $F(x)$: $2x^3 - 4x - 10 = 0$, lies in the interval $(2, 3)$ using Regula-Falsi method with at least four iteration."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10 X 2= 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "The function $y=f(x)$ is given at the point $(7,3)$, $(8,1)$, $(9,1)$ and $(10,9)$. Find $f(9.5)$ using iagrange's formula."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "The following data is taken from the stream table"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Year ( Yr )",
+        "Population ( p ) in million"
+       ],
+       "rows": [
+        [
+         "1914",
+         "17.899"
+        ],
+        [
+         "1915",
+         "18.154"
+        ],
+        [
+         "1916",
+         "20.756"
+        ],
+        [
+         "1917",
+         "22.288"
+        ],
+        [
+         "1918",
+         "24.322"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "By using newton backward difference interpolation formula find the population in the year $y=192.1$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Finite Difference in Interpolation, Calculate finite difference table of the data given below"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Product sell month",
+        "Sale ( S ) (in \\$)"
+       ],
+       "rows": [
+        [
+         "Jan",
+         "14.51"
+        ],
+        [
+         "Fab",
+         "16.85"
+        ],
+        [
+         "Mar",
+         "18.644"
+        ],
+        [
+         "April",
+         "20.98"
+        ],
+        [
+         "May",
+         "22.211"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10 X 2= 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare Trapezoidal and Simpson 1/3 methods. Evaluate the following integral equation by Trapezoidal rule."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the importance of forward difference and backward differences in polynomial interpolation, explain with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the integral          by Simpson 3/8 rule, by considering suitable intervals.."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "10 X 2= 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm for polynomial FIT. Find a second degree polynomial to the following data."
+      },
+      {
+       "type": "table",
+       "head": [
+        "X",
+        "1.0",
+        "2.0",
+        "3.0",
+        "4.0"
+       ],
+       "rows": [
+        [
+         "Y",
+         "3.0",
+         "5.0",
+         "9.0",
+         "15.0"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the following data:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X",
+        "1",
+        "5",
+        "3",
+        "2",
+        "1",
+        "1",
+        "7",
+        "3"
+       ],
+       "rows": [
+        [
+         "Y",
+         "6",
+         "1",
+         "0",
+         "0",
+         "1",
+         "2",
+         "1",
+         "5"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Fit a regression line of y on x."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Continuous frequency distribution"
+        },
+        {
+         "label": "ii)",
+         "md": "Histogram"
+        },
+        {
+         "label": "iii)",
+         "md": "Frequency polygon"
+        },
+        {
+         "label": "iv)",
+         "md": "Frequency curve"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "ff8f77e6ff93b7f25a7fa19b68988e432fc3cf3765d28fafb25d7f06a7f0739b"
+ }
+}

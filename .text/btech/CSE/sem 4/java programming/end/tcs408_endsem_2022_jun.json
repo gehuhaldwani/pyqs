@@ -1,0 +1,480 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/java programming/end/tcs408_endsem_2022_jun.pdf",
+  "sha256": "5f5a0f8e0f89ee4fa9cb9dd79ccb755fd65cbf2960cb766d5354279170129d98",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-408",
+  "subject": "Java Programming Language",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, June/July, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the internal architecture of JVM with help of a diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The annual examination result of 100 students are tabulated as follows :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Roll No.",
+        "Subject1",
+        "Subject2",
+        "Subject3",
+        "Total"
+       ],
+       "rows": [
+        [
+         "1",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "2",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "100",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Write a program to read the data and determine the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Total marks obtained by each student."
+        },
+        {
+         "label": "(ii)",
+         "md": "The highest marks in each subject and the Roll No. of that student who secured it."
+        },
+        {
+         "label": "(iii)",
+         "md": "The student who obtained the highest total marks."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Java program to find the maximum occurring character in a string."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is dynamic method dispatch ? Explain it with a suitable program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain final, finalize and finally by using suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a class to represent a bank account that includes the following members :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Name of depositor"
+        },
+        {
+         "label": "-",
+         "md": "Account number"
+        },
+        {
+         "label": "-",
+         "md": "Type of account"
+        },
+        {
+         "label": "-",
+         "md": "Balance amount in the account"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Methods :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "To assign initial values"
+        },
+        {
+         "label": "-",
+         "md": "To deposit an amount"
+        },
+        {
+         "label": "-",
+         "md": "To withdraw an amount after checking the balance."
+        },
+        {
+         "label": "-",
+         "md": "To display the name and balance."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Write a program to incorporate the constructor to provide initial values, use **this** keyword and also instantiate its object."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is exception handling in Java ? Write a program to demonstrate ArithmeticException and ArrayIndexOutOfBoundsException."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is inter-thread communication ? There are two threads that want to access the same account for deposit and withdrawal. But withdrawal is not possible if the account balance is not sufficient. Use inter-thread communication to maintain the integrity of the account. If the account balance is less, then the thread that is responsible for withdrawal must wait for the second thread to deposit money. Once money will be deposited then the waiting thread will resume for withdrawal. Write a Java application to implement this scenario and consider the following values in your program :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "accountBalance = 10,000 INR"
+        },
+        {
+         "label": "-",
+         "md": "Withdraw 15,000 INR by one thread and deposit 10,000 INR by another thread."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a program to count the number of characters, words and lines in a file."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO2",
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to create a GUI that accepts a city name from the user (through textbox) and adds it to a list box by clicking on the add button. Also write an event handler code for **add>>** and **Exit** buttons. Its screenshot is shown in Fig. below :"
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        327,
+        107,
+        669,
+        893
+       ],
+       "alt": "GUI screenshot of a List Box Demo window with a text box, ADD>> button, list box, and Exit button",
+       "image": "tcs408_endsem_2022_jun-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO2",
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare AWT with Swing. Also write a suitable code to create two text fields to take two integer inputs $a, b$ and a button (submit) in a frame. When the button gets clicked the $(a^2 - b^2)$ operation will be performed and the result will be shown in a Label."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO2",
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Collection and Generic Framework in Java ? Write Java code to insert 10, 20 at the end and 30 at index 2 of an ArrayList<Integer> having elements 1, 2, 3, 4, 5."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO3",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to insert a new record and display the contents of the table. Assume the given table is stored at MySQL server :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "ID",
+        "Name",
+        "Gender",
+        "Address"
+       ],
+       "rows": [
+        [
+         "1",
+         "Ram",
+         "M",
+         "Delhi"
+        ],
+        [
+         "2",
+         "Shilpi",
+         "F",
+         "Noida"
+        ],
+        [
+         "3",
+         "Ravi",
+         "M",
+         "Dehradun"
+        ],
+        [
+         "4",
+         "Kapil",
+         "M",
+         "Delhi"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO3",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss JDBC drivers with suitable diagram. Also discuss their pros and cons."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO3",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss event delegation model. Also write a suitable code to handle an event by using Action Listener on two Buttons and also identify which button is pressed."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "ba30f1226996fb008d181da54ffe364620439221310042de963e20537595af98"
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/fundamental of statistics and ai/mid/tcs421_midsem_2021.pdf",
+  "sha256": "cf71a1be70c09adb4797a62d530e20faa838faa981f9033c0265c6f8b63f885b",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-421",
+  "subject": "Fundamental of Statistics and Artificial Intelligence",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, 2021",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2021,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define an Expert System. Is Expert System and Intelligent System same ? Discuss the various basic entities of an Expert System and the role of these entities in the designing process of an Expert System. Provide the suitable example to justify your answer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO5"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "How is Artificial Intelligence different from Human Intelligence ? Discuss a simple case study and identify how you can train a human having a zero knowledge about the problem and also discuss the steps for the training of the machine and the challenges to train the machine. Provide the suitable example for explanation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss A* algorithm briefly. Apply the A* algorithm to solve the above problem."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        545,
+        247,
+        955,
+        540
+       ],
+       "alt": "initial and goal states of a sliding tile puzzle",
+       "image": "tcs421_midsem_2021-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO5"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "How are uniformed search algorithms different from informed search algorithms ? Discuss the difference between the working approach of breadth first search and best first search using the suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let start with the initial node value is 1 and for each state $K$ has two successors numbers $2K$ and $2K+1$."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Draw the state space representation (stop if the node value is 15)"
+        },
+        {
+         "label": "(ii)",
+         "md": "Let suppose the goal state is 11. List the order of node from Initial state to Goal state for Breadth first search and Depth first search."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO5"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the role of AI in health sector. In Indian rural are how, AI will play an important role in health sector."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Discuss is Depth first search is a special case of best first search. Justify your answer with proper example why yes or no."
+        },
+        {
+         "label": "(ii)",
+         "md": "Discuss is Breadth first search is a special case of best first search. Justify your answer with proper example why yes or no."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO6"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Hill climbing search in detail. What are the drawbacks of Hill climbing algorithm ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define an Agent. Discuss the different types of agents with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO5"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "How is Depth Limited Search different from Depth First Iterative Deepening method ? Is there any improvement as compared to DFS in these algorithms ? Justify your answer."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "2b184bfe72334ac868e236f69d7d5285afc9a018bddebbd2e218c92b1741ce46"
+ }
+}

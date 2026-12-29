@@ -1,0 +1,420 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer network 1/end/OLD/tcs403_endsem_2017.pdf",
+  "sha256": "17326fa65042db325d18d0bd73dd83c1b81fdeb3278ecb45b13a3476f7a9d008",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS/TIT-403",
+  "subject": "Computer Network-1",
+  "course": "B.Tech (CS/IT)",
+  "semester": 4,
+  "title": "End Semester Examination 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Every question has three parts a, b and c. You have to attend any two parts from each question.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "I)",
+         "md": "What are the different transmission rates of Ethernet LANs? Describe different physical media that Ethernet can run over?"
+        },
+        {
+         "label": "II)",
+         "md": "Consider an application that transmits data at a steady rate (for example, the sender generates an N-bit unit of data every k time units, where k is small and fixed). Also, when such an application starts, it will continue running for a relatively long period of time. Answer the following questions, briefly justifying your answer:"
+        },
+        {
+         "label": "i.",
+         "md": "Would a packet-switched network or a circuit-switched network be more appropriate for this application? Why?"
+        },
+        {
+         "label": "ii.",
+         "md": "Suppose that a packet-switched network is used and the only traffic in this network comes from such applications as described above. Furthermore, assume that the sum of the application data rates is less than the capacities of each and every link. Is some form of congestion control needed? Why?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "3+3+1+3",
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the hierarchy of DNS servers. What is the difference between iterative and recursive DNS queries? Which command will you use on your host to send DNS queries to a DNS server i.e. google.com? Write query for Type A, NS, and MX records and their outputs."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "I)",
+         "md": "Suppose end system A wants to send a large file to end system B. At a very high level, describe how end system A creates packets from the file. When one of these packets arrives to a packet switch, what information in the packet does the switch use to determine the link onto which the packet is forwarded? Why is packet switching in the Internet analogous to driving from one city to another and asking directions along the way?"
+        },
+        {
+         "label": "II)",
+         "md": "How long does it take a packet of length 1000 bytes to propagate over a link of distance 2,500 km, propagation speed $2.5\\times10^8$ m/s, and transmission rate 2 Mbps? More generally, how long does it take a packet of length $L$ to propagate over a link of distance $d$, propagation speed $s$, and transmission rate $R$ bps? Does this delay depend on packet length? Does this delay depend on transmission rate?"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "I)",
+         "md": "Describe the HTTP request-response. What are the various http status codes and phrase in the response messages a client may receive from the server."
+        },
+        {
+         "label": "(II)",
+         "md": "Suppose Alice, with a Web-based e-mail account (such as Yahoo mail or Gmail), sends a message to Bob, who accesses his mail from his mail server using POP3. Discuss how the message gets from Alice’s host to Bob’s host by listing the series of application-layer protocols that are used to move the message between the two hosts."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "1+3+2+1+3",
+     "body": [
+      {
+       "type": "text",
+       "md": "For a P2P file-sharing application, do you agree with the statement, “There is no notion of client and server sides of a communication session”? Why or why not? What information is used by a process running on one host to identify a process running on another host? Suppose you wanted to do a transaction from a remote client to a server as fast as possible. Would you use UDP or TCP? Why?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "I)",
+         "md": "Describe how Web caching can reduce the delay in receiving a requested object. Will Web caching reduce the delay for all objects requested by a user or for only some of the objects? Why?"
+        },
+        {
+         "label": "II)",
+         "md": "Match the following to one or more layers of the OSI model:"
+        },
+        {
+         "label": "i.",
+         "md": "Reliable process-to-process message delivery"
+        },
+        {
+         "label": "ii.",
+         "md": "Error correction and retransmission"
+        },
+        {
+         "label": "iii.",
+         "md": "Defines frames"
+        },
+        {
+         "label": "iv.",
+         "md": "Provides user services such as e-mail and file transfer"
+        },
+        {
+         "label": "v.",
+         "md": "Transmission of bit stream across physical medium."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5+5",
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider Go Back N protocol with window size 3, if every 5ᵗʰ packet is being transmitted is lost and if we have to send 10 packets, then how many transitions will be required? How many transitions will be required if we use selective repeat protocol instead of GO Back N in above scenario with same window size."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "I)",
+         "md": "Calculate the sequence number of first, second last, last segment, of TCP if you have 50000 bytes of data stream to send with maximum segment size of 1000 bytes, Assume that sequence numbers are staring from zero."
+        },
+        {
+         "label": "II)",
+         "md": "Draw and explain Finite State Machine for reliable data transfer over a channel with Bit Errors."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "2+5+3",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the purpose of checksum field in UDP header? Suppose that we have following 16 bit words (A, B, C) to send from a sender S to receiver R. A=0110011001100000, B=0101010101010101, C=1011101110110101, Compute the checksum that has to be sent in UDP segment. Find out is there any error in data at receiver end."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "I)",
+         "md": "What are the flags used in connection establishment and terminating process? Suppose TCP opens a connection using an initial sequence number (ISN) of 14,534. The other party opens the connection with an ISN of 21,732, show the three TCP segments during the connection establishment on the basis of given ISN."
+        },
+        {
+         "label": "II)",
+         "md": "Differentiate between the IPv4 and the IPv6 header fields. Explain their fields in common."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider transferring an enormous file of $L$ bytes from Host A to Host B. Assume a MSS of 536 bytes."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(I)",
+         "md": "What is the maximum value of $L$ such that TCP sequence numbers are not exhausted? Recall that the TCP sequence number field has 4 bytes."
+        },
+        {
+         "label": "II)",
+         "md": "For the $L$ you obtain in (I), find how long it takes to transmit the file. Assume that a total of 66 bytes of transport, network, and data-link header are added to each segment before the resulting packet is sent out over a 155 Mbps link. Ignore flow control and congestion control so A can pump out the segments back to back and continuously."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "1+2+2+3+2",
+     "body": [
+      {
+       "type": "text",
+       "md": "Do port addresses need to be unique? Why or why not? Why are port addresses shorter than IP addresses? List the fields in the TCP header that are missing from UDP header. Give the reason for their absence."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "5+5",
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe Link State Routing Algorithm, Consider the following network with the indicated link costs, use Dijkstra’s shortest path algorithm to compute shortest path from ‘a’ to all network nodes."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        164,
+        398,
+        255,
+        693
+       ],
+       "alt": "weighted network graph",
+       "image": "tcs403_endsem_2017-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "2+2+2+2+2",
+     "body": [
+      {
+       "type": "text",
+       "md": "Fill the following table for class full addressing, for all the classes A to E."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Class Name",
+        "Leading bits in prefix",
+        "Number of Network id bits",
+        "Number of Host id bits",
+        "First byte range in Class",
+        "A valid Example of IP address",
+        "Subnet mask value",
+        "Total number of Networks",
+        "Total number of Hosts"
+       ],
+       "rows": [
+        [
+         ".......",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "I)",
+         "md": "Consider the following network, and find out distance vector for all the nodes, show updated vector of node B after receiving the vector of node A using distance vector routing."
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        429,
+        316,
+        542,
+        623
+       ],
+       "alt": "weighted network graph",
+       "image": "tcs403_endsem_2017-fig2.webp"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "II)",
+         "md": "Consider the following Autonomous systems N1 to N4, show total number of hop count for each router and create the forwarding table of Routing Information Protocol (RIP)."
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        576,
+        198,
+        754,
+        807
+       ],
+       "alt": "network diagram with autonomous systems and routers",
+       "image": "tcs403_endsem_2017-fig3.webp"
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "2320f7b4f178b9af08bab1e640c9750895e8cd577ff4e90483e7d6c6bd945b2b"
+ }
+}

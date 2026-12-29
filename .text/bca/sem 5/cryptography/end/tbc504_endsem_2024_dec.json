@@ -1,0 +1,348 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/cryptography/end/tbc504_endsem_2024_dec.pdf",
+  "sha256": "1c96f8f5a62db64f082f722ac735035d679dac3791ce2334bc5f204f84d4ddb9",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-504",
+  "subject": "Cryptography",
+  "course": "BCA 5",
+  "semester": null,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3-hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "The total mark for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the necessary features of the data security and why is it necessary?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss various types of cryptographic attacks and provide an example of each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "using a $3 \\times 3$ Hill cipher matrix encrypt and decrypt the following message."
+      },
+      {
+       "type": "text",
+       "md": "Key matrix: Key: 17 17 5 ,21 18 21,2 2 19"
+      },
+      {
+       "type": "text",
+       "md": "Plaintext:P: paymoremoney."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the structure and functioning of the Data Encryption Standard (DES)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Confusion and diffusion"
+        },
+        {
+         "label": "(ii)",
+         "md": "Permutation"
+        },
+        {
+         "label": "(iii)",
+         "md": "stream cipher"
+        },
+        {
+         "label": "(iv)",
+         "md": "cryptanalysis"
+        },
+        {
+         "label": "(v)",
+         "md": "Role of totient function"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the principles of Feistel Design? Explain its application in modern block ciphers? Also Implement simple Feistel cipher with 3 rounds. The following parameters are provided:"
+      },
+      {
+       "type": "text",
+       "md": "Plaintext: P=10101101. Split the plaintext into two halves:"
+      },
+      {
+       "type": "text",
+       "md": "Key for round 1: K1=0110"
+      },
+      {
+       "type": "text",
+       "md": "Key for round 2: K2=1001"
+      },
+      {
+       "type": "text",
+       "md": "Perform Round function FFF is a simple XOR operation between the right half and the key."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the Blowfish encryption algorithm and its significance in modern encryption systems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain major concerns any network will feel after \"man in the middle attack\" and \"meet in the middle attack\". Differentiate between both."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss brief notes on IDEA algorithm and explain single round of IDEA algorithm also explain how to generate subkeys in IDEA algorithm with proper diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the difference between symmetric and asymmetric key cryptosystems with suitable examples. Also Explain Euler's Theorem with Property of Euler Totient Function and verify Euler's theorem where $P=4, q=10$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If a message to be send is $M=4$ and $N=77$ find out the value of $d$ that one will use to decrypt this message using RSA algorithm if encryption is first performed by assuming values according to $N$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "sender chooses $p = 23$ and $e1 = 7$. Receiver chooses random integer $k = 3$ calculate $C1$ and $C2$ for the plaintext 20 using elgamal algorithm. Also Explain Elgamal encryption components."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the MD-5 Message Digest Algorithm and its application in message integrity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the working of the Digital Signature Algorithm (DSA) and its importance in secure transactions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain message authentication code. What kind of encryption techniques are being used to generate them."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "35b962e78afb793c42b9ecd736368070a44c3efe7b5fdb80612ec5822c50bb6b"
+ }
+}

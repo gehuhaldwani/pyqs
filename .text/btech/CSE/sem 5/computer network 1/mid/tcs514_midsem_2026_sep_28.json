@@ -1,0 +1,575 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer network 1/mid/tcs514_midsem_2026_sep_28.pdf",
+  "sha256": "b650e65c79df3935cb17f331fda34b0b546d5621700425f97d8b62d2190be8ab",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-514",
+  "subject": "Computer Networks- I",
+  "course": "B.Tech (CSE)",
+  "semester": 5,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": 28,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ’s. Attempt any 5. Each question carries 1 mark."
+    }
+   ],
+   "attempt": 5
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which type of switching divides data into small units called packets and forwards them through the network?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A.",
+       "md": "Circuit switching"
+      },
+      {
+       "label": "B.",
+       "md": "Packet switching"
+      },
+      {
+       "label": "C.",
+       "md": "Frequency switching"
+      },
+      {
+       "label": "D.",
+       "md": "Signal switching"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which layer of the OSI Reference Model is responsible for end-to-end delivery, flow control, and error recovery?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A.",
+       "md": "Network Layer"
+      },
+      {
+       "label": "B.",
+       "md": "Transport Layer"
+      },
+      {
+       "label": "C.",
+       "md": "Session Layer"
+      },
+      {
+       "label": "D.",
+       "md": "Data Link Layer"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which protocol stack is primarily used for communication over the Internet?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A.",
+       "md": "OSI protocol stack"
+      },
+      {
+       "label": "B.",
+       "md": "TCP/IP protocol stack"
+      },
+      {
+       "label": "C.",
+       "md": "NetBIOS protocol stack"
+      },
+      {
+       "label": "D.",
+       "md": "Bluetooth protocol stack"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Suppose a packet arrives at a router when the outgoing link is busy and must wait before transmission. Which delay is primarily responsible for this waiting time?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A.",
+       "md": "Processing delay"
+      },
+      {
+       "label": "B.",
+       "md": "Propagation delay"
+      },
+      {
+       "label": "C.",
+       "md": "Transmission delay"
+      },
+      {
+       "label": "D.",
+       "md": "Queuing delay"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A client process wants to communicate with a server process running on another host. Which combination uniquely identifies the destination application process?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A.",
+       "md": "IP address only"
+      },
+      {
+       "label": "B.",
+       "md": "MAC address and IP address"
+      },
+      {
+       "label": "C.",
+       "md": "IP address and port number"
+      },
+      {
+       "label": "D.",
+       "md": "Port number only"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "6",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which sequence correctly represents the basic operation of an HTTP cookie?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A.",
+       "md": "Server sends Set-Cookie → browser stores cookie → browser sends cookie in subsequent requests"
+      },
+      {
+       "label": "B.",
+       "md": "Browser sends Set-Cookie → server stores cookie → server sends cookie in every response"
+      },
+      {
+       "label": "C.",
+       "md": "DNS server generates cookie → browser stores it → SMTP uses it for authentication"
+      },
+      {
+       "label": "D.",
+       "md": "Proxy server generates cookie → FTP server stores it → browser retrieves it through DNS"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "7",
+   "page": 2,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which combination correctly matches the email protocol with its primary function?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A.",
+       "md": "SMTP – retrieving email; POP3 – sending email"
+      },
+      {
+       "label": "B.",
+       "md": "SMTP – sending/relaying email; IMAP – accessing and managing email on a server"
+      },
+      {
+       "label": "C.",
+       "md": "IMAP – DNS resolution; SMTP – web page retrieval"
+      },
+      {
+       "label": "D.",
+       "md": "POP3 – DNS resolution; SMTP – file transfer"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "8",
+   "page": 2,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A DNS resolver needs the IP address of www.example.com. Which sequence best represents the hierarchical DNS lookup when the information is not already cached?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A.",
+       "md": "Authoritative server → Root server → TLD server"
+      },
+      {
+       "label": "B.",
+       "md": "Root server → TLD server → Authoritative server"
+      },
+      {
+       "label": "C.",
+       "md": "TLD server → Root server → Authoritative server"
+      },
+      {
+       "label": "D.",
+       "md": "Root server → Authoritative server → TLD server"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the layered architecture of the TCP/IP stack. Describe the functions of each layer and compare it with the OSI reference model. Also discuss why the TCP/IP model became more widely adopted than OSI."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A data packet of size 3000 bytes is transmitted from a source to a destination over a network link. The transmission rate of the link is 10 Mbps (megabits per second), and the propagation speed is $2\\times10^8$ meters per second. Additionally, there is a processing delay of 2 ms at the source and a processing delay of 1 ms at the destination. Calculate the total end-to end transmission delay for the packet."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the total number of circuits needed for full connectivity."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the total setup time required for all circuits to be established"
+      }
+     ]
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Consider a network with four nodes (A, B, C, D) and each node wants to establish a dedicated circuit with every other node for voice communication. The network uses circuit switching and each circuit requires 64 Kbps. Assume that the setup time for each circuit is 10 seconds ."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Differentiate between Bus, Star, and Ring topologies based on structure, cost, fault tolerance, and scalability."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the hierarchical structure of the Domain Name System (DNS). Describe the roles of root servers, Top-Level Domain (TLD) servers, and authoritative DNS servers in resolving a domain name."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Non-persistent HTTP without parallel connections"
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Persistent HTTP without pipelining."
+      }
+     ]
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "A Web page consists of 1 base HTML file and 6 images. Assume that each object requires 1 RTT for request–response, TCP connection establishment requires 1 RTTs, and the transmission time is negligible. Calculate the total time required to download the entire Web page using:"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Client Server architecture and P2P architecture"
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "POP3 and IMAP."
+      }
+     ]
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Difference between following-"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Consider a new peer Alice that joins Bit Torrent with possessing any chunks. Without any chunks, she cannot become a top-four uploader for any other peers, since she has nothing to upload. How then will Alice get her first chunk?"
+    }
+   ],
+   "marks": 5
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "c3b15ddab0a9d4b981da02a81a305a5445623212fcfb67b4d87f72ba31278bdf"
+ }
+}

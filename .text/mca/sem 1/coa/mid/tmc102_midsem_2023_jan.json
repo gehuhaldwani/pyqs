@@ -1,0 +1,265 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/coa/mid/tmc102_midsem_2023_jan.pdf",
+  "sha256": "26c2a86437b2e3f983e6fdc5ab83f3a54930bf4c8c786cdcaa5f65185d8878f4",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMC-102",
+  "subject": "Computer Organization and Architecture",
+  "course": "M. C. A.",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any *one* of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain any *four* logic gates with the diagrams, and truth table with their working. Explain principle of duality."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Boolean algebra."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize following Boolean expression using K-Map."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$F(x, y, z) = x'y'z + xy'z' + x'yz' + xyz$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$F(A, B, C) = (A' + B + C)(A + B' + C')(A' + B' + C')(A' + B' + C)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Full adder and full subtractor."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean De-multiplexer and decoder ? Implement half subtractor using decoder."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the 32 bit single precision IEEE standard 754 number shown below into its binary equivalent :"
+      },
+      {
+       "type": "text",
+       "md": "$11010110101101101011000000000000$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the explain the flowchart of Booth multiplication algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Instruction Cycle. Draw the flow-chart of Fetch, and Decode instruction."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create 32 bit single precision IEEE standard 754 representation of the binary number :"
+      },
+      {
+       "type": "text",
+       "md": "$0.000000110110100101$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(1101)_2 + (1001)_2$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(1101)_2 - (1001)_2$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(234)_{10} = (?)_{\\text{BCD}}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "1b9a3704658c7ce681b07365c27b8e80c80b957be625e6159794dad5f4c1e9b4"
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mtech/sem 1/data structures and algorithms/mcs141_endsem_2025_dec.pdf",
+  "sha256": "b8c75ff70088600ad36f5d452dadba9fad186dce03c7637d6934f5e9fd0b0211",
+  "pages": 3
+ },
+ "paper": {
+  "code": "MCS-141",
+  "subject": "Data Structures & Algorithms",
+  "course": "M.Tech CSE",
+  "semester": 1,
+  "title": "End Term (Odd) Semester Examination December 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate the operation of MAX-HEAP-INSERT(A,10) on the heap $A=\\{15,13,9,5,12,8,7,4,0,6,2,1\\}$. What is the running time of HEAPSORT on an array A of length n that is already sorted in increasing order? What about decreasing order? Show that the worst-case running time of HEAPSORT is $O(n \\log n)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the running time of QUICKSORT when all elements of array A have the same value? Solve the recurrence $T(n) = T(n-1) + \\theta(n)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Quick sort to sort the list M, E, R, G, E, S, O, R, T in alphabetical order. Find the element whose position is unchanged in the sorted list. Why it is worth stopping the scans after encountering an element equal to the pivot?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the properties of Binary search tree. List the different cases of insertion and deletion in a BST. Draw a BST with the following keys $\\{36,7,10,12,14,15,16,17,26,28,30,38,39,41,47\\}$ and find the Inorder, preorder and postorder?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a function to create a linked list and delete the first node and insert that node at a particular location given by user."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a graph? Differentiate between Breadth first search and Depth first search and then apply it on the graph represented by the following matrix as:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "rows": [
+        [
+         "A",
+         "0",
+         "1",
+         "0",
+         "1",
+         "0",
+         "0"
+        ],
+        [
+         "B",
+         "0",
+         "0",
+         "0",
+         "0",
+         "1",
+         "0"
+        ],
+        [
+         "C",
+         "0",
+         "0",
+         "0",
+         "0",
+         "1",
+         "1"
+        ],
+        [
+         "D",
+         "0",
+         "1",
+         "0",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "E",
+         "0",
+         "0",
+         "0",
+         "1",
+         "0",
+         "0"
+        ],
+        [
+         "F",
+         "0",
+         "0",
+         "0",
+         "0",
+         "0",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find an optimal parenthesization of a matrix chain product whose sequence of dimension is $(5,3,7,2,5)$ using dynamic approach."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Dynamic and Greedy approach. Let $S=\\{a,b,c,d,e,f,g\\}$ be a collection of objects with benefit-weight values as follows a: (12,3), b: (10,4), c: (8,3), d: (11,7), e: (14,3), f: (15,5) and g: (18,4). What is an optimal solution to the fractional knapsack problem for S assuming we have sack that can hold objects with total weight 20? Show your work."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a minimum spanning tree (MST)? What are the different methods to find the MST? Write any one algorithm to find the MST and apply it on the following graph."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        382,
+        115,
+        639,
+        606
+       ],
+       "alt": "weighted undirected graph with numbered vertices",
+       "image": "mcs141_endsem_2025_dec-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm for sting matching using brute force approach. Find the number of character comparison that will be made by this matching for the pattern ABABC in the following text:- BAABABABCCA"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the Keys $\\{10, 70, 60, 20, 110, 40, 80, 130, 100, 50, 190, 90, 180, 240, 30, 120, 140, 160\\}$ create a B-Tree of order 5 and then delete the Keys $\\{90, 30, 140\\}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do mean by string matching? What are different algorithms for string matching? Write an algorithm for Rabin Karp matching and apply on given string and pattern. Also find the number of spurious hits."
+      },
+      {
+       "type": "text",
+       "md": "String = ABCDDACEBCDA, Pattern = CDA, q=13"
+      },
+      {
+       "type": "text",
+       "md": "(Assume that A=1, B=2……E=5)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Travelling Salesman Problem? Solve the travelling salesman problem for the following graph by using the branch and bound algorithm, the tour must be start from vertex a and generate only tour in which f is visited before c."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        212,
+        69,
+        462,
+        538
+       ],
+       "alt": "weighted undirected graph with lettered vertices",
+       "image": "mcs141_endsem_2025_dec-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Backtracking? Let n=6 and w [1:6]=$\\{5,10,15,20,25,12\\}$ and m=35. Find all possible subsets of w that sum to m. Draw the state space tree that is generated using backtracking approach."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Class P and NP problems? Write an approximation algorithm for the vertex cover problem and apply it on the following graph?"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        566,
+        123,
+        934,
+        765
+       ],
+       "alt": "undirected graph with numbered vertices",
+       "image": "mcs141_endsem_2025_dec-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "21a5ecd29e7395d9d17a91e39c0c27a41f35ead2ddd3ce58eab4d01d7e04341d"
+ }
+}

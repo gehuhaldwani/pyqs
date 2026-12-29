@@ -1,0 +1,391 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/compiler design/end/tcs601_endsem_2022.pdf",
+  "sha256": "b70ebaae458aae0a709d06230c7451bbe95abed0363dd5ded74d49e0a4f12d64",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-601",
+  "subject": "Compiler Design",
+  "course": "B. TECH. (CSE)",
+  "semester": 6,
+  "title": "END SEMESTER EXAMINATION, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the role of lexical analyzer ? How can we specify the tokens ? Write some operation of regular expression."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the cousins of compiler ? Discuss briefly."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a neat diagram of all the phases of compiler and explain them briefly."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a predictive parsing table for the following grammar, where S is a start symbol :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to cAtSB|a"
+      },
+      {
+       "type": "math",
+       "tex": "B \\to eS|\\epsilon"
+      },
+      {
+       "type": "math",
+       "tex": "A \\to b"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct LL(1) parsing for the following grammar :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to aB|aC|Sd|Se"
+      },
+      {
+       "type": "math",
+       "tex": "B \\to bBc|f"
+      },
+      {
+       "type": "math",
+       "tex": "C \\to g"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct an LALR(1) parsing table for the following grammar :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to Aa|bAf|df|bda"
+      },
+      {
+       "type": "math",
+       "tex": "A \\to d"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by syntax directed definition ? Explain synthesized and inherited attribute in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare call by value result and call by reference parameter passing mechanism. Can they produce different results ? When ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the following SDTS, construct a parse tree for the given expression : $4 + 8 * 6 - 3$, also compute E.val."
+      },
+      {
+       "type": "math",
+       "tex": "E \\to E + E\\ \\{E.val = E.val + E.val\\}"
+      },
+      {
+       "type": "math",
+       "tex": "E \\to E * E\\ \\{E.val = E.val * E.val\\}"
+      },
+      {
+       "type": "math",
+       "tex": "E \\to E - E\\ \\{E.val = E.val - E.val\\}"
+      },
+      {
+       "type": "math",
+       "tex": "E \\to id\\ \\{E.val = id.num\\}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following categories of intermediate code with example :"
+      },
+      {
+       "type": "text",
+       "md": "Three Address Code, Quadruples, Triples"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following switch statement :"
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "switch(i+j)\n{\n    case 1: a=b + c\n    default: p=q + r\n    case 2: x=v + w\n}"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "switch(ch)\n{\ncase 1: c=a + b;\n        break;\ncase 2: c=a – b;\n        break;"
+      },
+      {
+       "type": "text",
+       "md": "write the three address code for the given switch case."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a DAG for the given expression $(a - b) + C * (d/e)$. Also generate the three address code for the same."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by peephole optimization ? What are the characteristics of peephole optimization ? Optimize the following code :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "p=0\ni=1\ndo\n    p = p + A[i] * B[i]\n    i = i + 1\nwhile (I <= 20)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Loop jamming and unrolling"
+        },
+        {
+         "label": "(ii)",
+         "md": "Identification of common sub-expression and elimination"
+        },
+        {
+         "label": "(iii)",
+         "md": "Copy Propagation"
+        },
+        {
+         "label": "(iv)",
+         "md": "Dead code elimination"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the short notes on LEX and YACC. Write a LEX program to identify the count the number of comment line (single line and multiple line) in a ‘C’ language program."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "f6693f1ef2d64b17eac6a7f1380d181509eb53ad32ca8d85ab367d4ad91193db"
+ }
+}

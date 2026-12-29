@@ -1,0 +1,390 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/mathematical foundation of computer science/end/tbc103_tbd103_endsem_2024_dec.pdf",
+  "sha256": "93e2a4aff42cbca8c222579a45cf04db4d960db0d2596313d63fe831337bd351",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBD 103/ TBC 103",
+  "subject": "Mathematical Foundation of Computer Sciences",
+  "course": "BCA AI & DS / BCA",
+  "semester": 1,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that (i) $A - (B \\cap C) = (A - B) \\cup (A - C)$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "$(A - B) - C = (A - C) - (B - C)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Out of 80 students in a class, 60 play football, 53 play hockey, and 35 both the games. How many students:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "do not play these games,"
+        },
+        {
+         "label": "(ii)",
+         "md": "play only hockey but not football."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Proof the both distributive laws of algebra on the basis of set theory."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $R = \\{(2, 4), (2, 5), (1, 5)\\}$ and $A = \\{1, 2, 3\\}$, find the reflexive, symmetric and transitive closure of R, using"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Composition of relation R"
+        },
+        {
+         "label": "(ii)",
+         "md": "Graphical representation of R."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between Asymmetric relation, Antisymmetric relation and Transitive relation, explain with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Consider the following relation on $\\{1, 2, 3, 4, 5, 6\\}$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$R = \\{(i, j) : |i - j| = 2\\}$"
+      },
+      {
+       "type": "text",
+       "md": "Is R transitive? Is R reflexive? Is R symmetric?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "If R be a relation in the set of integers Z defined by"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$R = \\{(x, y) : x \\in Z, y \\in Z, (x - y) \\text{ is multiple of } 3\\}$"
+      },
+      {
+       "type": "text",
+       "md": "Show that it is an equivalence relation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine $\\gcd(a, b)$. Find s and t such that $\\gcd(a, b) = s.a + t.b$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$a = 1819, b = 3587$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$a = 414, b = 662$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the gcd of 595 and 252 and express it in terms in the form of $252m + 595n$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Use prime factorization to find least common multiple of 119 and 272."
+        },
+        {
+         "label": "(ii)",
+         "md": "If $\\gcd(a, b) = d$, then $\\gcd(a/d, b/d) = 1$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove by mathematical induction that $6^{n+2} + 7^{2n+1}$ is divisible by 43 for each positive integer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $a_{n+2} - 4a_{n+1} + 4a_n = 2^n$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In a simultaneous throw of a pair of dice, find the probability of getting a total more than 7."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the value of the determinant"
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{vmatrix} -2 & 1 & 6 \\\\ 3 & 4 & 1 \\\\ -4 & 2 & 12 \\end{vmatrix}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If $A = \\begin{bmatrix} 2 & 5 \\\\ 3 & 1 \\end{bmatrix}$, then find $A^3 - 5A - 17I$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the matrix $x$ from; $5x - 2\\begin{bmatrix} 1 & -2 \\\\ 1 & 0 \\end{bmatrix} = 5\\begin{bmatrix} 2 & 1 \\\\ -1 & 1 \\end{bmatrix} - 2x$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "ff2b694442fce1a2613155de4eb79036a9859f23790ee929e20a438399ead185"
+ }
+}

@@ -1,0 +1,370 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/compiler design/mid/OLD/tcs601_midsem_2018.pdf",
+  "sha256": "d12e4764fa24381bac98c74ce2613f5f6e57d9d3a01d32c7b30b976d01a40f66",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-601/TIT-601",
+  "subject": "Compiler Design",
+  "course": "B. TECH. (CS/IT)",
+  "semester": 6,
+  "title": "MID SEMESTER EXAMINATION, 2018",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1 : 30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Linear links .......... and .......... then converts into executable machine code."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Input for Code Generator is .......... ."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Regular expression for float constant is .......... ."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "LR(1) used in CLR parsing. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Operator precedence parsing is example of Top-Down parsing. (True/False)"
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Fill in the blanks/True-False :"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Symbol table manager and error handler."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute First of non-terminals in :"
+      },
+      {
+       "type": "text",
+       "md": "$S \\to ABa\\quad A \\to b \\mid \\varepsilon\\quad B - AcB \\mid \\varepsilon$"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the advantage of two pass Compiler over one pass Compiler ?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Operator Grammar."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design combine-DFA for all relational operator."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Left Recursion with example."
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts :"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain each phase of Compiler with the help of diagram."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following line of code into assembly code showing all phases of compiler :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "a = b + c * d + e"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct DFA for the following line of code :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "while (n > 0)\n{ a++;\nn--; }"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write down rules for constructing SLR Table."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Shift-reduce parser with the help of example."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct predictive parsing table for the following grammar (remove left recursion/left factor if required) :"
+      },
+      {
+       "type": "text",
+       "md": "$S \\to SS+ \\mid SS* \\mid a$"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct the LR(0) set of items for the following grammar :"
+      },
+      {
+       "type": "text",
+       "md": "$X \\to YY\\quad Y \\to aY\\quad Y \\to b$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different Compiler Construct tools."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe Cross Compiler and Bootstrapping with the help of example."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "b5ebaf62218857b96f9d70e78bc93ccd7fc3bc8cb918ba62c2d3e7a05cc5334f"
+ }
+}

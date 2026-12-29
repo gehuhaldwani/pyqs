@@ -1,0 +1,420 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/OTHERS/computer organization/mid/OLD/tcs402_midsem_2014.pdf",
+  "sha256": "edf18b49e5e9c12733b8c2ac8334e0ca577f7828ab3357d27af10081e65f0a48",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-402/TIT-402",
+  "subject": "Computer Organization",
+  "course": "B. Tech. (CS/IT)",
+  "semester": 4,
+  "title": "Mid Semester EXAMINATION, 2014",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2014,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Two Hours ]",
+  "marks": 60
+ },
+ "instructions": [
+  "This question paper contains two Sections : Section A and Section B.",
+  "Answer all questions in Section A by choosing the correct option from multiple choices. Each question carries 2 marks.",
+  "Answer any four questions from Section B. Each question carries 12 marks."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "printedMarks": "2 each",
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "printedMarks": "12 (6+6) each",
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any four of the following questions."
+    }
+   ],
+   "attempt": 4
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt all multiple choice questions, choosing the correct option."
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(i)",
+       "md": "Which register contains the information of the next instruction to be fetched ?"
+      },
+      {
+       "label": "(a)",
+       "md": "Program counter"
+      },
+      {
+       "label": "(b)",
+       "md": "Instruction register"
+      },
+      {
+       "label": "(c)",
+       "md": "Memory address register"
+      },
+      {
+       "label": "(d)",
+       "md": "Memory buffer register"
+      },
+      {
+       "label": "(ii)",
+       "md": "Using 2’s complement, subtraction of $(1010)_2$ from $(0011)_2$ is :"
+      },
+      {
+       "label": "(a)",
+       "md": "$(0111)_2$"
+      },
+      {
+       "label": "(b)",
+       "md": "$(1001)_2$"
+      },
+      {
+       "label": "(c)",
+       "md": "$-(0111)_2$"
+      },
+      {
+       "label": "(d)",
+       "md": "$-(1001)_2$"
+      },
+      {
+       "label": "(iii)",
+       "md": "The Second Generation of computers used ............."
+      },
+      {
+       "label": "(a)",
+       "md": "IC-chip"
+      },
+      {
+       "label": "(b)",
+       "md": "Transistors"
+      },
+      {
+       "label": "(c)",
+       "md": "Vacuum tubes"
+      },
+      {
+       "label": "(d)",
+       "md": "Microprocessor chip"
+      },
+      {
+       "label": "(iv)",
+       "md": "A stack-organized computer uses instruction of ................."
+      },
+      {
+       "label": "(a)",
+       "md": "Indirect addressing"
+      },
+      {
+       "label": "(b)",
+       "md": "Two-addressing"
+      },
+      {
+       "label": "(c)",
+       "md": "Zero addressing"
+      },
+      {
+       "label": "(d)",
+       "md": "Index addressing"
+      },
+      {
+       "label": "(v)",
+       "md": "$(F3A7C2)_{10} = (?)_8$ :"
+      },
+      {
+       "label": "(a)",
+       "md": "$(74723702)_8$"
+      },
+      {
+       "label": "(b)",
+       "md": "$(74733702)_8$"
+      },
+      {
+       "label": "(c)",
+       "md": "$(75723702)_8$"
+      },
+      {
+       "label": "(d)",
+       "md": "$(75723802)_8$"
+      },
+      {
+       "label": "(vi)",
+       "md": "If a register containing data $(11001100)_2$ is subjected to arithmetic shift left operation, then the content of the register after ‘ashl’ shall be :"
+      },
+      {
+       "label": "(a)",
+       "md": "$(11001100)_2$"
+      },
+      {
+       "label": "(b)",
+       "md": "$(1101100)_2$"
+      },
+      {
+       "label": "(c)",
+       "md": "$(10011001)_2$"
+      },
+      {
+       "label": "(d)",
+       "md": "$(10011000)_2$"
+      }
+     ]
+    }
+   ],
+   "marks": 12
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Common Bus ? Why is it required and explain a bus system for four registers each of four bits with the help of suitable diagram."
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Represent the following decimal numbers of Binary Floating Point Representation (i) 17 (ii) $-0.125$ and also perform the arithmetic operations $(+42) + (-13)$ and $(-42) - (-13)$ in binary signed 2’s complement representation for negative numbers."
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "body": [],
+   "marks": 12
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Booth’s algorithm for multiplication of signed –2’s complement numbers. Also give an example for the same."
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "A computer uses a memory unit with 256 K words of 32 bits each. A binary instruction code is stored in one word of memory. The instruction has four parts : an indirect bit, an operation code, a register code part of specify one of the 64 registers, an operation code and an address part."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "How many bits are there in the operation code, the register code part and the address part ?"
+        },
+        {
+         "label": "-",
+         "md": "Draw the instruction format and indicate the number of bits in each part."
+        },
+        {
+         "label": "-",
+         "md": "How many bits are there in data and address inputs of the memory ?"
+        }
+       ]
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "body": [],
+   "marks": 12
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an Instruction ? Explain the various instruction formats for a basic computer."
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Enumerate the various steps used to encode the binary word 1011 into even parity Hamming code."
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "body": [],
+   "marks": 12
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Enumerate the various ways for increasing the computer performance and how Reduced Instruction Computer Architecture (RISC) is different from Complex Instruction Set Computers (CISC)."
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of suitable diagram explain the working of arithmetic logic Unit."
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "body": [],
+   "marks": 12
+  },
+  {
+   "no": "6",
+   "page": 4,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an Instruction Cycle ? Explain the various phases of instruction cycle with the help of flowchart."
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following instructions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Branch Unconditionally (BUN)"
+        },
+        {
+         "label": "-",
+         "md": "Branch and Save Return Address (BSA)"
+        }
+       ]
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "body": [],
+   "marks": 12
+  },
+  {
+   "no": "7",
+   "page": 4,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an Interrupt Cycle ? Explain it with the help of a flowchart."
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Addressing Mode ? Explain the various addressing modes with the help of a suitable numerical example."
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "body": [],
+   "marks": 12
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Terra did not: p1: least two",
+   "Oracle read this but Terra did not: p1: e value of",
+   "Oracle read this but Terra did not: p1: o sort the elements",
+   "Oracle read this but Terra did not: p1: search tree.",
+   "Oracle read this but Terra did not: p1: od of false",
+   "Oracle read this but Terra did not: p3: o sort the elements",
+   "Oracle read this but Terra did not: p3: search tree."
+  ],
+  "digest": "c9f8dd38171a7cb39791b86d4b5deff284abdf66a225f14ea20980bb62b86ae5"
+ }
+}

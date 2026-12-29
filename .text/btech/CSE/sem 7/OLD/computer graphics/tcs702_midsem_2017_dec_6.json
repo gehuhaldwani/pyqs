@@ -1,0 +1,348 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/OLD/computer graphics/tcs702_midsem_2017_dec_6.pdf",
+  "sha256": "4c745fcff0797873413c8e5363337c0ef3f774b2adbd27ee8be4e3457baff2e5",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-702",
+  "subject": "Computer Graphics",
+  "course": "B. Tech. (CSE)",
+  "semester": 7,
+  "title": "Mid Semester EXAMINATION, 2017",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": "dec",
+  "day": 6,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "OpenGl is a .......... rendering API independent of windowing or underlying operating system."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "WebGl is an OpenGl implementation for .........."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Raster scan display has good resolution as compared to random scan display. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "VBO stores vertex data on video RAM. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Homogeneous coordinates are a way to represent N-dimensional coordinates with $N + 1$ numbers. (True/False)"
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Fill in the blanks/True-False :"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Glut is a library used with OpenGl implementations. Explain, why is it used."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between perspective and orthographic views in camera projections."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain VBO and how is it created."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why is homogenous coordinates used in computer graphics instead of Cartesian coordinates ?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "How OpenGl API is used in mobiles (embedded systems) and web browser to render graphics ?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "GL_LINES, GL_LINE_STRIP and GL_LOOP are some of the geometry primitives in OpenGl. How can we differentiate between the three based on their utility in OpenGl ?"
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts :"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on input devices. Elucidate their importance in computer graphics."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "OpenGl is just a rendering API and it does not provide functions for drawing higher order curves, windowing etc. Which other libraries can we use to perform these functions ? Explain in detail."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give new vertices of triangle ABC with original vertices $A(-2, 2)$, $B(0, 0)$ and $C(0, 4)$, when rotated 90 degrees clockwise about the origin of 2-D coordinate system."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Computer Graphics ? Give some applications of computer graphics in various fields."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "OpenGl is an API which behaves as a state machine. Write a simple program to show basic working of OpenGl functions."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "RGBA color model is extensively used in computer graphics with simulation and modeling tools. Explain in detail about the model and how is it used to render millions of shades of colors."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive translation vector equations and rotation matrix for a point in 2-D plane."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is composite transformation ? Explain its use in rotating a point $p(x_1, y_1)$ about another point $q(x, y)$."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between raster scan and random scan displays using clear diagrams."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "458b32117c1fdfac23b037137883e44cc5d919cd24f8f915b8baf69c81681ea1"
+ }
+}

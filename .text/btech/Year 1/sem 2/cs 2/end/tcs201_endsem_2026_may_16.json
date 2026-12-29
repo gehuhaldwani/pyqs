@@ -1,0 +1,467 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/cs 2/end/tcs201_endsem_2026_may_16.pdf",
+  "sha256": "4e30e4b6e0ca03b23cac22a35dc87c0b512b4a1b5f2b72b7f35c6ac551e22fa2",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-201",
+  "subject": "Programming for Problem Solving",
+  "course": "B.TECH",
+  "semester": 2,
+  "title": "End Term (Even) Semester Regular/Back Examination May 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "may",
+  "day": 16,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question are 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO3",
+      "CO5",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assuming that the given segments of C and python programs does not prompt any compile time and/or run time errors, predict the output for them, when the following segments of code are executed on a 32-bit machine."
+      },
+      {
+       "type": "text",
+       "md": "1."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nvoid main()\n{\nint a = 6, b = 15;\nint *p = &a;\nint *q = &b;\np = q;\n*p = *p + *q;\n*q = *p-*q;\nprintf(\"%d %d\", a, b);\n}"
+      },
+      {
+       "type": "text",
+       "md": "2."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nvoid main()\n{\nchar str[]=\"Quick brown fox\";\nchar *cstr=str;\nprintf(\"%c \", *(cstr++));\nprintf(\"%c \", *cstr);\nprintf(\"%c\", *(cstr+1));\n}"
+      },
+      {
+       "type": "text",
+       "md": "3."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main()\n{\n int a[3][3]={0,1,1,1,0,1,1,1,0},i,j;\n for(i=0;i<3;i++)\n {\n   for(j=0;j<3;j++)\n   {\n     a[i][j]=!a[i][j];\n   }\n }\n printf(\"%d\", a[0][0]+a[1][1]+a[2][2]);\n return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "4."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main()\n{\n FILE *fp=fopen(\"data.txt\",\"w+\");\n char buf[]=\"It was raining cats and dogs\";\n fputs(buf,fp);\n rewind(fp);\n fseek(fp,-4,2);\n fscanf(fp,\"%s\",&buf);\n printf(\"%s\", buf);\n}"
+      },
+      {
+       "type": "text",
+       "md": "v)"
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "x=\"World\"\ny=\"Weird\"\nz=\"Weird\"\nx, y = y+\" \"+ z , x\nprint(x , y)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to read a string str and store in the memory allocated at run time using DMA. Pass this string into a function named Encrypted_str() which will encrypt string by replacing all the with the digits by ‘@’ and all the vowels in lower case by ‘&’."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to read a string. Swap its first and last vowel and display the final string."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Inputted string: how are you?",
+         "Final string: huw are yoo?"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a ‘C’ program to input a matrix of size $m \\times n$ and print sum of all the boundry elements."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Row size: 3 Col size: 4 Elements of matrix: 1 2 3 4 4 5 6 7 6 5 4 9",
+         "Sum: 46 $(1 + 2 + 3 + 4 + 7 + 9 + 4 + 5 + 6 + 4 + 1)$"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the purpose of Dynamic Memory Allocation (DMA) in ‘C’. What are the various methods to achieve DMA? Explain with suitable syntax and example. Which header file must be included to use these functions? When does a memory leak arise? What precaution must a programmer practice to avoid it?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a ‘C’ program to read $n$ integer numbers and store in the array created using dynamic memory allocation. Replace each element of array with a new element in such a way that the element become completely divisible by 8. Print the final array."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Value of $n$: 5 Elements of array: 16 22 41 60 75",
+         "Final array after changes: 16 16 40 56 72"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe structure? What is the purpose of dot and arrow operator in structure. Explain with suitable example. Also describe the following terms with suitable example."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "self-referential structure"
+        },
+        {
+         "label": "ii)",
+         "md": "structure v/s union"
+        },
+        {
+         "label": "iii)",
+         "md": "pointer to structure"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Management of a factory wants to fetch the detail of working hours of their worker on a particular day. Help management team with a ‘C’ code which will input detail of $n$ workers of the factory. Display their complete detail and also find working hour of each worker."
+      },
+      {
+       "type": "text",
+       "md": "Note: Create a structure Worker with the data members W_name(char type), W_id(int type), PunchInTime(int int int), PunchOutTime(int int int). (consider the format: hr min sec for PunchInTime and PunchOutTime)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a structure Book having data members B_name(char type), B_author(char type), B_sellingcount(int type) and B_price(float type). Develop a ‘C’ code to read detail of $n$ books. Sort the books on basis of their selling count in descending order. Also print the detail of book having highest and lowest selling count."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the need of file in ‘C’ programming. What do you mean by sequential access and random access? How we can achieve random file access in C? Explain in detail with suitable syntax and uses."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a menu-driven program using dynamic memory allocation for the following operations:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Allocate memory for n integers"
+        },
+        {
+         "label": "2.",
+         "md": "Count how many numbers are palindrome"
+        },
+        {
+         "label": "3.",
+         "md": "Display elements"
+        },
+        {
+         "label": "4.",
+         "md": "Resize the array for 5 more elements"
+        },
+        {
+         "label": "5.",
+         "md": "Free memory"
+        },
+        {
+         "label": "6.",
+         "md": "Exit"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a ‘C’ code to write $n$ integer numbers into a file named “FILE_1”. Read the file and copy all the three-digit number to another file named “FILE_2” in reverse sequence."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input",
+        "Output Input"
+       ],
+       "rows": [
+        [
+         "Number stored in FILE_1: 23 532 2 783 45 12 986 6",
+         "Number stored in FILE_1: 986 783 532"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "“Python is a popular programming language”. Justify your answer. How it is different from ‘C’ language? Explain various data types available in python with proper example. Also explain any two categories of operators available in Python."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a menu driven Python code which use multiple functions for the following menus:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1)",
+         "md": "f1() accept four-digit integer and display sum of its first and last digit"
+        },
+        {
+         "label": "2)",
+         "md": "f2() accept an integer number and print its factors."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a python code which accept an integer number and check whether number is Strong Number or not."
+      },
+      {
+       "type": "text",
+       "md": "Note: Example of Perfect number: 145 ($1! + 4! + 5! = 145$)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "0d45c8e373888bfef7af4b194366be70d72f4ae09b49cfc0358861c07ef57b85"
+ }
+}

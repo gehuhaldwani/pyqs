@@ -1,0 +1,279 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 3/network theory/tec303_midsem_2025_sep.pdf",
+  "sha256": "06303c3750f38080956ad3cf4e221728c241e111d7253889b3dd3c55b705841c",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-303",
+  "subject": "Network Theory",
+  "course": "B. Tech",
+  "semester": 3,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5-hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the condition for maximum power transfer in AC circuits. Derive the expression for maximum power delivered to the load."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the unknown voltage $V_x$, in the circuit shown in figure below. Assume $V_1 = 16\\text{ V}$"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        395,
+        221,
+        556,
+        781
+       ],
+       "alt": "circuit with a current source, a voltage source, and four resistors",
+       "image": "tec303_midsem_2025_sep-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Superposition Theorem and its limitations. Solve an example to illustrate its use."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove the Reciprocity Theorem and discuss its applicability in AC networks."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the mesh equation for the circuit shown below and determine the current in each loop."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        680,
+        255,
+        822,
+        755
+       ],
+       "alt": "three-loop circuit with a current source, a voltage source, and three resistors",
+       "image": "tec303_midsem_2025_sep-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Incidence matrix,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Circuit matrix,"
+        },
+        {
+         "label": "(iii)",
+         "md": "Tie-set matrix,"
+        },
+        {
+         "label": "(iv)",
+         "md": "Cut-set matrix"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Tellegen's theorem in detail. Prove it using Kirchhoff's laws and discuss its significance in network analysis."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the relationship between incidence, tie-set, and cut-set matrices in network graph theory."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with suitable diagrams: Graph, Subgraph, Connected graph, Tree, Co-tree."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the tie-set matrix for the given below network"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        247,
+        126,
+        532,
+        661
+       ],
+       "alt": "circuit network with an independent current source, a dependent current source, an inductor, a capacitor, and two resistors",
+       "image": "tec303_midsem_2025_sep-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q4: parts are not in order: a, c",
+   "Q5: parts are not in order: a, d"
+  ],
+  "digest": "344edca6bc09cc8ddcb7b997c64bbbef415afba10c8c9a2c39c565ce2b860686"
+ }
+}

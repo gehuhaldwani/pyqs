@@ -1,0 +1,490 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/operating system/end/tbc404_endsem_2022_jun.pdf",
+  "sha256": "083c9019a4f2801ce13562307b8ff49e2492e0e55c23490410a179dc1f648d30",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TBC-404",
+  "subject": "Operating System",
+  "course": "B. C. A.",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, June/July, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are system calls ? Explain different categories of system calls with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List out different services of Operating Systems and explain each service."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define essential properties of the following types of operating system :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Batch operating system"
+        },
+        {
+         "label": "(ii)",
+         "md": "Interactive operating system"
+        },
+        {
+         "label": "(iii)",
+         "md": "Time sharing operating system"
+        },
+        {
+         "label": "(iv)",
+         "md": "Real time operating system"
+        },
+        {
+         "label": "(v)",
+         "md": "Distributed operating system"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by PCB ? Where is it used ? What are its contents ? Explain."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Distinguish between the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Process and Program"
+        },
+        {
+         "label": "(ii)",
+         "md": "Multiprogramming and multiprocessing"
+        },
+        {
+         "label": "(iii)",
+         "md": "Job scheduling and CPU scheduling"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For the following set of process, find the average waiting time using Gantt chart for :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "SJF"
+        },
+        {
+         "label": "(ii)",
+         "md": "Priority scheduling"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Burst Time",
+        "Priority"
+       ],
+       "rows": [
+        [
+         "p1",
+         "5",
+         "5"
+        ],
+        [
+         "p2",
+         "3",
+         "4"
+        ],
+        [
+         "p3",
+         "8",
+         "3"
+        ],
+        [
+         "p4",
+         "2",
+         "1"
+        ],
+        [
+         "p5",
+         "1",
+         "2"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "The process has arrived in the order p2, p1, p4, p3 and p5."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by semaphore ? Explain its types. With C struct, explain implementation of wait( ) and signal."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is deadlock ? Explain the necessary conditions for its occurrence. How to remove deadlock from process ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a system that contains five processes P1, P2, P3, P4, P5 and the three resource types A, B and C. Following are the resource types : A has 10, B has 5 and the resource type C has 7 instances :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Allocation: A",
+        "Allocation: B",
+        "Allocation: C",
+        "Max: A",
+        "Max: B",
+        "Max: C",
+        "Available: A",
+        "Available: B",
+        "Available: C"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "1",
+         "0",
+         "7",
+         "5",
+         "3",
+         "3",
+         "3",
+         "2"
+        ],
+        [
+         "P2",
+         "2",
+         "0",
+         "0",
+         "3",
+         "2",
+         "2",
+         "",
+         "",
+         ""
+        ],
+        [
+         "P3",
+         "3",
+         "0",
+         "2",
+         "9",
+         "0",
+         "2",
+         "",
+         "",
+         ""
+        ],
+        [
+         "P4",
+         "2",
+         "1",
+         "1",
+         "2",
+         "2",
+         "2",
+         "",
+         "",
+         ""
+        ],
+        [
+         "P5",
+         "0",
+         "0",
+         "2",
+         "4",
+         "3",
+         "3",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Answer the following questions using the Banker’s alogorithm :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the reference of the need matrix ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Determine if the system is safe or not."
+        },
+        {
+         "label": "(iii)",
+         "md": "What will happen if the resource request (1, 0, 0) for process P1 can the system accept this request immediately ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With a diagram, discuss the steps involved in handling a page fault."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Memory partitions of 100 kb, 500 kb, 200 kb, 300 kb, 600 kb are available how would best, worst, first fit algorithm to place processes 212, 417, 112, 426 in order ? Which is the best algorithm ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The queue of requests in FIFO is 86, 147, 91, 177, 94, 150, 102, 175, 130. What is the total head movement needed to satisfy the requests for the following Scheduling algorithms :"
+      },
+      {
+       "type": "text",
+       "md": "FCFS, SJF, SCAN, LOOK, C-SCAN."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain various types of the files in Linux operating system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain various file handling commands in Linux with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of logical and relational operators in Linux."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "a93eb6d44b786745d7ecc240c18680f5d8df4ca64dbab18ca3a05b73b2cc75cd"
+ }
+}

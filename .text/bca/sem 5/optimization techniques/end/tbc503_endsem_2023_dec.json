@@ -1,0 +1,774 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/optimization techniques/end/tbc503_endsem_2023_dec.pdf",
+  "sha256": "487c96e2f459241c6f1111bd5e826012fc79f972f5baf1eb0eb5eb3d3c0564a5",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TBC-503",
+  "subject": "Optimization Techniques",
+  "course": "B. C. A.",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write down the characteristics of operations research."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write down advantages, limitations and application areas of operations research."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different features of operations research ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain initial feasible solution for the following Transportation table using :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "North West Corner Rule"
+        },
+        {
+         "label": "(ii)",
+         "md": "Least Cost Method"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Source",
+        "Destination: A",
+        "Destination: B",
+        "Destination: C",
+        "Supply"
+       ],
+       "rows": [
+        [
+         "1",
+         "2",
+         "7",
+         "4",
+         "50"
+        ],
+        [
+         "2",
+         "3",
+         "3",
+         "7",
+         "70"
+        ],
+        [
+         "3",
+         "5",
+         "4",
+         "1",
+         "80"
+        ],
+        [
+         "4",
+         "1",
+         "6",
+         "2",
+         "140"
+        ],
+        [
+         "Demand",
+         "70",
+         "90",
+         "180",
+         ""
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve Max. $z = 5x + 3y$ for the following constraints :"
+      },
+      {
+       "type": "math",
+       "tex": "x + 2y \\le 14, 3x - y \\ge 0, x - y \\le 2"
+      },
+      {
+       "type": "text",
+       "md": "by graphical method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following assignment problem shown in table using Hungarian method."
+      },
+      {
+       "type": "text",
+       "md": "The matrix entries and processing time of each man in hours :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+       ],
+       "rows": [
+        [
+         "A",
+         "20",
+         "22",
+         "35",
+         "22",
+         "18"
+        ],
+        [
+         "B",
+         "4",
+         "26",
+         "24",
+         "24",
+         "7"
+        ],
+        [
+         "C",
+         "23",
+         "14",
+         "17",
+         "19",
+         "19"
+        ],
+        [
+         "D",
+         "17",
+         "15",
+         "16",
+         "18",
+         "15"
+        ],
+        [
+         "E",
+         "16",
+         "19",
+         "21",
+         "19",
+         "25"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write down the difference between PERT and CPM."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A project has the following times schedule :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Activity",
+        "Time (in weeks)"
+       ],
+       "rows": [
+        [
+         "1-2",
+         "7"
+        ],
+        [
+         "1-3",
+         "10"
+        ],
+        [
+         "2-3",
+         "4"
+        ],
+        [
+         "2-4",
+         "5"
+        ],
+        [
+         "3-4",
+         "6"
+        ],
+        [
+         "3-5",
+         "11"
+        ],
+        [
+         "3-6",
+         "10"
+        ],
+        [
+         "4-6",
+         "7"
+        ],
+        [
+         "5-7",
+         "10"
+        ],
+        [
+         "6-7",
+         "8"
+        ],
+        [
+         "6-8",
+         "12"
+        ],
+        [
+         "7-8",
+         "0"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Construct the network and compute :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "TE and TL for each event"
+        },
+        {
+         "label": "(ii)",
+         "md": "Float for each activity"
+        },
+        {
+         "label": "(iii)",
+         "md": "Critical path and its duration"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A project has the following characteristics :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Activity",
+        "a",
+        "b",
+        "m"
+       ],
+       "rows": [
+        [
+         "1-2",
+         "14",
+         "25",
+         "17"
+        ],
+        [
+         "2-3",
+         "14",
+         "21",
+         "18"
+        ],
+        [
+         "2-4",
+         "13",
+         "18",
+         "15"
+        ],
+        [
+         "2-8",
+         "16",
+         "28",
+         "19"
+        ],
+        [
+         "3-4",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "3-5",
+         "15",
+         "27",
+         "18"
+        ],
+        [
+         "4-6",
+         "13",
+         "21",
+         "17"
+        ],
+        [
+         "5-7",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "5-9",
+         "14",
+         "20",
+         "18"
+        ],
+        [
+         "6-7",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "6-8",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "7-9",
+         "16",
+         "41",
+         "20"
+        ],
+        [
+         "8-9",
+         "14",
+         "22",
+         "16"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Construct a PERT network. Find the critical path and variance for each :"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Reduce the game by dominance :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Player B: I",
+        "Player B: II",
+        "Player B: III"
+       ],
+       "rows": [
+        [
+         "Player A: I",
+         "0",
+         "-2",
+         "7"
+        ],
+        [
+         "Player A: II",
+         "2",
+         "5",
+         "6"
+        ],
+        [
+         "Player A: III",
+         "3",
+         "-3",
+         "8"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by game theory ? Define graphical method used in game theory."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find optimal strategies and value of the game :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Player B: I",
+        "Player B: II",
+        "Player B: III",
+        "Player B: IV"
+       ],
+       "rows": [
+        [
+         "Player A: I",
+         "1",
+         "7",
+         "3",
+         "4"
+        ],
+        [
+         "Player A: II",
+         "5",
+         "6",
+         "4",
+         "5"
+        ],
+        [
+         "Player A: III",
+         "7",
+         "2",
+         "0",
+         "3"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In a factory, there are six jobs to perform, each of which should go through two machines A and B, in the order, A, B. The processing timings (in hours) for the jobs are given here. You are required to determine the sequence for performing the jobs that would minimize the total elapsed time, T. What is the value of T ?"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Job",
+        "M/c A",
+        "M/c B"
+       ],
+       "rows": [
+        [
+         "J1",
+         "1",
+         "5"
+        ],
+        [
+         "J2",
+         "3",
+         "6"
+        ],
+        [
+         "J3",
+         "8",
+         "3"
+        ],
+        [
+         "J4",
+         "5",
+         "2"
+        ],
+        [
+         "J5",
+         "6",
+         "2"
+        ],
+        [
+         "J6",
+         "3",
+         "10"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the optimum sequence and minimum elapsed time :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Job",
+        "M/c A",
+        "M/c B",
+        "M/c C"
+       ],
+       "rows": [
+        [
+         "1",
+         "3",
+         "4",
+         "7"
+        ],
+        [
+         "2",
+         "8",
+         "5",
+         "9"
+        ],
+        [
+         "3",
+         "7",
+         "1",
+         "5"
+        ],
+        [
+         "4",
+         "5",
+         "2",
+         "6"
+        ],
+        [
+         "5",
+         "4",
+         "3",
+         "10"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using graphical method, calculate the total time needed to complete both the job : time given in hours :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Job 1",
+        "Job 1",
+        "Job 2",
+        "Job 2"
+       ],
+       "rows": [
+        [
+         "A",
+         "1",
+         "C",
+         "3"
+        ],
+        [
+         "B",
+         "2",
+         "A",
+         "4"
+        ],
+        [
+         "C",
+         "3",
+         "D",
+         "2"
+        ],
+        [
+         "D",
+         "5",
+         "E",
+         "1"
+        ],
+        [
+         "E",
+         "1",
+         "B",
+         "5"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "1313f83825a7d29e9ce46984b94dcbbdcdc7dd180ba0152fc4b6cbec1aa7e4e2"
+ }
+}

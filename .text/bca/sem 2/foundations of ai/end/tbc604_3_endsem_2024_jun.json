@@ -1,0 +1,417 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/foundations of ai/end/tbc604_3_endsem_2024_jun.pdf",
+  "sha256": "225f7ed2d2be9335551dcac9099c9e8261047ae298ed893f4306b2fe73e05982",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC 604(3)",
+  "subject": "Fundamentals of Artificial Intelligence",
+  "course": "BCA",
+  "semester": 6,
+  "title": "End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hour’s",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory.",
+  "Answer any two sub questions among a,b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks.",
+  "Calculators are allowed for this paper."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different definitions of AI? Which is the correct definition and why is it the most appropriate definition for AI?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different ways to represent Environment states? Explain each representation in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by a well-defined problem? Explain the components of the N Queens problem."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Hill climbing algorithm in detail. What are the drawbacks of the algorithm?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between the Evaluation functions of the Greedy search algorithm and the A* algorithm"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Min-max algorithm with a suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Knowledge-based agents? Differentiate between TELL and ASK functions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the following using Resolution. Draw the resolution graph."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "$Sunny \\land Warm \\rightarrow enjoy$"
+        },
+        {
+         "label": "-",
+         "md": "$Rain \\rightarrow wet$"
+        },
+        {
+         "label": "-",
+         "md": "Warm"
+        },
+        {
+         "label": "-",
+         "md": "Raining"
+        },
+        {
+         "label": "-",
+         "md": "Sunny"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following properties of the propositional logic sentences and the inference algorithm."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a)",
+         "md": "Satisfiability"
+        },
+        {
+         "label": "b)",
+         "md": "Validity"
+        },
+        {
+         "label": "c)",
+         "md": "Entailment"
+        },
+        {
+         "label": "d)",
+         "md": "Soundness"
+        },
+        {
+         "label": "e)",
+         "md": "Completeness"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Entropy? Find the Entropy of the initial dataset, set 1 and set 2 in the figure given below."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        80,
+        298,
+        346,
+        689
+       ],
+       "alt": "decision split diagram of an initial dataset and two sets",
+       "image": "tbc604_3_endsem_2024_jun-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using a Bayesian classifier predict if it is a Rainy day, then John should play Tennis or not based on the following training data"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "1",
+         "Sunny",
+         "Yes"
+        ],
+        [
+         "2",
+         "Overcast",
+         "Yes"
+        ],
+        [
+         "3",
+         "Overcast",
+         "Yes"
+        ],
+        [
+         "4",
+         "Sunny",
+         "No"
+        ],
+        [
+         "5",
+         "Rain",
+         "No"
+        ],
+        [
+         "6",
+         "Sunny",
+         "Yes"
+        ],
+        [
+         "7",
+         "Rain",
+         "Yes"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast the different types of Machine Learning techniques."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the SVM algorithm in detail. What is the role of support vectors in the algorithm?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the class label of the test data $(5,7)$ using the KNN classifier. Assume the training data as given below and the value of K is 3."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Point",
+        "Coordinates",
+        "Class Label"
+       ],
+       "rows": [
+        [
+         "A1",
+         "$(2,10)$",
+         "C2"
+        ],
+        [
+         "A2",
+         "$(2,6)$",
+         "C1"
+        ],
+        [
+         "A3",
+         "$(11,11)$",
+         "C3"
+        ],
+        [
+         "A4",
+         "$(6,9)$",
+         "C2"
+        ],
+        [
+         "A5",
+         "$(6,5)$",
+         "C1"
+        ],
+        [
+         "A6",
+         "$(1,2)$",
+         "C1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Patterns? Explain the common Pattern arrangements."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "59af0aa23183a0ebb4ec85fbc026f59ad56d930b9caf34d9d46f821a93febab2"
+ }
+}

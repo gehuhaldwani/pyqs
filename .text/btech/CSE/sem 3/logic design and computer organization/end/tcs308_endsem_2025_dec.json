@@ -1,0 +1,320 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/end/tcs308_endsem_2025_dec.pdf",
+  "sha256": "f676a3ddd9ff663dbac2124fad16c0cb2cfc493e1181d8e5d4bd3b03ea495bff",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TCS-308",
+  "subject": "Logic Design & Computer Organization",
+  "course": "B.Tech( CSE)",
+  "semester": null,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the 5-variable function $F(A,B,C,D,E)=\\Sigma m(1,3,7,11,15,16,17,19,23,27,31) + d=\\Sigma m(2,6,10,14)$ using K-maps."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a BCD adder."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design the Boolean expression $F(A,B,C)=\\Sigma m(1,3,6,7)$ by using 4X1 MUX and 2X1MUX."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the characteristics equation and excitation table of JK and SR Flipflop."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the circuit of 5 bit SISO."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert JK flip-flop into D flip-flop."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the circuit of MOD12 asynchronous counter using T flip flop."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze the sequential circuit whose excitation equations are shown below (assume two D flip-flops, $Q_1$ and $Q_0$):"
+      },
+      {
+       "type": "math",
+       "tex": "D1 = Q_0', D0 = Q_1"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Derive the **state table** and **state diagram**."
+        },
+        {
+         "label": "-",
+         "md": "Verify by showing the sequence of outputs for clock pulses."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a synchronous counter (using T flip flop) for a count sequence of $1, 3, 6, 7, 1$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the flowchart of booth’s algorithm. Perform following signed number multiplication operation:"
+      },
+      {
+       "type": "text",
+       "md": "$-6 \\times 4$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Amdahl’s Law and Little’s Law with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between Von-Neumann and Non Von-Neumann architecture."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various Cache Mapping techniques."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Flynn’s taxonomy with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe memory hierarchy based on parameters like speed, size, complexity, and cost."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "a4486bcd4d75e835b1842001b726084cfc453eb12dae7e4e45cce4ec6a7f24fd"
+ }
+}

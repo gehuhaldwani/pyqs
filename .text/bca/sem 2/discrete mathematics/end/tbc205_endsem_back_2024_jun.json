@@ -1,0 +1,395 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/discrete mathematics/end/tbc205_endsem_back_2024_jun.pdf",
+  "sha256": "3b81518caa1b8b50125ed04ec67327d6ee920314033be297a652ec58ca59a891",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC 205 /TBC 206/TBI 206",
+  "subject": "Discrete Mathematical Structure and Graph Theory",
+  "course": "BCA/B.Sc IT",
+  "semester": 2,
+  "title": "End Semester Back Examination- 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub question from each question.",
+  "Each question carries 20 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2*10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the given equations are consistent and solve"
+      },
+      {
+       "type": "math",
+       "tex": "x+y+z=6"
+      },
+      {
+       "type": "math",
+       "tex": "x+2y+3z=14"
+      },
+      {
+       "type": "math",
+       "tex": "x+4y+7z=30"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the eigen values and eigen vectors of the matrix"
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{bmatrix}5&4\\\\1&2\\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the rank of the following matrices."
+      },
+      {
+       "type": "math",
+       "tex": "A=\\begin{pmatrix}1&1&2\\\\2&0&1\\\\0&1&1\\end{pmatrix}\\qquad B=\\begin{pmatrix}-2&3&3\\\\3&-4&1\\\\-5&7&2\\end{pmatrix}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2*10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the logic circuit for the following expression."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A'B+AB'$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(A+B).(A+C')$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Karnaugh map to simplify the following expression"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$X=AB'C+A'B+AC'+ABC$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$X=C'D'+CD+CD'$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the given Boolean expression in SOP and POS."
+      },
+      {
+       "type": "math",
+       "tex": "F=A'B+AB'+AB"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2*10",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the degree of a vertex in a graph. Show that the maximum number of edges in a simple graph $G$ with $p$ vertices is $p(p-1) 2$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define travelling salesman problem and Konigsberg bridge problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define multigraph, pseudo graph, regular graph, complete graph, and bipartite graph. Give one example of each of the graph."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2*10",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on the following"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Planar graph"
+        },
+        {
+         "label": "(ii)",
+         "md": "Cut set and cut vertex"
+        },
+        {
+         "label": "(iii)",
+         "md": "Component and Fragment"
+        },
+        {
+         "label": "(iv)",
+         "md": "Indegree and Outdegree in a directed graph"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define chromatic number and chromatic polynomial. By using decomposition theorem, find the chromatic polynomial of the following graph."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        194,
+        284,
+        331,
+        537
+       ],
+       "alt": "graph",
+       "image": "tbc205_endsem_back_2024_jun-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the Wetch-Powell algorithm to color the graph G given as below and find chromatic number of G."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        366,
+        160,
+        562,
+        445
+       ],
+       "alt": "graph",
+       "image": "tbc205_endsem_back_2024_jun-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Kruskal’s algorithm, find a minimal spanning tree for the following weighted graph. Also calculate the total weight of minimal spanning tree."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        607,
+        314,
+        768,
+        576
+       ],
+       "alt": "weighted graph",
+       "image": "tbc205_endsem_back_2024_jun-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define binary tree and full binary tree with examples. Prove that the maximum number of vertices in a binary tree of height $H$ is $2^{H+1}-1$, $H\\geq 0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with example."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Rank and nullity in a graph G"
+        },
+        {
+         "label": "(ii)",
+         "md": "Rooted tree"
+        },
+        {
+         "label": "(iii)",
+         "md": "Full binary tree"
+        },
+        {
+         "label": "(iv)",
+         "md": "Height of a binary tree"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "8eca35a639d7c69529bd38440820314074d04bae656774cbf0ee891cb024f514"
+ }
+}

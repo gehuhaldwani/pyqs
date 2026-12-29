@@ -1,0 +1,271 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/cryptography/mid/tbc503_midsem_2022.pdf",
+  "sha256": "99ef29441966e43fdd0f308d1cf8e117662aa04b1a8dec9c3090409d238258d9",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBC-503",
+  "subject": "Cryptography",
+  "course": "B. C. A.",
+  "semester": 5,
+  "title": "MID SEMESTER EXAMINATION, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by attacks ? Differentiate between active and passive attack."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different types of Cryptography ? Using the Vigenère cipher, encrypt the word “explanation’ using the key leg."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain Caesar cipher with numerical example."
+        },
+        {
+         "label": "(ii)",
+         "md": "Encrypt the word “diamond” using affine cipher having key pair (5, 2)."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain five security services and eight security mechanisms in details."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Hill Cipher in detail. Use a Hill Cipher to encrypt the message” We live in an insecure world” by using following key : $\\begin{bmatrix}03 & 02 \\\\ 05 & 07\\end{bmatrix}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the Mono-Alphabetic and Poly-Alphabetic Substitution Cipher."
+        },
+        {
+         "label": "(ii)",
+         "md": "Using Playfair cipher encrypt the message ‘the platinum is precious than gold”. Ignore the white spaces between words. The key used for encryption is GUIDANCE."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is IDEA algorithm in cryptography ? Explain in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain DES structure. If the key with parity bit (64 bits) is 0123 ABCD 2562 1456, find the first round key."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain Diffie-Hellman key Exchange/Agreement Algorithm."
+        },
+        {
+         "label": "(ii)",
+         "md": "What is the rail fence cipher ? If the plaintext is “Meet me at the park” then what will be the equivalent rail fence cipher text"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Steganography"
+        },
+        {
+         "label": "(ii)",
+         "md": "Security Goals"
+        },
+        {
+         "label": "(iii)",
+         "md": "Diffusion and Confusion"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "660cb61b5b261a1a682f318ac10198c97a3e905900b46cd0c99450705618ed49"
+ }
+}

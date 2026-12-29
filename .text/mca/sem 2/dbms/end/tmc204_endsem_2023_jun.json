@@ -1,0 +1,447 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/dbms/end/tmc204_endsem_2023_jun.pdf",
+  "sha256": "e3f64022c39b148ac0ae78e3385bd1e77ffffb8d6db8eee2a07adf650a255364",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TMC-204/MSD-203",
+  "subject": "Database Management System",
+  "course": "M. C. A./M. SC. (DATA SCIENCE AND STATISTICS)",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is DBMS ? Discuss the advantage over the flat file system. What is the use of data dictionary in a database system ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain several types of data models briefly."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the three-schema architecture with suitable diagram. What is the difference between logical data independence and physical data independence ? Which one to achieve harder ? Why ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an E-R Model ? Explain several types of attributes with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by mapping cardinalities ? Explain Total participation and Partial participation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design E-R diagram for a bank database schema and convert it into relation schema. What is the relational algebra ? Write the difference between cross join natural join, left outer join and right outer join with suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is SQL ? Define its characteristics. Explain the several types of SQL commands (DDL, DML, DCL, and DQL)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider there are two tables EmpInfo and Position given below."
+      },
+      {
+       "type": "text",
+       "md": "EmpInfo"
+      },
+      {
+       "type": "table",
+       "head": [
+        "EID",
+        "Fname",
+        "Department",
+        "Project",
+        "Address",
+        "DOB",
+        "Gen"
+       ],
+       "rows": [
+        [
+         "1",
+         "Sanjay",
+         "HR",
+         "P1",
+         "Hyderabad",
+         "01/12/1976",
+         "M"
+        ],
+        [
+         "2",
+         "Ananya",
+         "Admin",
+         "P2",
+         "Delhi",
+         "02/05/1968",
+         "F"
+        ],
+        [
+         "3",
+         "Rohan",
+         "Account",
+         "P3",
+         "Mumbai",
+         "01/01/1980",
+         "M"
+        ],
+        [
+         "4",
+         "Sonia",
+         "HR",
+         "P1",
+         "Hyderabad",
+         "02/05/1992",
+         "F"
+        ],
+        [
+         "5",
+         "Ankit",
+         "Admin",
+         "P2",
+         "Delhi",
+         "03/07/1994",
+         "M"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Position"
+      },
+      {
+       "type": "table",
+       "head": [
+        "EID",
+        "Position",
+        "DOJ",
+        "Sal"
+       ],
+       "rows": [
+        [
+         "1",
+         "Manager",
+         "01/05/2022",
+         "500000"
+        ],
+        [
+         "2",
+         "Executive",
+         "02/05/2022",
+         "75000"
+        ],
+        [
+         "3",
+         "Manager",
+         "01/05/2022",
+         "90000"
+        ],
+        [
+         "2",
+         "Lead",
+         "02/05/2022",
+         "85000"
+        ],
+        [
+         "1",
+         "Executive",
+         "01/05/2022",
+         "300000"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write a query to fetch the number of employees working in the department ‘HR’."
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a query to find the names of employees that begin with ‘S’."
+        },
+        {
+         "label": "(iii)",
+         "md": "Write a query to fetch details of all employees excluding the employees with first names, “Sanjay” and “Sonia” from the EmpInfo table."
+        },
+        {
+         "label": "(iv)",
+         "md": "Write a query to find the name of employee whose getting salary$>90000$ and Position of employee is Manager."
+        },
+        {
+         "label": "(v)",
+         "md": "Write a SQL query to retrieve employee details from EmpInfo table who have a data of joining in the Position table."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Why do we use SQL constraints ? Which constraints can we use while creating a database in SQL ? What is PL/SQL ? Define stored procedure and trigger in SQL."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the minimal cover suppose a relating $R (A, B, C)$ has functional dependency set $F = \\{A\\to C, B\\to C, A\\to C, AB\\to B, AB\\to C, AC\\to B\\}$ convert this FD set in Minimal Cover."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the use of normalization and explain 1NF, 2NF, 3NF with suitable a relation $R (A, C, D, E, H)$ having two FD F and G as shown set :"
+      },
+      {
+       "type": "math",
+       "tex": "F = \\{A\\to C, AC\\to D, E\\to AD, E\\to H\\}"
+      },
+      {
+       "type": "text",
+       "md": "set : $G = \\{A\\to CD, E\\to AH\\}$"
+      },
+      {
+       "type": "text",
+       "md": "Are F and G equivalent ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the lossy and lossless decompositions ? Consider the two set FD $F=\\{A\\to C, AC\\to D, E\\to AD, E\\to H\\}$ and $G=\\{A\\to CD, F\\to AH\\}$ check whether they are equivalent."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is ACID Property ? During its execution, a transaction passes through several states until it finally aborts. List all sequences of state through which a transaction may pass."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of the locking technique in the concurrency control. What benefits does rigorous two-phase locking provide ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain schedule and its types. Given two schedules S1 and S2 which one is conflict serializable schedule:"
+      },
+      {
+       "type": "text",
+       "md": "$S1 : R1(X)\\ R1(Y)\\ R2(X)\\ R2(Y)\\ W2(Y)\\ W1(X)$"
+      },
+      {
+       "type": "text",
+       "md": "$S2 : R1(X)\\ R2(X)\\ R2(Y)\\ W2(Y)\\ R1(Y)\\ W1(X)$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "a10d28067fda06df247bc48cea6d586f8e03186362818a09c962e6fbcb840fe4"
+ }
+}

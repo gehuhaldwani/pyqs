@@ -1,0 +1,226 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/deep learning/tcs464_midsem_2025_mar.pdf",
+  "sha256": "6782d2021ceacf70ac073df312460e05d36679cdf2577b45cfca45321ef8384d",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TCS-464",
+  "subject": "Deep Learning",
+  "course": "B. Tech-CSE AI&ML",
+  "semester": 4,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5-hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "How the problem of overfitting can be solved in deep neural network. Explain using suitable example of deep neural network."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Gradient descent, stochastic gradient descent and mini-batch gradient descent. Discuss advantages and disadvantages of each type."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are filters in convolutional neural network. Use $2X2$ vertical filter and apply convolutional operation on following $4x4$ image. Show the output image and discuss the outcome."
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{matrix}0&0&1&1\\\\0&0&1&1\\\\0&0&1&1\\\\0&0&1&1\\end{matrix}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by padding in CNN. How padding is useful in CNN. Illustrate with example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe activation function ReLU, Leaky ReLU and Exponentially Linear unit function. Write equation for each case with their derivative function curves."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by vanishing gradient problem. What is the main cause of this problem. How we can overcome this problem in deep neural network."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss concept of forward propagation and backward propagation in neural network. Illustrate with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by chain rule. How can we apply chain rule on multi perceptron neural network. Discuss with example of multi perceptron neural network."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between machine learning and deep learning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate the concept of Recurrent neural network. Wha is the advantage of RNN. What kind of use cases we can solve using recurrent neural network."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [
+   "Q2a: mentions a figure but none was marked"
+  ],
+  "digest": "00412b03ab3849192d7958ae0c6e0f8fa34230873c6a2eee732b153a8a49c462"
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/mathematics for ai 1/mid/tma102_midsem_2025_nov.pdf",
+  "sha256": "5925d44cef66abddf757e6fd4ad5412175b343bd83d6ee7b6bf6e8766bcc103c",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-102",
+  "subject": "Engineering Mathematics for Artificial Intelligence-I",
+  "course": "B.Tech.",
+  "semester": 1,
+  "title": "Mid Term (Odd) Semester Examination 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the inverse of the matrix $\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 4 & 5 \\\\ 3 & 6 & 6 \\end{bmatrix}$ by applying elementary operations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the rank of the matrix $\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 4 & 5 \\\\ 3 & 6 & 6 \\end{bmatrix}$ by reducing into Normal Form."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Test the consistency of the system of linear equations: $\\left.\\begin{array}{r} x + 2y + 3z = 4 \\\\ x + 4y + 9z = 6 \\\\ x + y + z = 3 \\end{array}\\right\\}$. If consistent then solve them completely."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find whether or not the vectors $[3, 1, -4], [2, 2, -3], [0, -4, 1]$ are linearly dependent or independent."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Verify the Cayley-Hamilton theorem for the matrix $A = \\begin{bmatrix} 1 & 2 & -2 \\\\ 1 & 2 & 1 \\\\ -1 & -1 & 0 \\end{bmatrix}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Reduce the matrix $A = \\begin{bmatrix} 1 & -1 & 2 \\\\ 0 & 2 & -1 \\\\ 0 & 0 & 3 \\end{bmatrix}$ to diagonal form by similarity transformation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y = (x^2 - 1)^n$, use Leibnitz's theorem to show that $(x^2 - 1)y_{n+2} + 2xy_{n+1} - n(n+1)y_n = 0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find $\\lim_{x \\to \\frac{\\pi}{2}} (\\sin x)^{\\tan x}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If $x^x y^y z^z = c$, show that at $x = y = z$, $\\frac{\\partial^2 z}{\\partial x \\partial y} = -(x \\log ex)^{-1}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Gradient of the function $u = \\log \\sqrt{x^2 + y^2 + z^2}$ at the point $(1, 1, 1)$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "4f356f949f9724e9a2dfe1c679dd0f30c00f49362f7affe67e2b697ad9176557"
+ }
+}

@@ -1,0 +1,287 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/data structures/end/tbc201_endsem_2024_jun.pdf",
+  "sha256": "d28d8c8415385dbf7ef9ac660807db546b454c47ca1c4dd591c27e28e3007d4b",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TBC-201",
+  "subject": "Introduction to Data Structures",
+  "course": "BCA",
+  "semester": 2,
+  "title": "End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hour’s",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory.",
+  "Answer any two sub questions among a, b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Algorithm and its characteristics. Develop an algorithm to linearly find an element in an array. Assume suitable algorithmic notations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is recursion? Give and illustrate recursive algorithm to solve Tower of Hanoi problem with 3 disks."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is 2-D array? How it can be stored in memory? Given an array A[1...10][1...15] with a base address of 100 and the size of each element is 1 Byte in memory. Find the address of A[8][6] with the help of Row-major order and Column-major order."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C Program to illustrate PUSH and POP operations over stack using linked list representation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program in C to insert an element in circular queue represented using array. Also illustrate dry run that includes all cases."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write algorithm/function to convert infix expression to postfix. Convert 27 / (8 - 3) + 5 * (3 + 7) – 5 to postfix notation and then evaluate the equivalent postfix expression using tabular method (STACK)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the benefits of using 2-way linked list? Write a pseudo code to delete a node from doubly linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the advantages of circular linked list over singly linked list? Write pseudo code to add node at the end in circular linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the structure of a node in singly linked list. Assume that you have a single linked list, write a C function to count the nodes having data value as the prime number."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO2",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the steps to sort the following elements using Bubble sort in ascending order: 37, 35, 75, 26, 55, 36, 72, 57, 77, 63, 45, 10, 15."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the algorithm for insertion sort and explain with the help of an example?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on following."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Hash function and collision resolution techniques."
+        },
+        {
+         "label": "(ii)",
+         "md": "Priority Queue and its applications."
+        },
+        {
+         "label": "(iii)",
+         "md": "Double Ended Queue and its types."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm for pre-order traversal and post-order traversal in a Binary tree and explain with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If the in-order traversal of a binary tree is B, I, D, A, C, G, E, H, F and its post order traversal is I, D, B, G, C, H, F, E, A. Determine the binary tree."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given infix expression A-(B+C)+(B/D)*A+Z*U, Construct a binary tree."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "5d73c8b293fabdfbca19554f0ea559226b136ecc664e4e23251c13181033c25b"
+ }
+}

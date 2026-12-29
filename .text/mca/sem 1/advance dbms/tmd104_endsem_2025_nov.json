@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/advance dbms/tmd104_endsem_2025_nov.pdf",
+  "sha256": "37f9b4114f9e47360d02aac3a37e7e23872388e04b7cf2c46d54f398508d4080",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMD-104",
+  "subject": "Advance Database Management System",
+  "course": "MCA (AIDS)",
+  "semester": null,
+  "title": "End Term (Odd) Semester Examination NOV 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "3-hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question are 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the functional components of a Database Management System (DBMS) and explain how they interact with each other, using a clearly labeled diagram.b. Define the following terms:"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a relational database corresponding to the E-R diagram below. Specify the keys and foreign keys in the resulting schema"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        468,
+        123,
+        661,
+        697
+       ],
+       "alt": "E-R diagram showing entities person, car, and accident with relationships owns and participated and their attributes",
+       "image": "tmd104_endsem_2025_nov-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Super keys, candidate keys, primary keys and secondary keys. Identify all the keys for the relation given below. Give reason in support of your answer."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Student_ID",
+        "Name",
+        "Email",
+        "Course"
+       ],
+       "rows": [
+        [
+         "S101",
+         "Anushka",
+         "anushka@gmail.com",
+         "BCA"
+        ],
+        [
+         "S102",
+         "Varsha",
+         "varsha@gmail.com",
+         "MCA"
+        ],
+        [
+         "S103",
+         "Rahul",
+         "rahul123@gmail.com",
+         "B.Tech"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the initial query tree and optimize the query tree using heuristic approach for the following query:"
+      },
+      {
+       "type": "text",
+       "md": "Find the names of all faculty members in the IT department who have taught a course in 2019, along with the titles of the courses that they taught. Refer the following schema structures."
+      },
+      {
+       "type": "text",
+       "md": "Faculty(ID, name, dept_name, salary)"
+      },
+      {
+       "type": "text",
+       "md": "Teaches(ID, course_id, sec_id, semester, year)"
+      },
+      {
+       "type": "text",
+       "md": "Course(course_id, title, dept_name, credits)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of a minimal cover (canonical cover) in the context of functional dependencies. Why is it important in database normalization?"
+      },
+      {
+       "type": "text",
+       "md": "Given the following set of functional dependencies (FDs) for a relation R(A, B, C, D, E):"
+      },
+      {
+       "type": "text",
+       "md": "F = { A → BC, B → D, A → B, AB → C, D → E }"
+      },
+      {
+       "type": "text",
+       "md": "Find the minimal cover for the set of FDs and show all steps clearly."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of Normalization in database design. Discuss its objectives and importance in reducing redundancy and anomalies."
+      },
+      {
+       "type": "text",
+       "md": "Given the following relation:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Student_ID",
+        "Student_Name",
+        "Course_ID",
+        "Course_Name",
+        "Instructor",
+        "Instructor_Phone"
+       ],
+       "rows": [
+        [
+         "S1",
+         "Anushka",
+         "C101",
+         "DBMS",
+         "Dr. Mehta",
+         "9876543210"
+        ],
+        [
+         "S2",
+         "Rahul",
+         "C102",
+         "OS",
+         "Dr. Sharma",
+         "9988776655"
+        ],
+        [
+         "S1",
+         "Anushka",
+         "C102",
+         "OS",
+         "Dr. Sharma",
+         "9988776655"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Perform normalization of the relation up to Third Normal Form (3NF), clearly showing each step and the resulting tables."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "refereeing the following Database schema."
+      },
+      {
+       "type": "text",
+       "md": "Employee(Fname, Minit, Lname, SSN, Bdate, Address, Sex, Salary, Sup_SSN,Dno)"
+      },
+      {
+       "type": "text",
+       "md": "Department(Dname, Dnumber, Mgr_SSN, Mgr_Start_date)"
+      },
+      {
+       "type": "text",
+       "md": "Dept_Locations( Dnumber, Dlocation)"
+      },
+      {
+       "type": "text",
+       "md": "Project( Pname, Pnumber, Plocation, Dnum)"
+      },
+      {
+       "type": "text",
+       "md": "Works_On( Essn, Pno, Hours)"
+      },
+      {
+       "type": "text",
+       "md": "Dependent (Essn, Dependent_Name, Sex, Bdate, Relationship)"
+      },
+      {
+       "type": "text",
+       "md": "Write the SQL Queries for the following"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": ". Retrieve the name and address of all employees who work for the 'Research' department."
+        },
+        {
+         "label": "(ii)",
+         "md": ". Make a list of all project numbers for projects that involve an employee whose last name is 'Smith', either as a worker or as a manager of the department that controls the project."
+        },
+        {
+         "label": "(iii)",
+         "md": ". List the names of managers who have at least one dependent."
+        },
+        {
+         "label": "(iv)",
+         "md": ". Find the sum of the salaries of all employees, the maximum salary, the minimum salary, and the average salary."
+        },
+        {
+         "label": "(v)",
+         "md": ". For each project, count how many employees works on it."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with example:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Alter command"
+        },
+        {
+         "label": "ii.",
+         "md": "How to add not null constraint"
+        },
+        {
+         "label": "iii.",
+         "md": "Drop and truncate"
+        },
+        {
+         "label": "iv.",
+         "md": "Rename"
+        },
+        {
+         "label": "v.",
+         "md": "Having clause"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between implicit and explicit cursors in PL/SQL. Under what situations would you prefer to use an explicit cursor? Write a PL/SQL program using an explicit cursor to display the names and salaries of all employees whose salary is greater than 50,000 from the table EMPLOYEES(emp_id, emp_name, salary)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the role of locking protocols in concurrency control. Describe the two-phase locking protocol and the strict two-phase locking protocol in detail."
+      },
+      {
+       "type": "text",
+       "md": "Using a suitable example, show how deadlock can occur under 2PL and explain one method to prevent or resolve it."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare different recovery techniques in ADBMS, such as:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Deferred Update"
+        },
+        {
+         "label": "-",
+         "md": "Immediate Update"
+        },
+        {
+         "label": "-",
+         "md": "Checkpoint-based Recovery"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is deadlock? Explain how wait-die and wait-wound protocols avoid deadlock and starvation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "An organization with multiple regional offices wants to decide whether to use a centralized or distributed database system."
+      },
+      {
+       "type": "text",
+       "md": "As a database architect, analyze the pros and cons of both approaches and recommend the most suitable one, justifying your answer based on data availability, communication cost, and system maintenance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define data fragmentation in the context of a distributed database system. How many types of fragmentation are possible for a relation, and what are they?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define query processing in a distributed database system. Explain its main phases:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Query decomposition"
+        },
+        {
+         "label": "-",
+         "md": "Data localization"
+        },
+        {
+         "label": "-",
+         "md": "Global optimization"
+        },
+        {
+         "label": "-",
+         "md": "Local optimization and execution"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "1d655dd3cd960196d6d5206eb2f4f23f882a11c8faef9febe96792c11bd8dcad"
+ }
+}

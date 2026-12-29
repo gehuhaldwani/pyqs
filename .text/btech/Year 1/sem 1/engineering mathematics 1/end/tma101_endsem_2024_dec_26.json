@@ -1,0 +1,324 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/engineering mathematics 1/end/tma101_endsem_2024_dec_26.pdf",
+  "sha256": "de1cc05038bb779f0ff60d34c4e7e6ed4aee856c5ee50a0daf754d0ccaa98645",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-101",
+  "subject": "Engineering Mathematics-I",
+  "course": "Bachelor of Technology",
+  "semester": 1,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": 26,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2x10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using elementary transformations, find the inverse of the matrix"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 0 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1 \\end{bmatrix}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Test the consistency of the following system of linear equations:"
+      },
+      {
+       "type": "math",
+       "tex": "2x+3y+4z=11, x+5y+7z=15, 3x+11y+13z=25."
+      },
+      {
+       "type": "text",
+       "md": "If consistent, find the solution."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the eigen values and corresponding eigen vectors for the matrix"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} -2 & 2 & -3 \\\\ 2 & 1 & -6 \\\\ -1 & -2 & 0 \\end{bmatrix}."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2x10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Verify Lagrange's mean value theorem for the following functions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$f(x) = 2x^2 - 10x + 29$ in $[2,7]$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$f(x) = \\sqrt{x^2 - 4}$ in $[2,4]$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and verify Rolle's theorem for the function $f(x) = (x-a)^m (x-b)^n$ in the interval $[a,b]$, where $m$ and $n$ are positive integers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the following limits:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$\\lim_{x \\to 0} \\frac{\\log(\\sin 2x)}{\\log(\\sin x)}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\lim_{x \\to 0} \\left(\\frac{1}{x}\\right)^{\\tan x}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2x10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u = \\tan^{-1}(x^2 + 2y^2)$, show that"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = \\sin 2u$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$x^2 \\frac{\\partial^2 u}{\\partial x^2} + 2xy \\frac{\\partial^2 u}{\\partial x \\partial y} + y^2 \\frac{\\partial^2 u}{\\partial y^2} = 2\\sin u \\cos 3u$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y = (\\sin^{-1} x)^2$, prove that $(1-x^2)y_{n+2} - (2n+1)xy_{n+1} - n^2 y_n = 0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the point upon the plane $ax+by+cz=p$ at which the function $f(x,y,z) = x^2+y^2+z^2$ has a minimum value and find this minimum value of $f$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2x10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that $\\beta(l,m) = \\frac{\\Gamma(l)\\Gamma(m)}{\\Gamma(l+m)}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Sketch the region bounded by the curves $y = x^2$ and $x+y=2$. Express the area of the given region as a double integral in two different ways and evaluate the area using any one way."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\int_{0}^{\\log 2} \\int_{0}^{x} \\int_{0}^{x+y} e^{x+y+z}\\,dxdydz$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2x10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Green's Theorem to evaluate $\\int_C (2x^2 - y^2)dx + (x^2 + y^2)dy$, where $C$ is the boundary of the area enclosed by the $x$-axis and the upper half of the circle $x^2 + y^2 = 1$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\oint_C \\overline{F}\\cdot d\\overline{r}$ by Stoke's Theorem, where $\\overline{F} = y^2\\hat{i} + x^2\\hat{j} - (x+z)\\hat{k}$ and $C$ is the boundary of triangle with vertices at $(0,0,0), (1,0,0)$ and $(1,1,0)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that $(y^2 - z^2 + 3yz - 2x)\\hat{i} + (3xz + 2xy)\\hat{j} + (3xy - 2xz + 2z)\\hat{k}$ is both solenoidal and irrotational."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "e51d37b76342c31f7eba1dc73a8c61bc36d8c9e3f3e4f7b3d3db39aa0df2a1b9"
+ }
+}

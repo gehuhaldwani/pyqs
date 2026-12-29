@@ -1,0 +1,347 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/data structures with c/end/tcs302_endsem_2023.pdf",
+  "sha256": "989677d59a8a9913db550d15298c4cb2a502cfe8b1efc75f98a053070dd2e1b1",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-302",
+  "subject": "Data Structure with ‘C’ language",
+  "course": "B.Tech (CSE)",
+  "semester": null,
+  "title": "END SEMESTER Examination 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b & c in each main question."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO3",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do mean by threaded binary tree? Apply right threading on the following tree"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        586,
+        63,
+        804,
+        602
+       ],
+       "alt": "binary tree with numbered nodes",
+       "image": "tcs302_endsem_2023-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by binary search tree? Write a ‘C’ function to create a binary search tree and then write another C function to count the nodes having left child only."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a singly linked list with a pointer P, at first node. Write a C function to input a number and search it in the linked list if number is found, update the linked list by deleting that node otherwise print number not found."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain multi-way search tree. Draw a B - tree of order 3 with following keys:"
+      },
+      {
+       "type": "text",
+       "md": "M,N,A,C,D,P,Q,E,F,R,G"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give name and apply the graph traversal technique on the given graph, so that the number of nodes between A to G are minimum."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        404,
+        150,
+        671,
+        672
+       ],
+       "alt": "undirected graph with labeled vertices",
+       "image": "tcs302_endsem_2023-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a single linked list; first node of the linked list is pointed by a pointer PTR. Write a C function to delete duplicate nodes in the linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by minimal spanning tree? Find minimal spanning tree from the given graph using Kurskal’s algorithm (show all steps)."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        159,
+        86,
+        532,
+        511
+       ],
+       "alt": "weighted undirected graph with labeled vertices",
+       "image": "tcs302_endsem_2023-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by a connected graph? Give linked representation and memory representation of following graph."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        575,
+        154,
+        884,
+        601
+       ],
+       "alt": "directed graph with labeled vertices",
+       "image": "tcs302_endsem_2023-fig4.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain hash collision with an example. Consider a hash table of size (m) 10. Using linear probing technique insert following keys 22,77,99,12,83,11,92,45 and 211 into the hash table."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO3",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain sorting and its types. Write a C function to sort the sequences of strings using Selection sort technique."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain sequential file organization and index sequential file organization with examples"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a circular linked. Write a c function to count total number of nodes in the circular linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw an expression tree using following expression $(A-B)*C + (D*E)+(F+G)^{\\wedge}H$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write advantages of an AVLtree. Draw an AVL tree with following keys:"
+      },
+      {
+       "type": "text",
+       "md": "18 13,10,8,15,17,20,26,25,27,16"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Dijkstra’s Algorithm, find the shortest distance from source vertex ‘A’ to remaining vertices in the following graph"
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        690,
+        134,
+        913,
+        784
+       ],
+       "alt": "weighted undirected graph with labeled vertices",
+       "image": "tcs302_endsem_2023-fig5.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Helium did not: p1: NSTRUCTIONS TO STUDENTS"
+  ],
+  "digest": "a67e547840938cbae65857f5e7c60fbba7a9a35f477919f68384cea4bbb8c899"
+ }
+}

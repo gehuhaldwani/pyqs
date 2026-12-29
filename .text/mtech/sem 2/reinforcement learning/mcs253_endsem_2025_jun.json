@@ -1,0 +1,299 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mtech/sem 2/reinforcement learning/mcs253_endsem_2025_jun.pdf",
+  "sha256": "36168fd7211d5ebafd762e2ee9ebd74198518750d2572aa7369f33125a1b401d",
+  "pages": 2
+ },
+ "paper": {
+  "code": "MCS-253",
+  "subject": "Reinforcement Learning",
+  "course": "M.Tech CSE Part-Time",
+  "semester": 2,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of the Perceptron Learning Algorithm. Derive the update rule and illustrate its convergence with a simple 2D dataset."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze how activation functions (Sigmoid, Tanh, ReLU) impact learning in MLPs. Compare their gradient behavior and suitability in deep architectures."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze the exploration-exploitation trade-off. How can techniques like $\\varepsilon$-decay or Boltzmann exploration help achieve a balance?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how the Deep Q-Network (DQN) differs from standard Q-learning. What role does the target network play in stabilizing learning?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simulate Q-Learning for a simple maze with 4 states and 2 actions each. Provide the Q-table updates for two episodes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the advantages of using Dueling DQN and Prioritized Experience Replay. How do they improve upon the original DQN?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the Vanilla Policy Gradient method. Why does it use log-likelihood gradients? Explain with the mathematical formula."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement the REINFORCE algorithm on a basic continuous action environment. Explain how the rewards affect the policy updates."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare PPO, TRPO, and DDPG in terms of stability, convergence speed, and real-world applicability. Which would you choose for robotics, and why?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Multi-Agent Reinforcement Learning (MARL)? Describe its challenges and potential applications."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a cooperative MARL setup where agents must share information to achieve a common goal (e.g., warehouse robots). Describe their communication strategy."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze how competition and cooperation affect policy learning in MARL. Support your answer with examples or simulations."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe how PPO improves upon traditional policy gradient methods. What problem does the clipped objective solve?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Train a PPO agent using the CleanRL library on a continuous control task (e.g., LunarLander-v2). Track the learning curve and interpret results."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the use of Reinforcement Learning from Human Feedback (RLHF) in sensitive applications like education or healthcare. What safeguards are necessary?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "6a1b47a4b4ee5c84b2050647b4bc4b382230f495b7903f2d7ff59b76d5f0e703"
+ }
+}

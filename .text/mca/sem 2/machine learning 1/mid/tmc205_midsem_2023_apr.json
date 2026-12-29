@@ -1,0 +1,233 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/machine learning 1/mid/tmc205_midsem_2023_apr.pdf",
+  "sha256": "40d3ceb200da7b5ae25ce9d482290efa13ccfe74630ecf286e58626795bf1bb7",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-205",
+  "subject": "Machine Learning with Python",
+  "course": "MCA",
+  "semester": 2,
+  "title": "Mid Semester Examination 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1-1/2 Hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the subquestions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the Machine Learning concept with a list of any five real-life applications of the Machine Learning. Normalize the following data using min-max normalization technique: $x=[7,12,15,23]$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The following grouped frequency distribution gives the annual wages of 200 employees in an engineering firm. Calculate mean, median, mode, Standard Deviation, Co-Variance, Correlation Co-Efficient of annual wages."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Wages Rs.",
+        "Number of employees"
+       ],
+       "rows": [
+        [
+         "5000 and less than 5500",
+         "4"
+        ],
+        [
+         "5500 and less than 6000",
+         "26"
+        ],
+        [
+         "6000 and less than 6500",
+         "133"
+        ],
+        [
+         "6500 and less than 7000",
+         "35"
+        ],
+        [
+         "7000 and less than 7500",
+         "2"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Also calculate the Z-test and t-Test score to evaluate the type of dataset given."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A Bank wants to decide whether a customer can be given a loan based on the two features related to the monthly salary of the customer and their account balance. So the model is based on two features where inputs range from 0 and 1 and y also has binary output of 0 and 1. Which regression model is best suited here."
+      },
+      {
+       "type": "table",
+       "head": [
+        "X1",
+        "X2",
+        "Y"
+       ],
+       "rows": [
+        [
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "0",
+         "0",
+         "1"
+        ],
+        [
+         "0",
+         "1",
+         "0"
+        ],
+        [
+         "1",
+         "1",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Based on feed Forward Neural Network, predict if it’s raining or not when following details have been given :"
+      },
+      {
+       "type": "text",
+       "md": "three inputs : x1, x2 and x3"
+      },
+      {
+       "type": "text",
+       "md": "x1 - day/night x2 - temperature"
+      },
+      {
+       "type": "text",
+       "md": "x3 - month"
+      },
+      {
+       "type": "text",
+       "md": "Let’s assume the threshold value to be 25, and if the output is higher than 25 then it will be raining, otherwise it’s a sunny day. Given a data tuple with inputs (x1, x2, x3) as (0, 12, 11), initial weights of the feedforward network (w1, w2, w3) as (0.1, 1, 1) and biases as (1, 0, 0)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly describe the KNN. Would you use KNN for large datasets."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q2: parts are not in order: b"
+  ],
+  "digest": "a9befcc0f04d37e5571282ab4a429f4fc934fd5df5bc1984fd74d22c8d1162f7"
+ }
+}

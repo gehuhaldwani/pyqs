@@ -1,0 +1,379 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 5/oop using cpp/tec506_endsem_2025_dec.pdf",
+  "sha256": "2f213e26eec83d8381aae654fa576f1229a67ffaa9e34cb6d38de623171fec85",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-506",
+  "subject": "Oop using C++",
+  "course": "B.Tech (ECE)",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b & c in each main question",
+  "Total marks in each main question is twenty.",
+  "Each subquestion question carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the requirement of namespaces in C++.Implement a C++ program to demonstrate the concept of nested namespaces."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a C++ program to create a class called Test with following members:"
+      },
+      {
+       "type": "text",
+       "md": "Data Members:"
+      },
+      {
+       "type": "text",
+       "md": "string str"
+      },
+      {
+       "type": "text",
+       "md": "Member Functions:"
+      },
+      {
+       "type": "text",
+       "md": "Void inputVal(string) : This member function will store value into str."
+      },
+      {
+       "type": "text",
+       "md": "void showVal() : This member function will print value of str"
+      },
+      {
+       "type": "text",
+       "md": "void checkVal() :This member function will check whether first and second last character of str string is equal or not."
+      },
+      {
+       "type": "text",
+       "md": "In main function create object of class Test and perform the above task."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Overload stream insertion << and stream extraction >> operator using friend function only"
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Classify different types of inheritance with the help of a neat diagram. Can private members of the base class be accessed by the derived class? If yes, how?"
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Exception in C++? How it is handled in C++. Describe all the keywords involved in exception handling by implementing it with a C++ Program."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a C++ program to overload post increment ++ operator."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement by creating a class called 'Time' that has three integer data members for hours, minutes and seconds. Define a member function to read the values, member function to add time, member function to display time in HH:MM:SS format."
+      },
+      {
+       "type": "text",
+       "md": "Implement a C++ program to create two time objects, add them and display the results in HH:MM:SS format."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is multiple inheritance? When does an ambiguity arises in multiple inheritance? How it can be resolved?"
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the requirement of using friend function. Develop a C++ program to swap the value of data members present in two different classes with the help of friend function."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is “this” pointer? Give an example to illustrate the use of it in C++."
+        },
+        {
+         "label": "(ii)",
+         "md": "Differentiate between static member and instance member."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a class named TestData with following description:"
+      },
+      {
+       "type": "text",
+       "md": "Data Members"
+      },
+      {
+       "type": "text",
+       "md": "private int num1,num2`"
+      },
+      {
+       "type": "text",
+       "md": "Constructor TestData(int,int) Constructor will store value in num1,num2."
+      },
+      {
+       "type": "text",
+       "md": "member function void buzzno( ) →This member function will find buzz number between num1 and num2"
+      },
+      {
+       "type": "text",
+       "md": "Note: Condition for buzz number are (i) Divisible by 7 or"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Last digit is 7 or (iii) Sum of digit is 7"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create an abstract class ValidateData with following pure virtual function:"
+      },
+      {
+       "type": "text",
+       "md": "virtual void checkdata(string)=0;"
+      },
+      {
+       "type": "text",
+       "md": "Create a class Person which inherits abstract class ValidateData and override the function."
+      },
+      {
+       "type": "text",
+       "md": "void checkdata(String) method will check whether all alphabets are in uppercase or not.."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between virtual function and pure virtual function in C++? Explain with the help of C++ program."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a C++ program to read the content from a file and again write the same content in another file. Assume the name of source file is myfile.txt and destination file name is dest.txt."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with the help of proper C++ program the concept of function template and class template in C++."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "b8c8ffb926d345996a7b0d3e7063a7bfbc1cab3a1b929e8bbbbef8a6ffb212b1"
+ }
+}

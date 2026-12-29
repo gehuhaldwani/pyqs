@@ -1,0 +1,304 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/oops with cpp/mid/tcs307_midsem_2025_nov.pdf",
+  "sha256": "72dfb5890cc1128046b9057a1cc1fb6c85082d4887d40f7fae89fc75be03c65a",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-307",
+  "subject": "Object Oriented Programming With C++",
+  "course": "B.Tech(CSE))",
+  "semester": 3,
+  "title": "B.Tech (CSE) Mid Semester Examination, Nov, 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "1.5 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Object-Oriented Programming paradigm. Discuss how encapsulation, abstraction, inheritance, and polymorphism make C++ superior to procedural languages like C."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C++ program demonstrating **function overloading** for finding the area of a circle, rectangle, and triangle."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume you have two functions with the same name but defined in different namespaces. Both are required in your current program. Write programs that solve this scenario using all possible approaches."
+      },
+      {
+       "type": "text",
+       "md": "Example:"
+      },
+      {
+       "type": "text",
+       "md": "Define two show() functions in different namespaces with your own definitions. Demonstrate how both can be accessed in a single program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a C++ program that removes a specific character from a given string and returns the updated string."
+      },
+      {
+       "type": "text",
+       "md": "**Example:**"
+      },
+      {
+       "type": "text",
+       "md": "Input: computer science is the future"
+      },
+      {
+       "type": "text",
+       "md": "Output: compuer science is he fuure"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are **constructors** and **destructors**? Write a C++ program to demonstrate **default**, **parameterized**, and **copy constructors** in the same class."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "A class TelCall calculates the monthly phone bill of a consumer. Some of the members of the class are given below:"
+    },
+    {
+     "type": "text",
+     "md": "**Class name:** TelCall"
+    },
+    {
+     "type": "text",
+     "md": "**Data members:** phno (Phone Number), sname (Subscriber Name), n (Number of calls made), and amt (Bill amount)."
+    },
+    {
+     "type": "text",
+     "md": "**Member functions:**"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "-",
+       "md": "TelCall() – Parameterized constructor to assign values to data members."
+      },
+      {
+       "label": "-",
+       "md": "void compute() – Calculates the phone bill amount based on the slabs given below."
+      },
+      {
+       "label": "-",
+       "md": "void display() – Displays the details in a specified format."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Number of Calls",
+      "Rate"
+     ],
+     "rows": [
+      [
+       "1 – 100",
+       "₹500 rental charge only"
+      ],
+      [
+       "101 – 200",
+       "₹1.00 per call + rental charge"
+      ],
+      [
+       "201 – 300",
+       "₹1.20 per call + rental charge"
+      ],
+      [
+       "Above 300",
+       "₹1.50 per call + rental charge"
+      ]
+     ]
+    }
+   ],
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a class named Student that includes data members for name, age, and section."
+      },
+      {
+       "type": "text",
+       "md": "In the same class, overload the binary subtraction (-) operator (using a member function) to find the **age difference** between two students."
+      },
+      {
+       "type": "text",
+       "md": "**Example:**"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "Student s1(\"Nitin\", 30, \"A\");\nStudent s2(\"Amit\", 25, \"B\");\nStudent s3 = s1 - s2;\ns3.ageGap();"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "In a banking application, each customer's account details such as **Account Number**, **Customer Name**, and **Account Balance** need to be displayed and entered efficiently."
+      },
+      {
+       "type": "text",
+       "md": "To simplify input and output operations for the Account class, overload the **insertion (<<)** and **extraction (>>)** operators using **friend functions**."
+      },
+      {
+       "type": "text",
+       "md": "Write a C++ program to demonstrate these overloaded operators for at least **two accounts**."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an **inline function**? Explain its **advantages**, **disadvantages**, and **restrictions**. Write an example program demonstrating its use."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the **advantages** of using static data members and static member functions in a class. Write a short C++ program to show their use in counting the number of objects created."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [
+   "Q3: has 1 parts, every other question has 2",
+   "Q3: parts are not in order: b"
+  ],
+  "digest": "d97196d81d493c764ef91671dbf1a63ceb805be4006139ab637ecbec5bbca2a3"
+ }
+}

@@ -1,0 +1,323 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 5/digital signal processing/tec502_endsem_2025_dec.pdf",
+  "sha256": "32a8016513f2fca1542651b52215337baf865b6db21fa3f93693333f96db4684",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-502",
+  "subject": "Digital Signal Processing",
+  "course": "B.Tech.",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Prove the “Circular Time Shifting” and Circular Time Reversal Property” of DFT"
+        },
+        {
+         "label": "ii)",
+         "md": "Explain the “Associative” and “Distributive” property of the LTI systems. Determine the impulse response for the cascade of LTI systems having impulse responses:"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "h_1(n)=\\left(\\frac{1}{2}\\right)^n u(n)\\quad and\\quad h_2(n)=\\left(\\frac{1}{4}\\right)^n u(n)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the “Convolution Property” of DTFT. Determine the DTFT and Energy Density Spectrum of the sequence:"
+      },
+      {
+       "type": "math",
+       "tex": "x(n)=\\begin{cases}A; & 0\\le n\\le L-1\\\\0; & Otherwise\\end{cases}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and proof the “Sampling Theorem”."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain and proof the efficient computation of the DFT of two real sequences. Also compute 4- point DFT of the sequence $x(n) = \\{1,2, 3, 4\\}$; using DITFFT Algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove Decimation- in-Frequency Radix -2 FFT (DIFFFT) algorithm and draw its flow graph for 8- point. Also explain how it has less computational complexity than direct method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute the Inverse DFT for the following using FFT algorithm:"
+      },
+      {
+       "type": "math",
+       "tex": "X(k)=\\{\\underset{\\uparrow}{20}, -5.828-j2.414, 0, -0.172-j0.414,0, -0.172+j0.414, 0, -5.828+j2.414\\}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Proof the “Lattice Structure” for FIR digital filter."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the Direct Form I & II realization of the following systems:"
+      },
+      {
+       "type": "text",
+       "md": "I. $H(z)=\\frac{0.28z^2+0.319z+0.04}{0.5z^3+0.3z^2+0.17z-0.2}$"
+      },
+      {
+       "type": "text",
+       "md": "II. $y(n)=-0.1y(n-1)+0.2y(n-2)+3x(n)+3.6x(n-1)+0.6x(n-2)$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove and draw the structure for linear phase FIR Filter for M Odd. Determine and draw the Cascade and linear phase realization of FIR filter, whose system function is:"
+      },
+      {
+       "type": "math",
+       "tex": "H(z)=(1+0.5z^{-1}+z^{-2})(1+0.25z^{-1}+z^{-2})"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the ‘Impulse Invariant Transformation Technique’ for design of IIR Filter."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "The desired response of low- pass filter is"
+      },
+      {
+       "type": "math",
+       "tex": "H_d(e^{j\\omega})=e^{-j3\\omega}; -3\\pi/4<\\omega<3\\pi/4"
+      },
+      {
+       "type": "math",
+       "tex": "=0; otherwise"
+      },
+      {
+       "type": "text",
+       "md": "Determine $H(e^{j\\omega})$ for $M = 7$; if window function is Hamming window"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the design steps of “Chebyshev filter”."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the advantages of ‘multirate signal processing’? Explain with proof the ‘Decimation’ process of the signal. Explain the application of DSP in audio signal."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use the bilinear transformation to convert analog filter with system function"
+      },
+      {
+       "type": "math",
+       "tex": "H(s)=\\frac{s+0.1}{(s+0.1)^2+9}"
+      },
+      {
+       "type": "text",
+       "md": "into digital IIR filter. The digital filter should have a resonant frequency of $\\omega_r=\\pi/4$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is “Gibbs phenomenon”? Why this phenomenon is developed in rectangular window and it is eliminated or reduced? Compare the merits and demerits of rectangle window with other windows."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "bca565911bcec1574aa66e2f6dc9821cbd28389e3275138a3239d52b98f4bf2c"
+ }
+}

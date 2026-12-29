@@ -1,0 +1,390 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/design and analysis of algorithms/end/tcs409_endsem_2025_jun_10.pdf",
+  "sha256": "79afc27fa401f4b3d15136a62893079489c9a434dfb31854df44a70b3fc942dc",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-409",
+  "subject": "Design and Analysis of Algorithms",
+  "course": "B. Tech IV",
+  "semester": null,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": 10,
+  "set": null,
+  "time": "3-hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question are 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following Recurrence relation:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(A)",
+         "md": "$T(n) = 36T(n/6) + n^2$"
+        },
+        {
+         "label": "(B)",
+         "md": "$T(n) = \\sqrt{2}T(n/2) + \\log n$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the code to solve Tower of Hanoi and find its complexity using recurrence relation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to implement Binary search recursively. How is binary search different from linear search? Discuss the best- and worst-case time complexities for both algorithms."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider an empty max heap, insert the following keys in the given order:"
+      },
+      {
+       "type": "text",
+       "md": "19, 22, 5, 17, 86, 13, 44, 53, 80"
+      },
+      {
+       "type": "text",
+       "md": "Show each step clearly and circle the final max heap."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Kruskal’s algorithm on the following graph, show each step clearly."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        611,
+        227,
+        828,
+        698
+       ],
+       "alt": "weighted graph",
+       "image": "tcs409_endsem_2025_jun_10-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to implement DFS using adjacency list?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "void dfs(int src, vector<vector<int>> adj){\n             //your code here\n      }"
+      },
+      {
+       "type": "text",
+       "md": "Is topological sort same as DFS? Support your answer with a suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by in-place sorting, stable sorting, external sorting, and online sorting? Explain with proper example of at least one algorithm in each of the above-mentioned sorting type."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Give the difference between fractional knapsack and 0/1 knapsack. Solve the given instance using fractional and 0/1 knapsack both for capacity = 6."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Item",
+        "Weight",
+        "Value"
+       ],
+       "rows": [
+        [
+         "1",
+         "3",
+         "9"
+        ],
+        [
+         "2",
+         "2",
+         "6"
+        ],
+        [
+         "3",
+         "1",
+         "5"
+        ],
+        [
+         "4",
+         "5",
+         "14"
+        ],
+        [
+         "5",
+         "4",
+         "4"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm for insertion sort. Explain its working with an example. Why is insertion sort a better choice than quick sort for an almost sorted array?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Rabin Karp Algorithm? Explain its working with an example. How is Rabin Karp Algorithm different from naïve string-matching algorithm?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How will you find a cycle in a graph using disjoint set data structure? Explain with a help of a suitable example and write the algorithm for the same."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Bellman Ford algorithm with code. Differentiate between Bellman Ford and Djikstra."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain P, NP, NP-hard and NP-Complete with proper examples. Using a diagram show the relation among these classes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Hashing. Consider a hash table using hash function $h(x) = x \\mod 11$, insert the following keys in order (36, 55, 90, 69, 101, 19, 22, 60). Draw the resulting hash table for:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Linear probing"
+        },
+        {
+         "label": "(ii)",
+         "md": "Quadratic probing"
+        },
+        {
+         "label": "(iii)",
+         "md": "Chaining"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Complete the following function for calculating minimum no. of operation for matrix chain multiplication using dynamic programming."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int matrixChainMultiplication(int *p, int i, int j);"
+      },
+      {
+       "type": "text",
+       "md": "p is the array having information about dimensions of matrices, $i = 1$ and $j = n-1$ where n is the number of matrices."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "2e92751c29d5c0b3b1c7370be696643c5e2ded4c72a7995c278d51748c4fa3a3"
+ }
+}

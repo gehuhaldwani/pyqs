@@ -1,0 +1,249 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/security audit and compliance 2/mid/tcs795_midsem_2025_nov_25.pdf",
+  "sha256": "9a97e4cbae34e6ea3d52e7c3abe8a8cdb2a20ceee618f9dd662c0566a8d050e5",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-795",
+  "subject": "Security Audit & Compliance-II",
+  "course": "BTech",
+  "semester": 7,
+  "title": "Mid - Term Evaluation (odd) Semester Examination Sept 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": 25,
+  "set": null,
+  "time": "1.5-hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Demonstrate the use of SSL in securing an online shopping website. Compare and contrast the OSI Model with the TCP/IP Model in terms of architecture and real-world use."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show with an example how Digital Signatures are used in verifying electronic documents. Also explain the role of a Message Digest in this process."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the effectiveness of the Zero Trust Security Model in modern organizations. In your answer, discuss the core principles of Zero Trust policy such as “Never Trust, Always Verify,” least privilege access, micro-segmentation, and continuous monitoring. Provide suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe how PKI ensures authentication, confidentiality, and integrity, and illustrate with an example how PKI is applied in securing online banking transactions. Finally, evaluate the strengths and limitations of PKI in modern cybersecurity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply TCP and UDP concepts to identify which protocol would be more suitable for:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Online video streaming"
+        },
+        {
+         "label": "-",
+         "md": "File transfer"
+        },
+        {
+         "label": "-",
+         "md": "Voice over IP (VoIP)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a Firewall. Explain the different types of firewalls. Analyze the advantages and disadvantages of using on-premises device firewalls versus cloud-based firewall services in terms of cost, scalability, and security."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare network-based vs host-based IDS/IPS."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose an organization is facing repeated SQL injection attacks. Show how signature-based and anomaly-based systems would detect it differently."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a secure enterprise architecture that combines firewalls, IDS/IPS, and VPNs (IPSec/SSL) for protecting a multinational organization."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the effectiveness of Virtual Private Networks (VPNs) in securing modern remote work environments. In your answer, discuss how VPNs provide confidentiality, integrity, authentication, and secure tunneling for data transmission over untrusted networks such as public Wi-Fi."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "5a6e2621187d4b99fc807c27ff65ce13477b4064310b2d6fe449b6b56e964d7c"
+ }
+}

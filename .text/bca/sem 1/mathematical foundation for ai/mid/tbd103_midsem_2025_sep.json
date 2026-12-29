@@ -1,0 +1,396 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/mathematical foundation for ai/mid/tbd103_midsem_2025_sep.pdf",
+  "sha256": "db869f7a16102284d26484318a9286a1c2e0e9e1c9c3a2a1e8cfc068d74089a4",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBD-103",
+  "subject": "Mathematical Foundation for AI,",
+  "course": "BCA AI&DS",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with Examples."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Singleton Set,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Power Set,"
+        },
+        {
+         "label": "(iii)",
+         "md": "Equality of Sets,"
+        },
+        {
+         "label": "(iv)",
+         "md": "Equivalent Sets,"
+        },
+        {
+         "label": "(v)",
+         "md": "Complement of a Set."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $U = \\{0, 1, 2, 3, 4, 5, 6, 7\\}$, $A = \\{0, 2, 4, 6\\}$, $B = \\{1, 3, 5, 7\\}$, and $C = \\{0, 3, 6\\}$."
+      },
+      {
+       "type": "text",
+       "md": "Then find,"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A \\cup B$,"
+        },
+        {
+         "label": "(ii)",
+         "md": "$B \\cap C$,"
+        },
+        {
+         "label": "(iii)",
+         "md": "$B^C$, where $B^C$ denotes the complement of set B,"
+        },
+        {
+         "label": "(iv)",
+         "md": "$A - B$,"
+        },
+        {
+         "label": "(v)",
+         "md": "$A \\Delta B$, where $\\Delta$ is the symmetric Difference of two sets A and B."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the Venn Diagram for the following sets."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(A \\cup B) - (A \\cup C)$,"
+        },
+        {
+         "label": "(ii)",
+         "md": "$A^C \\cap B^C$, Where $A^C$ and $B^C$ denotes the complement of set A and B,"
+        },
+        {
+         "label": "(iii)",
+         "md": "$A - (B \\cup C)$,"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(A - B) \\cap (A - C)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $A = \\{\\emptyset, b\\}$, Construct the following sets;"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A - \\emptyset$,"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\{\\emptyset\\} - A$,"
+        },
+        {
+         "label": "(iii)",
+         "md": "$A \\cup P(A)$,"
+        },
+        {
+         "label": "(iv)",
+         "md": "$A \\cap P(A)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If A and B are any two sets, then prove the following Identity."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(A \\cup B)^C = A^C \\cap B^C$,"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(A \\cap B)^C = A^C \\cup B^C$."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Where $A^C$ and $B^C$ denotes the complement of set A and B."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Cartesian product of sets. If $A = \\{1, 2, 3\\}$ and $B = \\{2, 3\\}$, prove that $A \\times B \\neq B \\times A$. Also find $n(A \\times B)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between relations and functions? Give an example in support of your answer. Also, explain with an example."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Reflexive Relation,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Symmetric Relation,"
+        },
+        {
+         "label": "(iii)",
+         "md": "Transitive Relation."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a function? Explain and define the following terms:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "One-to-One Function (or Injective Function),"
+        },
+        {
+         "label": "(ii)",
+         "md": "Onto Function (or Bijective Function),"
+        },
+        {
+         "label": "(iii)",
+         "md": "Inverse Function."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Fibonacci sequence,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Ackermann's Function,"
+        },
+        {
+         "label": "(iii)",
+         "md": "Characteristic function,"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "List all possible functions $X = \\{a, b, c\\}$ to $Y = \\{0, 1\\}$ and indicate in each case whether the function is One-to-One and Onto. How many functions are there from $X$ to $Y$ and $Y$ to $X$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "c1ca785e79012dee93339eb588e67d29980eb4a8104ab0e0e589cd5231c8eb51"
+ }
+}

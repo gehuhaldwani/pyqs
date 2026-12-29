@@ -1,0 +1,250 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/engineering mathematics 1/mid/tma101_midsem_2025_sep_18.pdf",
+  "sha256": "66e0f594306745362c8682ac11b257abfa0dd4676deccd465287cd3f540655fb",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-101",
+  "subject": "Engineering Mathematics-I",
+  "course": "B.Tech",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": 18,
+  "set": null,
+  "time": "1.5 Hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the rank of the matrix A, by reducing it to Normal form."
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 1 & 3 & 4 & 2 \\\\ 2 & -1 & 3 & 2 \\\\ 3 & -5 & 2 & 2 \\\\ 6 & -3 & 8 & 6 \\end{bmatrix}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find for what values of $\\lambda$ and $\\mu$, the system of linear equations:"
+      },
+      {
+       "type": "math",
+       "tex": "x + y + z = 6,"
+      },
+      {
+       "type": "math",
+       "tex": "x + 2y + 5z = 10,"
+      },
+      {
+       "type": "math",
+       "tex": "2x + 3y + \\lambda z = \\mu,"
+      },
+      {
+       "type": "text",
+       "md": "has (i) a unique solution (ii) no solution (iii) infinite solutions."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Cayley-Hamilton theorem, find the inverse of the matrix $A = \\begin{bmatrix} 4 & 3 & 1 \\\\ 2 & 1 & -2 \\\\ 1 & 2 & 1 \\end{bmatrix}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Eigen values and Eigen vectors of the matrix $A = \\begin{bmatrix} 2 & -1 & 1 \\\\ -1 & 2 & -1 \\\\ 1 & -1 & 2 \\end{bmatrix}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the following matrix is Skew-Hermitian matrix"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} -i & 3+3i & -2-i \\\\ -3+3i & 0 & 3-4i \\\\ 2-i & -3-4i & -2i \\end{bmatrix}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\lim_{x \\to 0} \\left(\\frac{\\tan x}{x}\\right)^{1/x}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that $\\frac{b-a}{1+b^2} < \\tan^{-1} b - \\tan^{-1} a < \\frac{b-a}{1+a^2}, 0 < a < b$. Hence, show that $\\frac{\\pi}{4} + \\frac{3}{25} < \\tan^{-1} \\frac{4}{5} < \\frac{\\pi}{4} + \\frac{1}{6}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the maximum and minimum value of the function $y = \\sin x(1 + \\cos x)$ in $(0, \\pi)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y = (\\sin^{-1} x)^2$, prove that"
+      },
+      {
+       "type": "math",
+       "tex": "y_n(0) = 0, \\qquad \\text{for } n \\text{ odd and}"
+      },
+      {
+       "type": "math",
+       "tex": "y_n(0) = 2.2^2.4^2.6^2 \\dots (n-2)^2, \\quad n \\neq 2 \\text{ for } n \\text{ even.}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Maclaurin's series for the function $f(x) = (1+x)^m$ where $m$ is not necessarily an integer and hence, use your answer to find the expansion of $\\frac{1}{\\sqrt{1-x^2}}$ up to the term in $x^6$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "3d4624c8da918b793ea39ea2a41edc7deaa5773650f509fafa890d7862378adf"
+ }
+}

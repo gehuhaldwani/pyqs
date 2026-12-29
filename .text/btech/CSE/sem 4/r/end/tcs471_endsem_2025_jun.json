@@ -1,0 +1,354 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/r/end/tcs471_endsem_2025_jun.pdf",
+  "sha256": "317f11147fcae14c67454acec1ae5ba636f61e39119ed9f89b032db8ad45156a",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-471",
+  "subject": "Statistical Data Analysis with R",
+  "course": "B.TECH CSE (AI/ML SPECIALIZATION)",
+  "semester": 4,
+  "title": "End Term (Even) Semester Examination June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is **statistical inference**? Explain with an example how it's used in data analysis. Additionally, calculate the **mean, median, and mode** for:"
+      },
+      {
+       "type": "text",
+       "md": "28, 30, 32, 28, 35, 30, 28, 40"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between **population** and **sample**. Why is sampling used in statistics?"
+      },
+      {
+       "type": "text",
+       "md": "Also, calculate the **standard deviation** when the marks obtained by 6 students are:"
+      },
+      {
+       "type": "text",
+       "md": "45, 55, 50, 60, 40, 65"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define **prediction error** in statistics."
+      },
+      {
+       "type": "text",
+       "md": "Find the **mean using direct method** for the data:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Class Intervals:",
+        "10–20",
+        "20–30",
+        "30–40",
+        "40–50"
+       ],
+       "rows": [
+        [
+         "Frequencies:",
+         "5",
+         "10",
+         "6",
+         "4"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Explain **Bernoulli and Binomial distributions** with examples."
+        },
+        {
+         "label": "ii.",
+         "md": "A card is drawn from a well-shuffled pack. Find the probability that it is:"
+        },
+        {
+         "label": "(i)",
+         "md": "not a face card"
+        },
+        {
+         "label": "(ii)",
+         "md": "a red card"
+        },
+        {
+         "label": "(iii)",
+         "md": "a king"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "A fair coin is tossed 5 times."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Find the probability of getting: (i) at least 1 head (ii) exactly 3 heads"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "ii.",
+         "md": "Define **outliers**. Why is it important to detect them during data analysis?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "What is meant by **correlation and covariance**? Explain the difference with examples."
+        },
+        {
+         "label": "ii.",
+         "md": "Calculate the **covariance** if: $r = 0.8, \\sigma_x = 4, \\sigma_y = 5$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the **basic components of R programming**. Write steps to **install R and load a package** with example code."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "How can you **import a CSV file into R**? Show the function and explain the parameters."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the use of **data exploration** in R with examples like summary(), str() and head()."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain **different data structures in R**. Illustrate with examples: vector, list, matrix, dataframe."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an R program to **merge and reshape two data frames**."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "How does a **control structure (if-else / for loop)** work in R? Give a real-world example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5",
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an R function that takes a list of numbers and returns the **mean and median**."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a **boxplot** and a **bar chart** for student marks using R"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain **t-test and chi-square test** with R functions and simple examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "af6e3726620ae1ef1964ffe8115c6ebfcc8178bc3df68edb3bef4a69fe18c0df"
+ }
+}

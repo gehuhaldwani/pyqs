@@ -1,0 +1,250 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 3/advance engineering mathematics/bsc301_midsem_2025_sep.pdf",
+  "sha256": "8620eee6d2738cfffd91c2ec10397137094659cb94a9ad49d3dd67c94bb7513e",
+  "pages": 2
+ },
+ "paper": {
+  "code": "BSC-301",
+  "subject": "Advanced Engineering Mathematics",
+  "course": "B.Tech. ECE",
+  "semester": 3,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier series expansion of the function"
+      },
+      {
+       "type": "math",
+       "tex": "f(x)=x^2,\\quad -2\\leq x\\leq 2."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier sine series of the function"
+      },
+      {
+       "type": "math",
+       "tex": "f(x)=\\begin{cases}x^2,&0<x<1\\\\1,&1\\leq x<2\\end{cases}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the inverse Z transform of $F(z)$, where $F(z)$ is given by"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{7z-11z^2}{(z-1)(z-2)(z+3)}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following difference equation using Z transform"
+      },
+      {
+       "type": "math",
+       "tex": "y_{n+2}+5y_{n+1}+4y_n=2^n,\\quad y_0=1,y_1=-4."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the function $f(z)=\\sin z$ is analytic in the finite z-plane. Hence obtain its derivative."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that $f(z)=\\bar z$ is continuous at $z=0$ but not differentiable at $z=0$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the function $u(x,y)=x^2-y^2$ is harmonic function. Also find the analytic function $f(z)=u(x,y)+iv(x,y)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\int_C(z^2+3z)dz$ along"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "the straight line from $(2,0)$ to $(0,2)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "the straight lines $(2,0)$ to $(2,2)$ and then from $(2,2)$ to $(0,2)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Verify Cauchy’s integral theorem for $z^2$ taking over boundary of rectangle with vertices $-1,1,1+i$ and $-1+i$ in counter-clockwise direction."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate using Cauchy Integral formula:"
+      },
+      {
+       "type": "text",
+       "md": "$\\int_C\\frac{e^{2z}}{z(1+z)^4}dz$, C: the circle $|z|=2$ oriented counter-clockwise."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "a725cc647e8bad818c4912f6723f23990088227fb91dc376e74c2e36307c0615"
+ }
+}

@@ -1,0 +1,398 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/operating system/end/tbc203_endsem_2024_jun.pdf",
+  "sha256": "9de669ac3d3639e709459a7c322766d4ce38eac4b2de770a812726c61ed02f95",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-203",
+  "subject": "Introduction to Operating System",
+  "course": "BCA",
+  "semester": 2,
+  "title": "End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hour's",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory.",
+  "Answer any two sub questions among a, b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the operations performed by operating systems, including process management, memory management, storage management, and protection/security mechanisms."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain various design structures, which can be used in the design of operating system and explain any two of them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of system calls and their role in facilitating communication between user programs and the operating system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the concept of a process in operating systems, including its components and characteristics. Explain the lifecycle of a process and the transitions between different states."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define interprocess communication and its importance in multitasking environments. Discuss the advantages and disadvantages of different IPC mechanisms, including message passing and shared memory"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast different multithreading models, including one-to-one, many-to-one, and many-to-many threading models. Discuss the advantages and disadvantages of each model in terms of performance, resource utilization, and portability."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the critical-section problem and its significance in concurrent programming. Explain how race conditions can occur when multiple processes or threads access shared resources concurrently."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe Peterson's solution to the critical-section problem. Explain how Peterson's algorithm ensures mutual exclusion by using turn variables and flags."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss different types of semaphores, including binary semaphores and counting semaphores. Explain how each type of semaphore can be used to implement synchronization patterns such as mutual exclusion, producer-consumer, and reader-writer."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following system with four processes:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival Time",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "$P_1$",
+         "0",
+         "8"
+        ],
+        [
+         "$P_2$",
+         "1",
+         "4"
+        ],
+        [
+         "$P_3$",
+         "2",
+         "9"
+        ],
+        [
+         "$P_4$",
+         "3",
+         "5"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "What is the average waiting time and average turn-around time for the system using the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "FCFS Scheduling Algorithm."
+        },
+        {
+         "label": "ii.",
+         "md": "Non-Preemptive SJF Algorithm"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "iii Preemptive SJF Algorithm"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss different approaches for handling deadlocks in operating systems, including deadlock prevention, deadlock avoidance, deadlock detection, and recovery from deadlock."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the banker's algorithm for safe allocation. Consider the following snapshot of a system with three processes and three resource types:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Allocated: $R_1$",
+        "Allocated: $R_2$",
+        "Allocated: $R_3$",
+        "Maximum: $R_1$",
+        "Maximum: $R_2$",
+        "Maximum: $R_3$",
+        "Available: $R_1$",
+        "Available: $R_2$",
+        "Available: $R_3$"
+       ],
+       "rows": [
+        [
+         "$P_1$",
+         "2",
+         "2",
+         "3",
+         "3",
+         "6",
+         "8",
+         "7",
+         "7",
+         "10"
+        ],
+        [
+         "$P_2$",
+         "2",
+         "0",
+         "3",
+         "4",
+         "3",
+         "3",
+         "",
+         "",
+         ""
+        ],
+        [
+         "$P_3$",
+         "1",
+         "2",
+         "4",
+         "3",
+         "4",
+         "4",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "What is the content of Need matrix?"
+        },
+        {
+         "label": "ii.",
+         "md": "What are the total numbers of resources of types $R_1, R_2, R_3$."
+        },
+        {
+         "label": "iii.",
+         "md": "Is the current allocation state safe?"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "iv Would the request from $P_2 <1,0,0>$ be granted in the current system?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain demand paging and its role in virtual memory management. Discuss how demand paging allows processes to be loaded into main memory on demand, as opposed to being loaded in their entirety."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define paging and its role in memory management. Explain how paging divides main memory and processes into fixed-size blocks called pages."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "How many page faults would occur for the following reference string for 4-page frames using LRU and using FIFO algorithm."
+      },
+      {
+       "type": "text",
+       "md": "1,2,3,4,5,5,3,4,1,6,7,8,7,8,9,7,8,9,5,4,5,4,2"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "0294083d45bf20432dca4ecac333cdb56c36e0a6c84b9d01a9b5ed56273508ea"
+ }
+}

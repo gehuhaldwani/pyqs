@@ -1,0 +1,420 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/dbms/end/tcs503_endsem_back_2025_jul_3.pdf",
+  "sha256": "72e5df053476ddd22e94335a2c2a4d018d6428eed08e94f2932da4fd27501267",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-503",
+  "subject": "Database management System",
+  "course": "BTech CSE",
+  "semester": 5,
+  "title": "BACK -End Semester Examination 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2025,
+  "month": "jul",
+  "day": 3,
+  "set": null,
+  "time": "3 Hour’s",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory.",
+  "Answer any two sub questions among a,b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define data Independence in RDBMS. Differentiate between physical and logical data independence"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the three levels of database architecture."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the components of DBMS with a neat diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Functional dependencies and their role in normalization."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain JOINs in SQL with examples (INNER, LEFT, RIGHT, FULL)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If two transactions access the same data but do not write to it, do we need concurrency control? Explain."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "$AB \\rightarrow C$"
+      },
+      {
+       "type": "text",
+       "md": "$C \\rightarrow D$"
+      },
+      {
+       "type": "text",
+       "md": "$D \\rightarrow A$"
+      },
+      {
+       "type": "text",
+       "md": "List the candidate keys of the relation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define integrity constraints. Differentiate between entity integrity and referential integrity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "List the Armstrong Axioms for the functional dependencies. Explain with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "For a relation $R(A, B, C, D, E, F)$ with the FDs $F = \\{AB \\rightarrow C, C \\rightarrow A, BC \\rightarrow D, ACD \\rightarrow B, BE \\rightarrow C, CE \\rightarrow FA, CF \\rightarrow BD, D \\rightarrow E\\}$."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Describe and canonical cover for F."
+        },
+        {
+         "label": "ii.",
+         "md": "Write prime and non-prime attributes."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following table Employee."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Emp_id",
+        "Emp_name",
+        "deptt."
+       ],
+       "rows": [
+        [
+         "101",
+         "Abhay",
+         "CSE"
+        ],
+        [
+         "102",
+         "Binod",
+         "IT"
+        ],
+        [
+         "103",
+         "Chirag",
+         "CSE"
+        ],
+        [
+         "104",
+         "Devesh",
+         "CSE"
+        ],
+        [
+         "105",
+         "Ena",
+         "IT"
+        ],
+        [
+         "106",
+         "Faizal",
+         "MCA"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Display output based on following query:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "SELECT deptt,count(*) from Employee GROUP BY deptt."
+        },
+        {
+         "label": "ii.",
+         "md": "SELECT Emp_name from Employee where deptt. IN (SELECT deptt from Employee GROUP BY deptt having count(*)<2)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain 3NF and BCNF. How 3NF is differentiate between BCNF."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider following relation:"
+      },
+      {
+       "type": "text",
+       "md": "Student (student_name, S_id, student_city)"
+      },
+      {
+       "type": "text",
+       "md": "Course (c_id, s_id, course_name, course_instructor)"
+      },
+      {
+       "type": "text",
+       "md": "Write SQL queries for the above relation:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Create STUDENT and COURSE table with s_id as primary key in student table."
+        },
+        {
+         "label": "ii.",
+         "md": "Create a foreign key using both tables."
+        },
+        {
+         "label": "iii.",
+         "md": "Display the name of instructor for student id 101 and 102."
+        },
+        {
+         "label": "iv.",
+         "md": "Display all courses enrolled by student with 205 id."
+        },
+        {
+         "label": "v.",
+         "md": "Count total number of students as TOTAL_NUMBER in each course"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "T1: R(X) — W(X)"
+      },
+      {
+       "type": "text",
+       "md": "T2: R(X) — W(X)"
+      },
+      {
+       "type": "text",
+       "md": "T1: Commit"
+      },
+      {
+       "type": "text",
+       "md": "T2: Commit"
+      },
+      {
+       "type": "text",
+       "md": "Draw the precedence graph and determine if it is conflict serializable."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given two sets F1 and F2 of FD's for a relation (A, B, C, D, E, F)"
+      },
+      {
+       "type": "text",
+       "md": "F1: $A \\rightarrow B$, $AB \\rightarrow C$, $D \\rightarrow C$, $D \\rightarrow E$, $E \\rightarrow F$"
+      },
+      {
+       "type": "text",
+       "md": "F2: $A \\rightarrow C$, $D \\rightarrow AE$, $D \\rightarrow F$"
+      },
+      {
+       "type": "text",
+       "md": "Are F1 and F2 equivalent? Explain with appropriate Steps."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "d2af40cfc908ea999e7d37eb7f684e66c54cf0345c185af3faba3ddcac254e7e"
+ }
+}

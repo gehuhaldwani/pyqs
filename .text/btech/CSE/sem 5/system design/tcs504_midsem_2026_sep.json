@@ -1,0 +1,551 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/system design/tcs504_midsem_2026_sep.pdf",
+  "sha256": "226ceb1d920861cd497749a3df53b5a92e3f186d93a8e0ff015e478f4e9ca192",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-504",
+  "subject": "System Design",
+  "course": "B. Tech",
+  "semester": 5,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This Question Paper has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ’s. Attempt any 5. Each question carries 1 mark."
+    }
+   ],
+   "attempt": 5
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A class contains a 300-line method with multiple nested if-else blocks and direct database queries. Which primary code smell does this reflect?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "Feature Envy"
+      },
+      {
+       "label": "B)",
+       "md": "God Object / Long Method"
+      },
+      {
+       "label": "C)",
+       "md": "Data Clumps"
+      },
+      {
+       "label": "D)",
+       "md": "Shotgun Surgery"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "You need to add dynamic capabilities to a class at runtime without creating a deep inheritance hierarchy. Which strategy is best?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "Composition"
+      },
+      {
+       "label": "B)",
+       "md": "Multilevel Inheritance"
+      },
+      {
+       "label": "C)",
+       "md": "Interface Segregation"
+      },
+      {
+       "label": "D)",
+       "md": "Method Overloading"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Modifying an existing class directly to add a new payment gateway instead of using an interface violates which SOLID principle?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "Single Responsibility Principle"
+      },
+      {
+       "label": "B)",
+       "md": "Open/Closed Principle"
+      },
+      {
+       "label": "C)",
+       "md": "Liskov Substitution Principle"
+      },
+      {
+       "label": "D)",
+       "md": "Dependency Inversion Principle"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which design pattern ensures a thread-safe single instance for a Database Connection Pool?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "Abstract Factory"
+      },
+      {
+       "label": "B)",
+       "md": "Prototype"
+      },
+      {
+       "label": "C)",
+       "md": "Singleton"
+      },
+      {
+       "label": "D)",
+       "md": "Builder"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "An Algorithmic Trading app needs to dynamically switch between TWAP and VWAP execution algorithms based on market conditions. Which pattern should be used?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "Strategy"
+      },
+      {
+       "label": "B)",
+       "md": "Observer"
+      },
+      {
+       "label": "C)",
+       "md": "Command"
+      },
+      {
+       "label": "D)",
+       "md": "Decorator"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "6",
+   "page": 1,
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "In a Parking Lot LLD, which pattern is best suited for instantiating different vehicle types (Car, Bike, Truck) dynamically based on entry inputs?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "Strategy Pattern"
+      },
+      {
+       "label": "B)",
+       "md": "Factory Method"
+      },
+      {
+       "label": "C)",
+       "md": "Observer Pattern"
+      },
+      {
+       "label": "D)",
+       "md": "Adapter Pattern"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "7",
+   "page": 1,
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "In a UML Class Diagram, which relationship best represents a \"Food Order\" containing \"Order Items\" that cannot exist without the order?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "Aggregation"
+      },
+      {
+       "label": "B)",
+       "md": "Association"
+      },
+      {
+       "label": "C)",
+       "md": "Composition"
+      },
+      {
+       "label": "D)",
+       "md": "Dependency"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "8",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which initial step is most critical during a Machine Coding round before writing any code?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "Writing unit tests"
+      },
+      {
+       "label": "B)",
+       "md": "Requirement clarification & Class diagram"
+      },
+      {
+       "label": "C)",
+       "md": "Database indexing"
+      },
+      {
+       "label": "D)",
+       "md": "UI layout design"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "What is Machine Coding? Walk through the step-by-step methodology required to solve a machine coding problem during an interview or practical round:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "1.",
+       "md": "Requirement Analysis & Clarification"
+      },
+      {
+       "label": "2.",
+       "md": "Class & Interface Identification"
+      },
+      {
+       "label": "3.",
+       "md": "Establishing Relationships & Cardinalities"
+      },
+      {
+       "label": "4.",
+       "md": "Modular Code Implementation & Extensibility"
+      }
+     ]
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Compare UML Class Diagrams and Sequence Diagrams. Draw both a Class Diagram (identifying attributes, methods, and associations) and a Sequence Diagram for a simple Library Management System (covering Book, Member, and Issue/Return operations)."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the SOLID principles in Object-Oriented Design. Select any two principles (specifically Single Responsibility Principle - SRP and Open/Closed Principle - OCP or Dependency Inversion Principle - DIP), and demonstrate a \"Bad Design\" (violating the principle) alongside its \"Refactored/Good Design\" using code snippets or structural diagrams."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the Strategy and Observer design patterns. How do these patterns promote loose coupling between modules? Differentiate their core purposes and provide a practical real-world use-case for each."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "What is Clean Coding? Explain the core principles of writing clean, readable, and maintainable code, focusing on naming conventions. Discuss any four common code smells and suggest ways to refactor/avoid them."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the Factory Method and Singleton design patterns (or compare Factory Vs Abstract Factory). For both patterns, provide:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "-",
+       "md": "Their structural design / class structure"
+      },
+      {
+       "label": "-",
+       "md": "Real-world application use-cases"
+      },
+      {
+       "label": "-",
+       "md": "Why and when to choose them over standard object creation"
+      }
+     ]
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Question: Design the Low-Level Design (LLD) for a Parking Lot System (or LRU Cache):"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "-",
+       "md": "Identify primary domain entities/classes (e.g., ParkingLot, ParkingFloor, ParkingSpot, Vehicle, Ticket)."
+      },
+      {
+       "label": "-",
+       "md": "Define relationships (Inheritance, Aggregation, Association) and class responsibilities."
+      },
+      {
+       "label": "-",
+       "md": "Mention which Design Patterns (e.g., Strategy for pricing/spot allocation, Factory for vehicle/ticket creation) can be applied to extend this system."
+      }
+     ]
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Differentiate Encapsulation and Abstraction with suitable examples. Further, compare Inheritance (Is-A) vs Composition (Has-A)—explain why composition is generally preferred over inheritance and in which scenarios you would choose one over the other."
+    }
+   ],
+   "marks": 5
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "fe58820a356f9757e4b93dea9f795828a0c0dea9600b71f5fa9998ed6734b8e6"
+ }
+}

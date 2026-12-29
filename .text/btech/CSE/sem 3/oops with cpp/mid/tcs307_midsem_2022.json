@@ -1,0 +1,351 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/oops with cpp/mid/tcs307_midsem_2022.pdf",
+  "sha256": "4452c3f55b931cdeca9ba338f106f778855ecbd696e8a3d2fcb2d9ab5f0c2c1b",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-307",
+  "subject": "Object Oriented Programming with C++",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume you have two methods with the same name but different behaviours in different spaces. Both methods are required in your current program. Write programs that solve the scenario in every possible way."
+      },
+      {
+       "type": "text",
+       "md": "Example :"
+      },
+      {
+       "type": "text",
+       "md": "Consider the show( ) method, which is defined in different namespaces with different definitions. You can consider the definition of show( ) method from your side."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the significance of the wchar_t data type with example. Also WAP in C++ to compare two strings using compare method with given strings s1 = “Myworld” and s2 = “myworld”. Also find out which string is greater than other and explain why ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The user wants the following operations on ten integer numbers :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Sort in ascending order"
+        },
+        {
+         "label": "(ii)",
+         "md": "Search for any specific number"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Write different functions that help the user to solve these problems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "An electricity board charges the following rates to domestic user to discourage large consumption of energy. For the first 100 units : 60 P per unit for the next 200 units : 80 P per unit beyond 300 units : 90 P per unit. All user are charged a minimum of ₹ 50 if the total amount is more than ₹ 300, then an additional surcharge of 15% is added. WAP to read the names of users and number of units consumed and display the charges with names."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a student class with properties like studentName, rollNo, address, branch, and universityName. Write the properties in a way that requires them to be hidden. To set and find the values of all the properties, the Student class will have different functions. Create this class in such a way that it adheres to the best memory management practices. Use this class to enter and display the values of all the properties."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C++ program to compute the tax according to the given conditions in table-02 and display the output. Use table-01 to create respective class :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Table-01",
+        ""
+       ],
+       "rows": [
+        [
+         "Data Members",
+         "Description"
+        ],
+        [
+         "Pan",
+         "To store personal account number"
+        ],
+        [
+         "Name",
+         "To store name"
+        ],
+        [
+         "Tax Income",
+         "To store annual taxable income"
+        ],
+        [
+         "Tax",
+         "To store tax that is calculated"
+        ],
+        [
+         "Member Function",
+         "Description"
+        ],
+        [
+         "inputInfo( )",
+         "Store the pan number, name, taxable income"
+        ],
+        [
+         "taxCalc( )",
+         "Calculate tax for an employee"
+        ],
+        [
+         "displayInfo( )",
+         "Output details of an employee"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Table-02",
+        ""
+       ],
+       "rows": [
+        [
+         "Total Annual Taxable Income",
+         "Tax Rate"
+        ],
+        [
+         "Upto ₹ 2,50,000",
+         "No tax"
+        ],
+        [
+         "From ₹ 2,50,000 to ₹ 3,00,000",
+         "10% of the income exceeding ₹ 2,50,000"
+        ],
+        [
+         "From ₹ 3,00,000 to ₹ 4,00,000",
+         "₹ 5,000 + 20% of the income exceeding ₹ 3,00,000"
+        ],
+        [
+         "Above ₹ 4,00,000",
+         "₹ 25,000 + 30% of the income exceeding ₹ 4,00,000"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss constructors and destructors with the support of programs. WAP in C++ to show the constructors overloading."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C++ program that maintain a count of the number of objects created to a particular class."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are binary and unary operator overloading in C++ ? WAP in C++ to overload “+” operator so int + String operation can be performed."
+      },
+      {
+       "type": "text",
+       "md": "Example : string s = “Amit” + 123"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain with example, do inline function improve performance. Also list the restrictions that are applied to inline functions."
+        },
+        {
+         "label": "(ii)",
+         "md": "What is a default argument in C++ ? Explain with an example. Also discuss in which case default argument passing is not allowed."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "f6bec0b1025e24aeb78eecd1386590e18568d009d47fb096c56142833289a616"
+ }
+}

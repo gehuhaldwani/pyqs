@@ -1,0 +1,437 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/data mining/end/tbc604_3_endsem_2023_jun.pdf",
+  "sha256": "5a072b94133c69e5e6af80081f79a25d0e74be4ea9b02c0be40bd00e1be40bd4",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-604(3)",
+  "subject": "Data Warehousing and Data Mining",
+  "course": "B. C. A.",
+  "semester": 6,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various characteristics of Data warehouse. Explain in three-tier architecture of data warehouse."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different schemas for multidimensional databases."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe data mart and Meta data. Explain the Classification of Meta data."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is data pre-processing ? Why Data pre-processing is so important ? What are the major tasks in Data Pre-processing ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain various operation of OLAP with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "OLAP vs. OLAP"
+        },
+        {
+         "label": "(ii)",
+         "md": "OLAP guidelines"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Data Mining ? Explain the process of knowledge discovery in data base (KDD) with a neat diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the use of data mining task ? What are the basis types of data mining tasks ? Explain with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply the Apriori algorithm for discovering the frequent item sets of the following table. Let the minimum support value is 2 :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "T-id",
+        "Item Purchased"
+       ],
+       "rows": [
+        [
+         "101",
+         "Milk, Bread, Eggs"
+        ],
+        [
+         "102",
+         "Milk, Juice"
+        ],
+        [
+         "103",
+         "Juice, Butter"
+        ],
+        [
+         "104",
+         "Milk, Bread, Eggs"
+        ],
+        [
+         "105",
+         "Coffee, Eggs"
+        ],
+        [
+         "106",
+         "Coffee"
+        ],
+        [
+         "107",
+         "Coffee, Juice"
+        ],
+        [
+         "108",
+         "Milk, Bread, Cookies, Eggs"
+        ],
+        [
+         "109",
+         "Cookies, Butter"
+        ],
+        [
+         "110",
+         "Milk, Bread"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is clustering ? How is this different from classification ? Discuss the applications of cluster analysis. What are the requirements of clustering in data mining ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the algorithm for hierarchical clustering. For the given proximity matrix design the dendrogram and clusters using hierarchical clustering."
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "rows": [
+        [
+         "A",
+         "0.00",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "B",
+         "0.72",
+         "0.00",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "C",
+         "6.66",
+         "5.95",
+         "0.00",
+         "",
+         "",
+         ""
+        ],
+        [
+         "D",
+         "4.61",
+         "3.92",
+         "3.24",
+         "0.00",
+         "",
+         ""
+        ],
+        [
+         "E",
+         "5.24",
+         "4.54",
+         "2.41",
+         "2.00",
+         "0.00",
+         ""
+        ],
+        [
+         "F",
+         "4.20",
+         "3.50",
+         "3.50",
+         "0.60",
+         "2.21",
+         "0.00"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop an algorithm for classification using decision tree. Illustrate the algorithm with a relevant example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is multimedia data mining ? How similarity search can be performed on multimedia data ? Describe the contents of a multimedia data cube."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Multimedia data base"
+        },
+        {
+         "label": "(ii)",
+         "md": "Data Mining Applications"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is text mining ? Also explain text data analysis and information retrieval."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "454aa4a710710620437d88e80f6cb683c647964f1769204902aaf7433c0c4aba"
+ }
+}

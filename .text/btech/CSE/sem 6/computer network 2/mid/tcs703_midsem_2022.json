@@ -1,0 +1,294 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/computer network 2/mid/tcs703_midsem_2022.pdf",
+  "sha256": "6be35a0f160222f71a87c1fb1c1493691ae69534398a2a3987b76d78a99084ce",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-703",
+  "subject": "Computer Networks-II",
+  "course": "B. TECH. (CS/IT)",
+  "semester": 7,
+  "title": "MID SEMESTER EXAMINATION, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following with suitable diagram :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Dijkstra’s algorithm for shortest path"
+        },
+        {
+         "label": "(ii)",
+         "md": "Routing for mobile host"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following with suitable diagram :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Distance vector routing"
+        },
+        {
+         "label": "(ii)",
+         "md": "Link state routing"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is hamming code ? How can we use the hamming code to correct burst error ? If the 7-bit hamming codeword received is 1011011, assuming the even parity state whether the received codeword is correct or wrong. If wrong locate the bit n error."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Cyclic Redundancy Check (CRC). A bit stream 1101011011 is transmitted using the standard CRC method. The generator polynomial is $x^4 + x + 1$. What is the actual bit string transmitted ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain channel allocation problem in networks. Discuss any one technique for solving channel allocation problem with suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Collision free protocols"
+        },
+        {
+         "label": "(ii)",
+         "md": "Limited contention protocols"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the various connecting devices used in networks ? Also explain advantages and limitation of each connecting device."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write difference between the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Bridge and Switches"
+        },
+        {
+         "label": "(ii)",
+         "md": "Gateway and Router"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Broadcast and Multicast Routing with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the following error detection methods with suitable example :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Parity check method"
+        },
+        {
+         "label": "(ii)",
+         "md": "Checksum method"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "588eb1948278705f01cf1b3c6dde0ee2f6a9088644e7a1330add6996679c0b75"
+ }
+}

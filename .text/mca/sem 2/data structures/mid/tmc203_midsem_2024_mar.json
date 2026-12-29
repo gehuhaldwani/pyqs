@@ -1,0 +1,251 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/data structures/mid/tmc203_midsem_2024_mar.pdf",
+  "sha256": "e78c81771f50758ecdad0a4bc22dfdaa7353304e5669003fbb6391ade948716a",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-203",
+  "subject": "Data Structure",
+  "course": "MCA",
+  "semester": 2,
+  "title": "Mid Semester Examination 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.30 Hrs",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Each question carries two parts a or b. Attempt either parts a or b of each question.",
+  "Total marks assigned to each question are ten."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1*10=10",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a singly linked list, first node of the linked list is pointed by a pointer PTR. Write a C function to print the node having smallest information in that singly linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a double linked list, first node of the list is pointed by pointer P, Write a C function to search a node’s information given by user, in that linked list if found delete the node, otherwise print appropriate message."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "1*10=10",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function to insert nodes in a double linked list; so that resultant linked list remains in the acceding order (do not use any sorting technique)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a single linked list; first node of the linked list is pointed by a pointer PTR. Write a C function to delete alternate nodes in the linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "1*10=10",
+   "co": [
+    "CO1",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a double linked list, first node of the list is pointed by pointer P, write a C function to insert a node after the last node of the list."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        204,
+        63,
+        294,
+        937
+       ],
+       "alt": "doubly linked list diagram",
+       "image": "tmc203_midsem_2024_mar-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by a dynamic array? Write a 'C' function to create a dynamic Array to store N elements and then print 4th repeating elements in the array."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "1*10=10",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have two singly linked lists. Pointers P and Q are pointing to first node of the linked lists respectively. Write a C function to print similar node’s information from both the linked lists."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a Circular linked list with a pointer, Ptr. Write a C function to delete the the node pointed by pointer Ptr, in the linked list."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        552,
+        81,
+        670,
+        862
+       ],
+       "alt": "circular linked list diagram",
+       "image": "tmc203_midsem_2024_mar-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "1*10=10",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have two single linked lists, First linked list is pointed by a pointer S and the second list is pointed by pointer Q. Write a C function to connect(concatenate) second linked list after first linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a single linked list; first node of the linked list is pointed by a pointer PTR. Write a C function to count the nodes having information as the prime number in the linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q3: parts are not in order: a, c",
+   "Q4B: 15% of the figure box on page 2 is text that was transcribed, so the box may be in the wrong place"
+  ],
+  "digest": "b0620d7121413ac3c09065fd99c3a2746628b03bd5023d6fa3930c47bd951f4e"
+ }
+}

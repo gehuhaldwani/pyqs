@@ -1,0 +1,352 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mtech/sem 1/data warehousing & data mining/mcs124_endsem_2025_dec.pdf",
+  "sha256": "cce9e60d4dc1576dd92c24ba649cec84ba41670148990f7a34de4b715ee98df6",
+  "pages": 2
+ },
+ "paper": {
+  "code": "MCS-124",
+  "subject": "Data Warehousing & Data Mining",
+  "course": "M.Tech. (CSE)",
+  "semester": 1,
+  "title": "End Term (Odd) Semester Examination Nov-Dec 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain any five critical challenges in Data Warehousing along with possible solution of each challenge."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is OLAP in data warehouse? Explain typical OLAP operations with diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the differences between three main types of data warehouse usage: information processing, analytical processing and data mining? Explain in detail with example of each."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Multi-Dimensional Data Model? Explain with the help of suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the problem of Data Quality with example. Explain the uses of feature subset selection in data preprocessing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset and find frequent item sets and generate association rules for them. Assume that minimum support threshold ($s = 50\\%$) and minimum confident threshold ($c = 80\\%$)."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Transaction",
+        "List of items"
+       ],
+       "rows": [
+        [
+         "T1",
+         "I1, I2, I3"
+        ],
+        [
+         "T2",
+         "I2, I3, I4"
+        ],
+        [
+         "T3",
+         "I4, I5"
+        ],
+        [
+         "T4",
+         "I1, I2, I4"
+        ],
+        [
+         "T5",
+         "I1, I2, I3, I5"
+        ],
+        [
+         "T6",
+         "I1, I2, I3, I4"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the decision tree classification technique with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are different classifier evaluation metrics? Explain each with its significance in classification of objects."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the method to improve the classification accuracy? Discuss in detail with its advantages & disadvantages."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Distinguish between K-Mean and K-Medoids clustering algorithms. Outline various disadvantages of partitioning based clustering algorithms."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain between Hierarchical based & Density based clustering with one example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Cluster the following eight points (with $(x, y)$ representing locations) into three clusters:"
+      },
+      {
+       "type": "text",
+       "md": "A1$(2, 10)$, A2$(2, 5)$, A3$(8, 4)$, A4$(5, 8)$, A5$(7, 5)$, A6$(6, 4)$, A7$(1, 2)$, A8$(4, 9)$"
+      },
+      {
+       "type": "text",
+       "md": "Initial cluster centers are: A1$(2, 10)$, A4$(5, 8)$ and A7$(1, 2)$."
+      },
+      {
+       "type": "text",
+       "md": "The distance function between two points $a = (x1, y1)$ and $b = (x2, y2)$ is defined as-"
+      },
+      {
+       "type": "math",
+       "tex": "P(a, b) = |x2 - x1| + |y2 - y1|"
+      },
+      {
+       "type": "text",
+       "md": "Use K-Means Algorithm to find the three cluster centers after the second iteration."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is spatial Data Mining? Explain with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How the mining of world wide web is different from text mining? Explain in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the procedure for generalizing the object Data by using a suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "20909d6cea6ef8482d881e1dae91cef9f15955c3a2bae255eaca3a4eb871b607"
+ }
+}

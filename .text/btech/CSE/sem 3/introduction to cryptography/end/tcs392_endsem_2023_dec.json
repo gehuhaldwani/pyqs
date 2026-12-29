@@ -1,0 +1,328 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/introduction to cryptography/end/tcs392_endsem_2023_dec.pdf",
+  "sha256": "ed8480aee55948871e3d598845522c5729303c7c65e2137de315d43283c88f1d",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-392",
+  "subject": "Introduction to Cryptography",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by network security model ? Explain the key components with suitable block diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write about the security services and mechanisms used in implement security in any organization. State the relationship between them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by authentication and authorization ? Write and explain how authentication and authorization is important in network and web security."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of a diagram briefly discuss the functions performed in a single round in SDES. Also draw the block diagram of double and triple DES."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State how a stream cipher is different from a block cipher. Explain the importance of pseudorandom generator."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State how modern block ciphers convert a plain text into cipher text. State how cryptographic strength is increased in a modern block cipher."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the values of the following (show the steps) :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$2^{51} \\bmod 17$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$2^{245} \\bmod 11$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with suitable diagram the various key distribution techniques available in symmetric key distribution."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the various ways public key is distributed in an asymmetric encryption."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with the help of suitable block diagram how confidentiality, Authentication and integrity is achieved in message authentication using message authentication code."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about digital signature with the help of a block diagram. Also state how message authentication and public key cryptography is used in a digital signature."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the value of private and public key pair using RSA algorithm, given that $p = 1$; $q = 13$. Also show the encryption and decryption steps using the plain text value of $M = 5$. Write all the steps involved."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by firewall ? Write about the different types of firewalls available. State how a firewall is different from intrusion detection system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following term :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Intrusion detection system"
+        },
+        {
+         "label": "(ii)",
+         "md": "Packet filter firewall"
+        },
+        {
+         "label": "(iii)",
+         "md": "Distributed denial of service attack (DDoS)"
+        },
+        {
+         "label": "(iv)",
+         "md": "Intellectual property."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by malware ? Write about five types of malwares attacks along with their solutions and precautions."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "b62533689fcc255d9bb8dd620c2330ad59e2848205227c143d93491958cd3ffc"
+ }
+}

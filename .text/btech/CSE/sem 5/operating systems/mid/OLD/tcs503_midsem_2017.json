@@ -1,0 +1,643 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/operating systems/mid/OLD/tcs503_midsem_2017.pdf",
+  "sha256": "3264022bd6bb21c0f5dc7f5cd9291dd758e6be07e3bcd21bc086117c37d101c9",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-503/TIT-503",
+  "subject": "Operating System",
+  "course": "B. Tech. (CS/IT)",
+  "semester": 5,
+  "title": "Mid Semester EXAMINATION, 2017",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours ]",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Connection failure in the network error is handled by the O. S."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Kernel is made of various modules which cannot be loaded in running operating system."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The state of process is defined by the final activity of the process."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The process control block is a data structure."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "User level threads are scheduled by the kernel."
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Write True/False:"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Degree of multi-programming"
+        },
+        {
+         "label": "(ii)",
+         "md": "Context switching"
+        },
+        {
+         "label": "(iii)",
+         "md": "Preemptive and Non-preemptive scheduling"
+        }
+       ]
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between multi-programming, multi-processing and multitasking."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Process Control Block (PCB) ? Explain with the help of a neat diagram."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "table",
+       "head": [
+        "Process I. D.",
+        "Arrival Time",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "8"
+        ],
+        [
+         "P2",
+         "0",
+         "10"
+        ],
+        [
+         "P3",
+         "0",
+         "2"
+        ],
+        [
+         "P4",
+         "5",
+         "4"
+        ],
+        [
+         "P5",
+         "6",
+         "7"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Draw the Gantt chart of the above question."
+        },
+        {
+         "label": "(ii)",
+         "md": "Calculate average waiting time."
+        },
+        {
+         "label": "(iii)",
+         "md": "Calculate average turn around time."
+        }
+       ]
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define long-term scheduler, middle term scheduler and short-term scheduler. What is the role of dispatcher ?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 3,
+     "body": [
+      {
+       "type": "code",
+       "lang": null,
+       "text": "For(i=0; i<n ; i++)\nFork( );"
+      },
+      {
+       "type": "text",
+       "md": "Find the total number of process and child process for the above question."
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts:"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of neat and labelled figure explain the functioning of process state diagram."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "table",
+       "head": [
+        "P.id",
+        "Arrival Time",
+        "Burst Time",
+        "AWT",
+        "ART",
+        "TAT"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "6",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "P2",
+         "0",
+         "8",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "P3",
+         "3",
+         "6",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "P4",
+         "5",
+         "4",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "P5",
+         "7",
+         "4",
+         "?",
+         "?",
+         "?"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "For the above questions by assuming time quanta = 2, draw the Gantt chart for it using Round Robin Technique."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between the user level thread by giving the suitable example. Also support your answer by giving any ten other differences."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\n#include <unistd. h>\nint main ( )\n{\n    fork ( );\n    fork ( ) && fork ( ) || fork ( );\n    fork ( );\n    printf(\"forked\\n\");\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "How many processes will be generated after the execution of above program ?"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "table",
+       "head": [
+        "P.no",
+        "Arrival Time",
+        "Burst Time",
+        "WT",
+        "RT",
+        "TAT"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "5",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "P2",
+         "1",
+         "3",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "P3",
+         "2",
+         "2",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "P4",
+         "2",
+         "8",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "P5",
+         "3",
+         "9",
+         "?",
+         "?",
+         "?"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "By using the Shortest Job First (SJF) scheduling with preemption technique also find the average waiting, average response, average turn around time, throughput and CPU utilization."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss how the following pairs of scheduling criteria conflict in certain settings:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "CPU utilization and resource time"
+        },
+        {
+         "label": "(ii)",
+         "md": "Average turn around and maximum waiting time"
+        },
+        {
+         "label": "(iii)",
+         "md": "I/O device utilization and CPU utilization"
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "table",
+       "head": [
+        "P. No.",
+        "Arrival Time",
+        "Burst Time",
+        "Type",
+        "Scheduling"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "2",
+         "System",
+         "Round Robin (TQ=1ms)"
+        ],
+        [
+         "P2",
+         "1",
+         "1",
+         "System",
+         "Round Robin"
+        ],
+        [
+         "P3",
+         "1",
+         "3",
+         "Staff",
+         "FCFS"
+        ],
+        [
+         "P4",
+         "1",
+         "4",
+         "Staff",
+         "FCFS"
+        ],
+        [
+         "P5",
+         "2",
+         "5",
+         "User",
+         "Round Robin (TQ=4 ms)"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "By using the multi-level queue scheduling calculate the average waiting time, average turn around time."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "body": [
+      {
+       "type": "table",
+       "head": [
+        "P.No.",
+        "AT",
+        "BT",
+        "Priority",
+        "AWT",
+        "ART",
+        "ATT"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "5",
+         "3",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "P2",
+         "1",
+         "7",
+         "2",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "P3",
+         "2",
+         "3",
+         "4",
+         "?",
+         "?",
+         "?"
+        ],
+        [
+         "P4",
+         "3",
+         "10",
+         "1",
+         "?",
+         "?",
+         "?"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "By using priority scheduling calculate the CPU utilization and throughput of system."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of neat labeled diagram explain the picture of a process in the memory. Support your answer with explanation where required."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "8119274ad1d0c522810f01ecc9d790106f42b5d9338a010f9130f9fa9b6eb3d1"
+ }
+}

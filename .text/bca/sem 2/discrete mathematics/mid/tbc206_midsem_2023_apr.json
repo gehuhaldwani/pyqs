@@ -1,0 +1,350 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/discrete mathematics/mid/tbc206_midsem_2023_apr.pdf",
+  "sha256": "6b60b3dc4211a533625024c057ceb0401f340c2e753e9e22719d957e156fe6fa",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-206/TBI-206",
+  "subject": "Discrete Mathematical Structure and Graph Theory",
+  "course": "B.C. A./B. SC. (IT)",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that every square matrix is uniquely expressible as the sum of a square matrix and a skew-symmetric matrix."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the inverse of matrix"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 3 & -3 & 4 \\\\ 2 & -3 & 4 \\\\ 0 & -1 & 1 \\end{bmatrix}."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The matrix $A$ is defined as"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 1 & 2 & -3 \\\\ 0 & 3 & 2 \\\\ 0 & 0 & -2 \\end{bmatrix}."
+      },
+      {
+       "type": "text",
+       "md": "Find the eigen value of $3A^3 + 5A^2 - 6A + 2I$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following equations :"
+      },
+      {
+       "type": "math",
+       "tex": "x - y + 2z = 3"
+      },
+      {
+       "type": "math",
+       "tex": "x + 2y + 3z = 5"
+      },
+      {
+       "type": "math",
+       "tex": "3x - 4y - 5z = -13"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following types of matrices with suitable examples :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Row Matrix"
+        },
+        {
+         "label": "(ii)",
+         "md": "Column Matrix"
+        },
+        {
+         "label": "(iii)",
+         "md": "Scalar Matrix"
+        },
+        {
+         "label": "(iv)",
+         "md": "Singular Matrix"
+        },
+        {
+         "label": "(v)",
+         "md": "Diagonal Matrix"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} \\alpha + i\\gamma & -\\beta + i\\delta \\\\ \\beta + i\\delta & \\alpha - i\\gamma \\end{bmatrix}"
+      },
+      {
+       "type": "text",
+       "md": "is unitary matrix if $\\alpha^2 + \\beta^2 + \\gamma^2 + \\delta^2 = 1$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the Boolean expressions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$C (B + C) (A + B + C)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$XY + X'Z + YZ$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$A + B (A + B) + A (A' + B)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Karnaugh map to simply the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$X = ABC' + ABC$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$X = A'B'C' + AB'C'$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$X = A'B'CD + A'B'CD' + AB'CD' + AB'CD'$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "State and prove De-Morgan's Theorem. (5 CO2)"
+        },
+        {
+         "label": "(ii)",
+         "md": "Define Boolean Algebra. Write down the axioms of Boolean algebra. (5 CO2)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Complete the following expressions by applying De-Morgan's Theorem :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$((A' + C).(B + D'))'$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(A' + A'B)'$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$((A + B') C)'$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "6f7f418194031fbea610883324345dd2af96cf63402ae6ba14c330ccb0fed27c"
+ }
+}

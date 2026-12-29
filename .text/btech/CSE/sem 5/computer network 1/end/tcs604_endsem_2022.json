@@ -1,0 +1,362 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer network 1/end/tcs604_endsem_2022.pdf",
+  "sha256": "6f525b09a367c66da528f00e3518d208b0bcfacc5cb79fe2ff812dac1bcc3ebd",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-604",
+  "subject": "Computer Network-I",
+  "course": "B. TECH. (CSE)",
+  "semester": 6,
+  "title": "END SEMESTER EXAMINATION, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain TCP/IP protocol stack with diagram and proper functionality of each layer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the working functionality of the circuit and packet switching with the help of suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider two host A and B, connected by a single link of rate $R$ bps. Suppose that the two hosts are separated by $m$ meters, and suppose the propagation speed along the link is $s$ meters/sec. Host A is to send a packet of size $L$ bits to Host B."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Express the propagation delay, $d_{\\text{prop}}$, in terms of $m$ and $s$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Determine the transmission time of the packet, $d_{\\text{trans}}$ in terms of $L$ and $R$."
+        },
+        {
+         "label": "(iii)",
+         "md": "Suppose $s = 2.5*10^8$, $L = 100$ bits, and $R = 28$ Kbps. Find the distance $m$ so that $d_{\\text{prop}}$ equals $d_{\\text{trans}}$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of cookies, proxy server and conditional GET with the help of an example and suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Working functionality of the DNS with the help of a suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different mail access protocols, explain the working of any two ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different services provided by the Transport layer ? Explain the difference between connection-oriented and less services."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working functionality of the TCP header segment with a suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the scenario for building a reliable data transfer protocol (RDT) for the Lossy channel with bit errors."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that, in a Stop-and-Wait system, the bandwidth of the line is 1 Mbps, and 1 bit takes 20 milliseconds to make a round trip."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the bandwidth-delay product ? If the system data packets are 1,000 bits in length, what is the utilization percentage of the link ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What is the utilization percentage of the link, if we have a protocol that can send up to 15 packets before stopping and worrying about the acknowledgements ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Connection Establishment concept of TCP with a suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working functionality of the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Stop-and-wait"
+        },
+        {
+         "label": "(ii)",
+         "md": "Go Back N"
+        },
+        {
+         "label": "(iii)",
+         "md": "Selective Repeat"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain IP datagram Header format with suitable diagram and functionality."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the importance and advantages of using subnetting in ipv4. Consider you have a network having IP Address 192.168.10.0. You have to perform subnetting and divide the entire network into 4 subnets. Then find out the total number of subnets possible, the subnet id, Maximum number of IP per subnet, Range of IP Addresses, and Broadcast Address for each subnet."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working functionality of the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "DHCP"
+        },
+        {
+         "label": "(ii)",
+         "md": "Network Address Translation (NAT)"
+        },
+        {
+         "label": "(iii)",
+         "md": "Internet Control Message Protocol (ICMP)"
+        },
+        {
+         "label": "(iv)",
+         "md": "IP Security in IPV4"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "9374be4d81f52bde3c8c803f06df7c0c419b7601c07f73c9b7d8c8f81883a5d5"
+ }
+}

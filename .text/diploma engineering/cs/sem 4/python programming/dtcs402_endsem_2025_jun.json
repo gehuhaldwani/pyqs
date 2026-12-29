@@ -1,0 +1,294 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "diploma engineering/cs/sem 4/python programming/dtcs402_endsem_2025_jun.pdf",
+  "sha256": "cffa2f271bc64ee8568d5d68063c9ca99cfcf6fc595323f5f4f42762bf0d612d",
+  "pages": 2
+ },
+ "paper": {
+  "code": "DTCS-402",
+  "subject": "Python Programming",
+  "course": "DIPLOMA CSE IV",
+  "semester": null,
+  "title": "End Term (Even) Semester Examination June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is meant by Python Philosophy? What are the basic differences between Python 2 and Python 3? List at least two differences in syntax and their significance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why Python is considered a high-level language? Explain its features that distinguish it from low-level programming languages."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a simple Python program that calculates the body mass index (BMI) from user input (weight and height). Explain how the formula is applied in the code and its practical use."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "List the data types available in Python. Provide an example for each type."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between a list and a tuple in Python? When would you prefer to use one over the other?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a python program to show the usage of for loop to retrieve the elements of a dictionary. Also write a piece of Python code to check whether a key exists in the dictionary or not."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the syntax for defining a function in Python? Write a simple function to calculate factorial of a number."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between global and local variables in Python? Provide an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python program that takes the age of a person and categorizes them into age groups based on the following conditions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Child (0 - 12 years): Print: \"You are a child.\""
+        },
+        {
+         "label": "ii.",
+         "md": "Teenager (13 - 19 years): Print: \"You are a teenager.\""
+        },
+        {
+         "label": "iii.",
+         "md": "Adult (20 - 59 years): Print: \"You are an adult.\""
+        },
+        {
+         "label": "iv.",
+         "md": "Senior (60+ years): Print: \"You are a senior.\""
+        },
+        {
+         "label": "v.",
+         "md": "If the person’s age is negative or greater than 150, print: \"Invalid age input.\""
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a class in Python? Define a simple class Car with the attributes model and color."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of inheritance in Python. Provide an example using a base class Animal and derived class Dog."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python class Student that has attributes name, roll number, and marks. Include methods to display the student`s details and calculate the grade based on marks."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is NumPy, and why is it used in Python? Give an example of creating a NumPy array and performing basic operations like sum and average."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how to open and write to a file in Python. Provide a code example to write a list of strings to a text file."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python program using Tkinter to create a basic calculator with buttons for addition, subtraction, multiplication, and division."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "d8f0db40ce74cb9efd012860c4a3c53da07a2db3e8822095d275763c7d655a6a"
+ }
+}

@@ -1,0 +1,411 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/compiler design/end/OLD/tcs601_endsem_2019_may_23.pdf",
+  "sha256": "69fb0343092c079b1f831b7a9763bf022cf29e9783f1e0e38009eff31e719130",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-601/TIT-601",
+  "subject": "Compiler Design",
+  "course": "B. TECH. (CSE)",
+  "semester": 6,
+  "title": "END SEMESTER EXAMINATION, 2019",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2019,
+  "month": "may",
+  "day": 23,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following grammar :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\rightarrow L=R \\mid R"
+      },
+      {
+       "type": "math",
+       "tex": "L \\rightarrow *R \\mid id"
+      },
+      {
+       "type": "math",
+       "tex": "R \\rightarrow L"
+      },
+      {
+       "type": "text",
+       "md": "Construct the CLR parsing table for the given grammar."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the role of lexical analyzer ? Discuss the difference between tokens, patterns and lexemes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Generate the three address code for the following program :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "While (A < C and B > D) do\nif A = 1, then C = C + 1\nelse\n  while A <= D do\n    A = A + 3"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by ambiguous grammar ? Prove that the following grammar is an ambiguous grammar :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\rightarrow iCtS \\mid iCtSeS \\mid a,\\ C \\rightarrow b"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Bootstrapping"
+        },
+        {
+         "label": "(ii)",
+         "md": "Back patching"
+        },
+        {
+         "label": "(iii)",
+         "md": "Input buffering"
+        },
+        {
+         "label": "(iv)",
+         "md": "Issues in parsing"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider grammar :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\rightarrow aSbS \\mid bSaS \\mid \\epsilon"
+      },
+      {
+       "type": "text",
+       "md": "Find out the LR(1) items."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider grammar :"
+      },
+      {
+       "type": "math",
+       "tex": "E \\rightarrow TE'"
+      },
+      {
+       "type": "math",
+       "tex": "E \\rightarrow +TE' \\mid \\epsilon"
+      },
+      {
+       "type": "math",
+       "tex": "T \\rightarrow FT'"
+      },
+      {
+       "type": "math",
+       "tex": "T' \\rightarrow *FT' \\mid \\epsilon"
+      },
+      {
+       "type": "math",
+       "tex": "F \\rightarrow (E) \\mid id"
+      },
+      {
+       "type": "text",
+       "md": "Find the FIRST and FOLLOW function for the above grammar."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Syntax directed translation ? Convert the expression $3 + 4 * 5$ from infix to postfix using the following rules :"
+      },
+      {
+       "type": "math",
+       "tex": "E \\rightarrow E+T\\ \\{\\mathrm{printf}('+');\\}"
+      },
+      {
+       "type": "math",
+       "tex": "T \\rightarrow \\{\\}"
+      },
+      {
+       "type": "math",
+       "tex": "T \\rightarrow T*F\\{\\mathrm{printf}('*');\\}"
+      },
+      {
+       "type": "math",
+       "tex": "F \\rightarrow \\{\\}"
+      },
+      {
+       "type": "math",
+       "tex": "F \\rightarrow num\\ \\{\\mathrm{printf}(num.lval);\\}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about the operator precedence grammar. Parse the string $id + id + id$ using the following grammar :"
+      },
+      {
+       "type": "math",
+       "tex": "T \\rightarrow T+T \\mid T*T \\mid id"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the classification of code optimization ? Explain loop optimization techniques."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Common sub-expression elimination"
+        },
+        {
+         "label": "(ii)",
+         "md": "Code motion"
+        },
+        {
+         "label": "(iii)",
+         "md": "Dead code elimination"
+        },
+        {
+         "label": "(iv)",
+         "md": "Constant folding"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following program code :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "p = 0;\ni = 1;\ndo\n{\n  P = p + a[i] * b[i];\n  i = i + 1;\n} while (i <= 10)"
+      },
+      {
+       "type": "text",
+       "md": "Compute the dot product of two vectors a and b of length 10 and partition it into basic block."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define symbol table. How the symbol table management can be done ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain all the types of errors with all the recovery techniques."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various source language issues that affect the organization of memory."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "226278e3a5a83a53c43ad1543772deb4bbc6c850a08ddf7c948a822ce3f8fef2"
+ }
+}

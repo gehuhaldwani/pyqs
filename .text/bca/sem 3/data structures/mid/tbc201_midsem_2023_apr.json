@@ -1,0 +1,275 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/data structures/mid/tbc201_midsem_2023_apr.pdf",
+  "sha256": "11017a1731bf7daa1e2d66c6854c3bf781b1cca8d5131f0fd6587861399362c3",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-201/TBI-201/TBS-201",
+  "subject": "Data Structures and File Organization",
+  "course": "B. C. A./B. SC. (IT)/B. SC. (CS)",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an algorithm ? Explain its characteristics. Write an algorithm to search a given element $X$ in an array of $N$ elements."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is data structure ? Explain primitive and non-primitive data structure with example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are pointers in C ? Explain its use ? What is the output of the following code :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main( )\n{\n  float arr[5] = {12.5, 10.0, 13.5, 90.5, 0.5};\n  float *ptr1 = &arr[0];\n  float *ptr2 = ptr1 + 3;\n  printf(\"%f\", *ptr2);\n  printf(\"%f\", *ptr2 - *ptr1);\n  return 0;\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain time and space complexity. Find the time complexity of the following code :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "Void fun(int n)\n{\n    if (n < 5)\n        printf(\"Hello world\");\n    else {\n        for (int i = 0; i < n; i++) {\n            printf(\"%d\", i);\n        }\n    }\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given an array, $arr[1\\ldots10][1\\ldots15]$ with base value 100 and the size of each element is 2 Byte in memory. Find the address of $arr[8][8]$ with the help of row-major order."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Enlist the differences between stack and queue."
+      },
+      {
+       "type": "text",
+       "md": "Consider the following sequence of operations on an empty stack."
+      },
+      {
+       "type": "text",
+       "md": "push(54); push(52); pop(); push(55); push(62); s = pop();"
+      },
+      {
+       "type": "text",
+       "md": "Consider the following sequence of operations on an empty queue."
+      },
+      {
+       "type": "text",
+       "md": "enqueue(21); enqueue(24); dequeue(); enqueue(28); enqueue(32); q = dequeue();"
+      },
+      {
+       "type": "text",
+       "md": "Find the value of $s+q$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is sparse matrix ? Write an algorithm to insert and delete an element from an array."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm to convert infix expression into postfix by using stack."
+      },
+      {
+       "type": "text",
+       "md": "Convert following arithmetic infix expression into postfix by using stack :"
+      },
+      {
+       "type": "math",
+       "tex": "a*(b+c)+(b/d)*a+z*u"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is priority queue ? How is it different from deques ? Explain with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is stack ? Write an algorithm for push and pop operations."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "8df0affe68e06bef2c1b711feb3a9734d1a92a3f6b5c5ad6592cd117c9e1be75"
+ }
+}

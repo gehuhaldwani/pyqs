@@ -1,0 +1,349 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/cs 2/mid/tcs201_midsem_2025_mar.pdf",
+  "sha256": "797304c876a87bd6bf079eacab3fbd530d43ae0c10321d34a32df20b76b6af8c",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-201",
+  "subject": "Programming for Problem solving",
+  "course": "B.Tech",
+  "semester": 2,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "90 Minutes",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions except Que(2) by choosing any one of the sub-questions.",
+  "All 5 sub-questions in Que(2) are compulsory.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the various ways to read a string in 'C' language with their suitable syntax. Write a 'C' program to read an alphanumeric string. Display the string by converting digits into words."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Input String: Pincode of my city is 248001",
+         "Output String: Pincode of my city is two four eight zero zero one"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a code in 'C' to read a multiword string. Input two indexes a and b. Reverse the string starting from index a to index b. Print the final string."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Input String: Delhi is the capital of India Input index(a): 14 Input index(b): 20",
+         "Output String: Delhi is the latipac of India"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO3"
+   ],
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Find the Output with an explanation. Considering int is getting 2 Bytes of space in memory."
+    },
+    {
+     "type": "text",
+     "md": "1."
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include<stdio.h>\nint main()\n{\n    char str[]= \"how are you?\";\n    int i, j, t, len;\n    len = strlen(str);\n    for(i=0, j=len; i<j; i++, j--)\n    {\n        t = str[i];\n        str[i] = str[j];\n        str[j] = t;\n    }\n    printf(\"%s\", str);\n}"
+    },
+    {
+     "type": "text",
+     "md": "2."
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include<stdio.h>\nint main()\n{\n    int arr[]={0, 1, 2, 3, 4, 5, 10};\n    static int x, y, k;\n    int *p = arr;\n    for(k=0; k<7; k++)\n    {\n        if(*(p+k)%2==0 && *(p+k)%5==0)\n            ++x;\n        else\n            ++y;\n    }\n    printf(\"%d %d %d\", x, y, x-y);\n    return 0;\n}"
+    },
+    {
+     "type": "text",
+     "md": "3."
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include<stdio.h>\nint main()\n{\n    int a = 12, b = 4, *p1, *p2;\n    int x, y;\n    p1 = &a;\n    p2 = &b;\n    x = *p1 * *p2 - 6;\n    y = 4 * - (*p2) / *p1 + 10;\n    printf(\"%d %d\", x, y);\n    return 0;\n}"
+    },
+    {
+     "type": "text",
+     "md": "4."
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include<stdio.h>\nint main()\n{\n    char str[] = {'a', 'b', '\\0', 'x', 'y', '\\0'};\n    printf(\"%d\", strlen(str));\n    printf(\"%d\", sizeof(str));\n    return 0;\n}"
+    },
+    {
+     "type": "text",
+     "md": "5."
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include<stdio.h>\nint main()\n{\n    char str1[20] = \"Hello\";\n    char str2[20] = \"World\";\n    printf(\"%s\", strcpy(str2, strcat(str1, str2)));\n    return 0;\n}"
+    }
+   ],
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to read a multiword string. Copy this string to another string without spaces. Display the final copied string."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Input String (str1): my city is a beautiful valley",
+         "Output String(str2): mycityisabeautifulvalley"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to input elements into a matrix of size $mXn$. Print maximum element of each column of matrix."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Number of rows: 3 Number of columns: 4 Matrix elements: 34 56 12 89 23 45 78 38 15 21 67 92",
+         "Maximum of column 1: 34 Maximum of column 2: 56 Maximum of column 3: 78 Maximum of column 4: 92"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "To solve a mathematical problem Aman inputted elements into a matrix of size $mXn$. Write a 'C' program to help him to check whether he created Sparse matrix or not."
+      },
+      {
+       "type": "text",
+       "md": "Note: Sparse matrix is a matrix where most of the elements are zero."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Inputted Matrix: 0 1 0 0 2 0 0 5 0 3 0 0",
+         "Sparse Matrix"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "| 0 0 0 0 7 2 0 0 | |"
+      },
+      {
+       "type": "text",
+       "md": "| Inputted Matrix: 0 1 8 6 2 4 0 5 9 3 0 0 0 0 6 0 7 2 0 0 | Not a Sparse Matrix |"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a 'C' program to input elements into a matrix of size $mXn$. Input two rows index and interchange element to both rows."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Number of rows: 5 Number of columns: 3 Elements of matrix: 2 5 7 4 6 8 1 7 9 3 5 2 8 9 3 Row Index1: 1 Row index2: 3",
+         "Final matrix after interchange: 2 5 7 3 5 2 1 7 9 4 6 8 8 8 3"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "10",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe various types of pointers available in 'C' programming language. How call by reference is different with call by value? Explain with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a 'C' program to read two 1D array. Create a new array by finding the intersection of two inputted array. (access elements of array using pointer)"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Number of elements in arry1: 4 Elements of array1: 2 4 6 8 Number of elements in arry2: 6 Elements of array2: 3 4 6 8 9 5",
+         "Elements of output array(arry3): 4 6 8"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q2: has 0 parts, every other question has 2"
+  ],
+  "digest": "a63ecd0625e509babec3ceee7b61bb41b0bc6ecaf5ff43c757504fd19f42c494"
+ }
+}

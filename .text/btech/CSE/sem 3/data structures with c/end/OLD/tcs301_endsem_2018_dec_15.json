@@ -1,0 +1,335 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/data structures with c/end/OLD/tcs301_endsem_2018_dec_15.pdf",
+  "sha256": "dcadffa37fa137f4582632b851a3cb0c769fd93988d2e58ffe6cbc82fa2cb7ee",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-301",
+  "subject": "Data Structure using 'C' language",
+  "course": "B.Tech (CSE)",
+  "semester": 3,
+  "title": "End Semester Examination DEC 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": "dec",
+  "day": 15,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by B tree and B+ tree? Construct a B tree of Order 3 with following keys : 16,3,12,15,1,2,4,5,8,9."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do mean by AVL tree and its balance factors. Draw an AVL tree with following Keys: L,V,A,X,P,Z,W,B,C,Y."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain hash collision with an example also explain any two hash collision resolving techniques."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function to sort an array using merge sort technique."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an application of minimum spanning tree. Find minimum spanning tree of the following graph."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        645,
+        128,
+        824,
+        616
+       ],
+       "alt": "weighted graph",
+       "image": "tcs301_endsem_2018_dec_15-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw an expression tree from following infix expression:"
+      },
+      {
+       "type": "text",
+       "md": "$Z=H\\%J/K^3 * 6-C*D^2+L$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a queue implemented with singly linked list concept, write a 'C' function to print that queue in reverse order that is from rear to front."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain index sequential file organization and relative file organization with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give linked representation and memory representation of following graph."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        92,
+        135,
+        269,
+        563
+       ],
+       "alt": "directed graph",
+       "image": "tcs301_endsem_2018_dec_15-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write applications of Huffman's algorithm. Using Huffman's algorithm encode following signal."
+      },
+      {
+       "type": "text",
+       "md": "b b d d b b a a c c c a c e c d c e c d c b b c b c b c"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a 'C' function to create a binary search tree also write a function to count total number of nodes from that binary search tree."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain garbage collection and compaction with neat and clean diagrams."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply a graph traversal algorithm to find all possible path from node M, on following graph."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        479,
+        131,
+        699,
+        606
+       ],
+       "alt": "directed graph",
+       "image": "tcs301_endsem_2018_dec_15-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write advantage of threaded binary tree. Perform left and right threading on following binary tree."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        716,
+        105,
+        940,
+        590
+       ],
+       "alt": "binary tree",
+       "image": "tcs301_endsem_2018_dec_15-fig4.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define hashing also explain various techniques of hashing."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "90b9cd4b16fe0d61e955943674b141bd370b8c05e15c7965e31891d193a079c3"
+ }
+}

@@ -1,0 +1,393 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/data warehousing and data mining/end/tcs722_endsem_2025_nov.pdf",
+  "sha256": "3ac9f51fabf756e605d1f608704fec340f343099fa563e9283cb54230e6bf410",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-722",
+  "subject": "Data Warehousing and Data Mining",
+  "course": "B. Tech CSE AI/ML",
+  "semester": 7,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "3hr",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b & c in each main questions",
+  "Total marks in each main question are twenty.",
+  "Each questions carries 20 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a Data Warehouse. Discuss its architecture, key features, and advantages in decision support systems."
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Three-Tier Architecture of a Data Warehouse with a neat, labeled diagram. Discuss the role of each tier (bottom, middle, top)."
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that a data warehouse consists of the three dimensions time, doctor, and patient, and the two measures count and charge, where charge is the fee that a doctor charges a patient for a visit."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(a)",
+         "md": "Enumerate three classes of schemas that are popularly used for modeling data warehouses. (2Marks)"
+        },
+        {
+         "label": "(b)",
+         "md": "Draw a schema diagram for the above data warehouse using one of the schema classes listed in (a). (3Marks)"
+        },
+        {
+         "label": "(c)",
+         "md": "Starting with the base cuboid [day, doctor, patient], what specific OLAP operations should be per- formed in order to list the total fee collected by each doctor in 2014? (2Marks)"
+        },
+        {
+         "label": "(d)",
+         "md": "To obtain the same list, write an SQL query assuming the data is stored in a relational database with the schema fee (day, month, year, doctor, hospital, patient, count, charge). (3 Marks)"
+        }
+       ]
+      }
+     ],
+     "marks": 20
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the OLAP operations — roll-up, drill-down, slice, dice, and pivot — with suitable examples and diagrams."
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe in detail the backup and recovery process for a large-scale data warehouse. Explain different backup strategies (full, incremental, differential)."
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how performance tuning and testing contribute to maintaining the quality and efficiency of a data warehouse system."
+      }
+     ],
+     "marks": 20
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define data mining. Explain its functionalities such as classification, clustering, association rule mining, and prediction with examples."
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that the data for analysis includes the attribute age. The age values for the data tuples are (in increasing order) 13, 15, 16, 16, 19, 20, 20, 21, 22, 22, 25, 25, 25, 25, 30, 33, 33, 35, 35, 35, 35, 36, 40, 45, 46, 52, 70."
+      },
+      {
+       "type": "text",
+       "md": "Use smoothing by bin means to smooth the above data, using a bin depth of 3. Illustrate your steps. Comment on the effect of this technique for the given data."
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of numerosity reduction. Compare parametric and non-parametric methods with examples."
+      }
+     ],
+     "marks": 20
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain in detail the process of data generalization and analytical characterization with suitable diagrams."
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A healthcare organization maintains patient data across multiple hospitals."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Explain how attribute relevance analysis and class comparison can help identify key health indicators."
+        },
+        {
+         "label": "-",
+         "md": "Describe how association rules could be mined to find relations between symptoms and diseases."
+        }
+       ]
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain in detail the Apriori algorithm with an example dataset."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Include steps for generating frequent itemsets and rules."
+        },
+        {
+         "label": "-",
+         "md": "Show how support and confidence are calculated."
+        }
+       ]
+      }
+     ],
+     "marks": 20
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the issues regarding classification and prediction, including data quality, overfitting, missing values, and model evaluation."
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain K-nearest neighbor estimation? Consider the following data: Classify weather a special tissue paper with ($x1=3$ and $x2=7$) is good or not on the basic of two attribute using k-nearest neighbor approach."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Acid Durability (X1)",
+        "Strength (X2)",
+        "Classification"
+       ],
+       "rows": [
+        [
+         "7",
+         "7",
+         "Bad"
+        ],
+        [
+         "7",
+         "4",
+         "Bad"
+        ],
+        [
+         "3",
+         "4",
+         "Good"
+        ],
+        [
+         "1",
+         "4",
+         "Good"
+        ]
+       ]
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A financial institution wants to detect fraudulent transactions from millions of customer records."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Explain how DBSCAN or OPTICS can help detect outliers."
+        },
+        {
+         "label": "-",
+         "md": "Suggest how outlier analysis can enhance fraud detection."
+        }
+       ]
+      }
+     ],
+     "marks": 20
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "0bb6c0de084c6a9a5ab4e1f27ae1b6f588747cc694d0613e975d65db738606f0"
+ }
+}

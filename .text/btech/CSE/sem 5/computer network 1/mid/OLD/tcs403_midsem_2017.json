@@ -1,0 +1,372 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer network 1/mid/OLD/tcs403_midsem_2017.pdf",
+  "sha256": "608536ffb6f98802395d431e9c835ec97b24c37416538263c3d0b789d42d7331",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-403",
+  "subject": "Computer Network-1",
+  "course": "B.Tech",
+  "semester": 4,
+  "title": "(B.Tech) Mid Semester Examination 2017",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two sections.",
+  "Both sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Each question contains three parts a, b & c. Attempt any two parts of choice from each question."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1x5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "_________ is a company that provide access to the Internet."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "_________ is the largest network of all Computer networks."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "TCP can be easily enhanced at the application layer with______________ to provide security services."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "In the Internet, the host is identified by its ______________;"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Tier 1 ISP are also known as ________________ networks."
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Fill in the blanks"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "3x5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the purpose of cladding in an optical fiber?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What does “negotiation“ mean when discussing network protocol? Give an example."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Is an oil pipeline a simplex system, a half duplex system, a full duplex system or none of the above? Justify your answer?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "List five tasks that a layer can perform. Is it possible that one (or more) of these tasks could be performed by two (or more) layers?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Which layers in the Internet protocol stack does a router process? Which layers does a link-layer switch process? Which layers does a host process?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the most popular wireless Internet access technologies today. Compare and contrast them."
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five."
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "5*2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider sending real-time voice from Host Ato Host B over a packet-switched network (VoIP). Host A converts analog voice to a digital 64 kbps bit stream on the fly. Host A then groups the bits into 56-byte packets. There is one link between Hosts Aand B; its transmission rate is 2 Mbps and its propagation delay is 10 msec. As soon as Host A gathers a packet, it sends it to Host B. As soon as Host B receives an entire packet, it converts the packet’s bits to an analog signal. How much time elapses from the time a bit is created (from the original analog signal at Host A) until the bit is decoded (as part of the analog signal at Host B)?"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider two hosts, A and B, connected by a single link of rate R bps. Suppose that the two hosts are separated by m meters, and suppose the propagation speed along the link is s meters/sec. Host A is to send a packet of size L bits to Host B."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a.",
+         "md": "Express the propagation delay, $d_{prop}$, in terms of m and s."
+        },
+        {
+         "label": "b.",
+         "md": "Determine the transmission time of the packet, $d_{trans}$, in terms of L and R."
+        },
+        {
+         "label": "c.",
+         "md": "Ignoring processing and queuing delays, obtain an expression for the end-to-end delay."
+        },
+        {
+         "label": "d.",
+         "md": "Suppose Host Abegins to transmit the packet at time t = 0. At time t = $d_{trans}$, where is the last bit of the packet?"
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "With a neat diagram discuss the various layers of Internet Model."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5*2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose Host A wants to send a large file to Host B. The path from Host A to Host B has three links, of rates R1 = 500 kbps, R2 = 2 Mbps, and R3 = 1 Mbps."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a.",
+         "md": "Assuming no other traffic in the network, what is the throughput for the file transfer?"
+        },
+        {
+         "label": "b.",
+         "md": "Suppose the file is 4 million bytes. Dividing the file size by the throughput, roughly how long will it take to transfer the file to Host B?"
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe access networks along with its various types."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Circuit switching and packet switching."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "5*2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "The president of the Specialty Paint Corp. gets the idea to work with an IT company to produce software product. The president tells her legal department to look into it, and they in turn ask engineering for help. As a result, the chief engineer calls his counterpart at the other company to discuss the technical aspects of the project. The engineers then report back to their respective legal departments, which then confer by telephone to arrange the legal aspects. Finally, the two corporate presidents discuss the financial side of the deal. Is this an example of a multilayer protocol in the sense of the OSI model? What are two reasons for using layered protocols?"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "List five nonproprietary Internet applications and the application-layer protocols that they use. What is the difference between network architecture and application architecture?"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Connection oriented and connectionless service."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "9f2667a3a6100893d88799459170e725867f4ece344f495532e58ece297c915f"
+ }
+}

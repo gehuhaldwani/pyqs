@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/oop using cpp/end/tbc202_endsem_2022_jul.pdf",
+  "sha256": "c0438bf1abe01ac1631720bb78351adfcb219488962fed98b045b792ce17c865",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TBC-202/TBI-203",
+  "subject": "Object Oriented Programming using C++",
+  "course": "B. C. A./B. Sc. (IT)",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, July/Aug., 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jul",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any *two* sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe major parts of a C++ program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define classes in C++ ? Create a class with the following data members."
+      },
+      {
+       "type": "text",
+       "md": "Name of the class : student"
+      },
+      {
+       "type": "text",
+       "md": "Data members : sname, sroll_number, scourse, year, and college_name"
+      },
+      {
+       "type": "text",
+       "md": "Member functions : put_details() and get_details() to set and display student details respectively ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C++ program to calculate simple interest and compound interest."
+      },
+      {
+       "type": "text",
+       "md": "**[$Simple\\_Intrest = Principal * Rate * Time / 100$.**"
+      },
+      {
+       "type": "text",
+       "md": "**$Compound\\_Intrest = Principal(1+rate)^{Time} - Principal$]**"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define friend function. State how friend function is different from normal function, explain by using a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        74,
+        262,
+        584,
+        588
+       ],
+       "alt": "class hierarchy diagram with two classes, Emp and Salary",
+       "image": "tbc202_endsem_2022_jul-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "Write a C++ code to show the class hierarchy shown above. Also, write a code to accept emp_id,emp_name,emp_address and emp_salary and display them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain constructor and destructor in C++. State the use of copy constructor and explain when we need copy constructor by using a suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is operator overloading ? Write a C++ program which shows the difference between function overloading and operator overloading."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Inheritance in C++. Explain all types of inheritance supported in C++ by using suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        400,
+        383,
+        880,
+        733
+       ],
+       "alt": "class hierarchy diagram with two classes, Student and course",
+       "image": "tbc202_endsem_2022_jul-fig2.webp"
+      },
+      {
+       "type": "text",
+       "md": "Write a C++ code to perform below mentioned tasks (Use the above diagram) :"
+      },
+      {
+       "type": "text",
+       "md": "Design a class student contains three data members sroll, sname and saddress. Here, write a constructor in C++ which assigns the value to class data members through its arguments."
+      },
+      {
+       "type": "text",
+       "md": "Also, design a class called course which consists of crs_name and constructor having fours parameters. Write a C++ code to pass values to base class (student) constructor using derived (course) class constructor. (CO3)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate the difference between the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Virtual Function and Pure virtual Function."
+        },
+        {
+         "label": "(ii)",
+         "md": "Virtual Base Class and Abstract Class"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Polymorphism and it's classification in C++. Write C++ code which states the difference between runtime and compile time polymorphism."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is template in C++ ? Write a C++ template for swapping two numbers."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C++ code to copy the contents of student_reg.txt to student_admitted.txt."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Exception in C++. Write a C++ code which shows the difference between a basic error and an exception."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain STL. Write a C++ code which shows the implementation of Vector and Lists in C++."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "c246c957b331a5b0d60bb23f3fa23c1e9c845ecda8d29e177583c27e9e3294fd"
+ }
+}

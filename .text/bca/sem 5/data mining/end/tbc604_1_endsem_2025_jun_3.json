@@ -1,0 +1,372 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/data mining/end/tbc604_1_endsem_2025_jun_3.pdf",
+  "sha256": "6b012de493888a68d6daea65a3cebe12733ee0aeb5a4557428f6276fbb7166f8",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC 604(1)",
+  "subject": "Data Warehousing and Data Mining",
+  "course": "BCA",
+  "semester": 6,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": 3,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the important features and the need for a Data Warehouse for businesses."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the major components of a Data Warehouse Architecture with a neat diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast the different schemas of the Multidimensional Model."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different OLAP operations with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Bitmap Indexing and Join Indexing techniques."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast Multidimensional and Multirelational OLAP."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the main steps in the Knowledge Discovery from Data (KDD) process."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Association Rule mining with a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset and find the support and confidence for the rule **\\{Milk, Diaper\\}$\\rightarrow$\\{Beer\\}**. Minimum support is 2, and confidence is 100%."
+      },
+      {
+       "type": "table",
+       "head": [
+        "TID",
+        "Items"
+       ],
+       "rows": [
+        [
+         "1",
+         "Bread, Milk"
+        ],
+        [
+         "2",
+         "Bread, Milk, Beer, Eggs"
+        ],
+        [
+         "3",
+         "Milk, Diaper, Beer, Coke"
+        ],
+        [
+         "4",
+         "Milk, Bread, Diaper, Beer"
+        ],
+        [
+         "5",
+         "Bread, Milk, Diaper, Coke"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Decision tree classifier in detail with a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Classify the following examples using the K Nearest Neighbour algorithm and Euclidean distance, considering K as 2."
+      },
+      {
+       "type": "text",
+       "md": "$A1=(2,10)$, $A2=(2,5)$, $A3=(8,4)$, $A4=(5,8)$, $A5=(7,5)$, $A6=(6,4)$, $A7=(1,2)$, $A8=(4,9)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Use single and complete link agglomerative clustering to group the data described by the following distance matrix."
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "rows": [
+        [
+         "A",
+         "0",
+         "1",
+         "4",
+         "5"
+        ],
+        [
+         "B",
+         "",
+         "0",
+         "2",
+         "6"
+        ],
+        [
+         "C",
+         "",
+         "",
+         "0",
+         "3"
+        ],
+        [
+         "D",
+         "",
+         "",
+         "",
+         "0"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different types of complex data with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain in detail the challenges involved in mining Multimedia Data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on a) Text Data Mining, b) Web Data Mining."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "df1dc15942ec728500ebb7fb3da373d7c53c1dadb6df350886a62d357f8c0155"
+ }
+}

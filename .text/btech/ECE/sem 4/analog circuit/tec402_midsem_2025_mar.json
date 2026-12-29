@@ -1,0 +1,231 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 4/analog circuit/tec402_midsem_2025_mar.pdf",
+  "sha256": "28a21c7e66f2eeabd80f454f3af7f65ed3c026bac777d9a4ffddfd0b033f4110",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-402",
+  "subject": "Analog circuits",
+  "course": "B.Tech (ECE)",
+  "semester": 4,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of proper diagram do DC analysis of Dual input balanced output differential amplifier. Draw all the configuration of Differential amplifier with mentioning its gain, I/P resistance and O/P resistance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the circuit shown below, determine the Output voltage (Assume $\\beta=5$, differential input resistance=12 k$\\Omega$)"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        449,
+        365,
+        704,
+        689
+       ],
+       "alt": "differential amplifier circuit with two BJTs, resistors, and two AC voltage sources",
+       "image": "tec402_midsem_2025_mar-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain constant current bias and its utility in differential amplifier."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the significance of active load in a differential amplifier with detailed circuit description."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The 741C OP-Amp having the following parameters is connected as a non inverting amplifier with $R_1=1\\text{K}\\Omega$ and $R_f=10\\text{K}\\Omega, A= 200000, Ri= 2\\text{M}\\Omega, Ro= 75\\Omega$, supply voltages of magnitude 15 V and output voltage swing is +- 13V. Calculate the values of $A_F, R_{iF}, R_{oF}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the integrator by using Op-Amp."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the compensating LOG amplifier."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain positive feedback comparator with positive reference. In Schmitt trigger $R_2 =100\\Omega, R_1 = 50\\text{K}\\Omega, V_{ref} =0\\text{V}, V_i =1\\text{Vpp}$ sine wave and saturation voltage =+- 10V. Determine threshold voltages $V_{UT}$ and $V_{LT}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain half wave and full wave precision rectifiers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a first order Low Pass Filter at cut-off frequency 1KHz with passband gain of 2.Using the frequency scaling convert the 1KHz cut-off frequency to cut-off frequency of 1.6 KHz"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "d92d8bc139a97842d79f54a0fdcf899514295a95696d348019d04687b76c95cc"
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 5/digital signal processing/tec502_midsem_2025_sep.pdf",
+  "sha256": "ebccbe5b731dc5c4cc13c85c51dbb82e1db8e345190c243c0c929395414ae123",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TEC-502",
+  "subject": "Digital Signal Processing",
+  "course": "B.Tech",
+  "semester": 5,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Classify discrete-time signals into different types. Represent unit step, unit impulse, and exponential signals graphically."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A signal $x(n) = \\{1, 2, 3, 4, 5\\}$. Sketch and explain its even and odd components."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by sampling and reconstruction of signals? Illustrate with suitable diagrams."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the properties of Discrete-Time Fourier Series (DTFS) with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the expression of Discrete Fourier Transform (DFT) and list its applications."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute the 4-point DFT of the sequence $x(n) = \\{1, 2, 3, 4\\}$. Show step by step solution."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Decimation-in-Time (DIT) and Decimation-in-Frequency (DIF) FFT algorithms."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the circular convolution of the two sequences:"
+      },
+      {
+       "type": "text",
+       "md": "$x1(n) = \\{1, 2, 1, 2\\}$, $x2(n) = \\{1, 1, 1, 1\\}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the efficient computation of the DFT of a $2N$-point real sequence."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the real sequence $x(n) = \\{2, 2, 2, 2, 0, 0, 0, 0\\}$, show how the 8-point DFT can be computed efficiently using symmetry."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "4cd544157f31775f79cb56881d30131375476e16e36e7dc4a8acbe7a02e537a4"
+ }
+}

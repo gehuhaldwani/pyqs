@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/digital logic design/mid/tbc205_midsem_2023_apr.pdf",
+  "sha256": "fe20e7dea13e585f81a73b66e750b571101cb2c9b116140095913fed184daf0a",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-205/TBI-205",
+  "subject": "Digital Electronics",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(13.84)_{10}$ to $(?)_8$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(2AD)_{16}$ to $(?)_{10}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(A69.8)_{16}$ to $(?)_{10}$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(423)_{10}$ to $(?)_{BCD}$"
+        },
+        {
+         "label": "(v)",
+         "md": "$(81)_{10}$ to $(?)_{XS-3}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Perform the following subtractions using complement method :"
+        },
+        {
+         "label": "(1)",
+         "md": "$(01000)_2-(01001)_2$"
+        },
+        {
+         "label": "(2)",
+         "md": "$(45)_{10}-(57)_{10}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain gray code and excess 3 code. Represent the decimal number 26 in binary form using :"
+        },
+        {
+         "label": "(1)",
+         "md": "BCD Code"
+        },
+        {
+         "label": "(2)",
+         "md": "Excess-3 Code"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Simplify the following Boolean function using K-map :\n$F(P,Q,R,S)=\\Sigma(0,2,5,7,8,10,13,15)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Simplify the following Boolean function :\n$XY+X′Y′Z′+X′YZ′$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is De Morgan’s law ? Apply De Morgan’s theorem in the following :"
+      },
+      {
+       "type": "text",
+       "md": "$[(A+B+C)D]′$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the following logic gates with their expression and truth tables :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "AND"
+        },
+        {
+         "label": "(ii)",
+         "md": "X-NOR"
+        },
+        {
+         "label": "(iii)",
+         "md": "X-OR"
+        },
+        {
+         "label": "(iv)",
+         "md": "NOR"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "What are Universal Gates ? Explain."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Realize the following logic operations using only NAND gates :"
+      },
+      {
+       "type": "text",
+       "md": "AND, OR, NOT"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following arithmetic circuits with proper truth table, logic diagram, logic expression and logic symbols :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Half Adder"
+        },
+        {
+         "label": "(ii)",
+         "md": "Full Adder"
+        },
+        {
+         "label": "(iii)",
+         "md": "Half Subtractor"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following Boolean expression into Standard or Canonical POS form :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$F(A,B,C)=(A+B).(B+C).(A+C)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$F(A,B,C,D)=(A+B′+C)(B′+C+D′)(A+B′+C′+D)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the min-term expression of :\n$F(A,B,C)=AB+BC′+AC′$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the standard product of sum (POS) for the logic expression :\n$F=(A+B′C)C$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is parity ? If received Hamming code is 1001111 with even parity, then detect and correct error."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "33f582cddfc65d458faac124529ffbe414d131edb0c513cf001368e3bd8ddcf4"
+ }
+}

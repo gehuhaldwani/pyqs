@@ -1,0 +1,462 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/data structures/end/tmc201_endsem_2024_jun.pdf",
+  "sha256": "2a5343bbc2a116c2eb75c4a0f15069395752ac19d1bb24e7c54b321f502b1ced",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-201",
+  "subject": "Advance Database Management System",
+  "course": "MCA",
+  "semester": 2,
+  "title": "End Term Examination June 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three (3) Hrs",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains Five questions.",
+  "All Questions are compulsory",
+  "Answer any two sub questions among a, b and c in each main question.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2 x 10 = 20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define DBMS and RDBMS. Explain various Components of DBMS using detailed diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an ER Diagram? Draw ER Diagram for a Hospital. Assume that the hospital has various specialized doctors and Registered patients can book an appointment with those doctors with a specified Fees. Convert it into set of tables. Show final tables with sample values."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "\"Codd's Rules are the building blocks of RDBMS\". Explain this using proper examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a,b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2 x 10 = 20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is closure of an FD? Write Algo. Consider the following FD Set F of R(ABCDEHG)"
+      },
+      {
+       "type": "text",
+       "md": "$\\{AB \\to C, D \\to EG, C \\to D, AB \\to H, H \\to G\\}$ Compute The Closure of AB and CD. Which one of them is Candidate Key? Show All Steps Properly."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is 3NF (Third Normal Form) ? Analyze the following table and see if it is in 3NF or not? and then Normalize the Table in correct smaller tables and Show Final Tables With Values. Follow and write proper steps. ( Table : GASCOMPANY, CompCode is Primary Key )"
+      },
+      {
+       "type": "table",
+       "head": [
+        "CompCode (PKey)",
+        "CompName",
+        "CylinderType",
+        "GasVolume"
+       ],
+       "rows": [
+        [
+         "101",
+         "Indane",
+         "Large",
+         "14"
+        ],
+        [
+         "102",
+         "Bharat",
+         "Small",
+         "5"
+        ],
+        [
+         "103",
+         "GAIL",
+         "Small",
+         "5"
+        ],
+        [
+         "104",
+         "ONGC",
+         "Large",
+         "14"
+        ],
+        [
+         "105",
+         "SHELL",
+         "Large",
+         "14"
+        ],
+        [
+         "106",
+         "Castrol",
+         "Small",
+         "5"
+        ],
+        [
+         "107",
+         "Reliance",
+         "Large",
+         "14"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the need and Importance of query Optimization? Discuss its key features."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a,b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2 x 10 = 20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Natural and Outer Join using Proper SQL examples and sample table values/rows."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "List various categories/Types of functions available in SQL. Write 2 or 3 SQL Example of each type of SQL Functions. Assume a Sample Table like:-"
+      },
+      {
+       "type": "text",
+       "md": "STUDENT(Rollno,Name,DOB,Phonenumber) and Write all function examples using this table only. (First Show Sample values/Records/Rows of STUDENT Table)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider The Following \"PROJECT\" table and Answer These SQL Queries"
+      },
+      {
+       "type": "table",
+       "head": [
+        "EmpCode",
+        "EmpName",
+        "EmpSalary",
+        "Project",
+        "Cost"
+       ],
+       "rows": [
+        [
+         "101",
+         "Rohit",
+         "80000",
+         "Java",
+         "12000"
+        ],
+        [
+         "102",
+         "John",
+         "60000",
+         "C++",
+         "45000"
+        ],
+        [
+         "103",
+         "Sumit",
+         "75000",
+         "Java",
+         "30000"
+        ],
+        [
+         "104",
+         "Akash",
+         "30000",
+         "Python",
+         "77000"
+        ],
+        [
+         "105",
+         "Suman",
+         "25000",
+         "React",
+         "25000"
+        ],
+        [
+         "106",
+         "Shweta",
+         "35000",
+         "C++",
+         "44000"
+        ],
+        [
+         "107",
+         "Sameer",
+         "22000",
+         "Java",
+         "63000"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Write SQL Queries For Following based on Above Table"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Display $2^{nd}$ Highest Salary."
+        },
+        {
+         "label": "ii)",
+         "md": "Display Project Wise Total Cost."
+        },
+        {
+         "label": "iii)",
+         "md": "Display Total Number of each Type of Project."
+        },
+        {
+         "label": "iv)",
+         "md": "Show Name of Employee working in Most expensive Project."
+        },
+        {
+         "label": "v)",
+         "md": "Increase the cost of all project by 10%"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a,b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2 x 10 = 20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is serializabilty? What are the 3 Conditions for Conflicting operation? Explain conflict serializability using example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain any two(2) of the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "2 Phase Locking Protocol"
+        },
+        {
+         "label": "ii)",
+         "md": "Deadlock and Starvation"
+        },
+        {
+         "label": "iii)",
+         "md": "Recovery Techniques"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Lost update and Inconsistent Read Problems in concurrency using proper Examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a,b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2 x 10 = 20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are parallel and distributed databases? Explain their features and characteristics."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various architectures of parallel databases."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how query is evaluated in distributed databases."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a,b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "69566820513b801d37f0d29c5d78b2c2ddbd33e7b7393d5f7597365e6ab54930"
+ }
+}

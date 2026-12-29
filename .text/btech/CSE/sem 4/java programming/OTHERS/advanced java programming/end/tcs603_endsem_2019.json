@@ -1,0 +1,333 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/java programming/OTHERS/advanced java programming/end/tcs603_endsem_2019.pdf",
+  "sha256": "c840cca96946ec7cd44cce1c3c568f16ec9151ffbf640f2737dc69b0be7362b6",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-603/TIT-603",
+  "subject": "Advanced Java Programming",
+  "course": "B. TECH. (CS/IT)",
+  "semester": 6,
+  "title": "END SEMESTER EXAMINATION, 2019",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2019,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Socket"
+        },
+        {
+         "label": "(ii)",
+         "md": "Reserved Socket"
+        },
+        {
+         "label": "(iii)",
+         "md": "TCP"
+        },
+        {
+         "label": "(iv)",
+         "md": "UDP"
+        },
+        {
+         "label": "(v)",
+         "md": "Inet Address class"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write a program to print the hostname and the host address of client.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Discuss some important classes used in net package in java.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to establish client server communication using UDP. Client sends a number to the server and server returns the factorial of that number. This conversation will not stop until client or server send a “bye” message."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain various types of JDBC drivers in java with their diagram, advantage and disadvantage of each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain ResultSet Type, Concurrency and Holdability in detail. Also discuss some navigation methods with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Program in JDBC to insert the marks of five subject of a student into the database by taking the marks from the user. Now print the percentage after reading the marks from the database."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain at least five implicit JSP objects with their use."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Define a java bean. Create a student bean having Roll. No. and Name fields."
+        },
+        {
+         "label": "(ii)",
+         "md": "Describe the architecture of JSP processing. “Processing of JSP pages are some how slow than servlets”. Comment on the statements with reasons."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Make a Login page with username and password fields and a submit button. Validate the login details by using JSP page. If client GEHU as a username and 12345 as a password then print the message Welcome GEHU."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Servlets and explain lifecycle of a Servlet ? How many ways we can make our own servlet ? Differentiate between them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Inter Servlet Communication. Write a program to make a login page, check the validation of a client inside servlet1 and if validation successful then print WelcomeUser though servlet2 and if validation fails then include print Invalid UsernameorPassword along with the login page."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Differentiate between JSP and servlet."
+        },
+        {
+         "label": "(ii)",
+         "md": "Differentiate between send Redirect( ) and forward( )."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is EJB and explain different types of EJB ? Write a program for stateful session beans."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a sample struts application. Explain some important tags/elements in struts.xml."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Struts Framework ? Explain MVC architecture in it. Also explain the use of filter dispatcher."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "eee3603a74f236f06acc72be4d8803691917b6a056cd64219b6e6f6c087d9300"
+ }
+}

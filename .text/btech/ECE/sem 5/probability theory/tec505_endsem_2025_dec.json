@@ -1,0 +1,469 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 5/probability theory/tec505_endsem_2025_dec.pdf",
+  "sha256": "8dcab5c30ed6d85d29cb940297f909601be2139ccd4c23e63e1e4ff122e11991",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-505",
+  "subject": "Probability Theory and Stochastic Processes",
+  "course": "B.Tech. ECE",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that $(A\\cup B)'=A'\\cap B'$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In a competitive examination 30 candidates are to be selected. In all 600 candidates appear in written test, and 100 will be called for interview. What is the probability that a person will be called for interview? Find the probability of a person getting selected, if he has been called for interview."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In a test, an examinee either guesses or copies or knows the answer to a multiple-choice question with four choices. The probability that he makes a guess is $\\frac{1}{3}$ and the probability that he copies the answer is $\\frac{1}{6}$. The probability that his answer is correct, given that he copied it is $\\frac{1}{8}$. Find the probability that he knows the answer to the question, given that he correctly answered it."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If $X$ is random variable for probability mass function is $p(x)=\\begin{cases}\\frac{x}{15},&x=1,2,3,\\ldots\\\\0,&\\text{elsewhere}\\end{cases}$."
+      },
+      {
+       "type": "text",
+       "md": "Find (i) $P(X=1\\text{ or }2)$ and (ii) $P((\\frac12<X<\\frac52)/(X>1))$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Four coins are tossed what is the expectation of a number of head?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable $X$ has the following probability function:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$X$",
+        "$-2$",
+        "$-1$",
+        "0",
+        "1",
+        "2",
+        "3"
+       ],
+       "rows": [
+        [
+         "$P(X=x)$",
+         "0.1",
+         "$k$",
+         "0.2",
+         "$2k$",
+         "0.3",
+         "$k$"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Find the value of $k$ and calculate mean and variance."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable gives measurements $X$ between 0 and 1 with a probability function:"
+      },
+      {
+       "type": "math",
+       "tex": "f(x)=\\begin{cases}12x^3+21x^2+10x,&0\\le x\\le1\\\\0,&\\text{otherwise}\\end{cases}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find $P(x\\le\\frac12)$ and $P(x>\\frac12)$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find a number $K$ such that $P(X\\le K)=\\frac12$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The frequency function of a continuous random variable is given by $f(x)=y_0x(2-x)$, $0\\le x\\le2$. Find the value of $y_0$, mean and variance of $X$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The length of a telephone call made to a company is denoted by the continuous random variable $T$. It is modelled by the probability density function $f(t)=\\begin{cases}kt,&0\\le t\\le10\\\\0,&\\text{otherwise}\\end{cases}$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the value of $k$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Find $P(T>6)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "Calculate an exact value for $E(T)$ and for $Var(T)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The joint probability distribution of $X$ and $Y$ is given by the following table:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$X$ / $Y$",
+        "1",
+        "3",
+        "9"
+       ],
+       "rows": [
+        [
+         "2",
+         "$\\frac18$",
+         "$\\frac1{24}$",
+         "$\\frac1{12}$"
+        ],
+        [
+         "4",
+         "$\\frac14$",
+         "$\\frac14$",
+         "0"
+        ],
+        [
+         "6",
+         "$\\frac18$",
+         "$\\frac1{24}$",
+         "$\\frac1{12}$"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the marginal probability distribution of $Y$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the conditional distribution of $Y$ given that $X=2$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Toss 3 coins. Let $X$ denotes the number of heads on the first two and $Y$ denotes the number of heads on the last two."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the joint distribution of $X$ and $Y$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find $E(Y/X=1)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "Find correlation coefficient $\\rho(X,Y)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If $X$ and $Y$ are two random variables having joint density function"
+      },
+      {
+       "type": "math",
+       "tex": "f(x,y)=\\begin{cases}\\frac18(6-x-y),&0<x<2,\\ 2<y<4\\\\0,&\\text{otherwise}\\end{cases}"
+      },
+      {
+       "type": "text",
+       "md": "Find (i) $P(X<1\\cap Y<3)$, (ii) $P(X+Y<3)$, (iii) $P(X<1|Y<3)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $\\{X(t),t\\in\\mathbb R\\}$ be a continuous time random process, defined as"
+      },
+      {
+       "type": "math",
+       "tex": "X(t)=A\\cos(2t+\\Phi),"
+      },
+      {
+       "type": "text",
+       "md": "Where $A\\sim U(0,1)$ and $\\Phi\\sim U(0,2\\pi)$ are two independent random variables."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the mean function, $\\mu_X(t)$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the correlation function $R_X(t_1,t_2)$."
+        },
+        {
+         "label": "(iii)",
+         "md": "Is $X(t)$ a WSS process?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $X(t)$ be a zero-mean WSS Gaussian random process with $R_X(\\tau)=e^{-\\pi\\tau^2}$. Suppose that $X(t)$ is input to an LTI system with transfer function $|H(f)|=e^{-\\frac32\\pi f^2}$. Let $Y(t)$ be the output."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find $\\mu_Y$, $R_Y(\\tau)$ and $Var(Y(t))$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find $E(Y(3)|Y(1)=-1)$ and $Var(Y(3)|Y(1)=-1)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the power spectral density of a continuous process as $S_{XX}(\\omega)=\\frac{\\omega^2+9}{\\omega^4+5\\omega^2+4}$. Find the mean square value of the process."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "e6f47c30927033a8349f77487241d9c50f8cc8eb216b0ac7fe4fdd2c1192c43a"
+ }
+}

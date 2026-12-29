@@ -1,0 +1,338 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/operating systems/mid/tcs502_midsem_2022.pdf",
+  "sha256": "5ad469390fd4cbb40013c2fb3164b153d39fb87d0ee33d2fd15e3ad36ad61318",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-502",
+  "subject": "Operating Systems",
+  "course": "B. TECH. (CSE)",
+  "semester": 5,
+  "title": "MID SEMESTER EXAMINATION, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different components of a Computer System ? Explain operating system, its functions and goals in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain operating system services and types of operating system in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by system call ? List various types of system calls in Windows and Unix operating system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the output of the following code :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main( )\n{\nif (fork( ) && (!fork( ))) {\n    if (fork( ) || fork( )) {\n        fork( );\n    }\n}\nprintf(\"OPERATING SYSTEM\");\nreturn 0;\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show the complete execution to find new processes of the following code :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main( )\n{\n    Fork( );\n    Fork( ) && Fork( );\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the concept of process ? Also explain the memory layout of a process."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "CPU bound process"
+        },
+        {
+         "label": "(ii)",
+         "md": "I/O bound process"
+        },
+        {
+         "label": "(iii)",
+         "md": "Degree of multiprogramming"
+        },
+        {
+         "label": "(iv)",
+         "md": "Process scheduling"
+        },
+        {
+         "label": "(v)",
+         "md": "Context switching"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different states of a process in detail. Also explain the process control block in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following attributes of processes :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival time",
+        "Priority",
+        "CPU time",
+        "I/O time",
+        "CPU time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "2",
+         "1",
+         "5",
+         "3"
+        ],
+        [
+         "P2",
+         "2",
+         "3",
+         "3",
+         "3",
+         "1"
+        ],
+        [
+         "P3",
+         "3",
+         "1",
+         "2",
+         "3",
+         "1"
+        ],
+        [
+         "P4",
+         "3",
+         "4",
+         "2",
+         "4",
+         "1"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Assume that priority based scheduling is done in preemption mode. Find :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Completion Time of all processes"
+        },
+        {
+         "label": "(ii)",
+         "md": "CPU idleness"
+        },
+        {
+         "label": "(iii)",
+         "md": "Throughput"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Process Synchronization ? Define the conditions of mutual exclusion. Write and explain peterson algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "c254374ca040e042f7e4ad502c929755d65824b3cbd4b1db3a129d55d3da7d72"
+ }
+}

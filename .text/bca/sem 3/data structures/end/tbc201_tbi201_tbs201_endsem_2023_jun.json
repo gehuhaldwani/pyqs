@@ -1,0 +1,353 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/data structures/end/tbc201_tbi201_tbs201_endsem_2023_jun.pdf",
+  "sha256": "19d57ae98d93105f3637aa38e755d18e5aaeb14d540d598509a297a9e75281ac",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-201/TBI-201/TBS-201",
+  "subject": "Data Structures and File Organization",
+  "course": "B. C. A./B. Sc. (IT)/B. Sc. (CS)",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define algorithm. What are the different characteristics of an algorithm ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Linear Data Structure"
+        },
+        {
+         "label": "(ii)",
+         "md": "Sparse Matrix"
+        },
+        {
+         "label": "(iii)",
+         "md": "Dynamic Memory Allocation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given an array, $arr[1\\ldots10][1\\ldots15]$ with base value 100 and the size of each element is 1 byte in memory. Find the address of $arr[8][6]$ with the help of row-major order and column-major order."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement typical stack operation when stacks are represented using singly linked lists."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm to convert a valid arithmetic infix expression into its equivalent postfix expression. Trace your algorithm for $A-B/C+D*E+F$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Applications of queue"
+        },
+        {
+         "label": "(ii)",
+         "md": "Circular queue"
+        },
+        {
+         "label": "(iii)",
+         "md": "Priority queue"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm/program to add two polynomials when the polynomials are represented using singly linked lists."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain ‘insertion at end’ operation of singly linked list with algorithm/pseudo code."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on linked list and its types. What are the advantages of using linked list over using array ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write algorithm for quick sort. Illustrate the quick sort algorithm on list :"
+      },
+      {
+       "type": "text",
+       "md": "9, 20, 12, 21, 3, 5, 1, 22, 19, 7."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Garbage Collection and Compaction"
+        },
+        {
+         "label": "(ii)",
+         "md": "Hash function"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by recursion? Differentiate between recursion and iteration."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of diagrams, construct a Binary Search Tree (BST) with the following keys :"
+      },
+      {
+       "type": "text",
+       "md": "86, 12, 42, 69, 38, 57, 74, 6, 49, 71."
+      },
+      {
+       "type": "text",
+       "md": "Also delete 42 from the constructed BST."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a non-recursive algorithm for preorder traversal in a tree with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by file system organization ? Explain different types of file organization."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "5545d27120fa4d041cfc971484ee36f9d1c45155d2018a13a98bdf9acc40774b"
+ }
+}

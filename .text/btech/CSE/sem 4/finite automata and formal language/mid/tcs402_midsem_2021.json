@@ -1,0 +1,388 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/mid/tcs402_midsem_2021.pdf",
+  "sha256": "7ed383952c91f1237f97cb08e5c97ec83253907b163c742aed51310b5328a25f",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-402",
+  "subject": "Finite Automata and Formal Languages",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, 2021",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2021,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO2",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following NDFA as given in Table 1 to DFA and informally describe the language it accepts. Here, P is initial state, S* and T* is final state."
+      },
+      {
+       "type": "text",
+       "md": "Table 1"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Current State",
+        "Next State: 0",
+        "Next State: 1"
+       ],
+       "rows": [
+        [
+         "→ P",
+         "{P, Q}",
+         "{P}"
+        ],
+        [
+         "Q",
+         "{R, S}",
+         "{T}"
+        ],
+        [
+         "R",
+         "{P, R}",
+         "{T}"
+        ],
+        [
+         "S*",
+         "–",
+         "–"
+        ],
+        [
+         "T*",
+         "–",
+         "–"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2",
+      "CO6"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a regular expression, where every string start with 01 over input symbol $\\Sigma=\\{0,1\\}$ using Arden’s theorem."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a minimal DFA that accept all the string of a’s and b’s where 4th symbol from left end is always b."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a Moore machine that take set of all string over {a, b} as input and count number of substring ‘ab’."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a Moore machine equivalent to the Mealy machine M defined in Table 2."
+      },
+      {
+       "type": "text",
+       "md": "Table 2"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Current State",
+        "Next State: 0",
+        "Next State: Output",
+        "Next State: 1",
+        "Next State: Output"
+       ],
+       "rows": [
+        [
+         "→ Q₁",
+         "Q₁",
+         "1",
+         "Q₂",
+         "0"
+        ],
+        [
+         "Q₂",
+         "Q₄",
+         "1",
+         "Q₄",
+         "1"
+        ],
+        [
+         "Q₃",
+         "Q₂",
+         "1",
+         "Q₃",
+         "1"
+        ],
+        [
+         "Q₄",
+         "Q₃",
+         "0",
+         "Q₁",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2",
+      "CO6"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Regular expression for the given DFA."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        611,
+        163,
+        955,
+        889
+       ],
+       "alt": "state diagram of a DFA",
+       "image": "tcs402_midsem_2021-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a minimum DFA equivalent to the DFA given in below figure :"
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        183,
+        99,
+        524,
+        869
+       ],
+       "alt": "state diagram of a DFA",
+       "image": "tcs402_midsem_2021-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO5"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert epsilon-NFA to NFA :"
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        617,
+        91,
+        956,
+        920
+       ],
+       "alt": "state diagram of an epsilon-NFA",
+       "image": "tcs402_midsem_2021-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "printedMarks": "10",
+     "co": [
+      "CO2",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the pumping lemma, show that the language $L=\\{a^n b^{2n} \\square n>0\\}$ is not regular."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "printedMarks": "10",
+     "co": [
+      "CO2",
+      "CO6"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let M1 and M2 be two FA accepting languages L1 and L2 respectively as shown in the following figure. Construct a DFA to accept the language (i) $L1 \\cup L2$ and (ii) $L1 \\cap L2$ :"
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        450,
+        210,
+        773,
+        862
+       ],
+       "alt": "state diagram of an FA M1",
+       "image": "tcs402_midsem_2021-fig4.webp"
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        626,
+        185,
+        955,
+        842
+       ],
+       "alt": "state diagram of an FA M2",
+       "image": "tcs402_midsem_2021-fig5.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "eca2602914095a65a52acabac9f8a10c81a3b94fbd99508ee8f8bba2e883cf8c"
+ }
+}

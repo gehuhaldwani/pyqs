@@ -1,0 +1,263 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 8/distributed systems/tcs801_midsem_2021_mar.pdf",
+  "sha256": "bc42be90d3dfc2585ef70674192b935470c4e43e96dca49279207989503f0691",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-801",
+  "subject": "Distributed System",
+  "course": "B. TECH. (CSE)",
+  "semester": 8,
+  "title": "MID SEMESTER EXAMINATION, 2021",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2021,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different security techniques available in distributed systems ? Explain digital signature with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Maekawa's algorithm with suitable example. Also write the limitation of the Maekawa's algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain, what the necessary condition for deadlock in Distributed System. Also explain Resource deadlock in distributed systems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain system models of Distributed systems."
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain file service architecture of Distributed file systems with suitable figure."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain token-based algorithm for mutual exclusion in Distributed system. Explain Suzuki-Kasami broadcast algorithm for mutual exclusion using suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the limitation of distributed system using suitable example. Also explain termination detection in Distributed system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain different Deadlock models in Distributed system. Explain HO-Ramamoorthy algorithm using suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Agreement protocol in distributed system ? Explain Byzantine Agreement problem and write solution to Byzantine Agreement problem."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Lamport's Happened Before Relationship ? What are the Clock Rules for Lamport's clock and vector clock ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Lamport's logical clock algorithm. Solve the following problem using Lamport's logical clock :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        700,
+        165,
+        956,
+        937
+       ],
+       "alt": "space-time diagram of three processes for Lamport's logical clock",
+       "image": "tcs801_midsem_2021_mar-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "3503abd77d4893af07dda977c887ee9599587c7c4095d7372a11dbd6d3f182a1"
+ }
+}

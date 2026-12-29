@@ -1,0 +1,335 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 5/oop using cpp/tec506_midsem_2025_sep.pdf",
+  "sha256": "c18061e4e56fc4346fa2fb140afa71dcc189a2c56bda2ccc24c09fdabacbb646",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-506",
+  "subject": "Object Oriented Programming Using C++",
+  "course": "BTech (ECE)",
+  "semester": 5,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "90 Minutes",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions.",
+  "Each question carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between Structured Programming and Object-Oriented Programming?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C++ program to create a class called WordDemo with following members:"
+      },
+      {
+       "type": "text",
+       "md": "Private Data Member:"
+      },
+      {
+       "type": "text",
+       "md": "string str"
+      },
+      {
+       "type": "text",
+       "md": "Public Function Members:"
+      },
+      {
+       "type": "text",
+       "md": "void readValue( ) -> to accept a sentence."
+      },
+      {
+       "type": "text",
+       "md": "void freqVowel() -> Counts and print the frequency of the words that begin with a vowel."
+      },
+      {
+       "type": "text",
+       "md": "In main function create object of class WordDemo and perform the above task."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is constructor in C++? Write a C++ program to implements copy constructor."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C++ program to overload pre increment operator (++) by using friend function."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between static members and instance members? Explain with the help of a C++ program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain function overloading in C++.Write a C++ program to demonstrate the concept of Compile time polymorphism."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of C++ program explain any four uses of scope resolution (::) operator."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a class named TwinData with following description:"
+      },
+      {
+       "type": "text",
+       "md": "Data Members:"
+      },
+      {
+       "type": "text",
+       "md": "private int num1 and num2"
+      },
+      {
+       "type": "text",
+       "md": "Constructor TwinData(int,int)-> Constructor will store value in num1 and num2."
+      },
+      {
+       "type": "text",
+       "md": "Friend function void twinPrime(TwinData &ob) -> This friend function will check whether two numbers are twin prime numbers or not."
+      },
+      {
+       "type": "text",
+       "md": "Hint: Twin prime numbers are the prime numbers whose difference is 2."
+      },
+      {
+       "type": "text",
+       "md": "For example: (5,7), (11,13), ...... and so on."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "this pointer"
+        },
+        {
+         "label": "(ii)",
+         "md": "Member Access Specifier"
+        },
+        {
+         "label": "(iii)",
+         "md": "Destructor in C++"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C++ program by using class with the following specifications:"
+      },
+      {
+       "type": "text",
+       "md": "Class name -> ExamDemo"
+      },
+      {
+       "type": "text",
+       "md": "Private Data Member:"
+      },
+      {
+       "type": "text",
+       "md": "string str -> To store the string"
+      },
+      {
+       "type": "text",
+       "md": "Public Member Functions:"
+      },
+      {
+       "type": "text",
+       "md": "void input (string val) ->to assign val into str"
+      },
+      {
+       "type": "text",
+       "md": "void printInfo() -> to check and print the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "number of letters"
+        },
+        {
+         "label": "(ii)",
+         "md": "number of digits"
+        },
+        {
+         "label": "(iii)",
+         "md": "number of uppercase characters"
+        },
+        {
+         "label": "(iv)",
+         "md": "number of lowercase characters"
+        },
+        {
+         "label": "(v)",
+         "md": "number of special characters"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "781463931b387a520b5209145ffa4c9353b5c8cdc4707672ffdb91fd06a636c9"
+ }
+}

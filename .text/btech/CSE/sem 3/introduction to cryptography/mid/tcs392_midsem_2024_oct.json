@@ -1,0 +1,243 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/introduction to cryptography/mid/tcs392_midsem_2024_oct.pdf",
+  "sha256": "c62f61002702d185729a53dc8ab5b480b1833b750687a533eadb07bf860cf6a6",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-392",
+  "subject": "Introduction to Cryptography",
+  "course": "Bachelor of Technology",
+  "semester": 3,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider an automated cash deposit machine in which users provide a card or an account number to deposit cash. Give examples of confidentiality, integrity, and availability requirements associated with the system, and, in each case, indicate the degree of importance of the requirement."
+      },
+      {
+       "type": "text",
+       "md": "List and briefly define categories of passive and active security attacks."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Play Fair cipher encrypt the plaintext “Why, don't you?” and “Come to the window.” The keyword to fill the diagraph is “KEYWORD”. Perform decryption also."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Decrypt the following ciphertext, which was encrypted using a Caesar cipher with a shift of 5: \"YMJVZNY.\""
+      },
+      {
+       "type": "text",
+       "md": "Why is the Caesar cipher substitution technique vulnerable to a brute-force cryptanalysis?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the purpose of the compression permutation (P8) in S-DES? How does it reduce the 10-bit shifted key to an 8-bit subkey?"
+      },
+      {
+       "type": "text",
+       "md": "Provide an example of applying the P8 permutation on a shifted key to obtain the first subkey (K1) in S-DES."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how a brute-force attack works. Why is key length an important factor in defending against brute-force attacks?"
+      },
+      {
+       "type": "text",
+       "md": "What is steganography? How does it differ from cryptography in terms of data protection?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of diffusion and confusion in the context of block ciphers."
+      },
+      {
+       "type": "text",
+       "md": "How many padding bits must be added to a message of 137 characters if 8-bit ASCII is used for encoding and the block cipher accepts blocks of 256 bits?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain, with the help of diagram, Feistel Cipher from first thought to final design."
+      },
+      {
+       "type": "text",
+       "md": "Explain the working of the RC4 stream cipher. What are its advantages and limitations?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the structure and working of the Data Encryption Standard (DES) algorithm. How does it use the Feistel structure and its function, to perform encryption and decryption?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Double DES? How does it improve upon the security of standard DES, and what are the vulnerabilities it still faces?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between random and pseudorandom numbers in cryptography? Why are pseudorandom numbers important in cryptographic algorithms?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "a3a867855416c241de776d588686c17781bba91ef55e5ef580b8b1cb133c4571"
+ }
+}

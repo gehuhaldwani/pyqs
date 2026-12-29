@@ -1,0 +1,512 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mtech/sem 1/digital image processing/mcs144_midsem_2026_sep.pdf",
+  "sha256": "fb71d9d7b9901bbf403964169e7a05d99898002cde1751f2e22d32757649ed43",
+  "pages": 3
+ },
+ "paper": {
+  "code": "MCS-144",
+  "subject": "Digital Image Processing",
+  "course": "M.Tech.(CSE)",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Regular Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ's. Attempt any 5. Each question carries 1 mark."
+    }
+   ],
+   "attempt": 5
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of the given 4. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of the given 4. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which colour model is used in television broadcasting and separates luminance from chrominance information?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "RGB"
+      },
+      {
+       "label": "(b)",
+       "md": "HSV"
+      },
+      {
+       "label": "(c)",
+       "md": "YCbCr"
+      },
+      {
+       "label": "(d)",
+       "md": "CMYK"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Image quantization refers to:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Discretizing the spatial coordinates of an image"
+      },
+      {
+       "label": "(b)",
+       "md": "Discretizing the intensity (gray-level) values of an image"
+      },
+      {
+       "label": "(c)",
+       "md": "Converting a colour image to grayscale"
+      },
+      {
+       "label": "(d)",
+       "md": "Compressing an image to reduce file size"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "\"False contouring\" in a digital image is primarily caused by:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Insufficient spatial sampling"
+      },
+      {
+       "label": "(b)",
+       "md": "Insufficient number of intensity quantization levels"
+      },
+      {
+       "label": "(c)",
+       "md": "Excessive noise in acquisition"
+      },
+      {
+       "label": "(d)",
+       "md": "Poor lens focus"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "In the frequency domain representation of an image, the low-frequency components mainly correspond to:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Sharp edges and fine detail"
+      },
+      {
+       "label": "(b)",
+       "md": "Slowly varying, smooth intensity regions"
+      },
+      {
+       "label": "(c)",
+       "md": "Random noise"
+      },
+      {
+       "label": "(d)",
+       "md": "Colour information only"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Histogram equalization is primarily used to improve the:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Spatial resolution"
+      },
+      {
+       "label": "(b)",
+       "md": "Contrast of an image"
+      },
+      {
+       "label": "(c)",
+       "md": "Colour depth"
+      },
+      {
+       "label": "(d)",
+       "md": "Compression ratio"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "6",
+   "page": 2,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which of the following is an example of 4-adjacency between pixels?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Pixels sharing an edge (horizontal/vertical neighbours only)"
+      },
+      {
+       "label": "(b)",
+       "md": "Pixels sharing an edge or a corner"
+      },
+      {
+       "label": "(c)",
+       "md": "Any two pixels in the image"
+      },
+      {
+       "label": "(d)",
+       "md": "Pixels with the same intensity value"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "7",
+   "page": 2,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "The number of samples taken per unit distance in an image primarily determines its:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Spatial resolution"
+      },
+      {
+       "label": "(b)",
+       "md": "Gray-level resolution"
+      },
+      {
+       "label": "(c)",
+       "md": "Colour depth"
+      },
+      {
+       "label": "(d)",
+       "md": "Compression ratio"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "8",
+   "page": 2,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "The Fast Fourier Transform (FFT) is preferred over the direct Discrete Fourier Transform (DFT) mainly because it:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Gives a more accurate result"
+      },
+      {
+       "label": "(b)",
+       "md": "Reduces computational complexity from $O(N^2)$ to $O(N\\log N)$"
+      },
+      {
+       "label": "(c)",
+       "md": "Works only for colour images"
+      },
+      {
+       "label": "(d)",
+       "md": "Removes the need for sampling"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the process of image sampling and quantization with the help of a suitable diagram. How do the number of samples and quantization levels affect image quality?"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Describe the human visual system and explain how its characteristics (e.g., brightness adaptation, contrast sensitivity) influence digital image processing."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Differentiate between the RGB, HSI, and YCbCr colour models. Explain one practical application where each is preferred over the others."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "For two pixels $p(2,3)$ and $q(5,7)$ in an image, compute (i) the Euclidean distance, (ii) the City-block (D4) distance, and (iii) the Chessboard (D8) distance between them. Show all steps."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "1",
+   "page": 3,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the technique of histogram equalization. Using a small numerical image example, demonstrate how the histogram is transformed to enhance contrast."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Discuss any two spatial-domain filters used for image smoothing and any two used for image sharpening. Support your answer with the respective filter masks."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the role of the 2D Discrete Fourier Transform in frequency-domain filtering. Illustrate with an example how a low-pass filter would be applied in the frequency domain."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Analyze the advantages of the Wavelet Transform over the Fourier Transform for multi-resolution image analysis, giving suitable justification."
+    }
+   ],
+   "marks": 5
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "2301fd4051cca6e2d7cad805882f9ea4a9e11306cf4be31426fa11a3bfdfed2c"
+ }
+}

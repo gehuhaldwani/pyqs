@@ -1,0 +1,307 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/engineering mathematics 1/end/tma101_endsem_2026_dec_11.pdf",
+  "sha256": "7917b5563efcf630e12f433456ba1aa2f049e7468584c4e708503504c6fd864b",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-101",
+  "subject": "Engineering Mathematics-I",
+  "course": "B. Tech.",
+  "semester": 1,
+  "title": "End Term (Odd Semester) Regular/Back Examination November 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "dec",
+  "day": 11,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from $a$, $b$ and $c$ in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the rank of the matrix $A$ by reducing into normal form"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 1 & 1 & 3 \\\\ 1 & 3 & -3 \\\\ -2 & -4 & -4 \\end{bmatrix}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the characteristic equation of the matrix $A$. Hence find $A^{-1}$."
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 4 & 3 & 1 \\\\ 2 & 1 & -2 \\\\ 1 & 2 & 1 \\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find all eigen values and eigen vectors of the matrix $A$"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 2 & -1 & 1 \\\\ -1 & 2 & -1 \\\\ 1 & -1 & 2 \\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Verify Rolle's Theorem for the function $f(x) = x^3 - 6x^2 + 11x - 6, x \\in [1, 3]$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$\\lim_{x \\to 0} \\left( \\frac{1}{x^2} - \\frac{1}{\\sin^2 x} \\right)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\lim_{x \\to 0} \\left( \\frac{\\tan x}{x} \\right)^{1/x}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y = \\cos(m \\sin^{-1} x)$, prove that $(x^2 - 1)y_{n+2} + (2n + 1)xy_{n+1} - (m^2 - n^2)y_n = 0$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u = \\cos^{-1} \\left( \\frac{x+y}{\\sqrt{x}+\\sqrt{y}} \\right)$, prove that $x \\frac{\\partial u}{\\partial x} + y \\frac{\\partial u}{\\partial y} + \\frac{1}{2} \\cot u = 0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $x+y+z = u$, $y+z = uv$, $z = uvw$, show that $\\frac{\\partial(x,y,z)}{\\partial(u,v,w)} = u^2 v$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the maximum and minimum distances of the point $(3, 4, 12)$ from the sphere $x^2 + y^2 + z^2 = 1$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$\\int_0^\\infty \\sqrt{x} e^{-\\sqrt[3]{x}} dx$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\int_0^1 x^4 (1 - \\sqrt{x})^5 dx$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate by changing the order of integration $\\int_0^b \\int_y^a \\frac{x}{x^2 + y^2} dydx$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\int_0^{\\log 2} \\int_0^x \\int_0^{x+y} e^{x+y+z} dx \\, dy \\, dz$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the directional derivatives of $\\frac{1}{r}$ in the direction of $\\bar{r}$ where $\\bar{r} = x\\hat{i} + y\\hat{j} + z\\hat{k}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A fluid motion is given by $\\bar{v} = (y+z)\\hat{i} + (z+x)\\hat{j} + (x+y)\\hat{k}$. Show that the motion is irrotational and hence find the velocity potential."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Green's theorem, evaluate $\\int_c (x^2 y dx + x^2 dy)$, where $c$ is the boundary described counter clock of the triangle with vertices $(0,0), (1,0), (1,1)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "1f5ece28712922990a8a7b9c3b947b3beb7df439f696e6284bf94eefbd93a215"
+ }
+}

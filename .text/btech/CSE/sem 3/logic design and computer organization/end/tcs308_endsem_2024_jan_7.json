@@ -1,0 +1,341 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/end/tcs308_endsem_2024_jan_7.pdf",
+  "sha256": "74a863f7161e6050a7fc338411a8d3d21eb4977a85fbaafca9dcb358b21c1eb2",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-308",
+  "subject": "Logic Design and Computer Organization",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jan",
+  "day": 7,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "$A + B \\overline{C} + \\overline{A} C$, Implement this logic expression using NAND-NAND logic gates and NOR-NOR logic gates only."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify :"
+      },
+      {
+       "type": "math",
+       "tex": "F(A, B, C, D, E) = \\Sigma m (0, 1, 6, 7, 8, 10, 11, 14, 15, 30, 31) + \\Sigma d(23, 28, 29)"
+      },
+      {
+       "type": "text",
+       "md": "using K-map and implement the final output with NAND gates only."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the minimal sum of products for the Boolean expression :"
+      },
+      {
+       "type": "math",
+       "tex": "F(A, B, C, D) = \\Sigma m (1, 2, 3, 7, 8, 9, 10, 11, 14, 15)"
+      },
+      {
+       "type": "text",
+       "md": "using Quine-McCluskey method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a 3-bit binary to graycode converter and also draw its logic diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a BCD to 7-segment display decoder using unused BCD combinations of BCD as don't care condition."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "An $8 \\times 1$ multiplexer has inputs $A$, $B$ and $C$ connected to selection inputs of $S_2$, $S_1$ and $S_0$ respectively. The data inputs $I_0$ through $I_7$ are as follows :"
+      },
+      {
+       "type": "math",
+       "tex": "I_1 = I_2 = 0"
+      },
+      {
+       "type": "math",
+       "tex": "I_3 = I_7 = 1"
+      },
+      {
+       "type": "math",
+       "tex": "I_4 = I_5 = D"
+      },
+      {
+       "type": "math",
+       "tex": "\\text{and } I_0 = I_6 = \\overline{D}."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a full adder with decoder and NAND gates. The adder inputs are $A$, $B$ and $C$. The adder produces the outputs $S$ and $C_0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement the following two given Boolean functions with a PLA."
+      },
+      {
+       "type": "math",
+       "tex": "F_1(A, B, C) = \\sum (0, 1, 2, 4)"
+      },
+      {
+       "type": "math",
+       "tex": "F_2(A, B, C) = \\sum (0, 5, 6, 7)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a synchronous Mod-6 counter, also using J K flip flops draw its logic diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of Johnson Counter and Universal Shift register."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A sequential circuit has one positive edge triggered DFF and one full adder with two inputs $x$ and $y$ and one output $S$. Carry output of Full adder is connected to $D$ input of DFF and $Q$ output of DFF is acting as third input to Full adder. Draw the state table and state transition diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The contents of four bit register are initially 1011. The register is shifted six times to the right with the serial input 101111. What are the contents of the register after each shift ? Illustrate with timing diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following with support of flow chart :"
+      },
+      {
+       "type": "text",
+       "md": "Programmed I/O, Interrupt driven I/O, Direct memory access."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the floating point arithmetic operations with the help of flowchart."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain various types of addressing modes."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "598c8fb447ddf2af6273f47b878bf936e7a1239bc590688e6064bbf89b03a350"
+ }
+}

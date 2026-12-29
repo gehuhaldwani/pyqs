@@ -1,0 +1,361 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/advance os/end/tmc104_endsem_2024_dec.pdf",
+  "sha256": "732107dd0afefafb270648945100f1df0660778008dc210fd9a783f9a84797e0",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TMC-104",
+  "subject": "Advanced Operating System",
+  "course": "MCA",
+  "semester": 1,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define operating system. Also, explain the layered architecture of an operating system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the file organization concepts in UNIX and WINDOWS. How it is different from each other."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A disk has 200 cylinders numbered from 0 to 199. The current head position is at cylinder 53. The request queue contains the following cylinders in the order they arrive:"
+      },
+      {
+       "type": "text",
+       "md": "98, 183, 37, 122, 14, 124, 65, 67. Determine the total head movement for LOOK and C-LOOK scheduling algorithms, assuming the head moves towards higher-numbered cylinders first."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the RTOS architecture. Also, explain the RTOS kernel and its functions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For the following tasks:"
+      },
+      {
+       "type": "text",
+       "md": "Task 1: Period = 5ms, Execution Time = 1ms"
+      },
+      {
+       "type": "text",
+       "md": "Task 2: Period = 10ms, Execution Time = 2ms"
+      },
+      {
+       "type": "text",
+       "md": "Task 3: Period = 20ms, Execution Time = 4ms"
+      },
+      {
+       "type": "text",
+       "md": "Schedule these tasks using the Rate Monotonic (RM) algorithm for the first 20ms and show the timeline."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain different types of kernels. Explain the different types of real-time operating systems based on its attributes."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between parallel and distributed systems, providing examples of applications that benefit from each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the distributed systems. Also, explain its various types."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write different applications in which distributed systems implemented.Explain any one application covering all the hardware and software details."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the building block diagram of a virtualization environment. Illustrate the role of the hypervisor in virtualization architecture."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a shell scripting to count the number of lines, words and charaters in a file. Explain the access permissions in file."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the fundamental characteristics of cloud computing? Differentiate between SaaS, PaaS, and IaaS, providing examples for each."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Process and Threads. Describe the process scheduling mechanisms in Linux and Windows."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following with example:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Multiprocessing"
+        },
+        {
+         "label": "(ii)",
+         "md": "Multitasking"
+        },
+        {
+         "label": "(iii)",
+         "md": "Multiprogramming"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write command with syntax and description with example of following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "create a file"
+        },
+        {
+         "label": "(ii)",
+         "md": "append a file"
+        },
+        {
+         "label": "(iii)",
+         "md": "hardlink"
+        },
+        {
+         "label": "(iv)",
+         "md": "softlink"
+        },
+        {
+         "label": "(v)",
+         "md": "listing all file with inode number."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "8f6b29e154431ab05571021ab46954147950d29277dd504c81aba2663d560c6e"
+ }
+}

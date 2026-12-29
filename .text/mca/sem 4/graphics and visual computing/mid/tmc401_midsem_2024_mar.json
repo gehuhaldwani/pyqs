@@ -1,0 +1,240 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 4/graphics and visual computing/mid/tmc401_midsem_2024_mar.pdf",
+  "sha256": "376f4589420dc25d5a2006fb78ae9e36a659a1587340bd19fbd94d52fabc5db7",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-401",
+  "subject": "Graphics and Visual Computing",
+  "course": "M. C. A.",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any *one* of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement the DDA line algorithm in C Programming."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a line from $(1, 1)$ to $(8, 7)$ using DDA and BLA algorithms."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare 2D and 3D Scaling Matrix."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare 2D Translation Matrix and 2D Reflection Matrix."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare point clipping and line clipping. Demonstrate the concept of line clipping."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design and implement the Boundary fill algorithm in C Programming."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform a 45 degree rotation of a triangle A $(0, 0)$, B $(1, 1)$ and C $(5, 2)$ :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "About the origin"
+        },
+        {
+         "label": "(ii)",
+         "md": "About the point P $(-1, -1)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a square with coordinate points A $(0, 3)$, B $(3, 3)$, C $(3, 0)$, D $(0, 0)$. Apply the translation with distance 1 towards X-axis and 1 towards Y-axis. Evaluate the new coordinates of the square."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement the Cohen-Sutherland algorithm in C Programming."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare Parallel and Perspective projection with diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "670b697475f2d9ebf77519ba26770f9119a735fc8a131fd4fa6e339d635ce84b"
+ }
+}

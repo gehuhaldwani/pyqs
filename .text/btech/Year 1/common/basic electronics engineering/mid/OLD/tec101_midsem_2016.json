@@ -1,0 +1,332 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/mid/OLD/tec101_midsem_2016.pdf",
+  "sha256": "081b7fd8e696bb3fc1eb2d841dba8c02c11b55bfbf6b97769dc23cc41a422fec",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TEC-101",
+  "subject": "Basic Electronics Engineering",
+  "course": "B. Tech. (All Branches)",
+  "semester": 1,
+  "title": "Mid Semester EXAMINATION, 2016",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2016,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Two Hours",
+  "marks": 60
+ },
+ "instructions": [
+  "This question paper contains three questions with alternative choice.",
+  "All questions are compulsory.",
+  "Each question carries four Parts (a), (b), (c) and (d). Attempt either Parts (a) and (b) or (c) and (d) of each question.",
+  "Each Part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by a logic gate ? Realize OR, AND and NOT logic gates using."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "NAND gates only"
+        },
+        {
+         "label": "(ii)",
+         "md": "NOR gates only"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the laws of Boolean algebra, show that :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(A' + B)(A + B) = B$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(A(A + B) = A$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$((AB)' + A' + AB)' = 0$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Base of a number system"
+        },
+        {
+         "label": "(ii)",
+         "md": "Postulates of Boolean algebra"
+        },
+        {
+         "label": "(iii)",
+         "md": "EX-NOR gate"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the following operations :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(23)_{10} - (30)_{10}$ in binary using 1’s complement"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(15)_{10} - (10)_{10}$ in binary using 2’s complement"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(89)_{10} + (67)_{10}$ using BCD addition"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between insulators, metals and semiconductors with examples. What do you mean by an extrinsic semiconductor ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the following number system conversions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(65)_8 = (?)_{16}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(AC.7D)_{16} = (?)_{10}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(35.2)_{10} = (?)_2$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(85)_{10} = (?)_8$"
+        },
+        {
+         "label": "(v)",
+         "md": "$(11100.11)_2 = (?)_{10}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the drift current density and diffusion current density for semiconductors with relevant mathematical expressions and necessary diagrams."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "A pure Ge semiconductor with $4.42 \\times 10^{22}$ atoms/cm$^3$ is doped with donor impurity to the extent of 1 impurity atom in $10^8$ Ge atoms. Find the conductivity due to majority and minority charge carriers. Given that intrinsic carrier concentration $n_i$ is $2.5 \\times 10^{13}$/cm$^3$, mobility of electrons is 3800 cm$^2$/V-s and mobility of holes is 1800 cm$^2$/V-s."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the formation of the depletion layer and barrier potential in P-N junction diode. Also explain the effect of temperature on characteristics of diode."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The forward current through a Silicon diode is 10 mA at room temperature (27°C). The corresponding forward voltage is 0.75 Volt. Calculate the reverse saturation current $I_0$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the dynamic resistance for a Germanium diode having a forward bias of 200 mV and reserve saturation current of 1 μA at room temperature."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss ON/OFF operation of P-N junction diode. What do you mean by ‘reverse recovery time’ ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "In the following circuit, determine the value of current $I$ and voltage $V_0$."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        262,
+        253,
+        475,
+        747
+       ],
+       "alt": "circuit with voltage source, resistor and diode",
+       "image": "tec101_midsem_2016-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "If (i) $V_i = 5$ V and diode is ideal."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "$V_i = 5$ V and the diode is of Silicon. Given Si (ON) = 0.7 V"
+        },
+        {
+         "label": "(iii)",
+         "md": "$V_i = 0.1$ V and the diode is of Silicon."
+        },
+        {
+         "label": "(iv)",
+         "md": "Diode is ideal and input voltage source $V_i = 5$ V is connected with reversed polarity."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "a4342d10c38b1fe19be6b431f4aaa93bd3bbeb60fd6308a9f9ca13f438a9a01e"
+ }
+}

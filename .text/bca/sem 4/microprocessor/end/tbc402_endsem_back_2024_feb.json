@@ -1,0 +1,307 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 4/microprocessor/end/tbc402_endsem_back_2024_feb.pdf",
+  "sha256": "c6daacfaa513ee437407a16a9b65021bef349e22cb7beb2e0c65e9dbda5331b0",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-402",
+  "subject": "Microprocessor",
+  "course": "BCA",
+  "semester": 4,
+  "title": "Even End Back Paper Examination- Feb 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2024,
+  "month": "feb",
+  "day": null,
+  "set": null,
+  "time": "3 Hour’s",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10 X 2=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the Evolution of Intel 8085 to Pentium Pro series microprocessors."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write shot notes on the following."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "General purpose Registers."
+        },
+        {
+         "label": "ii.",
+         "md": "Control signals"
+        },
+        {
+         "label": "iii.",
+         "md": "Stack pointer"
+        },
+        {
+         "label": "iv.",
+         "md": "Interrupts"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describes the Internal Architecture of 8085 microprocessor with neat diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10 X 2=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the Address Range of each RAM of size 8Kbyte interfaced with Microprocessor 8085."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the Execution time required for the Instruction STA 3600H."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and Explain the Timing Diagram for execution of the Instruction LDA, 3200H."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10 X 2=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the configurations of different ports of Intel 8251 Interface for control word C2."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Direct Memory Access? Explain The Block Diagram of 8237 DMA controller."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and Explain the Block Diagram of the 8259 Programmable Interval controller."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10 X 2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Assembly language program to swap five elements of memory location 2501H to 2505H and 2601H to 2605H."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following Types of Instructions for Microprocessor 8085 with five examples each."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Conditional instructions."
+        },
+        {
+         "label": "ii.",
+         "md": "Arithmetic Instructions."
+        },
+        {
+         "label": "iii.",
+         "md": "shift Instructions."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Assembly language program to Multiply two numbers stored in memory location 2500H and 2501H. Store result at 2600H."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10 X 2=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the Internal architecture of Intel 8051 Microcontroller."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Different types of Registers of Intel 8051 Microcontroller."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss in detail the Interrupts of Microcontroller 8051."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "952f71effd270efd773f362c6bed91124b8f2af811b0df187bd01a8977431664"
+ }
+}

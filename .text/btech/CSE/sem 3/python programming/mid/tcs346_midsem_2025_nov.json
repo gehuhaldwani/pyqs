@@ -1,0 +1,247 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/python programming/mid/tcs346_midsem_2025_nov.pdf",
+  "sha256": "83ca76fd6bee28debeb5dfb6743b4730addc1567b67e2d77f101538d74646af1",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-346",
+  "subject": "Python Programming",
+  "course": "B. Tech",
+  "semester": 3,
+  "title": "Mid Term (Odd) Semester Examination 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "1.5-hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between syntax and semantics in Python and give suitable examples to show how a syntactically correct program can still produce semantic errors."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the main data types in Python such as integers, floats, strings, and Booleans. Explain how they differ in terms of representation, usage, and operations supported."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Write a Python program to read a text file named data.txt and count how many lines, words, and characters it contains. Display the result in the following format:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "Lines: <number>\nWords: <number>\nCharacters: <number>"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between parameters and arguments in functions. Also explain how functions return values and how default and keyword arguments work in Python."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a function count_vowels(text) that returns the number of vowels in a given string. Example:"
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "count_vowels(\"Python Programming\") # Output: 4"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are modules in Python? Explain the difference between built-in and user-defined modules. How do you import and use functions from these modules? Provide an example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a custom module named math_utils.py containing a function square(num) that returns the square of a number. Then, write another Python script that imports this module and uses the square() function to display the square of 5."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is exception handling in Python and why is it important? Describe the use of try, except, else, and finally blocks with an example of handling a ZeroDivisionError."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare lists, tuples, and dictionaries in Python. Discuss their syntax, mutability, and ideal use cases. Include an example demonstrating how data can be accessed or modified in each type."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are variables and expressions in Python? Explain how variables are created, assigned values, and used within expressions. Include examples of valid variable names and basic arithmetic expressions."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Helium did not: p1: Thake Admission]"
+  ],
+  "digest": "31d0b1a33ae616f6368d3fe1b7cae5df2c5bbff9733d385105bf6def062c1281"
+ }
+}

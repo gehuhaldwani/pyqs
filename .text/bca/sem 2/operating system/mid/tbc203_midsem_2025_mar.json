@@ -1,0 +1,355 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/operating system/mid/tbc203_midsem_2025_mar.pdf",
+  "sha256": "21c31b62e12a944b44c137dcfa7cc3c5af68b3fb95a25f2ea6d38e017b5cde49",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-203",
+  "subject": "Introduction to Operating System",
+  "course": "BCA",
+  "semester": 2,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate Batch Processing Operating System and Multiprogramming Operating System."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain dual-mode operating in Operating System with a neat block diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the average waiting time and average turn around time of all processes for FCFS, SJF algorithm?"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Processes",
+        "Burst Time",
+        "Arrival"
+       ],
+       "rows": [
+        [
+         "P1",
+         "10",
+         "3"
+        ],
+        [
+         "P2",
+         "1",
+         "1"
+        ],
+        [
+         "P3",
+         "2",
+         "0"
+        ],
+        [
+         "P4",
+         "1",
+         "4"
+        ],
+        [
+         "P5",
+         "5",
+         "2"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate “kernel” and Shell” in at least 10 points."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the set of 5 processes whose arrival time and burst time are given below:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process id",
+        "Arrival time",
+        "Burst time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "3",
+         "1"
+        ],
+        [
+         "P2",
+         "1",
+         "4"
+        ],
+        [
+         "P3",
+         "4",
+         "2"
+        ],
+        [
+         "P4",
+         "0",
+         "6"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "| P5 | 2 | 3 |"
+      },
+      {
+       "type": "text",
+       "md": "If the CPU scheduling policy is SJF, calculate the average waiting time and average turnaround time."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the term deadlock. Explain various necessary conditions for a deadlock to occur. Explain in brief about deadlock prevention."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "PCB"
+        },
+        {
+         "label": "ii.",
+         "md": "Threshold"
+        },
+        {
+         "label": "iii.",
+         "md": "System Call"
+        },
+        {
+         "label": "iv.",
+         "md": "Multi-Programming OS"
+        },
+        {
+         "label": "v.",
+         "md": "Frame"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define How ‘UNIX” operating system works in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the functions of Operating System in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Race Condition"
+        },
+        {
+         "label": "ii.",
+         "md": "Starvation"
+        },
+        {
+         "label": "iii.",
+         "md": "Critical Section"
+        },
+        {
+         "label": "iv.",
+         "md": "Mutual Exclusion"
+        },
+        {
+         "label": "v.",
+         "md": "Deadlock Avoidance"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "92436a683fb2e2507cdd968f9abbd70821960c791a744c584f8663cc1ee1a81d"
+ }
+}

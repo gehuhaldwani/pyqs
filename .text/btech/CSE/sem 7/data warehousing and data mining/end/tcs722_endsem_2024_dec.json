@@ -1,0 +1,314 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/data warehousing and data mining/end/tcs722_endsem_2024_dec.pdf",
+  "sha256": "1d16cd91b2b5fb6e066af10bae3f5e57d683caf1d40d337599605cdf2d81337c",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-722",
+  "subject": "Data Warehousing and Data Mining",
+  "course": "B. Tech CSE",
+  "semester": 7,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "Answer all the questions by choosing any two of the sub questions .",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the significance of data preprocessing in data mining. How does data cleaning handle missing values, noisy data, and inconsistent data?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A dataset contains the following values: [5, 12, 14, 7, 9, 12, ?, 10]. Using mean imputation, calculate the missing value."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast different methods of data reduction (e.g., dimensionality reduction, clustering, and numerosity reduction). Propose a scenario where each method would be most effective."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define concept description in data mining. How does it support data generalization and attribute relevance analysis?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the Apriori algorithm, find all frequent itemsets for a transactional database with a minimum support of 50%:."
+      },
+      {
+       "type": "text",
+       "md": "Transactions:"
+      },
+      {
+       "type": "text",
+       "md": "T1: {A, B, C}"
+      },
+      {
+       "type": "text",
+       "md": "T2: {A, C, D}"
+      },
+      {
+       "type": "text",
+       "md": "T3: {A, B}"
+      },
+      {
+       "type": "text",
+       "md": "T4: {B, C}"
+      },
+      {
+       "type": "text",
+       "md": "T5: {A, B, C, D}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze the differences between single-dimensional and multi-dimensional association rule mining. Discuss their practical applications."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of the Decision Tree algorithm. How does it decide the best attribute for splitting at each step?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the K-Nearest Neighbors algorithm (k=3), classify a data point (2, 3) based on the following training data:."
+      },
+      {
+       "type": "text",
+       "md": "Data:"
+      },
+      {
+       "type": "text",
+       "md": "Point 1: (1, 2) → Class A"
+      },
+      {
+       "type": "text",
+       "md": "Point 2: (3, 4) → Class B"
+      },
+      {
+       "type": "text",
+       "md": "Point 3: (2, 5) → Class A"
+      },
+      {
+       "type": "text",
+       "md": "Point 4: (4, 2) → Class B"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast hierarchical clustering methods (CURE, Chameleon) with density-based methods (DBSCAN, OPTICS). Propose an ideal use case for each method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between star schema, snowflake schema, and fact constellation schema in data warehouse modeling."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A data warehouse is designed for sales analysis. Construct a multi-dimensional data model with sales as a fact table and dimensions such as time, location, and product. Provide a schematic diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Critically evaluate the three-tier architecture of a data warehouse. Design an improved architecture for a hypothetical e-commerce platform."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "10",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the functionalities of MOLAP, ROLAP, and HOLAP servers. How do they address different OLAP requirements?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose a company's data warehouse requires weekly backups of 1TB of data. Calculate the time required to back up the warehouse if the transfer rate is 100MB/s."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the challenges of tuning a data warehouse for performance. Design a strategy to improve the performance of an existing data warehouse."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [
+   "question marks add up to 50, paper says 100",
+   "the paper says it has 4 pages, the PDF has 3"
+  ],
+  "digest": "fa586d0e5f88c60a02a0710af533682aee0a371d70744086f4ce2140970624bf"
+ }
+}

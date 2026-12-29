@@ -1,0 +1,231 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/mid/tcs308_midsem_2024_oct_1.pdf",
+  "sha256": "b5f2c7285fa8e071231bfeb118a1808e39bd79cda7cd33c2b82bdc9c9baf2cef",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-308",
+  "subject": "Logic Design and Computer Organization",
+  "course": "B.Tech",
+  "semester": 3,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": 1,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design 4:1 Multiplexer using 2:1 Multiplexer. Implement the Boolean expression $F(A, B, C) = \\sum m(0, 2, 5, 6)$ using 4 : 1 multiplexer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Decoder? Design 3 to 8 line decoder using two 2 to 4 line decoder also draw the logic circuit & truth table."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by a half adder? Explain with the help of block diagram, truth table and logic diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain serial in serial out shift register. The content of a 4 bit register is initially 1101. The register is shifted six times to the right with the serial input being 101101. What is the content of the register after each shift?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between combinational circuit and sequential circuit? Also draw the logic diagram for both the circuit."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Magnitude Comparator"
+        },
+        {
+         "label": "ii.",
+         "md": "2 bit Binary Multiplier"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "simplify the following Boolean function, $F (A, B, C, D) = m (3, 9, 11, 12, 13, 14, 15) + d (1, 4, 6)$ using Quine-Mc Clusky tabular method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement AND, OR and NOT gate using NAND gate."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the characteristic table and excitation table of D and T Flip-Flop."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert JK Flip Flop to T Flip Flop with required truth table and logic diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "12d9d350e526ed3568b42203fbb3bbcaf296fc1bf5fdfa53094490eaa73cd905"
+ }
+}

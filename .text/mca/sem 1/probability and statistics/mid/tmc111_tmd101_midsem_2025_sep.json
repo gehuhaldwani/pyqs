@@ -1,0 +1,360 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/probability and statistics/mid/tmc111_tmd101_midsem_2025_sep.pdf",
+  "sha256": "c767db879e42fca33fd6afe0969052957da996dea0871c1a41753a61e4c7050a",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-111 / TMD-101",
+  "subject": "Probability and Statistics",
+  "course": "MCA & MCA (AI&DS)",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is statistics? Define primary and secondary data in statistics."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "In a bolt factory, machines A,B and C produce 25, 35 and 40% of the total output respectively. Of their outputs 5, 4 and 2% respectively are defective bolts. If a bolt is chosen at random from the combined output, what is the probability that it is defective? If a bold chosen at random is found to be defective, what is the probability that it was produced by B?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $X$ be a random variable of sum of two numbers in throwing two fair dice. Find the probability distribution of $X$, mean and variance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable $X$ has the following probability function values"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       "rows": [
+        [
+         "$P(x=X)$",
+         "0",
+         "$k$",
+         "$2k$",
+         "$3k$",
+         "$2k$",
+         "$k^2$",
+         "$2k^2$"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the value of $k$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Determine the distribution function of random variable $X$"
+        },
+        {
+         "label": "(iii)",
+         "md": "Evaluate $P(X<5), P(X\\geq 5), P(1<X<6)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the first four moments about the mean for the following distribution"
+      },
+      {
+       "type": "table",
+       "head": [
+        "x",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+       ],
+       "rows": [
+        [
+         "f",
+         "3",
+         "6",
+         "9",
+         "13",
+         "8",
+         "5",
+         "4"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the term Mathematical Expectation, Also derive the following properties"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$E(X+Y)=E(x)+E(y)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$E(XY)=E(X).E(Y)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If the sum and product of the mean and variance of a binomial distribution are 24 and 128 . Find the distribution?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $X$ is a poisson variate such that $P[X=1]=P[X=2]$. Find"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$P[X=0]$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Mean"
+        },
+        {
+         "label": "(iii)",
+         "md": "Variance"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Daily income of workers follows the Normal distribution with mean Rs. 1000 and standered deviation Rs.100. Find the probability of income"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Less than 1100 Rs."
+        },
+        {
+         "label": "(ii)",
+         "md": "More than 1100 Rs."
+        },
+        {
+         "label": "(iii)",
+         "md": "Less than 790 Rs."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Given that $P(Z=1)=0.3413$, $P(Z=2.1)=0.4821$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $X$ is a continuous random variable with probability density function give by"
+      },
+      {
+       "type": "math",
+       "tex": "f(x)=\\begin{cases}kx&0\\leq x\\leq 2\\\\2k&2<x<4\\\\-kx+6k&4\\leq x\\leq 6\\end{cases}"
+      },
+      {
+       "type": "text",
+       "md": "Find (i) Value of K (ii) Mean of X"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [
+   "Q5: parts are not in order: c, a"
+  ],
+  "digest": "c89afe8a0600f3b956da324314405167d61132c7ada0f9789a1be95052e610f1"
+ }
+}

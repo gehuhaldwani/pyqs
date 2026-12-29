@@ -1,0 +1,240 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/mid/tcs402_midsem_2026_feb_23.pdf",
+  "sha256": "ae7edda5e26ba074854baaf5c7e8052fb40a619bb03e95c52a9720002acb55ca",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-402",
+  "subject": "Finite Automata and Formal Languages",
+  "course": "B. Tech",
+  "semester": 4,
+  "title": "Term Evaluation Theory (Even) Semester Regular Examination February 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "feb",
+  "day": 23,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the following DFA using Myhill-Nerode theorem."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        347,
+        130,
+        504,
+        571
+       ],
+       "alt": "state diagram of a DFA",
+       "image": "tcs402_midsem_2026_feb_23-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a NFA that accepts the strings having third last symbol from the last is 1, over input 0, 1. Also convert the NFA into equivalent DFA."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following Epsilon-NFA to DFA.."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        602,
+        130,
+        722,
+        684
+       ],
+       "alt": "state diagram of an epsilon-NFA",
+       "image": "tcs402_midsem_2026_feb_23-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the grammar $L(G)$ from language $L=\\{0^i1^j, i != j, i,j>0\\}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a moore machine that takes set of all strings over a, b as input and prints ‘1’ as output for every occurrence of ‘ab’ as a substring. Also convert the Moore to equivalent Mealy machine."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the regular expression by using Arden’s theorem for the below FA."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        168,
+        116,
+        310,
+        518
+       ],
+       "alt": "state diagram of a finite automaton",
+       "image": "tcs402_midsem_2026_feb_23-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that regular grammars/languages are closed under intersection (by taking two finite automata’s)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that language $L=\\{ww, w\\in(0,1*)\\}$ is not regular using pumping lemma."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct the FA from regular expression $00*(0*+1)*+1*1(0+1*)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a DFA that accept strings of even number of a’s and odd number of b’s."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q4: parts are not in order: a, c"
+  ],
+  "digest": "ba279582f34cf51e85ff1c18c29daec7ff546317546d55bbec35a320c0a35995"
+ }
+}

@@ -1,0 +1,454 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/java programming/end/tcs408_endsem_2023_jun.pdf",
+  "sha256": "eb5835d7e6cea777fb0ee11288893a52f791086948933e591695454a327af528",
+  "pages": 8
+ },
+ "paper": {
+  "code": "TCS-408",
+  "subject": "Java Programming Language",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the importance of String literals with the help of examples. Also, compare StringBuffer and StringBuilder."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The Employee has the following attributes :"
+      },
+      {
+       "type": "text",
+       "md": "ID, Name, Department, City and Salary"
+      },
+      {
+       "type": "text",
+       "md": "Write a program that uses concept of constructor chaining to construct the objects. Also discuss importance of using constructor chaining in a class."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "International Standard Book Number (ISBN) is a unique numeric book identifier which is printed on every book. The ISBN is based up on 10-digit code."
+      },
+      {
+       "type": "text",
+       "md": "The ISBN is legal, if :"
+      },
+      {
+       "type": "math",
+       "tex": "1 \\times digit_1 + 2 \\times digit_2 + 3 \\times digit_3 + 4 \\times digit_4 + 5 \\times digit_5 + 6 \\times digit_6 + 7 \\times digit_7 + 8 \\times digit_8 + 9 \\times digit_9 + 10 \\times digit_{10}"
+      },
+      {
+       "type": "text",
+       "md": "is divisible by 11."
+      },
+      {
+       "type": "text",
+       "md": "Example :"
+      },
+      {
+       "type": "text",
+       "md": "Input : 1401601499"
+      },
+      {
+       "type": "math",
+       "tex": "\\text{Sum} = 1 \\times 1 + 2 \\times 4 + 3 \\times 0 \\times 4 \\times 1 + 5 \\times 6 + 6 \\times 0 + 7 \\times 1 + 8 \\times 4 + 9 \\times 9 + 10 \\times 9 = 253"
+      },
+      {
+       "type": "text",
+       "md": "which is divisible by 11."
+      },
+      {
+       "type": "text",
+       "md": "Write a Java program to check whether the entered ISBN number is valid or not using following conditions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "If the ISBN is not a 10-digit integer, output the message, “Illegal ISBN’ and terminate the program."
+        },
+        {
+         "label": "(ii)",
+         "md": "If the number is 10-digit, extract the digits of the number and compute the sum as explained."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "If the sum is divisible by 11, output the message, “Legal ISBN” otherwise “Illegal ISBN”."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A programmer wants to keep all similar classes and interfaces in same package. So programmer has created a package “package1” having one class “C1”, one Interface “I1” and one subpackage “package2”. The “package2” contains class “C2”. The details of members are given below :"
+      },
+      {
+       "type": "text",
+       "md": "Class “C1” contains mt sum (int, int) method to calculate sum of two numbers."
+      },
+      {
+       "type": "text",
+       "md": "Interface I1 contains an abstract method mt sub (int, int) to subtract two numbers."
+      },
+      {
+       "type": "text",
+       "md": "The programmer wants to reuse “C1” and “I1” in class “C2” which is placed inside subpackage “package2” for sum and subtraction. Write a program to implement the given scenario."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Why is multiple inheritance using classes not allowed in Java ? Discuss with an example. Also discuss various ways of abstraction with codes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the importance of the super keyword in Java. A superclass “Worker” has been defined to store the details of a worker, having name and basic wage of the worker. A constructor is used to initialize the values of the class, and the method display() is used to display the name and basic wage."
+      },
+      {
+       "type": "text",
+       "md": "Another subclass, “Wages” is defined to compute the monthly wages for the worker. If a worker works for ‘h’ hours overtime, then he/she is paid ‘r’ rupees per hour. Calculate the monthly wage he receives at the month’s end (assuming a month has 30 days)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A bank’s client has the following attributes and methods :"
+      },
+      {
+       "type": "text",
+       "md": "Instance variables : name, account_no, amount"
+      },
+      {
+       "type": "text",
+       "md": "Instance methods : void withdraw(int) to withdraw some amount from the account."
+      },
+      {
+       "type": "text",
+       "md": "A user wants to withdraw some money from his account. Create a LowBalanceException that occurs when the user tries to withdraw an amount that is greater than his current bank balance. This exception will print “Your account has a low balance ........”"
+      },
+      {
+       "type": "text",
+       "md": "Example: name=”xyz”"
+      },
+      {
+       "type": "text",
+       "md": "account_no=101"
+      },
+      {
+       "type": "text",
+       "md": "amount=1 000"
+      },
+      {
+       "type": "text",
+       "md": "If client will try to withdraw 5000 INR, then output is :"
+      },
+      {
+       "type": "text",
+       "md": "“Your account has a low balance..........”"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the life cycle of a thread with a neat and clean diagram. Also, write a program to demonstrate the producer consumer problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program that reads data character by character from a file and writes into another file."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare AWT and Swing in detail. Also, write a swing program to create the following share :"
+      },
+      {
+       "type": "figure",
+       "page": 6,
+       "box": [
+        487,
+        287,
+        775,
+        737
+       ],
+       "alt": "drawing of a face",
+       "image": "tcs408_endsem_2023_jun-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the importance of Collection and Generic Framework in Java. Write a Java code to insert 90, 15 at the end and 45 at index 2 of an ArrayList<Integer> having elements 10, 22, 43, 64, 95."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Java program to design the following output :"
+      },
+      {
+       "type": "figure",
+       "page": 7,
+       "box": [
+        156,
+        112,
+        459,
+        888
+       ],
+       "alt": "application window with input controls and employee table",
+       "image": "tcs408_endsem_2023_jun-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 7,
+   "parts": [
+    {
+     "no": "a",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss JDBC drivers with neat and clean diagrams. Also discuss the various steps and corresponding lines of code when you want to use JDBC in your program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create the given application using AWT/Swing, in which you create a converter which has two functionalities [feet to cm and cm to feet]. Frame must include information about the conversion as shown in fig. below. Order of the buttons and fields must be in given sequence only. The final result will be replaced at Result label :"
+      },
+      {
+       "type": "figure",
+       "page": 8,
+       "box": [
+        168,
+        159,
+        411,
+        890
+       ],
+       "alt": "length converter application window",
+       "image": "tcs408_endsem_2023_jun-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 8,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Java program in which data of employees has to be inserted in Employee table in EmployeeDatabase database. Also explain the use of JDBC:MySQL connection in this program. Make sure to display the details of the employee inserted into the database :"
+      },
+      {
+       "type": "text",
+       "md": "Table Employye (id int, name varchar (255), department varchar (255), salary varchar (255))"
+      },
+      {
+       "type": "text",
+       "md": "Database Employee Database"
+      },
+      {
+       "type": "text",
+       "md": "User Root"
+      },
+      {
+       "type": "text",
+       "md": "Password Root"
+      },
+      {
+       "type": "text",
+       "md": "Connector jdbc;mysql"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [
+   "Q5b: 16% of the figure box on page 8 is text that was transcribed, so the box may be in the wrong place"
+  ],
+  "digest": "6ef53fa4447f7e2519640f0dd4557aecf0f8982820167e054761e130dcd9abd8"
+ }
+}

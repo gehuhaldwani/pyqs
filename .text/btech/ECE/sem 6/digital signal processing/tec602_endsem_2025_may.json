@@ -1,0 +1,293 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 6/digital signal processing/tec602_endsem_2025_may.pdf",
+  "sha256": "5a2d10c1c3673bd814a18d5b4d2c29fd11b16ae7eaf333dddda4ee893e22f031",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-602",
+  "subject": "Digital Signal Processing",
+  "course": "B-Tech ECE",
+  "semester": 6,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the methods for efficient computation of the DFT of 2N-Point real sequences."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between DTFS & DTFT based on few important properties."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the 8-point DFT of the sequence $x(n) = \\cos(n\\pi/4)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the IDFT of $X(k) = \\{1, (1 + j), 2, (2 - j)\\}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given $x(n) = \\{0, 1, 2, 3, 4, 5, 6, 7\\}$, find $X(k)$ using DIT FFT algorithm"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given $x(n) = 2^n$ and $N = 4$, find $X(k)$ using DIT FFT algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare direct form-I and direct form-II realization of a third-order IIR filter. Which among the two is canonic and why ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain a cascade realization of the system characterized by the transfer function."
+      },
+      {
+       "type": "math",
+       "tex": "H(z) = \\frac{2z^{-3}(1 + 2z^{-1})}{(1 - 0.1z^{-1})(1 + 0.5z^{-1})(1 + 0.4z^{-1})}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the parallel realization of the IIR digital filter transfer function:"
+      },
+      {
+       "type": "math",
+       "tex": "H(z) = \\frac{3z(5z - 2)}{(z + \\frac{1}{2})(3z - 1)}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a digital Butterworth filter that satisfies the following constraint using bilinear transformation. Assume $T = 1\\text{ s}$."
+      },
+      {
+       "type": "math",
+       "tex": "0.9 \\le |H(e^{j\\omega})| \\le 1 \\qquad 0 \\le \\omega \\le \\pi/2"
+      },
+      {
+       "type": "math",
+       "tex": "|H(e^{j\\omega})| \\le 0.2 \\qquad 3\\pi/4 \\le \\omega \\le \\pi"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain any two most efficient windowing techniques for FIR filter design."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine $H(z)$ using the impulse invariant technique for the analog system"
+      },
+      {
+       "type": "text",
+       "md": "Function:"
+      },
+      {
+       "type": "math",
+       "tex": "H(s) = \\frac{1}{(s + 0.5)(s^2 + 0.5s + 2)}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss multi rate signal processing and its applications."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the advantages of DSP processors in relation to general-purpose processors?."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the schematic block diagram of the TMS320C5X processor architecture and explains the majors blocks."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "65189abae6b9eb3869d4cd1cfd1cb2ebeef44ebdcf9a9ff2e859a77d7128e9c6"
+ }
+}

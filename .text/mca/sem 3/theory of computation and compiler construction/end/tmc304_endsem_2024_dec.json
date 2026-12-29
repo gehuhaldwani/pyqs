@@ -1,0 +1,353 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/theory of computation and compiler construction/end/tmc304_endsem_2024_dec.pdf",
+  "sha256": "94c2dfd678f50a1f155818edc4faa4f9a1aab49372bc773d2770c0b822a34501",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-304",
+  "subject": "Theory of Computation and Compiler Construction",
+  "course": "MCA",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an NFA for the language L={w∈{0,1}*|wL = \\{w \\in \\{0, 1\\}^* | wL={w∈{0,1}*|w ends with \"101\"}. Convert the NFA to an equivalent DFA using the subset construction method and illustrate all states."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the DFA given by the following state table:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "States",
+        "0",
+        "1"
+       ],
+       "rows": [
+        [
+         "A",
+         "B",
+         "C"
+        ],
+        [
+         "B",
+         "A",
+         "D"
+        ],
+        [
+         "C",
+         "D",
+         "E"
+        ],
+        [
+         "D",
+         "C",
+         "F"
+        ],
+        [
+         "E",
+         "E",
+         "E"
+        ],
+        [
+         "F",
+         "F",
+         "F"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Minimize the DFA and draw the minimized state diagram. Show each step of the process, including the partitioning of states."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Mealy machine that detects the input sequence \"110\" in a stream of binary inputs and outputs 1 at the end of the sequence (and 0 otherwise). Draw the state transition diagram and provide a state transition table to explain its behavior."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the regular expression $ab* + ba*$ to a Deterministic Finite Automaton (DFA). Show all steps, including the intermediate NFA."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a regular expression for the language containing all strings over $\\{0,1\\}$ that contain an even number of 0s. Describe how regular expressions are used in lexical analysis in compilers. Provide examples to show how tokens are matched using regular expressions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a regular expression? Provide an example to represent a language of all strings containing the substring \"101\". Write the regular expression for all strings over the alphabet {a,b}\\{a, b\\}{a,b} that begin and end with 'a'."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a CFG that generates palindromes over the alphabet $\\{a,b\\}$. Demonstrate how the grammar works by deriving the strings \"aba\" and \"abba\"."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the following grammar is ambiguous:"
+      },
+      {
+       "type": "math",
+       "tex": "E \\rightarrow E+E \\mid E*E \\mid id"
+      },
+      {
+       "type": "text",
+       "md": "Provide two different parse trees for the string \"id + id * id\"."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Context-Free Grammar (CFG). Differentiate between leftmost derivation and rightmost derivation with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the phases of a compiler with a neat diagram and explain the function of each phase with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the role of a lexical analyzer. Explain how a deterministic finite automaton (DFA) is used for token recognition."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain input buffering in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following grammar:"
+      },
+      {
+       "type": "math",
+       "tex": "S \\rightarrow AB"
+      },
+      {
+       "type": "math",
+       "tex": "A \\rightarrow aA \\mid \\varepsilon"
+      },
+      {
+       "type": "math",
+       "tex": "B \\rightarrow bB \\mid \\varepsilon"
+      },
+      {
+       "type": "text",
+       "md": "Construct a parse table and demonstrate the working of a predictive parser for the string \"aab\"."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of an LR parser with a detailed example using the grammar:"
+      },
+      {
+       "type": "math",
+       "tex": "E \\rightarrow E+T \\mid T"
+      },
+      {
+       "type": "math",
+       "tex": "T \\rightarrow T*F \\mid F"
+      },
+      {
+       "type": "math",
+       "tex": "F \\rightarrow (E) \\mid id"
+      },
+      {
+       "type": "text",
+       "md": "Show the parsing table and parse the string \"id + id * id\"."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "List and briefly describe any four types of parsing techniques."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "e8a81d71c46f6aaf05e1e605cc2e36dd6ecc08b2b7257774fb967684ca9bee6c"
+ }
+}

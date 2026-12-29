@@ -1,0 +1,328 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/application based programming in python/mid/tcs320_midsem_2022.pdf",
+  "sha256": "4074f1202e5a59249a7492c53a45bbac5085e0b9a34aaec0b8650faf580693e8",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-320",
+  "subject": "Application Based Programming in Python",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about the various features of Python in depth. Also, explain the role of PVM with a proper diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "List out the standard data types in Python while providing suitable Python code of each subtype."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a python program to convert the {C₂H₅OH} chemistry expression into appropriate formula expression using maketrans and translate functions in Python."
+      },
+      {
+       "type": "text",
+       "md": "Output : C₂H₅OH"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write about the following with suitable Python code :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What are Python strings ? Explain slice( ) and s[::] methods to slice a string in half. Print both the halves of a string at the end."
+        },
+        {
+         "label": "(ii)",
+         "md": "What is the output of the program ?"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "b = \"Hello, World!\"\nprint(b[-4:-1:-1])"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to Prompt for a score between 0.0 and 1.0. If the score is out of range, print an error. If the score is between 0.0 and 1.0, print a grade using the given ahead table :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Score",
+        "Grade"
+       ],
+       "rows": [
+        [
+         "$>=0.9$",
+         "A"
+        ],
+        [
+         "$>=0.8$",
+         "B"
+        ],
+        [
+         "$>=0.7$",
+         "C"
+        ],
+        [
+         "$>=0.6$",
+         "D"
+        ],
+        [
+         "$<0.6$",
+         "F"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the need for continue and break statements. Write a program to check whether a number is prime or not using square root approach. Prompt the user for input. Make sure to create your own square root calculator function instead of using inbuilt function."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the following list functions with suitable Python code :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "len( )"
+        },
+        {
+         "label": "(ii)",
+         "md": "sum( )"
+        },
+        {
+         "label": "(iii)",
+         "md": "any( )"
+        },
+        {
+         "label": "(iv)",
+         "md": "all( )"
+        },
+        {
+         "label": "(v)",
+         "md": "sorted( )"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Check if the items in the list are sorted in ascending or descending order and print suitable message accordingly. Otherwise, print “Items in list are not sorted.”"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to find the sum of all odd and even numbers upto a number specified by the user."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the following functions with suitable examples :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "int( ), float( ), str( ), chr( ) and complex( )"
+        },
+        {
+         "label": "(ii)",
+         "md": "lower( ), upper( ), estrip( ), lstrip( ), strip( )"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "b64f8cd930a46d3a471c8ebeb0a2b4f834f1d6473eb2219927324f057329a33c"
+ }
+}

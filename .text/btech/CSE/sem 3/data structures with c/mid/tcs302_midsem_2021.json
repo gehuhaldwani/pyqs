@@ -1,0 +1,241 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/data structures with c/mid/tcs302_midsem_2021.pdf",
+  "sha256": "c2cd915d57c5e16db33de2c9015706d12d4ef650c5acd0e83ba867df734eba0b",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-302",
+  "subject": "Data Structure with ‘C’ language",
+  "course": "B.Tech (CSE)",
+  "semester": 3,
+  "title": "Mid Semester Examination 2021",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2021,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hrs",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Each question carries two parts a or b. Attempt either parts a or b of each question.",
+  "Total marks assigned to each question are ten."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a singly linked list with a pointer P at first node. Write C function to delete duplicate nodes in the linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a single linked list with a pointer P at first node . Write a C function to input a number and search it in the linked list if number is found update the link list by deleting that node otherwise print number not found."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a double linked list, with five nodes, nodes are pointed by the following pointers ,P,Q,R,S and T."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        645,
+        181,
+        737,
+        933
+       ],
+       "alt": "doubly linked list with five nodes labeled P, Q, R, S and T",
+       "image": "tcs302_midsem_2021-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "Write steps to delete a node pointed by pointer R."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a single linked list and a key, first node of the linked list is pointed by a pointer Start. Write a C function to print the node having information lesser than key value in the linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a singly linked list, first node of the linked list is pointed by a pointer PTR. Write a C function to detect loop in the linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a Circular linked list with a pointer (PTR) pointing to its head. Write a C function to delete a node from the circular linked list(consider all the cases)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a single linked list, with five nodes, nodes are pointed by the following pointers ,P,Q,R,S and T."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        294,
+        223,
+        354,
+        932
+       ],
+       "alt": "singly linked list with five nodes labeled P, Q, R, S and T",
+       "image": "tcs302_midsem_2021-fig2.webp"
+      },
+      {
+       "type": "text",
+       "md": "Write steps to insert a node after the node pointed by the pointer S."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have two sorted single linked list. Pointers P and Q pointing to first node of the linked lists respectively. Write a C function to merge these two linked lists."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by a dynamic array? Write a ‘C’ functions to create a dynamic array to store N elements and then remove duplicate elements in that array."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have two singly linked lists. Pointers P and Q pointing to first node of the linked lists respectively. Write a C function to print similar nodes from both the linked lists."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "c2993b551404d19ce2a1a32817df3b95dd2b3ba0e7fc047ba68cff4788d81824"
+ }
+}

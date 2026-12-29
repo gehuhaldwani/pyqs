@@ -1,0 +1,331 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 4/OTHERS/cbnst/mid/tbc405_midsem_2024_apr.pdf",
+  "sha256": "127dcb2655eafb6ca74ca48f97b8f78c36b855aec77f620b015e5b1d3945ed75",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-405",
+  "subject": "Computer Based Numerical and Statistical Techniques",
+  "course": "BCA",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss various types of errors in numerical analysis and write a program to compute absolute, relative and percentage error of a given number."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define normalization and its significance in numerical analysis. Using floating point arithmetic perform. $1111E51 \\times .4444E50$ and specify the steps and the underflow and overflow conditions if any."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find a real root of the equation $x^3-2x-5=0$ using bisection method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find a real root of $3x+\\sin x-e^x=0$ correct upto four decimal places using false position method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\sqrt{35}$ using Newton-Raphson method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the system of linear equation by using gauss elimination method :"
+      },
+      {
+       "type": "math",
+       "tex": "2x+y+z=10"
+      },
+      {
+       "type": "math",
+       "tex": "3x+2y+3z=18"
+      },
+      {
+       "type": "math",
+       "tex": "x+4y+9z=16"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Gauss forward formula to obtain function at 32, given that function at :"
+      },
+      {
+       "type": "math",
+       "tex": "f(25)=.2707, f(30)=.3027, f(35)=.3386, f(40)=.3794."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Gauss backward interpolation formula, find the population for the year 1936 given that :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Year",
+        "Population (thousand)"
+       ],
+       "rows": [
+        [
+         "1901",
+         "12"
+        ],
+        [
+         "1911",
+         "15"
+        ],
+        [
+         "1921",
+         "20"
+        ],
+        [
+         "1931",
+         "27"
+        ],
+        [
+         "1941",
+         "39"
+        ],
+        [
+         "1951",
+         "52"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the cubic Lagrange’s interpolating polynomial from the following data :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$f(x)$"
+       ],
+       "rows": [
+        [
+         "0",
+         "20"
+        ],
+        [
+         "1",
+         "30"
+        ],
+        [
+         "2",
+         "120"
+        ],
+        [
+         "5",
+         "1470"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "By means of Newton Divided Difference formula find the value of $f(8)$ from the following table :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X",
+        "F($x$)"
+       ],
+       "rows": [
+        [
+         "4",
+         "480"
+        ],
+        [
+         "5",
+         "1000"
+        ],
+        [
+         "7",
+         "2940"
+        ],
+        [
+         "10",
+         "9000"
+        ],
+        [
+         "11",
+         "12100"
+        ],
+        [
+         "13",
+         "20280"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "98e9254597ccd0c246f0fd4664be9ef293ed80b8c59e75d776d94d06327ecaf0"
+ }
+}

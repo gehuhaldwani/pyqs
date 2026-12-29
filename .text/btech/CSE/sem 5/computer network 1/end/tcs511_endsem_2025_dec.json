@@ -1,0 +1,320 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer network 1/end/tcs511_endsem_2025_dec.pdf",
+  "sha256": "481d51cbbafccc52aab17bcb5ec77248b7a31cc71840349d85fa77b7405dc9fa",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-511",
+  "subject": "Computer Networks",
+  "course": "B. Tech. CSE (AI/ML, AI/DS, CYBER)",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination December 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (Twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A server needs to send data to a client using TCP/IP. Explain with help of a diagram, the process of encapsulation at different protocol layers. Also explain the specific functions performed by each layer in TCP/IP protocol suite."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A developer creates an app for real-time taxi booking. Which transport and application layer protocols are to be used and why? Justify your answer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A packet of size 8,000 bits is transmitted over a link with a bandwidth of 2Mbps and a propagation delay of 20 ms. Calculate (i) Transmission delay and (ii) total end-to-end delay. Assume there are no processing or propagation delays. With help of a neat diagram answer the questions."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2×10 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the HTTP request and response message formats. Describe each field in the message formats. Also differentiate between persistent and non-persistent HTTP."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are various protocols used in an e-mail system? Explain MIME protocol and its use in an e-mail system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List the applications of domain name system (DNS). How a name-address resolution is performed in the DNS system? Explain with help of examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2×10 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With help of suitable diagrams, describe the connection establishment and connection termination using three-way-handshake. How the sequence and acknowledgement numbers are chosen in a three-way-handshake?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the TCP segment header and explain the fields present in a TCP segment. How the checksum field is calculated in a TCP segment?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the importance of round-trip time (RTT). How a round-trip-time is estimated?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2×10 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "An ISP is granted a block of IPv4 addresses starting with 190.100.0.0/16 (65,536 addresses). The ISP needs to distribute these addresses to three groups of customers as follows:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The first group has 32 customers; each needs 512 addresses."
+        },
+        {
+         "label": "(ii)",
+         "md": "The second group has 64 customers; each needs 128 addresses."
+        },
+        {
+         "label": "(iii)",
+         "md": "The third group has 96 customers; each needs 128 addresses."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Design the sub-blocks and find out how many addresses are still available after these allocations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Name and explain all error reporting messages and query messages and their importance in ICMP."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the transition strategies used for migration from IPv4 to IPv6."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2×10 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are various functions performed by the data-link layer in OSI reference model? How transmission errors are handled by the data-link layer?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose the frame 11011010111111 is to be transmitted from a sender to receiver. Calculate the transmitted frame using cyclic redundancy check (CRC) algorithm using the generator polynomial $G(x) = x^4 + x + 1$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the efficiency of pure and slotted ALOHA channels."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "f25bb9a0a60c9b5b933be08de11bc8c7dbcd09c06c8d78e68b92c5720aaf44af"
+ }
+}

@@ -1,0 +1,354 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/mid/tcs101_midsem_2025_sep.pdf",
+  "sha256": "8960ea6869456fb3f1e815168b81fce16b863109bdf5c6ffc216818bd1742121",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamentals of Computers & Introduction to Programming",
+  "course": "Bachelor of Technology",
+  "semester": 1,
+  "title": "Term Evaluation (Even) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Question 5 has five sub-questions. Answer all the questions.",
+  "Each question carries 10marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the Von Neumann architecture. Describe the role of each component: Input, Output, Memory, and Central Processing Unit (ALU and Control Unit)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define an Operating System? Explain in detail the functions of an operating system. Discuss different types of operating systems with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain logical, bitwise and ternary operators. Write a C program to find the biggest of three numbers using a ternary operator. Read the three numbers from the keyboard."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe following terms with example:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Qualifiers"
+        },
+        {
+         "label": "2.",
+         "md": "Typecasting"
+        },
+        {
+         "label": "3.",
+         "md": "Keywords"
+        },
+        {
+         "label": "4.",
+         "md": "Associativity"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is flowchart? Explain various symbols used in flowchart with an example. Also draw a flowchart which accept a four-digit positive integer number and find sum of its digits."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input",
+        "Sample Output"
+       ],
+       "rows": [
+        [
+         "Input a four-digit positive number: 3452",
+         "Sum of digit of number: 14"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to check whether a triangle can be formed by inputting any random values for the sides."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input",
+        "Sample Output"
+       ],
+       "rows": [
+        [
+         "Enter three sides of a triangle: 1 1 3",
+         "The triangle cannot be formed."
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Ankit has a watch which shows time only in seconds. Its very difficult for him calculate always and convert it into its equivalent hour/s, min/s and sec/s. Can you help him by writing a ‘C’ code which will read time in seconds and convert it in hours, minutes and seconds?"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input",
+        "Sample Output"
+       ],
+       "rows": [
+        [
+         "Input time in seconds: 3800",
+         "1 Hours 3 minutes 20 seconds"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a ‘C’code to accept coordinate XY of point and display a message in which direction it lies based on following criteria:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "XY both positive, display NORTH EAST"
+        },
+        {
+         "label": "-",
+         "md": "X zero and Y positive, display NORTH"
+        },
+        {
+         "label": "-",
+         "md": "X negative and Y positive, display NORTH WEST"
+        },
+        {
+         "label": "-",
+         "md": "X negative and Y zero, display WEST"
+        },
+        {
+         "label": "-",
+         "md": "X negative and Y negative, display SOUTH WEST"
+        },
+        {
+         "label": "-",
+         "md": "X zero and Y negative, display SOUTH"
+        },
+        {
+         "label": "-",
+         "md": "X positive and Y negative, SOUTH EAST"
+        },
+        {
+         "label": "-",
+         "md": "X positive and Y zero, display EAST"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO3"
+   ],
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Predict the output of the following C code and justify your answer. Assume below code snippets are free from syntax errors."
+    },
+    {
+     "type": "text",
+     "md": "i)"
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include<stdio.h>\nint main()\n{\n    int a=-3;\n    a = - a - a + !a;\n    printf(\"%d\", a);\n    return 0;\n}"
+    },
+    {
+     "type": "text",
+     "md": "ii)"
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include <stdio.h>\nint main()\n{\n    int a = 5, b = 9;\n    printf(\"%d\\n\", (a & b) | (a ^ b));\n    return 0;\n}"
+    },
+    {
+     "type": "text",
+     "md": "iii)"
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "int main()\n{\n    int x=13,y=2;\n    float z=x/y;\n    float f = (float)x/y;\n    printf(\"z = %f\",z);\n    printf(\"\\nf = %f\", f);\n    return 0;\n}"
+    },
+    {
+     "type": "text",
+     "md": "iv)"
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include <stdio.h>\nint main()\n{\n    int a = 100, b = 200, c = 300;\n    if(a < b < c)\n    printf(\"b lies between a and c\");\n    else\n    printf(\"b is an outlier\");\n    return 0;\n}"
+    },
+    {
+     "type": "text",
+     "md": "v)"
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include <stdio.h>\nint main()\n{\n    int n = 0;\n    if(n--)\n    printf(\"Inside if\");\n    else\n    printf(\"Inside else\");\n    return 0;\n}"
+    }
+   ],
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q5: has 0 parts, every other question has 2"
+  ],
+  "digest": "a606c2b3de1ed918146c3a4a0510933cfb90f580aa85d8b96e7140b999b262bb"
+ }
+}

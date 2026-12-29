@@ -1,0 +1,448 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/end/tma316_endsem_2025_dec_4.pdf",
+  "sha256": "e7e2dab7bb14ab00252dd3323fd97f7b26152b1ba845d94b616b1aeb361b5b72",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-316",
+  "subject": "Discrete Structures and Combinatorics",
+  "course": "Bachelor of Technology",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": 4,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2x10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $X=\\{a,b,c\\}$ and $P(X)$ denotes the power set of set $X$. Prove that $(P(X),\\subseteq)$ is a poset and hence construct its Hasse diagram. Find"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Greatest element"
+        },
+        {
+         "label": "(ii)",
+         "md": "Least element"
+        },
+        {
+         "label": "(iii)",
+         "md": "Greatest lower bound of $A=\\{\\{a\\},\\{c\\}\\}$"
+        },
+        {
+         "label": "(iv)",
+         "md": "Upper bound(s) of $B=\\{\\{a\\},\\{b,c\\}\\}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine whether the function $f:\\mathbb{R}\\to\\mathbb{R}$ defined as $f(x)=4(x-3)^5+21$ is invertible. If yes, find its inverse."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define an equivalence relation. Test whether $R=\\{(x,y):|x-y|\\text{ is an even number}\\}$, where $R$ is a relation defined on the set of integers, is an equivalence relation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2x10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable $X$ has the following probability distribution:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$X$",
+        "0",
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ],
+       "rows": [
+        [
+         "$P(X=x)$",
+         "$8a$",
+         "$3a$",
+         "$5a$",
+         "$6a$",
+         "$3a$",
+         "$6a$",
+         "$4a$",
+         "$5a$"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the value of $a$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the mean and variance of $X$."
+        },
+        {
+         "label": "(iii)",
+         "md": "Find $P(X<10)$, $P(X>6)$ and $P(2<X<10)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The length of life of a product produced by a machine has a normal distribution with a mean of 30 months and a standard deviation of 5 months. Find the probability that a product which is produced by this machine will last"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "less than 30 months"
+        },
+        {
+         "label": "(ii)",
+         "md": "between 26 and 40 months"
+        },
+        {
+         "label": "(iii)",
+         "md": "more than 45 months."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Given $\\phi(Z=2)=0.9772$, $\\phi(Z=0.8)=0.7881$, $\\phi(Z=3)=0.9987$, $\\phi(Z=0)=0.5$, where $\\phi(Z=z)=P(Z\\leq z)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $X$ is a Poisson variate such that $P(X=2)=9\\times P(X=4)+90\\times P(X=6)$, find the value of the parameter $\\lambda$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2x10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a valid argument. Determine whether the following argument is valid:"
+      },
+      {
+       "type": "text",
+       "md": "“If I study, then I will pass in examination. If I do not go to cinema, then I will study. But I failed in examination. Therefore, I went to cinema.”"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the principle of mathematical induction, prove that $n^3-4n+6$ is divisible by 3 for all positive integers $n$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine whether the given propositions are tautologies:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$[(p\\to r)\\land(\\neg q\\to p)\\land\\neg r]\\to q$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$[(p\\lor q)\\land(p\\to r)\\land(q\\to r)]\\to r$,"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "where $\\neg q$ denotes negation of $q$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2x10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the set of all positive rational numbers $Q^+$ forms an abelian group under the composition defined by $a*b=\\frac{ab}{2}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the recurrence relation $a_{n+2}-5a_{n+1}+6a_n=2$ with initial conditions $a_0=1$ and $a_1=-1$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the number of ways in which a string of 4 letters (without repetition) can be formed using the set of letters $\\{A,B,C,D,E,F\\}$, if the following conditions are to be satisfied:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The string starts with A."
+        },
+        {
+         "label": "(ii)",
+         "md": "The string starts with A and terminates in B."
+        },
+        {
+         "label": "(iii)",
+         "md": "The string starts either with A or with B."
+        },
+        {
+         "label": "(iv)",
+         "md": "The string starts either with A or with B and terminates either in A or in B such that the starting and terminating letters are different."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2x10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "State and prove the Handshaking theorem."
+        },
+        {
+         "label": "(ii)",
+         "md": "A graph G has three vertices of degree 2, two vertices of degree 4, and the remaining vertices of degree 3. If there are 10 edges in the graph, then find the number of vertices in the graph."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the graph $G(V,E)$ given below and answer the following:"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        697,
+        311,
+        814,
+        650
+       ],
+       "alt": "graph with labeled vertices and edges",
+       "image": "tma316_endsem_2025_dec_4-fig1.webp"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find adjacency matrix of $G(V,E)$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Is $G(V,E)$ Eulerian? If yes, find any one Eulerian circuit."
+        },
+        {
+         "label": "(iii)",
+         "md": "Is $G(V,E)$ Hamiltonian? If yes, find any one Hamiltonian cycle."
+        },
+        {
+         "label": "(iv)",
+         "md": "What is the order and size of $G(V,E)$?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Define tree, rooted tree and binary tree with examples."
+        },
+        {
+         "label": "(ii)",
+         "md": "If $T$ is a tree with $n$ vertices, prove that $T$ has exactly $(n-1)$ edges."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "9d8bc446d437d405fd32fd92126fe60120fc0c880c5d9128452c428cb187c231"
+ }
+}

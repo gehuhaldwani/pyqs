@@ -1,0 +1,481 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/OTHERS/graph theory/mid/tcs304_midsem_2017.pdf",
+  "sha256": "7c6c6b2071a989fc5b0c05f19edf648ebc4b2d5ed9ab2a46b5029bedf3e6df9b",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-304/TIT-304",
+  "subject": "Graph Theory",
+  "course": "B. Tech. (CS/IT)",
+  "semester": 3,
+  "title": "Mid Semester EXAMINATION, 2017",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "All regular graphs are complete graph."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $G$ is a simple graph of order $n$ and $G'$ is its complement, then $G+G'=K_n$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Any graph of order 5 can have vertices with degree 3, 5, 3, 1, 0."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A tree is an acyclic connected graph."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Spanning trees will have at-least 2 pendant vertices."
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Write True or False:"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that number of odd vertices in any graph is always even."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a Di-graph with an example."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "“$K_5$ is a planar graph”–state whether its correct statement or not. Justify your answer."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the circuit-rank for the graph given below?"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        256,
+        224,
+        508,
+        800
+       ],
+       "alt": "graph with labelled vertices",
+       "image": "tcs304_midsem_2017-fig1.webp"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define path and trail. Discuss some basic properties of both."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A complete bi-partite graph $K_{m,n}$(given : $n>m$) is having maximum degree 8 total size 40. Then calculate the values of $m$ and $n$."
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts:"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that a non-empty and non-trivial simple graph has at least two vertices of equal degree."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Euler trails and Euler circuits ? If the below mentioned graph has any Euler trail and Euler circuit then mention (any one trail and one circuit if exist)."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        202,
+        299,
+        438,
+        688
+       ],
+       "alt": "graph with labelled vertices and edges",
+       "image": "tcs304_midsem_2017-fig2.webp"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "A salesman has to visit 5 cities A, B, C, D and E. The distance (in km) between the cities are as follows:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "rows": [
+        [
+         "A",
+         "—",
+         "7",
+         "6",
+         "8",
+         "4"
+        ],
+        [
+         "B",
+         "7",
+         "—",
+         "8",
+         "5",
+         "6"
+        ],
+        [
+         "C",
+         "6",
+         "8",
+         "—",
+         "9",
+         "7"
+        ],
+        [
+         "D",
+         "8",
+         "5",
+         "9",
+         "—",
+         "8"
+        ],
+        [
+         "E",
+         "4",
+         "6",
+         "7",
+         "8",
+         "—"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "A salesman starts from his home city A and passes through each city exactly once and returns to his home city in shortest possible distance. The what distance has he travelled."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Insert values given below and form the binary search tree (BST) for it:"
+      },
+      {
+       "type": "text",
+       "md": "Values are in order : 20, 4, 10, 30, 49, 6, 35, 32, 5, 9, 27, 39, 1"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find all the MST (minimum spanning trees) for the graph given below (using Prim’s algorithm)."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        442,
+        132,
+        745,
+        869
+       ],
+       "alt": "weighted graph",
+       "image": "tcs304_midsem_2017-fig3.webp"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give definition and important properties of these (with examples)—Binary Tree, Spanning Tree, Bi-partite graph and Complete bi-partite graph."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is planar graph ? State whether the graph given below is planar or not. If planar then draw the plane graph for it. (Name the edges by yourself)."
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        292,
+        375,
+        520,
+        705
+       ],
+       "alt": "graph with labelled vertices",
+       "image": "tcs304_midsem_2017-fig4.webp"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the shortest path from vertex $V_3$ to vertex $V_6$ in the graph given below-(using Dijkstra’s algorithm)."
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        641,
+        119,
+        883,
+        881
+       ],
+       "alt": "weighted graph",
+       "image": "tcs304_midsem_2017-fig5.webp"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain a minimum spanning trees (MST) using Kruskal’s algorithm for the graph below."
+      },
+      {
+       "type": "figure",
+       "page": 6,
+       "box": [
+        159,
+        112,
+        666,
+        857
+       ],
+       "alt": "weighted graph",
+       "image": "tcs304_midsem_2017-fig6.webp"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "aef3be7aa486efb7bd40e168a1ae5f61b525082862a8a4c502264dd7cf0541e1"
+ }
+}

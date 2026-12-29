@@ -1,0 +1,436 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/introduction to big data/tbc405_1_endsem_2025_jun.pdf",
+  "sha256": "79aa13b75ce5c2ff6833a37baf62462e764dfd936af4bb905044121345673fb9",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC405-(1)",
+  "subject": "Big Data Analytics",
+  "course": "BCA",
+  "semester": 4,
+  "title": "End Term (Even) Semester Examination June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Big Data and discuss the evolution of Big Data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the characteristics and sources of Big Data"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe HDFS and its components, also why it is suitable for storing for massive data."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between supervised and unsupervised learning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The data set given below describes whether the substance is poisonous or not. Using Naïve Bayes Classifier predict for the new input data"
+      },
+      {
+       "type": "text",
+       "md": "{Color = Green, Toughness = Soft, Fungus = Y, Appearance = Wrinkled}"
+      },
+      {
+       "type": "text",
+       "md": "whether the substance is poisonous or not."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Color",
+        "Toughness",
+        "Fungus",
+        "Appearance",
+        "Poisonous"
+       ],
+       "rows": [
+        [
+         "Green",
+         "Hard",
+         "No",
+         "Smooth",
+         "No"
+        ],
+        [
+         "Green",
+         "Hard",
+         "Yes",
+         "Smooth",
+         "No"
+        ],
+        [
+         "Brown",
+         "Soft",
+         "No",
+         "Wrinkled",
+         "No"
+        ],
+        [
+         "Orange",
+         "Hard",
+         "No",
+         "Wrinkled",
+         "Yes"
+        ],
+        [
+         "Green",
+         "Soft",
+         "Yes",
+         "Smooth",
+         "Yes"
+        ],
+        [
+         "Green",
+         "Hard",
+         "Yes",
+         "Wrinkled",
+         "Yes"
+        ],
+        [
+         "Orange",
+         "Hard",
+         "No",
+         "Wrinkled",
+         "Yes"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a decision tree from the following dataset. Predict for the input data {Age=Middle Age, Gender=Female, Blood Pressure=Normal}"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Age",
+        "Gender",
+        "Blood Pressure",
+        "Drug"
+       ],
+       "rows": [
+        [
+         "Young",
+         "Female",
+         "High",
+         "Drug A"
+        ],
+        [
+         "Young",
+         "Female",
+         "High",
+         "Drug A"
+        ],
+        [
+         "Middle-Age",
+         "Female",
+         "High",
+         "Drug B"
+        ],
+        [
+         "Middle Age",
+         "Male",
+         "Low",
+         "Drug B"
+        ],
+        [
+         "Senior",
+         "Male",
+         "Normal",
+         "Drug B"
+        ],
+        [
+         "Senior",
+         "Female",
+         "Normal",
+         "Drug B"
+        ],
+        [
+         "Senior",
+         "Male",
+         "High",
+         "Drug A"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain association Rule and describe its contribution in data analytics."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the frequent itemset and association Rule for the following dataset where minimum threshold for support is 33% and confidence is 55%."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Transactions",
+        "Item"
+       ],
+       "rows": [
+        [
+         "T1",
+         "Milk, Butter, Bread"
+        ],
+        [
+         "T2",
+         "Milk, Chocos Egg"
+        ],
+        [
+         "T3",
+         "Chocos, Milk, Butter"
+        ],
+        [
+         "T4",
+         "Egg, Bread, Butter"
+        ],
+        [
+         "T5",
+         "Egg, Bread"
+        ],
+        [
+         "T6",
+         "Milk, Bread, Chocos"
+        ],
+        [
+         "T7",
+         "Chocos, Milk"
+        ],
+        [
+         "T8",
+         "Bread, Butter, Milk, Egg"
+        ],
+        [
+         "T9",
+         "Bread Butter"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various phases of Hadoop MapReduce Processing and discuss its implementation for finding occurrence of every word in a file with a diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Stream and Stream Computing? Discuss the various real time applications of Stream Computing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various components of Stream Computing Model"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Graph Databases and differentiate between Graph Database and Traditional Databases."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various Data Model of No-SQL."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Schema less and No-Schema Databases"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Object Store Model also discuss its advantages and disadvantages."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "cecea0f29bd00844ad65edfc28f9be2a337083ae115fb6aa2422276d7d00d1c1"
+ }
+}

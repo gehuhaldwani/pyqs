@@ -1,0 +1,332 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/introduction to statistical data science/tcs342_midsem_2024_oct.pdf",
+  "sha256": "237edbf30f1f53450ca5a067a28b7a4eeb67fb4ef07fb7058db34a1512530962",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-342",
+  "subject": "Introduction to Statistical Data Science",
+  "course": "B.Tech",
+  "semester": 3,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define modern data analysis and explain its applications."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "From a lot of 10 items containing 3 defectives, a sample of 4 items is drawn at random without replacement."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the probability distribution of $X$ for the no. of defectives."
+        },
+        {
+         "label": "(ii)",
+         "md": "Compute $F(x)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "Find $P(X\\leq 1)$, $P(X\\geq 1)$, $P(0<X<2)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define sample space and probability and solve the given question."
+      },
+      {
+       "type": "text",
+       "md": "Twelve balls are distributed at random among three boxes. What is the probability that the first box will contain 3 balls."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Poisson distribution. Fit a Poisson distribution to the following data and calculate theortical frequencies."
+      },
+      {
+       "type": "table",
+       "head": [
+        "x",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "rows": [
+        [
+         "f",
+         "122",
+         "60",
+         "15",
+         "2",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The length of a species of fish is normally distributed with mean of 5.3 cm and standard deviation of 2.5. A fish is selected at random, what is the probability that its length is"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Less than 4.5 cm"
+        },
+        {
+         "label": "(ii)",
+         "md": "Greater than 6.4 cm"
+        },
+        {
+         "label": "(iii)",
+         "md": "Between 3.6cm and 5.9 cm"
+        },
+        {
+         "label": "(iv)",
+         "md": "Between 2.8cm and 4.9cm"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find a covariance matrix for the following dataset."
+      },
+      {
+       "type": "math",
+       "tex": "X=\\begin{bmatrix}1\\\\2\\\\3\\end{bmatrix}\\quad Y=\\begin{bmatrix}4\\\\5\\\\6\\end{bmatrix}\\quad Z=\\begin{bmatrix}7\\\\8\\\\9\\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Two random variables $X$ and $Y$ have the following joint probability density function:"
+      },
+      {
+       "type": "math",
+       "tex": "f(x,y)=\\begin{cases}2-x-y;&0\\leq x\\leq 1,\\ 0\\leq y\\leq 1\\\\0,&\\text{otherwise}\\end{cases}"
+      },
+      {
+       "type": "text",
+       "md": "Find"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$\\operatorname{Var}(X)$ and $\\operatorname{Var}(Y)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Covariance between $X$ and $Y$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is outlier. Find the outlier for the following data set representing house prices in \\$."
+      },
+      {
+       "type": "text",
+       "md": "Prices= {120, 130, 135, 140, 150, 155, 500}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let the random variable $X$ has the distribution:"
+      },
+      {
+       "type": "text",
+       "md": "$P(X=0)=P(X=2)=p$; $P(X=1)=1-2p$ for $0\\leq p\\leq \\frac12$"
+      },
+      {
+       "type": "text",
+       "md": "For what values of $p$ is the $\\operatorname{Var}(X)$ a maximum."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove the addition and multiplication theorem of expectation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "cf77ef30daaf974b061f1a56f48d48a6ea99df190ffdc2e18e0fd18aec0a769e"
+ }
+}

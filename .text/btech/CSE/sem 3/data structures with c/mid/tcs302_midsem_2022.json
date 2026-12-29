@@ -1,0 +1,263 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/data structures with c/mid/tcs302_midsem_2022.pdf",
+  "sha256": "e350e4a713078b1b56c6f3b29ca1443d007ddb814ae2e72c2fa32bee721dc5e0",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-302",
+  "subject": "Data Structure with 'C' language",
+  "course": "B.Tech (CSE)",
+  "semester": 3,
+  "title": "Mid Semester Examination 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hrs",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Each question carries two parts a or b. Attempt either parts a or b of each question.",
+  "Total marks assigned to each question are ten."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a double linked list, first node of the list is pointed by pointer Q, write a C function to insert a node after the last node of the list."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        349,
+        64,
+        422,
+        936
+       ],
+       "alt": "doubly linked list pointed by Q",
+       "image": "tcs302_midsem_2022-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function to insert a node at the right hand in a double linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following circular linked list, first node of the linked list is pointed by a pointer P. Write a C function to print the list in the following order i.e.50, 30, 35, 40, 45."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        541,
+        64,
+        618,
+        918
+       ],
+       "alt": "circular linked list pointed by P",
+       "image": "tcs302_midsem_2022-fig2.webp"
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function to implement pop function of the Stack, using linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a singly linked list. First node is pointed by pointer Ptr. Write a C function to delete second last node of the linked list."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        186,
+        65,
+        270,
+        936
+       ],
+       "alt": "singly linked list pointed by Ptr",
+       "image": "tcs302_midsem_2022-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have two singly linked lists. First node of the first linked list is pointed by pointer Ptr1 and First node of the second linked list is pointed by pointer Ptr2. Write a C function to print all the nodes having common information in both the linked lists. (Sample Input /Output)."
+      },
+      {
+       "type": "text",
+       "md": "Input"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        399,
+        64,
+        503,
+        936
+       ],
+       "alt": "two singly linked lists pointed by Ptr1 and Ptr2",
+       "image": "tcs302_midsem_2022-fig4.webp"
+      },
+      {
+       "type": "text",
+       "md": "Output: 1 , 3 , 7"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a singly linked list with a pointer P at first node. Write C function to print nodes of the linked list in alternate order."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write C function to print the node in reverse order of a Stack (implemented using linked list i.e. from bottom to top ,do not use array)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a single linked list with a pointer P, at first node .Write a C function to input a number and search it in the linked list if number is found , insert a new node after that node in the linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a single linked list with a pointer P at first node. Write C function to count total nodes having odd information in the linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "b4a57d7e0f29c973d6795849436d907861d8e66e3c1c9dfe458a7a30fef84e16"
+ }
+}

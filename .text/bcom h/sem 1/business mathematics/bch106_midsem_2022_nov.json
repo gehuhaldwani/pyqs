@@ -1,0 +1,339 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bcom h/sem 1/business mathematics/bch106_midsem_2022_nov.pdf",
+  "sha256": "61722327a6ee1c6816bccdec7fa37667134e6295c676eb6d18bee6345521e662",
+  "pages": 4
+ },
+ "paper": {
+  "code": "BCH-106",
+  "subject": "Business Mathematics",
+  "course": "B. COM. (HONS.)",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Nov., 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any *one* of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If matrix $A$ is represented by"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 1 & 0 & -1 \\\\ 3 & 4 & 5 \\\\ 0 & -6 & 7 \\end{bmatrix}, \\text{ prove that :}"
+      },
+      {
+       "type": "math",
+       "tex": "A^3 + 2A^2 - A - 20I = 0"
+      },
+      {
+       "type": "text",
+       "md": "hence obtain $A^{-1}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following equations by inverse matrix method :"
+      },
+      {
+       "type": "math",
+       "tex": "x - 2y + z = 4"
+      },
+      {
+       "type": "math",
+       "tex": "x - y - z = -2"
+      },
+      {
+       "type": "math",
+       "tex": "2x + y + z = 5"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Thunderbolt is a transport company having three different types of trucks. Three different types of products $P_1, P_2$ and $P_3$ are transposed by a transport company by using three types of trucks $T_1, T_2$ and $T_3$. The capacity of each truck (in tons) of the three types of products is as under :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "",
+        "Product: $P_1$",
+        "Product: $P_2$",
+        "Product: $P_3$"
+       ],
+       "rows": [
+        [
+         "Trucks",
+         "$T_1$",
+         "1",
+         "3",
+         "2"
+        ],
+        [
+         "Trucks",
+         "$T_2$",
+         "2",
+         "2",
+         "3"
+        ],
+        [
+         "Trucks",
+         "$T_3$",
+         "3",
+         "2",
+         "2"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Apply G-J method to find :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The number of trucks of each type required to transport 1700, 2100, 2265 MT of products."
+        },
+        {
+         "label": "(ii)",
+         "md": "The number of products of each type that can be transported if thunderbolt has 20, 25 and 34 trucks of $T_1, T_2$ and $T_3$ respectively."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "By applying the properties of determinants show that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{vmatrix} p+q & q+r & r+p \\\\ r & p & q \\\\ 1 & 1 & 1 \\end{vmatrix} = 0"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Let '$f$' be a function defined by :\n$f(x) = 5x^2 + 2, x \\in \\mathbf{R}$"
+        },
+        {
+         "label": "(A)",
+         "md": "Find $f(3) \\times f(2)$"
+        },
+        {
+         "label": "(B)",
+         "md": "Find $x$ such that $f(x) = 22$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the domain of the following function $x \\in \\mathbf{R}$ :"
+        },
+        {
+         "label": "(A)",
+         "md": "$y = \\frac{1}{(x-3)(x-5)}$"
+        },
+        {
+         "label": "(B)",
+         "md": "$y = +\\sqrt{(2-x)(4+x)}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define exponential and log arithmetic function. Write their properties and draw the graphs."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If the total cost function is $TC = 11x - 2x^2 + \\frac{x^3}{2}$, identify the level of output at which average cost will be minimum."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "If $2x^2 + 2y^2 = a^2$ where $a \\neq 0$ is a real constant, show that $\\frac{dy}{dx} = -\\frac{x}{y}$."
+        },
+        {
+         "label": "(ii)",
+         "md": "If the demand function $D = 20 - 3Q$, find the marginal revenue when level of output produced $Q$ is 3."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The salary of an employee in 2005 was ₹ 11,000. In 2007 it was ₹ 12,750. Express salary as a linear function of time and estimate his salary in 2019."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find maximum and minimum values of the function $f(x) = 2x^3 - 24x + 107$ in the interval $[1, 3]$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "87a7b18de1a0c8e92e90114e2174d6586641bc9a463a567ad439e9e9686305e1"
+ }
+}

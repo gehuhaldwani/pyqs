@@ -1,0 +1,434 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/operating system/end/tbc204_endsem_2023_jun.pdf",
+  "sha256": "025bb81e45b5aaa05e389a2f87507bcc19a7ac1bdb3c1d954089ab8316835a4b",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TBC-204/TBI-204",
+  "subject": "Operating Systems",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain and design the layered diagram of operating system. Differentiate between multitasking and multiprogramming operating system. Also explain their advantages and disadvantages with proper example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following in brief :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Multiuser and single user operating system"
+        },
+        {
+         "label": "(ii)",
+         "md": "System calls"
+        },
+        {
+         "label": "(iii)",
+         "md": "Real time operating system"
+        },
+        {
+         "label": "(iv)",
+         "md": "Multitasking operating system"
+        },
+        {
+         "label": "(v)",
+         "md": "Multiprocessing operating system"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a thread ? How are threads different from processes ? Also explain multiprocessing scheduling."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between long-term, short-term, medium-term scheduler. Also explain process control block with proper diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Five batch jobs, where processes arrive at a computer center at essentially the arrival time 0, 1, 2, 3, 4. They have an estimate running time of 5, 9, 7, 2, 4, respectively. For each of the following scheduling algorithms. Draw the Gantt chart, determine the turnaround time for each process and the average turnaround time and average waiting time for all jobs :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Round robin with a time quantum of 1 unit."
+        },
+        {
+         "label": "(ii)",
+         "md": "Preemptive SJF"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival time",
+        "Execution time",
+        "Priority number"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "3",
+         "3"
+        ],
+        [
+         "P2",
+         "2",
+         "7",
+         "4"
+        ],
+        [
+         "P3",
+         "3",
+         "5",
+         "1"
+        ],
+        [
+         "P4",
+         "5",
+         "9",
+         "2"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Draw the Gantt chart for the execution of the processes, showing their start time and end time, using priority-number non-pre-emptive based scheduling. Calculate turnaround time, normalized turnaround time, waiting time for each process and average turnaround time, average normalized turn around time and average waiting time for the system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by deadlock ? Explain the deadlock prevention method of deadlock handling with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a critical section problem? Explain two process solution approaches to critical section implementation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a system with the following information. Determine whether the system is in safe state or not. If it is in safe state, what is the safe sequence ?"
+      },
+      {
+       "type": "text",
+       "md": "Total Resource R1 = 15, R2 = 8, R3 = 8"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Max: R1",
+        "Max: R2",
+        "Max: R3",
+        "Allocation: R1",
+        "Allocation: R2",
+        "Allocation: R3"
+       ],
+       "rows": [
+        [
+         "P1",
+         "5",
+         "6",
+         "3",
+         "2",
+         "1",
+         "0"
+        ],
+        [
+         "P2",
+         "8",
+         "5",
+         "6",
+         "3",
+         "2",
+         "3"
+        ],
+        [
+         "P3",
+         "4",
+         "9",
+         "2",
+         "3",
+         "0",
+         "3"
+        ],
+        [
+         "P4",
+         "7",
+         "4",
+         "3",
+         "3",
+         "2",
+         "0"
+        ],
+        [
+         "P5",
+         "4",
+         "3",
+         "3",
+         "1",
+         "0",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the number of page faults for the following reference string using FIFO algorithm with frame size as 3 :"
+      },
+      {
+       "type": "text",
+       "md": "5 0 2 1 0 3 0 2 4 3 0 3 2 1 3 0 1 5"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Memory ? Explain contiguous memory allocation and their types with example. A program’s logical memory has been divided into 7 pages, and these pages are given frame numbers 4, 10, 3, 7, 6, 8 and 2. Show the logical memory mapping to the physical memory."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider six memory partitions of size 200 KB, 400 KB, 600 KB, 500 KB, 300 KB and 250 KB. These partitions need to be allocated to four processes of sizes 357 KB, 210 KB, 468 KB and 491 KB in that order. After performing First Fit Algorithm, Best Fit Algorithm and Worst Fit Algorithm. What would be the external fragmentation in the main memory ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the history of Linux operating system. Explain the changing file/directory permission modes in Linux operating system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a shell script to concatenate two strings in VI Editor. Also explain how permissions are granted under LINUX."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by file handling in Linux operating system? List and explain various file handling commands."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "1825986d11071835127bf998c914b3e644f4cf140297f19defeee99b3d097874"
+ }
+}

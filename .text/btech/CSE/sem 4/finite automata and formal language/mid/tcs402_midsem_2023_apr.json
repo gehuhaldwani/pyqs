@@ -1,0 +1,289 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/mid/tcs402_midsem_2023_apr.pdf",
+  "sha256": "6c071b9159bcb531dd948f5ed91d2475a495acff3c1b73450041e969ea06898e",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-402",
+  "subject": "Finite Automata & Formal Languages",
+  "course": "B. TECH. CSE",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a minimal DFA over input alphabet $\\Sigma=\\{a,b\\}$ such that accept all the string starting with ‘$ab$’ and $|w|\\ \\mathrm{mod}\\ 4=3$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a NFA for $L=\\{$all the string in which third symbol from RHS is ‘$a$’ and convert that NFA to the corresponding DFA."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a minimal DFA that accept all the number of base 3, which when converted into decimal should be divided by 3. Given that $\\Sigma=\\{0,1,2\\}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct deterministic finite automata (DFAs) recognizing the following languages over the alphabet $\\{a,b\\}$:"
+      },
+      {
+       "type": "text",
+       "md": "$L=a^n b^m\\mid n>=0,m>=0$ and $n+m$ is an even number."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a minimum DFA equivalent to the DFA given in below figure:"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        649,
+        219,
+        955,
+        869
+       ],
+       "alt": "state diagram of a DFA",
+       "image": "tcs402_midsem_2023_apr-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a DFA with reduced states equivalent to the regular expression."
+      },
+      {
+       "type": "math",
+       "tex": "10+(0+11)0*1"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the regular expression from the given automata using Arden’s theorem."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        320,
+        302,
+        573,
+        844
+       ],
+       "alt": "state diagram of an automaton",
+       "image": "tcs402_midsem_2023_apr-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following $\\varepsilon$-NFA to its equivalent NFA."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        697,
+        230,
+        918,
+        828
+       ],
+       "alt": "state diagram of an epsilon-NFA",
+       "image": "tcs402_midsem_2023_apr-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a DFA equivalent to the NDFA, whose state transition diagram is given below figure."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        203,
+        129,
+        491,
+        881
+       ],
+       "alt": "state diagram of an NDFA",
+       "image": "tcs402_midsem_2023_apr-fig4.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a Mealy machine which can output EVEN, ODD according as the total no. of 1’s encountered is even or odd. The input symbols are 0 and 1. Convert this mealy machine to an equivalent Moore machine."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "485b685688cd3349414e3bc36e5fb4fe0529ac3d7dc4d9dc621ab7b78ccc8ecd"
+ }
+}

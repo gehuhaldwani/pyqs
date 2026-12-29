@@ -1,0 +1,434 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/end/OLD/tec101_endsem_2016_dec_12.pdf",
+  "sha256": "b6630f64b8aed62934100b253711b19ed403805d8d15e19047ed2e8e3394f041",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TEC-101",
+  "subject": "Basic Electronics Engineering",
+  "course": "B. Tech. (All Branches)",
+  "semester": 1,
+  "title": "End Semester EXAMINATION, 2016",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2016,
+  "month": "dec",
+  "day": 12,
+  "set": null,
+  "time": "Three Hours ]",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty.",
+  "Assume suitable data wherever it is necessary."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the following conversion :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(1010101.0101)_2=()_{16}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(A7F.CD)_{16}=()_2$"
+        },
+        {
+         "label": "(iii)",
+         "md": "Subtract $(1011)_2-(1110)_2$ using 2’s complement method"
+        },
+        {
+         "label": "(iv)",
+         "md": "Add $137+629$ using BCD codes"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Prove the consensus law $(A+B)(\\bar A+C)(B+C)=(A+B)(\\bar A+C)$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Implement the following expression with the help of basic logic gates :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "F=B(A+CD)+A\\bar C"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Which gates are known as universal gate ? Implement AND, OR, NOT, NAND, NOR gates using any one of the universal gate only."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Establish the continuity equation valid for transport of carriers in a semi-conductor."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Mass Action Law"
+        },
+        {
+         "label": "(ii)",
+         "md": "Intrinsic and Extrinsic semiconductor"
+        },
+        {
+         "label": "(iii)",
+         "md": "Conductivity"
+        },
+        {
+         "label": "(iv)",
+         "md": "Diffusion Current"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain charge densities in semiconductors. Calculate the density of impurity atoms that must be added to an intrinsic semiconductor crystal to convert it to (a) $10^{-4}$ ohm-m N-Type Si, (b) $10^{-4}$ ohm-m P-Type Si. The electron and hole mobilities for Si are $0.138\\ \\mathrm{m^2/V-s}$ and $0.046\\ \\mathrm{m^2/V-s}$ respectively."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "In a center tap full wave rectifier, the load resistance is $1\\ \\mathrm{k\\Omega}$. Each diode has forward resistance of $10\\ \\Omega$. The voltage across the secondary winding is $220\\ \\mathrm{V}$. Find the values of the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Peak value of current"
+        },
+        {
+         "label": "(ii)",
+         "md": "Average value of current"
+        },
+        {
+         "label": "(iii)",
+         "md": "RMS value of current"
+        },
+        {
+         "label": "(iv)",
+         "md": "Rectification efficiency"
+        },
+        {
+         "label": "(v)",
+         "md": "Ripple factor"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the following parameters for the half wave rectifier :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Average current"
+        },
+        {
+         "label": "(ii)",
+         "md": "RMS Voltage"
+        },
+        {
+         "label": "(iii)",
+         "md": "Rectification efficiency"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Zener diode"
+        },
+        {
+         "label": "(ii)",
+         "md": "LED"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working and construction of n-channel JFET in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain input and output characteristics of CB configuration of npn transistor. Also derive the relation $I_C=\\beta I_B+(1+\\beta)I_{CBO}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "A CE amplifier employing an NPN transistor has load resistance RC connected between collector and $V_{cc}$ supply of $+16\\mathrm{V}$. For biasing a resistor R1 is connected between collector and base. Resistor $R_2=1\\ \\mathrm{k\\Omega}$ is connected between base and ground and Resistor RE = $1\\ \\mathrm{k\\Omega}$ is connected between emitter and ground. Draw the circuit diagram and calculate the value of $R_1$ and $R_C$ if $V_{CE}=6\\mathrm{V}$, $V_{BE}=0.2\\ \\mathrm{V}$ and $\\alpha=0.985$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain, how an op-amp can be used as a non-inverting amplifier and an as integrator circuit ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the range of output voltage in the following circuits if the input voltage $V_1$ can vary from $0.1\\ \\mathrm{V}$ to $0.4\\ \\mathrm{V}$ ?"
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        671,
+        355,
+        915,
+        778
+       ],
+       "alt": "operational amplifier circuit",
+       "image": "tec101_endsem_2016_dec_12-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        88,
+        332,
+        314,
+        841
+       ],
+       "alt": "operational amplifier circuit",
+       "image": "tec101_endsem_2016_dec_12-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the output voltage ($V_o$) of the circuit shown in below for $R_f=68\\mathrm{k\\Omega}$."
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        416,
+        121,
+        675,
+        879
+       ],
+       "alt": "operational amplifier circuit",
+       "image": "tec101_endsem_2016_dec_12-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "e03f77cf42ff97fdc98621ff53f58a915d11ebae4cf80bc55a43ff306b8789ee"
+ }
+}

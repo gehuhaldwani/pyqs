@@ -1,0 +1,265 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/java programming/mid/tcs408_midsem_2026_mar.pdf",
+  "sha256": "f64e68e9274f1f92aaf5d831d4051b852de573e27a4aef5cf5ad03dad6d2fc57",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-408",
+  "subject": "Programming in Java",
+  "course": "B.Tech (CSE)-AI & ML",
+  "semester": 4,
+  "title": "Term Evaluation Theory (Even) Semester Regular Examination February 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss jagged array with a proper code. Also, discuss autoboxing and unboxing with the help of examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss any eight features of Java. Also, provide the code for any four features."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the different types of constructors with suitable codes. Also write a program for the following scenario."
+      },
+      {
+       "type": "text",
+       "md": "A bank wants to store balances of 5 customers, calculate the total balance and display all balances greater than a threshold (e.g.. INR 50,000)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the internal architecture of Java Virtual Machine with the help of a neat and clean diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the importance of packages in Java. Create a package with a class Student with instance variables id, name and instance methods void setDetails(int id, String name) and void showDetails(). Create another class MainClass outside the package which uses the Student class. From this MainClass set and show all the details of any student."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the advantages of inheritance and list the types of inheritance with suitable codes. Explain the reasons behind the statement that “Java does not support multiple inheritance through classes”. How does Java overcome this problem using interface?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the different ways to import Java packages with suitable codes. Also discuss public static void main(String args[]) in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain this, final and super keywords with suitable codes. Also write a program to show constructor chaining."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the access scope of public, protected, default and private access specifiers with suitable examples. Also explain abstract class and interface in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Java program to solve the following scenario using inheritance:"
+      },
+      {
+       "type": "text",
+       "md": "There is a class Vehicle with data members: String brand, int speed and methods as:"
+      },
+      {
+       "type": "text",
+       "md": "void setDetails(String brand, int speed): to set brand name and speed"
+      },
+      {
+       "type": "text",
+       "md": "void showDetails(): to show the brand name and speed"
+      },
+      {
+       "type": "text",
+       "md": "Create a child class Car that inherits Vehicle and has data member: int doors (for number of doors) and methods as:"
+      },
+      {
+       "type": "text",
+       "md": "void setDoors(int doors): to set the number of doors."
+      },
+      {
+       "type": "text",
+       "md": "void displayCarDetails() to display complete details (brand, speed and number of doors)."
+      },
+      {
+       "type": "text",
+       "md": "Write a MainClass to run the program."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "6bfb212498bdd51158d74dd5e79ccd028f6d360bb3f86fceffe9678359b2aef6"
+ }
+}

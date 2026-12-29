@@ -1,0 +1,357 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/network and system security/end/tcs619_endsem_2023_jun.pdf",
+  "sha256": "b07cde6e261d0b0953eb1111193f236e221c898c6700fac8787cd6a21c2eabf0",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-619",
+  "subject": "Network and System Security",
+  "course": "B. TECH. (CSE)",
+  "semester": 6,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Access Control"
+        },
+        {
+         "label": "(ii)",
+         "md": "Masquerade attack"
+        },
+        {
+         "label": "(iii)",
+         "md": "Routing Control"
+        },
+        {
+         "label": "(iv)",
+         "md": "Traffic Padding"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Network Security Model ? Explain it with a neat diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Authentication and Access Control"
+        },
+        {
+         "label": "(ii)",
+         "md": "Block Cipher and Stream Cipher"
+        },
+        {
+         "label": "(iii)",
+         "md": "Security Mechanism and Security Services"
+        },
+        {
+         "label": "(iv)",
+         "md": "Snooping and Spoofing"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with the help of suitable block diagram how Confidentiality and Authentication is achieved in Message Authentication using Message Encryption Technique."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the value of Private and public key pair using RSA algorithm, given that $p = 19$; $q = 11$.Also show the Encryption and decryption steps using the plain text value of $M = 4$. Write all the steps involved."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about Digital Signature Standard with the help of a neat diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Public Key Infrastructure (PKI) ? Explain how PKI plays a role in reliable distribution and verification of Digital Signature and Public key."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Users A and B want to establish a secret key using Diffie-Helimen key exchange protocol using a common prime $q = 353$, a primitive root $\\alpha = 3$, A's secret key $X_A = 97$ and B's secret key $X_B = 233$. Compute (i) A's public key, $Y_A$ (ii) B's public key, $Y_B$ (iii) A's and B's common secret key, $K$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the various technologies to implement web security ? Explain about SSL/TLS and SSH."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of \"ipsec\" in detail. Write about the two major phases and their importance. Write about the protocols which are used in \"ipses\". Write about the two modes in which \"ipsec\" is implemented."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of email security using PGP. Explain how confidentiality, integrity and non-repudiation is implemented using PGP."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how security is implemented in Wireless networking. Write about WAP end to end security."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by IDS and IPS ? Explain how it works, also state its advantages."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "SPAN (Switched Port Analyser)"
+        },
+        {
+         "label": "(ii)",
+         "md": "Packet Filter Firewall"
+        },
+        {
+         "label": "(iii)",
+         "md": "Distributed Denial of Service Attack"
+        },
+        {
+         "label": "(iv)",
+         "md": "Rootkit"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Malware ? Write about five types of Malwares attacks. Also state how to solve the problem of malware."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "7d757ecb9694ede92ec523e026920e45893d55528843320cc38864cc357c1773"
+ }
+}

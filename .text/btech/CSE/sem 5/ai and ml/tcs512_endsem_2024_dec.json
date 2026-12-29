@@ -1,0 +1,445 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/ai and ml/tcs512_endsem_2024_dec.pdf",
+  "sha256": "aaed8f8240e93a5d4d478ed6a4d53bc0f2657afdf809dba8d82dd0af8ef0fe2d",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-512",
+  "subject": "Artificial Intelligence and Machine Learning",
+  "course": "B.Tech",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination October 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Artificial Intelligence (AI) and explain its main goals. How does AI differ from traditional computing approaches?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an intelligent agent? Explain the components of an intelligent agent and the various types of agents used in AI systems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different types of environments in which intelligent agents operate (e.g., deterministic vs. stochastic, episodic vs. sequential). How do these environments affect the design of agents?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast different uninformed search strategies such as breadth-first search, depth-first search, and uniform-cost search. Under what conditions would each of these be appropriate?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define propositional logic. How does propositional logic differ from first-order logic? Provide examples of logical inference rules (e.g., Modus Ponens) used in propositional logic."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is First-Order Logic (FOL), and how does it extend propositional logic? Discuss the key components of FOL (i.e., predicates, quantifiers, variables) and provide examples of statements represented in FOL."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following data set of hours of study and test score of nine students' employees. Compute the y-intersect and slope of the best-fitting line for Linear Regression."
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "# Sample data\nhours_studied = ([2, 3, 4, 5, 6, 7])\n# Independent variable\n\ntest_scores = [58, 62, 68, 73, 79, 81])\n#Dependent variable"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the given data frame."
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "data = {\n    'Name': ['Alice', 'Bob', 'Charlie', 'David', 'Emily'],\n    'Age': [25, 30, None, 28, 24],\n    'Gender': ['Female', 'Male', 'Male', 'Male', 'Female'],\n    'Math_Score': [85, 92, 78, 88, 76],\n    'Science_Score': [90, None, 85, 92, 88],\n    'Passed_Exam': ['Yes', 'Yes', 'No', 'Yes', 'No']\n}"
+      },
+      {
+       "type": "text",
+       "md": "Using pandas perform the following;"
+      },
+      {
+       "type": "text",
+       "md": "1: Create a DataFrame"
+      },
+      {
+       "type": "text",
+       "md": "2: Handle Missing Values"
+      },
+      {
+       "type": "text",
+       "md": "3: Drop rows with missing values in other columns"
+      },
+      {
+       "type": "text",
+       "md": "4: Encoding Categorical Variables"
+      },
+      {
+       "type": "text",
+       "md": "5: Display the preprocessed data"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute, Mean, Median, Mode, Range, Average Deviation, Absolute Deviation, Squared Deviation, Standard Deviation, Total Sum of Squares for the following dataset. $\\{8, 25, 20, 10, 8, 3\\}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the class label for a test instance with $X1 = 3.8$ and $X2 = 3.2$ using KNN with $K = 3$."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sl.No",
+        "GPA",
+        "No. of projects done",
+        "Award"
+       ],
+       "rows": [
+        [
+         "1",
+         "2.0",
+         "3.5",
+         "A"
+        ],
+        [
+         "2",
+         "4.0",
+         "1.0",
+         "B"
+        ],
+        [
+         "3",
+         "3.0",
+         "2.5",
+         "A"
+        ],
+        [
+         "4",
+         "5.5",
+         "2.0",
+         "B"
+        ],
+        [
+         "5",
+         "6.0",
+         "3.0",
+         "A"
+        ],
+        [
+         "6",
+         "1.5",
+         "4.0",
+         "A"
+        ],
+        [
+         "7",
+         "3.5",
+         "5.0",
+         "B"
+        ],
+        [
+         "8",
+         "4.5",
+         "4.5",
+         "B"
+        ],
+        [
+         "9",
+         "2.5",
+         "2.0",
+         "A"
+        ],
+        [
+         "10",
+         "5.0",
+         "5.0",
+         "B"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is reinforcement learning, and how does it differ from supervised learning? Explain the concepts of reward, policy, and value function in reinforcement learning, and discuss how an agent can learn optimal behavior through interaction with its environment."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume s is a collection containing 14 examples, [9+, 5-]. of these 14 examples, suppose 6 of the positive and 2 of the negative examples have Wind = Weak, and the remainder have Wind = strong. What will be the information gain on attribute wind?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a simple two-dimensional dataset with the following data points:"
+      },
+      {
+       "type": "text",
+       "md": "Data Points:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "(2, 3)"
+        },
+        {
+         "label": "2.",
+         "md": "(2, 5)"
+        },
+        {
+         "label": "3.",
+         "md": "(3, 4)"
+        },
+        {
+         "label": "4.",
+         "md": "(4, 2)"
+        },
+        {
+         "label": "5.",
+         "md": "(5, 3)"
+        },
+        {
+         "label": "6.",
+         "md": "(5, 5)"
+        },
+        {
+         "label": "7.",
+         "md": "(6, 4)"
+        },
+        {
+         "label": "8.",
+         "md": "(6, 6)"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Where $\\varepsilon$ (epsilon) = 1.5 and MinPoints = 3, Using DBSCAN form clusters and identify Core, Noise, border and outlier (if available)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the role of evaluation metrics in machine learning? Compare and contrast the metrics precision, recall, and F1-score, providing scenarios where each is most appropriate."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A classification model has the following confusion matrix for a test dataset:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Predicted Positive",
+        "Predicted Negative"
+       ],
+       "rows": [
+        [
+         "Actual Positive",
+         "50",
+         "10"
+        ],
+        [
+         "Actual Negative",
+         "5",
+         "35"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Calculate the model's accuracy, precision, recall, and F1-score."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [
+   "question marks add up to 50, paper says 100"
+  ],
+  "digest": "69a8fbc26b8eb4a845a7bdbfb4bae5c81fdc01348008319a12cc3d82a2da7f6b"
+ }
+}

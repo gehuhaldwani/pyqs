@@ -1,0 +1,353 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer network 1/mid/tcs511_midsem_2025_sep.pdf",
+  "sha256": "442175530544befc85e4a899b7f43d04926a01b05e61c409e40dee49a9a4c3a4",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-511",
+  "subject": "Computer Networks",
+  "course": "B.Tech.",
+  "semester": 5,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "\"An e-commerce website 'ShopEase' tracks user sessions, cart items, and login preferences using HTTP cookies. Users can add products to the cart, login/logout, and browse personalized recommendations. The website uses cookies for session management, tracking, and personalization.\" For the given case-study context, answer the following questions."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Identify the different types of cookies ShopEase could use and give an example for each."
+        },
+        {
+         "label": "ii.",
+         "md": "A user reports that their shopping cart disappears after closing the browser. Identify the type of cookie causing this behavior and suggest a solution."
+        },
+        {
+         "label": "iii.",
+         "md": "Explain how cookies improve user experience on ShopEase."
+        },
+        {
+         "label": "iv.",
+         "md": "ShopEase wants to set a cookie that expires in 7 days. Write the Set-Cookie header that the server might send."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Consider a packet of 1,000 bytes transmitted over a link with 1 Mbps bandwidth, 10 ms propagation delay, and 2 ms processing delay per hop for 3 hops. Find the end-to-end delay assuming negligible queuing delay."
+        },
+        {
+         "label": "(ii)",
+         "md": "Compare the performance of packet switching and circuit switching in terms of bandwidth utilization during peak hours."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Compare the OSI model with the TCP/IP protocol stack."
+        },
+        {
+         "label": "(ii)",
+         "md": "We want to send 100 packets, each having 1500 B, across 3 store-and-forward links with capacities 5,8,4 Mbps. Ignoring propagation/queueing delay, find total time and achieved throughput."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A streaming service uses DASH (Dynamic Adaptive Streaming over HTTP). Explain how it adapts video quality to network conditions."
+        },
+        {
+         "label": "(ii)",
+         "md": "Suppose a university website has recently shifted to a new hosting provider, but students still reach the old IP. Analyze the role of DNS caching and TTL in this issue."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the format of HTTP request message and explain the semantics of each field. How does HTTP message format affect server response time?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A financial website wants to migrate from HTTP/2 to HTTP/3. Discuss how QUIC can improve performance and reduce latency."
+        },
+        {
+         "label": "(ii)",
+         "md": "A browser opens 5 images and 2 CSS files from a server using HTTP/1.1. If the RTT is 100 ms and each file takes 50 ms to transfer, calculate total time assuming non-persistent connections."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain how a DNS resolver resolves the domain www.example.com using recursive and iterative queries."
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain how BitTorrent distributes a large file among multiple peers efficiently."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Calculate the UDP checksum for a segment with following information:\nSource IP- 192.168.0.31"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Destination IP- 192.168.0.30"
+      },
+      {
+       "type": "text",
+       "md": "UDP Source Port- 20"
+      },
+      {
+       "type": "text",
+       "md": "UDP Destination Port- 10"
+      },
+      {
+       "type": "text",
+       "md": "Data- \"Hi\""
+      },
+      {
+       "type": "text",
+       "md": "UDP Length- 10 bytes"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "A company wants to implement a new application layer protocol. Explain how it interacts with transport and network layers."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Compare SMTP, POP3 and IMAP4 in terms of use cases and message handling with a real email client example."
+        },
+        {
+         "label": "(ii)",
+         "md": "Describe the working of a CDN. How does it deliver content from origin servers to end-users efficiently?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3",
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Differentiate between persistent and non-persistent HTTP connections. A DNS resolver has cached the A record for example.com with TTL = 60 seconds. If a client queries the domain 5 times in 2 minutes, how many recursive queries are sent to the authoritative server?"
+        },
+        {
+         "label": "(ii)",
+         "md": "In a smart city, traffic cameras send real-time video to control center. Analyze which network delays will dominate and how protocol layering helps maintain smooth data flow."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "5fd7ac7533ccddec6e0766189c82ffbb4d305dec6bab6ff462665ca8c9fd7f8b"
+ }
+}

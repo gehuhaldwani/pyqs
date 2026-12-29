@@ -1,0 +1,397 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/compiler design/end/tcs601_endsem_2023_jun.pdf",
+  "sha256": "3d9b9a697b5ee2a6f006a97af1c7c71eb9bc1f243186ba34ca5420895faa48ff",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-601",
+  "subject": "Compiler Design",
+  "course": "B. TECH. (CS)",
+  "semester": 6,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by the phases of a Compiler ? Explain the action taken by every phase of compiler for the given source code to convert from high level to target code."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "a = x + y * z;"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain input buffering. Why do we need two buffer schemes over one buffer scheme ? Justify your answer by taking a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate LEX structure. Design a LEX program to recognize the keywords, integer number, floating point number and valid identifier."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following grammar :"
+      },
+      {
+       "type": "math",
+       "tex": "E\\to E+T/T"
+      },
+      {
+       "type": "math",
+       "tex": "T\\to T*F/F"
+      },
+      {
+       "type": "math",
+       "tex": "F\\to(E)/a/b"
+      },
+      {
+       "type": "text",
+       "md": "Construct the LL(1) parsing table for the above grammar."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following grammars with an appropriate example by listing the problems associated with the following grammars."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Ambiguous grammar"
+        },
+        {
+         "label": "(ii)",
+         "md": "Left recursive grammar"
+        },
+        {
+         "label": "(iii)",
+         "md": "Left factoring/Non deterministic grammar"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following grammar :"
+      },
+      {
+       "type": "math",
+       "tex": "S\\to BB"
+      },
+      {
+       "type": "math",
+       "tex": "B\\to aB/b"
+      },
+      {
+       "type": "text",
+       "md": "To check whether the given grammar is LR(0) or not."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on the S-attributed and L-attributed SDT with an appropriate example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by SDT ? Consider the following SDT (Syntax-Directed Translation) schemes."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Productions",
+        "Semantic rules"
+       ],
+       "rows": [
+        [
+         "$E\\to E_1+T$",
+         "$\\{E.Val=E_1.Val+T.Val;\\}$"
+        ],
+        [
+         "$E\\to T$",
+         "$\\{E.Val=T.Val;\\}$"
+        ],
+        [
+         "$T\\to T_1*F$",
+         "$\\{T.Val=T_1.Val+F.Val;\\}$"
+        ],
+        [
+         "$T\\to F$",
+         "$\\{T.Val=F.Val;\\}$"
+        ],
+        [
+         "$F\\to num$",
+         "$\\{F.Val=num.lexVal;\\}$"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Using the above SDT, construct a parse tree for the expression : $2+3*4$ and also compute the final value."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Control stack and Activation record with a suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct quadruples, triples and Indirect triples for the following expression “$a+a*(b-c)+(b-c)*d$”."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Backpatching with an example. Write Annotated parse tree for a simple Boolean expression."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is peephole optimization ? Explain machine independent and machine dependent code optimization techniques with an example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various design issues in code generation with a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by DAG ? Construct DAG for the following three address codes :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$a=b+c$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$t1=a\\times a$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$b=t1+a$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$c=t1\\times b$"
+        },
+        {
+         "label": "(v)",
+         "md": "$t2=c+b$"
+        },
+        {
+         "label": "(vi)",
+         "md": "$a=t2+t2$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a YACC/LEX program for Desk Calculator."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "811ede28b8eb1b1d06be7cd58e7bebc53a3432e212b2bb4594ead2a7662419b6"
+ }
+}

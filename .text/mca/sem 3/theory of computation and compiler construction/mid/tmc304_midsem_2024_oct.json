@@ -1,0 +1,317 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/theory of computation and compiler construction/mid/tmc304_midsem_2024_oct.pdf",
+  "sha256": "2d875b08d13632164580a3328907e7fd5cda40cf95e83e7fd420cfc9bd50afa9",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-304",
+  "subject": "Theory of Computation and Compiler Construction",
+  "course": "MCA",
+  "semester": null,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Finite State Machines? Explain the various notations used during design of FA?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain a DFA to accept strings of a’s and b’s"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Having even numbers of a’s and odd number of b’s."
+        },
+        {
+         "label": "-",
+         "md": "At most two consecutive b’s."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms: alphabets, power of an alphabet, Kleene Closure, Kleene plus, strings."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following $\\epsilon$-NFA to its equivalent DFA."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        546,
+        121,
+        719,
+        927
+       ],
+       "alt": "state diagram of an epsilon-NFA",
+       "image": "tmc304_midsem_2024_oct-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following NFA to its equivalent DFA."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        754,
+        121,
+        944,
+        785
+       ],
+       "alt": "state diagram of an NFA",
+       "image": "tmc304_midsem_2024_oct-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the minimized DFA for the following:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$\\delta$",
+        "0",
+        "1"
+       ],
+       "rows": [
+        [
+         "→ A",
+         "B",
+         "A"
+        ],
+        [
+         "B",
+         "A",
+         "C"
+        ],
+        [
+         "C",
+         "D",
+         "B"
+        ],
+        [
+         "*D",
+         "D",
+         "A"
+        ],
+        [
+         "E",
+         "D",
+         "F"
+        ],
+        [
+         "F",
+         "G",
+         "E"
+        ],
+        [
+         "G",
+         "F",
+         "G"
+        ],
+        [
+         "H",
+         "G",
+         "D"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define regular expression. Obtain regular expression for the language $L®=\\{w \\mid w \\in \\{0,1\\}^*$ with at least three consecutive 0’s."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain a NFA for the regular expressions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "$(a+b)^*aa(a+b)^*$"
+        },
+        {
+         "label": "-",
+         "md": "$a^*+b^*+c^*0020$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and Prove Arden’s Theorem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Mealy and Moore machine. Construct a Mealy and Moore Machine which accepts strings of a’s and b’s and count the number of times the pattern “ab” is presented in the string."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "4045e08c977f1bc1f80465d7d32d6a5eff8a5be5324092a77c597a020828162b"
+ }
+}

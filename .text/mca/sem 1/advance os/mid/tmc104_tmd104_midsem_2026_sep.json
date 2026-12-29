@@ -1,0 +1,551 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/advance os/mid/tmc104_tmd104_midsem_2026_sep.pdf",
+  "sha256": "9553443a195bc88a067083c0a861c6fad3586325daa63ea4b6e82e93dbae35f3",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMC 104/TMD 105",
+  "subject": "Advanced Operating System",
+  "course": "MCA",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ's. Attempt any 5. Each question carries 1 mark."
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following is NOT a function of an operating system?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Process management"
+        },
+        {
+         "label": "(ii)",
+         "md": "Memory and storage management"
+        },
+        {
+         "label": "(iii)",
+         "md": "Translating a high-level source program into machine code"
+        },
+        {
+         "label": "(iv)",
+         "md": "File management"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In a UNIX-like system, the component that accepts user commands, interprets them and requests services from the kernel is the:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Shell"
+        },
+        {
+         "label": "(ii)",
+         "md": "Kernel"
+        },
+        {
+         "label": "(iii)",
+         "md": "Device driver"
+        },
+        {
+         "label": "(iv)",
+         "md": "Boot loader"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A system call generally causes a transition from:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Hardware mode to user mode"
+        },
+        {
+         "label": "(ii)",
+         "md": "User mode to kernel mode"
+        },
+        {
+         "label": "(iii)",
+         "md": "Kernel mode to hardware mode"
+        },
+        {
+         "label": "(iv)",
+         "md": "Application mode to BIOS mode"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In Round Robin scheduling, if the time quantum is made very large (larger than the longest CPU burst), the algorithm degenerates into:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Shortest Job First"
+        },
+        {
+         "label": "(ii)",
+         "md": "First Come First Serve"
+        },
+        {
+         "label": "(iii)",
+         "md": "Preemptive priority scheduling"
+        },
+        {
+         "label": "(iv)",
+         "md": "Multilevel feedback queue"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In SVR3 (UNIX System V Release 3) scheduling, the priority of a user process is recomputed periodically on the basis of:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Recent CPU usage of the process and its nice value"
+        },
+        {
+         "label": "(ii)",
+         "md": "The CPU burst time supplied by the user"
+        },
+        {
+         "label": "(iii)",
+         "md": "The arrival time of the process only"
+        },
+        {
+         "label": "(iv)",
+         "md": "The memory occupied by the process only"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "f",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following is the root directory of the Linux file system?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "C:\\"
+        },
+        {
+         "label": "(ii)",
+         "md": "/home"
+        },
+        {
+         "label": "(iii)",
+         "md": "/"
+        },
+        {
+         "label": "(iv)",
+         "md": "/root"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "g",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A payroll application must read record number 250 of a file without reading the preceding 249 records. The file must support:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Sequential access"
+        },
+        {
+         "label": "(ii)",
+         "md": "Direct (random) access"
+        },
+        {
+         "label": "(iii)",
+         "md": "Serial access on tape"
+        },
+        {
+         "label": "(iv)",
+         "md": "Append-only access"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "h",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following is a commonly used file system in Linux?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "NTFS"
+        },
+        {
+         "label": "(ii)",
+         "md": "ext4"
+        },
+        {
+         "label": "(iii)",
+         "md": "FAT32"
+        },
+        {
+         "label": "(iv)",
+         "md": "ReFS"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [],
+   "attempt": 5,
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the objectives and functions of an operating system. Differentiate between the kernel and the shell."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain dual mode operating system. Also differentiate between multiprogramming and multitasking operating systems with suitable examples."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following set of processes with their arrival times and CPU burst times (in milliseconds):"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process:",
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+       ],
+       "rows": [
+        [
+         "Arrival Time:",
+         "0",
+         "2",
+         "4",
+         "5"
+        ],
+        [
+         "Burst Time:",
+         "7",
+         "4",
+         "1",
+         "4"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Using the First Come First Serve (FCFS) scheduling algorithm, draw the Gantt chart and calculate the completion time, turnaround time and waiting time of each process, the average turnaround time and the average waiting time. Also state one drawback of FCFS revealed by this example."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following set of processes (all times in milliseconds):"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process:",
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+       ],
+       "rows": [
+        [
+         "Arrival Time:",
+         "0",
+         "1",
+         "2",
+         "3"
+        ],
+        [
+         "Burst Time:",
+         "5",
+         "3",
+         "8",
+         "6"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Schedule these processes using Round Robin scheduling with a time quantum of 3 ms. Draw the Gantt chart, compute the average waiting time and the average turnaround time, and explain the effect of decreasing the time quantum on context-switch overhead and response time."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "section": "C",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a file? Explain file attributes, file operations and file types. Also describe the layered structure of a file system and the role of each layer."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different file organization and access methods sequential access, direct (random) access and indexed sequential access with suitable diagrams."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain single-level, two-level, tree-structured and acyclic-graph directory structures with neat diagrams. Which structure best supports file sharing among users?"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how the Linux file system differs from the Windows file system."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "ef86e3b4643f51902e05f667ef1cb1e2e54cc088bcc6b75df3c7b3eca7f6ebda"
+ }
+}

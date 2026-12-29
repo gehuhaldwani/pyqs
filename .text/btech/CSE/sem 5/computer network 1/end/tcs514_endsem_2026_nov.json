@@ -1,0 +1,387 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer network 1/end/tcs514_endsem_2026_nov.pdf",
+  "sha256": "4f9c9f61715bb1cfe9aa1fbfd7923155b3f55c221337d1446cb0eb8ba2fc74ee",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-514",
+  "subject": "Computer Networks-I",
+  "course": "B.Tech-CSE",
+  "semester": 5,
+  "title": "End Term (Odd Semester) Regular/Back Examination November 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between circuit switching and packet switching. Explain their working mechanisms with suitable diagrams. Also, discuss the advantages and limitations of each switching technique."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A data packet of size 2 MB is transmitted over a communication link having a bandwidth of 10 Mbps and a propagation distance of 2,000 km. Assume the propagation speed is $2 * 10^8$ m/s. Calculate:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Transmission delay"
+        },
+        {
+         "label": "(ii)",
+         "md": "Propagation delay"
+        },
+        {
+         "label": "(iii)",
+         "md": "Total nodal delay"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Assuming processing and queuing delays as 2 ms and 5 ms, respectively."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a network protocol? Explain the key elements of a protocol with suitable examples. How do protocols facilitate communication between different devices over a network?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of the Domain Name System (DNS). Describe the roles of Root DNS servers, Top-Level Domain (TLD) servers, and Authoritative DNS servers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between persistent and non-persistent HTTP connections. Explain their working mechanisms with suitable diagrams. Also, discuss the advantages and limitations of both connection types."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the principles of network application architectures. Differentiate between Client-Server and Peer-to-Peer (P2P) architectures with suitable examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Connection-Oriented and Connectionless services. Explain their characteristics, advantages, limitations, and applications with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the UDP segment structure. Describe the functions of the following UDP header fields:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Source Port Number"
+        },
+        {
+         "label": "(ii)",
+         "md": "Destination Port Number"
+        },
+        {
+         "label": "(iii)",
+         "md": "Length"
+        },
+        {
+         "label": "(iv)",
+         "md": "Checksum"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the architecture and working of the Transport Layer in the Internet. Explain the role of port numbers in process-to-process communication and differentiate between transport-layer and network-layer addressing."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the three-way handshake mechanism used by TCP for connection establishment. Describe the role of SYN, ACK, and sequence numbers during connection establishment with a suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Congestion control using Slow Start, exponential increase with suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Leaky Bucket Algorithm. Also define how it is different from token bucket Algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the IPv4 datagram format. Describe the purpose of different fields in the IPv4 header. Explain IP fragmentation and reassembly with a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of the following Internet protocols and technologies:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Internet Control Message Protocol (ICMP)."
+        },
+        {
+         "label": "(ii)",
+         "md": "IPv6 Header Structure."
+        },
+        {
+         "label": "(iii)",
+         "md": "IPv4-to-IPv6 transition using tunneling."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "An organization has been assigned the network address 192.168.10.0/24. The network administrator wants to divide this network into 4 equal-sized subnets. Calculate:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The new subnet mask."
+        },
+        {
+         "label": "(ii)",
+         "md": "The number of bits borrowed from the host portion."
+        },
+        {
+         "label": "(iii)",
+         "md": "The total number of subnets created."
+        },
+        {
+         "label": "(iv)",
+         "md": "The number of usable host addresses per subnet."
+        },
+        {
+         "label": "(v)",
+         "md": "Network address, first usable host, last usable host, and"
+        },
+        {
+         "label": "(vi)",
+         "md": "broadcast address for each subnet."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "fbbdbee31605d8bf34b4e3bdb10473befaaeb0075b50678175524c35e45e6d5d"
+ }
+}

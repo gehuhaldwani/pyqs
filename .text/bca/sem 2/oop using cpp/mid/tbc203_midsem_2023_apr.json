@@ -1,0 +1,262 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/oop using cpp/mid/tbc203_midsem_2023_apr.pdf",
+  "sha256": "ff0669cd731708f8d303fcc83bf82f001dd341296d8ddb311af703a7fe44ac16",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-203/TBS-203/TBI-203",
+  "subject": "Object Oriented Programming using C++",
+  "course": "B. C. A./B. Sc. (IT)/B. Sc. (CS)",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Outside the class definition and inside the class definition of member function with proper example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the need of Default Argument in function? WAP in C++ to explain the concept of default argument."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Inline function with proper example and note down the situations where Inline function may not work."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is OOPs? Differentiate between OOP’s and POP by using suitable example?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define constructor and destructor in C++. Write a programme to show the usage of default constructor in C++."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C++ programme to design basic arithmetic operations (+, *, / -). You are required to use parametrized constructor for providing the inputs to class variables."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note by using suitable example:"
+      },
+      {
+       "type": "text",
+       "md": "static"
+      },
+      {
+       "type": "text",
+       "md": "this"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C++ programme to design basic arithmetic operations (+, *, / -). You are required to use parametrized constructor for providing the inputs to class variables."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is friend function. Explain its merits and demerits. Also, differentiate friend class and friend method by using an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a C++ program to implement the below mentioned class with respective methods:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "Class Calculate\n{\npublic :\nint var 1;\nint var 2;"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "Calculate ( )\n{\n}\nvoid show (Calculate c11)\n{\n}\n};\nin main ( )\n{\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write a code for constructor. [It is use to initialize the class data members.]"
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a code for show method ( ) (where class calculate is passed) to display the value of var 1 and var 2 by using class object (passed within class)."
+        },
+        {
+         "label": "(iii)",
+         "md": "Write a code in main ( ) method, from where we are passing the value to show ( ) method."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "7c4ae5631538f50cdf8d670302d80d86017fc99d0c875be9b58402b2edf327b2"
+ }
+}

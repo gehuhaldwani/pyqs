@@ -1,0 +1,307 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/python programming/tmd102_midsem_2025_sep.pdf",
+  "sha256": "23d4f4d58fae829b741f611251290b6b5a33ad8b27860d1f5e71eaad6d22efba",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMD-102",
+  "subject": "Python Programming",
+  "course": "MCA AI DS",
+  "semester": 1,
+  "title": "Term Evaluation (ODD) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast lists, tuples, sets, and dictionaries in terms of Mutability and Indexing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Demonstrate the difference between shallow copy and deep copy with program examples. Write a program case where shallow copy leads to unexpected results."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A University wants to maintain student data. Use a list of dictionaries to store student records (id, name, marks). Write a Python program to:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Print toppers"
+        },
+        {
+         "label": "-",
+         "md": "Calculate average marks"
+        },
+        {
+         "label": "-",
+         "md": "Identify students below passing marks."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python program to find the frequency of each word in a paragraph (case-insensitive) and display results in descending order of frequency."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between class attributes and instance attributes with examples. Write a program to demonstrate both."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss method resolution order (MRO) in Python. Write a case-based example using multiple inheritance and show how Python resolves conflicts."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python program to simulate a shopping cart stored as a dictionary. Implement functions to:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Add an item (name, price, quantity)"
+        },
+        {
+         "label": "-",
+         "md": "Remove an item"
+        },
+        {
+         "label": "-",
+         "md": "Calculate total bill with discount (if bill > 1000 apply 10% discount)."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Python's slicing features. Write a Python program that performs **different slicing operations** on a given string based on the user's choice. The program should:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Accept a string as input from the user."
+        },
+        {
+         "label": "ii.",
+         "md": "Display a menu with multiple slicing options:"
+        },
+        {
+         "label": "-",
+         "md": "Case 1: Display the first half of the string."
+        },
+        {
+         "label": "-",
+         "md": "Case 2: Display the second half of the string."
+        },
+        {
+         "label": "-",
+         "md": "Case 3: Display every alternate character from the string."
+        },
+        {
+         "label": "-",
+         "md": "Case 4: Display the string in reverse order."
+        },
+        {
+         "label": "-",
+         "md": "Case 5: Display the middle three characters of the string."
+        },
+        {
+         "label": "iii.",
+         "md": "Take the user's choice and apply the corresponding slicing operation."
+        },
+        {
+         "label": "iv.",
+         "md": "Print the final result."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between @staticmethod, @classmethod, and instance methods in Python. Write a program example where all three are used in the same class."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of metaclasses in Python. Write a simple metaclass that automatically converts all attribute names in a class to uppercase."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "b432b2aad11ee647e5b0687899659d4f21038b1885c05d7aa36aa836c7397aed"
+ }
+}

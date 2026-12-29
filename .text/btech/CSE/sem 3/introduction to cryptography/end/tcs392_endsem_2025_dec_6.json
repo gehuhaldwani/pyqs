@@ -1,0 +1,316 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/introduction to cryptography/end/tcs392_endsem_2025_dec_6.pdf",
+  "sha256": "e25500934a029c011265e8d5a72ef9147d94cbfbf5207ed82f5010e96ffc9116",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-392",
+  "subject": "Introduction to Cryptography",
+  "course": "B. Tech. CSE",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination December 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": 6,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (Twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of a neat and clearly labelled diagram, illustrate the OSI Security Architecture and explain the role of each component in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Critically examine the strengths and weaknesses of Classical Ciphers against modern cryptanalysis techniques ."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the principles of symmetric encryption with suitable block diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform frequency analysis on the ciphertext “ZOLSSP” and attempt its decryption using a monoalphabetic substitution technique. Show all intermediate steps."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Encrypt the plaintext “1101 0110” using a single round of simplified DES (S-DES). Show all steps."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the necessity of Random Numbers and Pseudorandom Numbers in cryptographic systems. Provide suitable real-world applications for each."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the importance of mathematical background in cryptography. Discuss with reference to prime numbers and modular arithmetic."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A company aims to reduce the frequency of rekeying operations for secure communication channels. Recommend an appropriate key distribution mechanism and justify your selection"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Critically examine the role of message authentication codes (MACs) in ensuring integrity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given $p=11$, Choose a public exponent $e=7$."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(a)",
+         "md": "Compute the public key $(n,e)$ and the private exponent $d$."
+        },
+        {
+         "label": "(b)",
+         "md": "Encrypt the message $M=8$."
+        },
+        {
+         "label": "(c)",
+         "md": "Decrypt the resulting ciphertext to recover $M$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare Symmetric Encryption, Asymmetric Encryption, and Hybrid Encryption. Recommend an optimal strategy for secure mobile banking communication and justify your choice."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the challenges associated with Key Distribution in large-scale networks and suggest practical solutions to overcome these issues."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss in detail the ethical and legal aspects of cybercrime, focusing on Intellectual Property Rights and Privacy."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A company's network is under frequent intrusion attempts. Design a basic intrusion detection strategy for them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Propose a complete Network Plan for an organization facing frequent malware infections. Discuss measures at OS level, network level, application level, and user-training level."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "00c74bff00f7cee9a8a65d9f5eac4e108b1896800ca711b7b6a5a56553350532"
+ }
+}

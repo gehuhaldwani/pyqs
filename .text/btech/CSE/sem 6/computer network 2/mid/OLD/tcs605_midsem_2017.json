@@ -1,0 +1,433 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/computer network 2/mid/OLD/tcs605_midsem_2017.pdf",
+  "sha256": "7a2e93992485eff4c0cb90f34808cb04cb829b8ea6918ff1adc6644d22901729",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-605",
+  "subject": "Computer Network II",
+  "course": "(B.Tech.(CS/IT))",
+  "semester": 6,
+  "title": "Mid Semester Examination 2017",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two sections.",
+  "Both sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Each question contains three parts a, b & c. Attempt any two parts of choice from each question."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1 X 5 = 5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A station in a network forwards incoming packets by placing them on its shortest output queue. The routing algorithm is being used is ________."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "RIP advertisements typically announce the number of hops to various destinations. BGP updates, on the other hand, announce the ________ to the various destinations."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The size of a MAC address is ________ bits."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Ethernet uses ________ encoding."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "To achieve stability in CSMA/CD back off scheme, a technique known as ________ is used."
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Fill in the blanks/True-False"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "3 X 5 = 15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Do routers have IP addresses? If so, how many?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "How does BGP use the NEXT-HOP attribute? How does it use the AS-PATH attribute?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Is it necessary that every autonomous system use the same intra-AS routing algorithm? Why or why not?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "In CSMA/CD, after the third collision, what is the probability that a node chooses $K = 4$?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that $N$ switches supporting $K$ VLAN groups are to be connected via a trunking protocol. How many ports are needed to connect the switches?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why do you require a limit on the minimum size of Ethernet frame?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "g",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "How throughput is improved in slotted ALOHA over pure ALOHA?"
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts."
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "5 X 2 = 10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between a group-shared tree and a source-based tree in the context of multicast routing? Explain with example."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let us consider some of the pros and cons of a connection-oriented versus connectionless architecture."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i).",
+         "md": "Suppose that in the network layer, routers were subjected to \"stressful\" conditions that might cause them to fail fairly often. At a high level, what actions would need to be taken on such router failure? Does this argue for a connection-oriented or a connectionless environment?",
+         "marks": 2
+        },
+        {
+         "label": "ii).",
+         "md": "Suppose that in order to provide a *guarantee* regarding the level of performance (e.g., delay) that would be seen along a source-to-destination path, the network requires a sender to declare its peak traffic rate. If the declared peak traffic rate and the existing declared traffic rates that have been declared are such that there is no way to get traffic from the source to the destination that meets the required delay requirements, the source is not allowed access to the network. Would such an approach be more easily accomplished within a connection-oriented or connectionless paradigm?",
+         "marks": 3
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the network shown below, with the indicated link costs. Use Dijkstra's shortest path algorithm to compute the shortest past from A to all Network nodes."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        45,
+        323,
+        257,
+        713
+       ],
+       "alt": "undirected weighted graph representing a network with labeled nodes and link costs",
+       "image": "tcs605_midsem_2017-fig1.webp"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5 X 2 = 10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various services provided by the Data Link Layer."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "For packet switched network Distance vector routing is used. The vectors below have just been received by router C from routers B, D and E. The measured delays from router C to B, D, and E are 7, 3, and 4 respectively."
+      },
+      {
+       "type": "text",
+       "md": "Vectors received by router C"
+      },
+      {
+       "type": "table",
+       "head": [
+        "TO",
+        "B",
+        "D",
+        "E"
+       ],
+       "rows": [
+        [
+         "A",
+         "5",
+         "16",
+         "7"
+        ],
+        [
+         "B",
+         "0",
+         "12",
+         "6"
+        ],
+        [
+         "C",
+         "7",
+         "6",
+         "4"
+        ],
+        [
+         "D",
+         "12",
+         "0",
+         "9"
+        ],
+        [
+         "E",
+         "6",
+         "9",
+         "0"
+        ],
+        [
+         "F",
+         "2",
+         "10",
+         "4"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "What is router C's new routing table? In the table provide next hop and cost to each node information."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the polynomial generator, P(G)=1011, and suppose that D has the value 10101101010. What is the value of CRC?"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "5 X 2 = 10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "2+3",
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose two nodes start to transmit at the same time a packet of length $L$ over a broadcast channel of rate $R$. Denote the propagation delay between the two nodes as $d_{prop}$. Will there be a collision if $d_{prop} < L/R$? Why or why not?"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "2+3",
+     "body": [
+      {
+       "type": "text",
+       "md": "Why is an ARP query sent within a broadcast frame? Why is an ARP response sent within a frame with a specific destination MAC address?"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Encode the following bit stream using Manchester and Differential-Manchester. Assume the signal is initially at the positive pol. 101100011101"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "50c630e922eb2f4bc2a869974997083ffb0e3a5e3f7685a6f736234b66dcf335"
+ }
+}

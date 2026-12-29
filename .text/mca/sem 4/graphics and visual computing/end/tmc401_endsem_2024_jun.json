@@ -1,0 +1,315 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 4/graphics and visual computing/end/tmc401_endsem_2024_jun.pdf",
+  "sha256": "ba24677149938a762875563ca5d82600c950170241b18b0d054f4f678f840dd3",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-401",
+  "subject": "Graphics and Visual Computing",
+  "course": "MCA",
+  "semester": 4,
+  "title": "End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hour's",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory.",
+  "Answer any two sub questions among a,b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write down and Explain the Mid point circle drawing algorithm. Assume 10cm as the radius and origin as the centre of the circle."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the difference between Boundary fill and flood fill algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform a 45 degree rotation of a triangle A(0,0), B(1,1) and C(5,2) about origin."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Polygon? Also explain the polygon clipping and define the Sutherland Hodgeman Polygon clipping algorithm in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Projection? Differentiate between Parallel and Perspective projection in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose we have a cube defined by its vertices in 3D space:"
+      },
+      {
+       "type": "text",
+       "md": "Vertex A: (1, 1, 1) Vertex B: (-1, 1, 1) Vertex C: (-1, -1, 1) Vertex D: (1, -1, 1)"
+      },
+      {
+       "type": "text",
+       "md": "Vertex E: (1, 1, -1) Vertex F: (-1, 1, -1) Vertex G: (-1, -1, -1) Vertex H: (1, -1, -1)"
+      },
+      {
+       "type": "text",
+       "md": "Perform the following transformation:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Translate the cube by (2,3,-4) along x, y and z-axis respectively."
+        },
+        {
+         "label": "-",
+         "md": "Rotate the cube by 45 degree around y-axis about origin."
+        },
+        {
+         "label": "-",
+         "md": "Scale the cube by a factor of 2 along the x-axis, 0.5 along the y-axis, and 1.5 along the z-axis."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a quadratic Bezier curve defined by three control points:"
+      },
+      {
+       "type": "text",
+       "md": "$P0=(0,0), P1=(2,4), P2=(4,0)$. Calculate the points on the curve for various values of $tt$ ranging from 0 to 1."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a B-spline curve, and how does it differ from Bezier curves? Explain the concept of basis functions in the context of B-spline curves."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the steps involved in displaying a B-spline curve in a computer graphics environment. Include the process of evaluating points on the curve, rendering the curve, and any considerations for displaying it effectively."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is rendering in computer graphics? What are the main steps involved in the rendering process?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are homogeneous coordinates, and how are they used in affine transformations?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Depth Buffering"
+        },
+        {
+         "label": "-",
+         "md": "Painter's Algorithm"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the fundamental differences between 2D and 3D visualization in computer graphics?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "How would you visualize categorical data in a way that effectively communicates the distribution of different categories? Describe the most suitable visualization techniques for representing temporal data over a period of time."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how we can evaluate the different visualization methods. Also discuss the application of visualization."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "24c00ee53f64d86af749b16d1b7ec382eddf1699122395b6155279b42ae291e6"
+ }
+}

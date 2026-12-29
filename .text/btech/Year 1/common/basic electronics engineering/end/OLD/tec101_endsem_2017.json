@@ -1,0 +1,348 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/end/OLD/tec101_endsem_2017.pdf",
+  "sha256": "5ee527b375f432618f51d2e57d4f228a132b4f51ae71dce4381280a6d73a0ab9",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TEC-101",
+  "subject": "Basic Electronics Engineering",
+  "course": "B. Tech. (All Branches)",
+  "semester": 1,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the laws of Boolean algebra."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Realize AND, OR, NOT, XOR, XNOR gates using NOR gates only."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the following operations :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(97)_{10} + (85)_{10}$ in BCD system."
+        },
+        {
+         "label": "(ii)",
+         "md": "$(542)_{10} - (876)_{10}$ in BCD system using 9's complement."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Distinguish between the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Insulators, semiconductors and conductors"
+        },
+        {
+         "label": "(ii)",
+         "md": "P type and N type semiconductors"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with mathematical expressions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Mass action law"
+        },
+        {
+         "label": "(ii)",
+         "md": "Mobility"
+        },
+        {
+         "label": "(iii)",
+         "md": "Conductivity"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider an intrinsic semiconductor with intrinsic concentration of $1.5 \\times 10^{10}/\\text{cm}^3$ at room temperature. Determine its conductivity. Now if a donor type impurity with concentration of $8 \\times 10^{15}\\ \\text{atoms/cm}^3$ is added to it, what will be the concentration of majority and minority carries ? Also find the conductivity of this extrinsic semiconductor."
+      },
+      {
+       "type": "text",
+       "md": "(Given : Mobility of electrons $= 1300\\ \\text{cm}^2/\\text{V-sec}$ and Mobility of holes $= 500\\ \\text{cm}^2/\\text{V-sec}$)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss V-I characteristics of a P-N junction diode. Compare the V-I characteristics of Germanium and Silicon diodes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the working of a Bridge rectifier with neat circuit diagram. Also determine its maximum rectification efficiency and ripple factor."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a neat voltage regulator circuit using Zener diode. Now, in this circuit, assume that series resistance $R_s = 1\\ \\text{k}\\Omega$, input voltage $V_i = 16\\ \\text{V}$, Zener breakdown voltage $V_Z = 10\\ \\text{V}$ and load resistance $R_L = 3\\ \\text{k}\\Omega$. Determine load voltage $V_0$, load current $I_L$ and current through Zener diode $I_Z$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Voltage divider bias circuit of BJT with mathematical analysis."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain construction, operation and characteristics of E–MOSFET."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the relation between $\\alpha$ and $\\beta$ parameters of a BJT."
+        },
+        {
+         "label": "(ii)",
+         "md": "For a BJT, determine emitter current, $\\alpha$ and $\\beta$ for collector current $= 0.1\\ \\text{mA}$ and base current $= 30\\ \\mu\\text{A}$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an operational amplifier (op-amp.) ? Discuss its open loop gain and CMRR."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and discuss the op-amp. based integrator and differentiator circuits."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the mathematical expression for the output voltage of the following op-amp. based circuits :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Adder"
+        },
+        {
+         "label": "(ii)",
+         "md": "Subtractor"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "3090005ea68ac8246f20dccf76d39158674134558f56007fd9b0243fc05d8a1b"
+ }
+}

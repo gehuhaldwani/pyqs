@@ -1,0 +1,328 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/advance os/mid/tmc103_midsem_2022_nov.pdf",
+  "sha256": "43e274c2674fbcec1b574621c3398c05c4ee386836062fc5077c1eb80057929c",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-103",
+  "subject": "Operating System",
+  "course": "M. C. A.",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Nov., 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define OS. What are the functions and services of the operating system ? Explain it with the help of a diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "text",
+       "md": "Batch OS, Real-Time OS, Multitasking OS, Opensource OS, Commercial OS with one example of each."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Multitasking and Multiprogramming"
+        },
+        {
+         "label": "(ii)",
+         "md": "Process and threads"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Microkernel and Monolithic kernel"
+        },
+        {
+         "label": "(ii)",
+         "md": "User mode and kernel mode"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following processes with the length of CPU-burst time given in milliseconds: Apply Non preemptive SJF scheduling for calculating the average waiting time, average turnaround time, CPU utilization and throughput :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival Time",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "8"
+        ],
+        [
+         "P2",
+         "1",
+         "4"
+        ],
+        [
+         "P3",
+         "2",
+         "9"
+        ],
+        [
+         "P4",
+         "3",
+         "5"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following set of processes with the CPU burst time given in milliseconds :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Burst Time",
+        "Priority"
+       ],
+       "rows": [
+        [
+         "$\\text{P}_1$",
+         "10",
+         "3"
+        ],
+        [
+         "$\\text{P}_2$",
+         "1",
+         "1"
+        ],
+        [
+         "$\\text{P}_3$",
+         "2",
+         "4"
+        ],
+        [
+         "$\\text{P}_4$",
+         "1",
+         "5"
+        ],
+        [
+         "$\\text{P}_5$",
+         "5",
+         "2"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "The processes are assumed to arrive at time 0. Draw a Gantt chart for a non-preemptive priority scheduling algorithm. Also, calculate average Turnaround time, average waiting time, CPU utilization and throughput."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the purpose of the system call ? Explain some system calls, with example. Also, differentiate between function and system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a process ? How it is different from Program ? Draw and explain PCB in memory."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the different states of processes. Explain CPU-I/O burst cycle."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different types of schedulers. Also, explain the queues which are all available during the process scheduling."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "6375683bc9adebd5ff725a15a1bb4b624d7d1c8a25b91e8f600475fd9364af70"
+ }
+}

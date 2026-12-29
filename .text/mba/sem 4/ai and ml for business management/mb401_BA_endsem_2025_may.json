@@ -1,0 +1,405 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mba/sem 4/ai and ml for business management/mb401_BA_endsem_2025_may.pdf",
+  "sha256": "22147d5a9bd654978abc74bd321d590f02b8ad4f3a594829f75f4e2a715cf6df",
+  "pages": 2
+ },
+ "paper": {
+  "code": "MB401 (BA)",
+  "subject": "Artificial Intelligence & Machine learning for Business Management",
+  "course": "MBA",
+  "semester": 4,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "3-hour",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains two Sections-Section A and B",
+  "Both Sections are compulsory",
+  "Answer any two sub questions from a, b & c in each main question of Section A. Each sub question carries 10 marks.",
+  "Section B, consisting of a case study, is compulsory. It is of 20 Marks."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [],
+   "marks": 20
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the role of Machine Learning and Statistics in solving modern business problems. How do they complement each other in practical scenarios?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Supervised and Unsupervised learning approaches with business-oriented examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the key steps in the KDD (Knowledge Discovery in Databases) process and explain its relevance in building ML systems."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Linear Regression and its usefulness in predicting business outcomes. Also, describe metrics used for model evaluation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is clustering in Machine Learning? Compare K-Means and DBSCAN with respect to their business applications."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose we have a dataset with the following five data points:"
+      },
+      {
+       "type": "text",
+       "md": "$x_1 = (3, 2)$"
+      },
+      {
+       "type": "text",
+       "md": "$x_2 = (2, 1)$"
+      },
+      {
+       "type": "text",
+       "md": "$x_3 = (1, 3)$"
+      },
+      {
+       "type": "text",
+       "md": "$x_4 = (5, 4)$"
+      },
+      {
+       "type": "text",
+       "md": "$x_5 = (4, 5)$"
+      },
+      {
+       "type": "text",
+       "md": "Perform k-means clustering with $k=2$ on this dataset, using $(2, 1)$ and $(4, 5)$ as the initial centroids. Draw the resulting cluster assignments and compute the final centroids."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is reinforcement learning? Explain Q-learning with a suitable example of pricing or recommendation systems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of association rule mining. How can the Apriori algorithm help in retail or e-commerce businesses?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose we have a dataset with the following pairwise distances:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "rows": [
+        [
+         "A",
+         "0",
+         "3",
+         "5",
+         "7",
+         "6"
+        ],
+        [
+         "B",
+         "3",
+         "0",
+         "4",
+         "6",
+         "5"
+        ],
+        [
+         "C",
+         "5",
+         "4",
+         "0",
+         "4",
+         "3"
+        ],
+        [
+         "D",
+         "7",
+         "6",
+         "4",
+         "0",
+         "1"
+        ],
+        [
+         "E",
+         "6",
+         "5",
+         "3",
+         "1",
+         "0"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Perform agglomerative clustering with single linkage on this dataset and draw the resulting dendrogram"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain gradient descent and the backpropagation algorithm. Why are they essential in training deep learning models?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a machine learning workflow to analyze customer behavior and suggest targeted marketing actions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast Support Vector Machines and Decision Trees in terms of their applicability to classification problems."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "20",
+   "co": [
+    "CO5"
+   ],
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Identify which machine learning techniques (supervised, unsupervised, reinforcement) are best suited for each of the business goals mentioned. Justify your selection"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Propose a model architecture or workflow (using regression, clustering, or neural networks) to solve these problems effectively."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss how optimization and deep learning can enhance prediction accuracy and operational efficiency."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Case Study"
+    },
+    {
+     "type": "text",
+     "md": "A retail chain wants to implement an AI-driven system to improve pricing strategies, segment customers, forecast sales, and optimize inventory levels across various regions."
+    },
+    {
+     "type": "text",
+     "md": "Questions:"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "f95247e36d5d6f6d880465b0c14dd5fe87eb664053defa81c421f54f5f288e02"
+ }
+}

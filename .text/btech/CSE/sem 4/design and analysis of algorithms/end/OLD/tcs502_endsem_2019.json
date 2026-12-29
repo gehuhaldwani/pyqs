@@ -1,0 +1,476 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/design and analysis of algorithms/end/OLD/tcs502_endsem_2019.pdf",
+  "sha256": "73174dad881223ded51f26e514950b5a962a21f247b755fedbced59a8ff41ff5",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-502/TIT-502",
+  "subject": "Design and Analysis of Algorithms",
+  "course": "B. TECH. (CSE/IT)",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, 2019",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2019,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "The question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the time complexity of function fun in term of ‘n’ and ‘m’ (if $n>m$)."
+        },
+        {
+         "label": "(ii)",
+         "md": "What will be the value of ‘p’ at the end of function fun if $n=16$ and $m=8$:"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "fun(int n, int m)\n{int p=0;\nfor (i=0; i<n; i++)\n{for (j=0; j<m; j++)\n    {p++;\n    m--;\n}\nn--; p++;\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "6, 4",
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive run time complexity for the following recurrence relation using recursive tree method and verify using Master’s method:"
+      },
+      {
+       "type": "math",
+       "tex": "T(n)=3T(n/9)+c\\quad\\text{assume }T(1)=c"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain all asymptotic notation with the help of example."
+        },
+        {
+         "label": "(ii)",
+         "md": "Solve recurrence relation $T(n)=T(n-2)+T(n-4)+2$ and assume $T(1)=2$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Quick Sort algorithm on the following taking first element as pivot element:"
+      },
+      {
+       "type": "text",
+       "md": "8 4 2 1 3 6 5 7 12 10 11 9 14 15 13"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Give solution for following fractional-knapsack problem (knapsack size = 10)."
+        },
+        {
+         "label": "(ii)",
+         "md": "If it is 0–1 knapsack, then what will be the solution? (Using dynamic program)"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Item",
+        "Cost",
+        "Weight"
+       ],
+       "rows": [
+        [
+         "1",
+         "40",
+         "5"
+        ],
+        [
+         "2",
+         "20",
+         "2"
+        ],
+        [
+         "3",
+         "30",
+         "6"
+        ],
+        [
+         "4",
+         "30",
+         "5"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Design the algorithm for activity selection problem using Greedy method."
+        },
+        {
+         "label": "(ii)",
+         "md": "Sort the following sequence in decreasing order using merge sort:\n7 9 4 11 21 4 20 6"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Matrix Chain Multiplication Order algorithm for the following matrices:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A1=2*4$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$A2=4*2$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$A3=2*3$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$A4=3*3$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain the Hamiltonian Circuit Problem with the example. (Using Backtracking approach)"
+        },
+        {
+         "label": "(ii)",
+         "md": "Solve Assignment problem for the following input (Using Branch and Bound method):"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "J1",
+        "J2",
+        "J3",
+        "J4"
+       ],
+       "rows": [
+        [
+         "P1",
+         "9",
+         "2",
+         "3",
+         "6"
+        ],
+        [
+         "P2",
+         "3",
+         "7",
+         "4",
+         "5"
+        ],
+        [
+         "P3",
+         "1",
+         "2",
+         "6",
+         "5"
+        ],
+        [
+         "P4",
+         "1",
+         "3",
+         "2",
+         "9"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write down algorithm for counting sort. Derive its time complexity."
+        },
+        {
+         "label": "(ii)",
+         "md": "Sort the following numbers using Radix sort:\n2478 5932 481 2267 9634 7866 2314 4967 1583"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "6, 4",
+     "body": [
+      {
+       "type": "text",
+       "md": "Design the Bellman-Ford algorithm for finding existence of negative weight cycle in given Graph. Derive its time complexity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write down Prim’s algorithm for finding minimum spanning tree and apply this algorithm on the following graph:"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        645,
+        144,
+        896,
+        888
+       ],
+       "alt": "weighted graph",
+       "image": "tcs502_endsem_2019-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What are the different Graph Representations? Explain with the help of example."
+        },
+        {
+         "label": "(ii)",
+         "md": "Write down Floyd-Warshall’s algorithm for finding all pair shortest path and gives order of time complexity."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "2, 2, 6",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is approximation algorithms? What is approximation ratio? Explain Vertex Cover problem with the help of example using approximation algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "6, 2, 2",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is P, NP, NPC and NP-hard class of problem? What is reducibility? Show the relationship among P, NP, NPC and NP-Hard with the help of diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "printedMarks": "3, 7",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is set covering problem? Solve Set Cover problem using greedy approximation algorithm for the following sets:"
+      },
+      {
+       "type": "text",
+       "md": "$S1=\\{11,12,15,26,29,10\\}$ $S2=\\{26,27,10,11\\}$ $S3=\\{11,12,13,14\\}$"
+      },
+      {
+       "type": "text",
+       "md": "$S4=\\{13,15,26,27,28\\}$ $S5=\\{29,10,11,12\\}$ $S6=\\{14,28\\}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q4a: mentions a figure but none was marked"
+  ],
+  "digest": "c5bda910f0f34ec718e715ee0f7434b9e35d9053aae40a7b30ade0eac7d05642"
+ }
+}

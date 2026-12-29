@@ -1,0 +1,358 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/dbms/end/tbd302_tbc302_endsem_2026_dec_5.pdf",
+  "sha256": "fd81f9d21d35520f19d560836fef4d29a2c345982c83e3d3ac6b50e30cf15adf",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC 302 / TBD 302 / TBI 302",
+  "subject": "Database Management System",
+  "course": "BCA AI&DS,BCA,BSCIT",
+  "semester": 3,
+  "title": "End Term (Odd Semester) Regular/Back Examination November 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "dec",
+  "day": 5,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Database Management Systems (DBMS) in detail. Compare the database approach with the traditional file processing system. Discuss the advantages and disadvantages of DBMS."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the three-schema architecture of DBMS with a neat diagram. Discuss the external, conceptual internal levels and explain logical and physical data independence."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following ER scenario: A company has employees working on multiple projects. Each employee may work on several projects, and each project may have several employees. Employees have Emp_ID, Emp_Name and Salary, while projects have Project_ID, Project_Name and Budget. Draw the ER diagram and convert it into relational tables. Identify primary and foreign keys."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain different integrity constraints in the relational model. Discuss entity integrity, referential integrity, key constraints and domain constraints with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the concept of different types of keys in DBMS, including super key, candidate key, primary key and foreign key, with suitable examples. Also differentiate among these keys."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following relations:"
+      },
+      {
+       "type": "text",
+       "md": "PRODUCT (PID, PName, Price, Category)"
+      },
+      {
+       "type": "text",
+       "md": "SALES (SID, PID, Quantity, SaleDate)"
+      },
+      {
+       "type": "text",
+       "md": "Write relational algebra expressions to:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Find all products belonging to the Electronics category."
+        },
+        {
+         "label": "ii.",
+         "md": "Display products having a price greater than ₹5,000."
+        },
+        {
+         "label": "iii.",
+         "md": "Find the products sold on 2 November 2026."
+        },
+        {
+         "label": "iv.",
+         "md": "Display product names and their quantities sold."
+        },
+        {
+         "label": "v.",
+         "md": "Find products that have never been sold."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain SQL and its characteristics. Discuss the different categories of SQL commands: DDL, DML, DCL TCL and DQL with suitable commands and examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between scalar and aggregate functions in SQL with suitable examples. Discuss COUNT(), SUM(), AVG(), MAX(), MIN(), UPPER(), LOWER() and LENGTH()."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following tables:"
+      },
+      {
+       "type": "text",
+       "md": "EMPLOYEE (EID, EName, Salary, Dept_ID)"
+      },
+      {
+       "type": "text",
+       "md": "DEPARTMENT (Dept_ID, Dept_Name, Location)"
+      },
+      {
+       "type": "text",
+       "md": "Write SQL queries to:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Display employees receiving a salary greater than ₹30,000."
+        },
+        {
+         "label": "ii.",
+         "md": "Display employees working in the IT department."
+        },
+        {
+         "label": "iii.",
+         "md": "Display employee names along with their department names."
+        },
+        {
+         "label": "iv.",
+         "md": "Display the employees who earn more than the average salary."
+        },
+        {
+         "label": "v.",
+         "md": "Find the employee with the second highest salary."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define functional dependency. Explain trivial, non-trivial, completely non-trivial, full, partial and transitive functional dependencies with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain First Normal Form (1NF), Second Normal Form (2NF) and Third Normal Form (3NF) with suitable examples. Discuss how normalization reduces redundancy and insertion, deletion and update anomalies."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the relation: EMPLOYEE (EID, EName, Dept_ID, Dept_Name, Dept_Location) and Functional dependencies set: $\\{EID \\to EName, Dept\\_ID, Dept\\_ID \\to Dept\\_Name, Dept\\_Location\\}$, determine whether the given R is in 3NF? If not convert it into 3NF."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a database transaction. Explain the ACID properties of transactions with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define schedule and serializability. Explain conflict serializability and view serializability."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain transaction failure and database recovery techniques. Discuss recovery from transaction failure using log-based recovery."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "58817cf65dbc811499162f3bdbaf9fc0f98897b75727486670b85bc318690d39"
+ }
+}

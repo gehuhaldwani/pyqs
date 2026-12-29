@@ -1,0 +1,401 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/introduction to soft computing/end/tbc505_3_endsem_2023_dec.pdf",
+  "sha256": "fff73eef07b3654232292fcd0de9af94db5df0069bf5ad8660fab1ff2b18debb",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TBC-505 (3)",
+  "subject": "Soft Computing",
+  "course": "B. C. A.",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the concept of Soft Computing and its significance in solving real-world problems. Provide a comprehensive overview of various soft computing techniques, their applications, and the advantages they offer in handling complex and uncertain data and situations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "How is the Training algorithm performed in a back propagation neural network ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "With graphical representation, explain the activation functions used in ANN."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Hebb network to realize logical OR function."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss SOM in brief. Construct SOM to cluster four given vectors $[0\\ 0\\ 1\\ 1]$, $[1\\ 0\\ 0\\ 0]$, $[0\\ 1\\ 1\\ 0]$, $[0\\ 0\\ 0\\ 1]$. Number of clusters to be formed is 2. Assume initial learning rate = 0.5."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider learning in Multi-layer Perceptron. The given MLP consists of an input layer, one hidden layer, and an output layer. The input layer has 2 neurons, the hidden layer has 2 neurons, and the out layer has a single neuron. Assume that neurons have a sigmoid activation function. Perform a forward pass and backward pass on the network for weight adjustment. Assume that the actual output is 0.5 and the learning rate is 1."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        370,
+        99,
+        642,
+        901
+       ],
+       "alt": "multilayer neural network diagram with weights and inputs",
+       "image": "tbc505_3_endsem_2023_dec-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following in brief :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Architecture of Hopfield networks"
+        },
+        {
+         "label": "(ii)",
+         "md": "Concept of Bidirectional Associative Memory (BAM)."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define classical sets and fuzzy sets. State the importance of fuzzy sets. Discuss in detail the operations of fuzzy sets."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following. :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Cardinality of a set"
+        },
+        {
+         "label": "(ii)",
+         "md": "Operations of fuzzy relations"
+        },
+        {
+         "label": "(iii)",
+         "md": "Fuzzy Relation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the properties of fuzzy sets. Give the two fuzzy sets :"
+      },
+      {
+       "type": "math",
+       "tex": "B1=\\left\\{\\frac{1}{1.0}+\\frac{0.75}{1.5}+\\frac{0.3}{2.0}+\\frac{0.15}{2.5}+\\frac{0}{3.0}\\right\\}"
+      },
+      {
+       "type": "math",
+       "tex": "B2=\\left\\{\\frac{1}{1.0}+\\frac{0.6}{1.5}+\\frac{0.2}{2.0}+\\frac{0.1}{2.5}+\\frac{0}{3.0}\\right\\}"
+      },
+      {
+       "type": "text",
+       "md": "Find the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$B1\\cup B2$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$B1\\cap B2$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$B1|B2$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$B1\\cup B2$"
+        },
+        {
+         "label": "(v)",
+         "md": "$B1\\cup \\overline{B2}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Fuzzy Inference System (FIS) ? With the suitable block diagram, explain the working principle of an FIS."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the Membership function and state its importance in fuzzy logic. Discuss the Features of membership functions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Linguistic variable in a fuzzy set. Explain the types of membership functions."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO1",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is meant by a genetic algorithm ? Compare and contract traditional algorithms and genetic algorithms."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO1",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are various types of crossover and mutation ? With a neat flow chart, discuss the general genetic algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO1",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Basic terminologies of genetic algorithm"
+        },
+        {
+         "label": "(ii)",
+         "md": "Applications of GA"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "8e32473eb2e356f51e30b14dc7310f27485e9652785dcadbb02158b73d68baf9"
+ }
+}

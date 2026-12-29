@@ -1,0 +1,396 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/OTHERS/graph theory/mid/tcs604_midsem_2017.pdf",
+  "sha256": "15c4aaead5640bdafd3538ea0c3031667ed09e5643c91346ccdd0b76209708b9",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS/TIT-604",
+  "subject": "Graph Theory",
+  "course": "B. Tech. (CS/IT)",
+  "semester": 6,
+  "title": "Mid Semester EXAMINATION, 2017",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the star graph $K_{14}$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Complement of a complete graph is trivial graph. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A Tree with $n$ vertices had $\\frac{n(n-1)}{2}$ edges. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "$K_5$ contain a Hamiltonian circuit. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the condition for a graph to be a Eulerian graph."
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Fill in the blanks/True-False :"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw/State a Unicarsal line in the following graph :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        254,
+        272,
+        428,
+        655
+       ],
+       "alt": "undirected graph with labeled vertices and edges",
+       "image": "tcs604_midsem_2017-fig1.webp"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Hamiltonian circuit with example."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that number of odd vertices in a graph is always even."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the full Binary Tree with an example."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that number of vertices in Binary Tree is always odd."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a relation between a complete graph and a regular graph."
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts :"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A tree has two vertices of degree 2, one vertex of degree 3 and three vertices of degree 4. How many pendant vertices does it have ?"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the Dijkstra's algorithm for finding the Minimal Spanning Tree."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following Travelling-Salesman Problem :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        271,
+        218,
+        475,
+        848
+       ],
+       "alt": "weighted undirected graph with five vertices",
+       "image": "tcs604_midsem_2017-fig2.webp"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that a disconnected graph without self loops and parallel edges with $n$-vertices and $k$ components can have at most $\\frac{(n-k)(n-k+1)}{2}$ edges."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that there is one and only one path between every pair of vertices in a tree."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the centre, radius and diameter for the following graph :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        748,
+        242,
+        877,
+        848
+       ],
+       "alt": "undirected tree graph with labeled vertices",
+       "image": "tcs604_midsem_2017-fig3.webp"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that number of pendant vertices in a Binary Tree with $n$ vertices is given by $\\frac{n+1}{2}$."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the Minimal Spanning Tree by Kruskal's algorithm for the following graph :"
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        350,
+        293,
+        583,
+        788
+       ],
+       "alt": "weighted undirected graph with labeled vertices",
+       "image": "tcs604_midsem_2017-fig4.webp"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain fundamental circuits in a tree with an example."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "6113ee8d1fc26905ff11c594b6308f3c5bf3e6cee1b098113ac3cc9f87ebfcd9"
+ }
+}

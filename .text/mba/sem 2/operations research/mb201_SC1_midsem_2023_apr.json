@@ -1,0 +1,437 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mba/sem 2/operations research/mb201_SC1_midsem_2023_apr.pdf",
+  "sha256": "cae50db2f77527a3c798c6d18e9ac18678db416ca3fb8e52edb5a1491f92570c",
+  "pages": 5
+ },
+ "paper": {
+  "code": "MB-201(SC1)",
+  "subject": "Operations Research",
+  "course": "M. B. A.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections–Section A and B.",
+  "Both Sections are compulsory.",
+  "Answer any two sub-questions among (a), (b) & (c) in each main question of Section A. Each sub-question carries 10 marks.",
+  "Section B consisting of case study is compulsory. Section B is of 20 marks."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [],
+   "marks": 20
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 2,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the importance and limitations of Operations Research in management."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a model with respect to operation research. How can models be classified ?"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with examples :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Feasible solution"
+        },
+        {
+         "label": "(ii)",
+         "md": "Infeasible solution"
+        },
+        {
+         "label": "(iii)",
+         "md": "Bounded solution"
+        },
+        {
+         "label": "(iv)",
+         "md": "Unbounded solution"
+        },
+        {
+         "label": "(v)",
+         "md": "Optimal solution"
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate and major assumptions of an LP model."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Vogel’s approximation method in detail."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A company manufactures three types of parts which use precious metals platinum and gold. Due to shortage of these precious metals, the government regulates the amount that may be used per day."
+      },
+      {
+       "type": "text",
+       "md": "The relevant data with respect to supply, requirements and profits are summarized in the table as follows :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Product",
+        "Platinum required/unit (g)",
+        "Gold required/unit (g)",
+        "Profit/unit (₹)"
+       ],
+       "rows": [
+        [
+         "A",
+         "2",
+         "3",
+         "500"
+        ],
+        [
+         "B",
+         "4",
+         "2",
+         "600"
+        ],
+        [
+         "C",
+         "6",
+         "4",
+         "1,200"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Daily allotment of platinum and gold are 160 g and 120 g respectively. How should the company divide the supply of scare precious metals ? Formulate a linear programming problem."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following LP problem using the simplex method :"
+      },
+      {
+       "type": "text",
+       "md": "Max. : $Z = 7X_1 + 14X_2$"
+      },
+      {
+       "type": "text",
+       "md": "Subject to :"
+      },
+      {
+       "type": "math",
+       "tex": "3X_1 + 2X_2 \\leq 36"
+      },
+      {
+       "type": "math",
+       "tex": "X_1 + 4X_2 \\leq 10"
+      },
+      {
+       "type": "text",
+       "md": "and $X_1, 4X_2 \\geq 0$."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "5",
+     "co": [
+      "CO4"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assign the workers to the jobs and find total minimum cost using below given matrix :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "J1",
+        "J2",
+        "J3",
+        "J4"
+       ],
+       "rows": [
+        [
+         "W1",
+         "12",
+         "30",
+         "21",
+         "15"
+        ],
+        [
+         "W2",
+         "18",
+         "33",
+         "9",
+         "31"
+        ],
+        [
+         "W3",
+         "44",
+         "25",
+         "24",
+         "21"
+        ],
+        [
+         "W4",
+         "23",
+         "30",
+         "28",
+         "14"
+        ]
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "printedMarks": "5",
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find initial solution of the following transportation problem using North West Corner method :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "Supply"
+       ],
+       "rows": [
+        [
+         "O1",
+         "11",
+         "13",
+         "17",
+         "14",
+         "250"
+        ],
+        [
+         "O2",
+         "16",
+         "18",
+         "14",
+         "10",
+         "300"
+        ],
+        [
+         "O3",
+         "21",
+         "24",
+         "13",
+         "10",
+         "400"
+        ],
+        [
+         "Demand",
+         "200",
+         "225",
+         "275",
+         "250",
+         ""
+        ]
+       ]
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "printedMarks": "20",
+   "co": [
+    "CO5"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Case Study :"
+    },
+    {
+     "type": "text",
+     "md": "Solve the following LP problem using the graphical method :"
+    },
+    {
+     "type": "text",
+     "md": "Max. :"
+    },
+    {
+     "type": "math",
+     "tex": "Z = 5X_1 + 3X_2"
+    },
+    {
+     "type": "text",
+     "md": "Subject to"
+    },
+    {
+     "type": "math",
+     "tex": "X_1 + X_2 \\leq 2"
+    },
+    {
+     "type": "math",
+     "tex": "5X_1 + 2X_2 \\leq 10"
+    },
+    {
+     "type": "math",
+     "tex": "3X_1 + 8X_2 \\leq 12"
+    },
+    {
+     "type": "text",
+     "md": "and $X_1, X_2 \\geq 0$."
+    }
+   ],
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "fb4d2f3121766f9f6769af7f7c15c9eef7570f7784b8b2954357f1c6eb86ef88"
+ }
+}

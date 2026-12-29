@@ -1,0 +1,328 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/daa/end/tmc301_endsem_2022_dec.pdf",
+  "sha256": "22cc9e344fa3fdc471a2cc2599dd1a5a55225e0d2f3c3d7618ff1908f0983845",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-301",
+  "subject": "Design and Analysis of Algorithm",
+  "course": "M. C. A.",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Dec, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The recurrence $T(n) = 7T(n/3) + n^2$ describes the running time of an algorithm A. Another competing algorithm B has a running time of $S(n) = a S(n/9) + n^2$. What is the smallest value of ‘a’ such that A is a faster than B."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Among Merge sort, Insertion sort and Quick sort which sorting technique is the best in worst case. Apply the best one among these algorithms to sort the list E, X, A, M, P, L, E in alphabetic order."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by stable and unstable sorting ? Sort the following sequence : $\\{25, 57, 48, 36, 12, 91, 86, 32\\}$ using heap sort."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Red-Black tree and its properties. Discuss the various cases for insertion of key in red-black tree for given sequence of key in an empty red-black tree : $\\{15, 13, 12, 16, 19, 23, 5, 8\\}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Insert the following information F, S Q, K, C, L, H, T, V, W, M, R, N, P, A, B, X, Y, D, Z, E, G, I. Into an empty B-tree with degree $t = 3$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain properties of Binomial Heap. Write an algorithm for union of two Binomial Heaps and write its time complexity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Knapsack problem ? Solve Fractional knapsack problem using greedy programming for the following four items with their weights $w = \\{3, 5, 9, 5\\}$ and values $P = \\{45, 30, 45, 10\\}$ with knapsack capacity is 16."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is N queens’ problem ? Draw a state space tree for 4 queens problem using"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the dynamic problem solution for longest common sequence (LCS) problem. Write an algorithm to compute LCS of two given strings."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define spanning tree. Write Kruskal’s algorithm for finding minimum cost spanning tree. Describe how Kruskal’s algorithm is different from Prim’s algorithm for finding minimum cost spanning tree."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Give Floyd War shall algorithm to find the shortest path for all pairs of vertices in a graph. Give the complexity of the algorithm and also explain with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Dijkstra algorithm to solve single source shortest path problem with suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show the comparisons the native-string matcher makes for the pattern $P = \\{10001\\}$ in the text $T = \\{0000100010010\\}$ and also show the worst case time to rind the first occurrence of the pattern in the text is $O(n - m + 1)(m)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following and relationship between them :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "P and NP class"
+        },
+        {
+         "label": "(ii)",
+         "md": "NP-complete class"
+        },
+        {
+         "label": "(iii)",
+         "md": "KMP string matching algorithm"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Hamiltonian Cycle"
+        },
+        {
+         "label": "(ii)",
+         "md": "Fast Fourier Transform"
+        },
+        {
+         "label": "(iii)",
+         "md": "Approximation Algorithms"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "32b19c72ca40d17f91a71c67aeb3d770c128706fa7b78ad8b29181a8b81a2357"
+ }
+}

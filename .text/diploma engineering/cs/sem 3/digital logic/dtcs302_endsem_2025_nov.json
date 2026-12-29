@@ -1,0 +1,328 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "diploma engineering/cs/sem 3/digital logic/dtcs302_endsem_2025_nov.pdf",
+  "sha256": "aa93f422d579652fef326ff5599378bc7c2329ece248ccadcd42f8c59557a439",
+  "pages": 2
+ },
+ "paper": {
+  "code": "DTCS-302",
+  "subject": "Digital Logic",
+  "course": "Diploma",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the following"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "$(10111.101)_2 = (?)_8$"
+        },
+        {
+         "label": "ii)",
+         "md": "$(1\\text{D.E})_{16} = (?)_8$"
+        },
+        {
+         "label": "iii)",
+         "md": "$(10111.1000)_2 = (?)_{16}$"
+        },
+        {
+         "label": "iv)",
+         "md": "$(73.625)_{10} = (?)_8$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define digital signal and digital systems? List any two advantages and disadvantages of digital systems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Universal gates? Explain all universal gates with logic diagram and truth table."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Boolean algebra? Explain any four laws of boolean algebra."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Simply the following Boolean expression using Boolean algebra"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "$ABC + A'B + ABC'$"
+        },
+        {
+         "label": "ii)",
+         "md": "$Y'X' + XY + X'Y$"
+        },
+        {
+         "label": "iii)",
+         "md": "$XY + XYZ + XYZ' + X'YZ$"
+        },
+        {
+         "label": "iv)",
+         "md": "$(A+B)(A+B')$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement $F = AB + A'C$ using i) Basic Gates ii) NAND Gates iii)NOR Gates"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the following expression using K-map."
+      },
+      {
+       "type": "text",
+       "md": "$f(P, Q, R, S) = \\Sigma m (2,4,5,9,10,12,13)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare Combinational and Sequential circuits. Design and draw a Half Adder circuit with its truth table and K-map simplification."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are multiplexer and demultiplexer. Draw the logic circuit and truth table of a 4:1 multiplexer."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss about counters . Design a Mod-8 asynchronous counter."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is flip-flop? Explain how the invalid state is avoided in D flip-flop ."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different types of flip-flop? Derive the characteristic table and equation of JK and T flip flop"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the following"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "RAM and ROM"
+        },
+        {
+         "label": "ii)",
+         "md": "EPROM and EEPROM"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Data Converter? Compare R-2R Ladder DAC and Weighted Resistor DAC in terms of design and accuracy."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is memory in a digital system?Discuss memory hierarchy in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "9fad4db1d43630ab80aae241738dc7fcb862111387bfb2774438df7e538b7e4e"
+ }
+}

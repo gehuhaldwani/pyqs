@@ -1,0 +1,429 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/engineering mathematics 1/mid/OLD/tma101_midsem_2019.pdf",
+  "sha256": "855dbb020c9d95302b8c6f3f31eb989eb13e9725b4e657d4203a1538bb2504e7",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TMA-101",
+  "subject": "Engineering Mathematics-I",
+  "course": "B. TECH. (ALL BRANCHES)",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, 2019",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2019,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1 : 30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The non-zero rows of a matrix in echelon form are linearly dependent. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Every matrix $A$ is a root of its characteristic polynomial. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "For a real matrix $A$, the eigen values and corresponding eigen vectors can be complex. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y=(2x+3)^5$, then $\\frac{d^5y}{dx^5}=5!$ (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $f(x,y)$ is a homogeneous function of degree $n$ in $x$ and $y$ and has continuous first and second order partial derivatives, then :"
+      },
+      {
+       "type": "math",
+       "tex": "x^2\\frac{\\partial^2 f}{\\partial x^2}+2xy\\frac{\\partial^2 f}{\\partial x\\partial y}+y^2\\frac{\\partial^2 f}{\\partial y^2}=n(n-1)f."
+      },
+      {
+       "type": "text",
+       "md": "(True/False)"
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Indicate True or False for the following"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Examine whether $A$ is similar to $B$, where $A=\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}$ and $B=\\begin{bmatrix}1&1\\\\0&1\\end{bmatrix}$."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the matrix $A=\\frac{1}{\\sqrt3}\\begin{bmatrix}1&1+i\\\\1-i&-1\\end{bmatrix}$ unitary."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\lim_{\\substack{x\\to0\\\\y\\to0}}\\frac{y^2-x^2}{y^2+x^2}$."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y=[x+\\sqrt{1+x^2}]^m$, prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "(1+x^2)y_{n+2}+(2n+1)xy_{n+1}+(n^2-m^2)y_n=0"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u=f(\\frac yz,\\frac xy,\\frac zx)$, then show that :"
+      },
+      {
+       "type": "math",
+       "tex": "x\\frac{\\partial u}{\\partial x}+y\\frac{\\partial u}{\\partial y}+z\\frac{\\partial u}{\\partial z}=0"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "State Taylor’s theorem for two variables."
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts :"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the rank of the matrix $A$, by reducing it to Normal form :"
+      },
+      {
+       "type": "math",
+       "tex": "A=\\begin{bmatrix}1&3&4&2\\\\2&-1&3&2\\\\3&-5&2&2\\\\6&-3&8&6\\end{bmatrix}"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find for what value of $\\lambda$ and $\\mu$ the system of linear equations :"
+      },
+      {
+       "type": "math",
+       "tex": "x+y+z=6"
+      },
+      {
+       "type": "math",
+       "tex": "x+2y+5z=10"
+      },
+      {
+       "type": "math",
+       "tex": "2x+3y+\\lambda z=\\mu"
+      },
+      {
+       "type": "text",
+       "md": "has (i) a unique solution (ii) no solution (iii) infinite solutions. Also find the solution for $\\lambda=2$ and $\\mu=8$."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Cayley-Hamilton theorem, find the inverse of the matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "A=\\begin{bmatrix}4&3&1\\\\2&1&-2\\\\1&2&1\\end{bmatrix}"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Eigen values and Eigen vectors of the matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "A=\\begin{bmatrix}2&-1&1\\\\-1&2&-1\\\\1&-1&2\\end{bmatrix}"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that :"
+      },
+      {
+       "type": "math",
+       "tex": "A=\\begin{bmatrix}-i&3+2i&-2-i\\\\-3+2i&0&3-4i\\\\2-i&-3-4i&-2i\\end{bmatrix}"
+      },
+      {
+       "type": "text",
+       "md": "is Skew-Hemitian matrix."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y=(\\sin^{-1}x)^2$, prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "y_n(0)=0,\\quad\\text{for }n\\text{ odd and}"
+      },
+      {
+       "type": "math",
+       "tex": "y_n(0)=2.2^2.4^2.6^2\\ldots(n-2)^2,\\quad n\\ne2"
+      },
+      {
+       "type": "text",
+       "md": "for $n$ even"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u=\\log(x^3+y^3+z^3-3xyz)$, show that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\left(\\frac{\\partial}{\\partial x}+\\frac{\\partial u}{\\partial y}+\\frac{\\partial u}{\\partial z}\\right)^2u=-\\frac9{(x+y+z)^2}"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u=\\tan^{-1}\\left(\\frac{x^3+y^2}{x-y}\\right)$, prove that :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$x\\frac{\\partial u}{\\partial x}+y\\frac{\\partial u}{\\partial y}=\\sin u$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$x^2\\frac{\\partial^2u}{\\partial x^2}+2xy\\frac{\\partial^2u}{\\partial x\\partial y}+y^2\\frac{\\partial^2u}{\\partial y^2}=2\\cos3u\\sin u$"
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $f(x,y)=\\tan^{-1}(xy)$, find an approximate value of $f(0.1,0.8)$ using the Taylor’s series quadratic approximation."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "09b63ee873dc9c739203780e306778c060f7d1d5f391bfe0c16fdbcd43d581f9"
+ }
+}

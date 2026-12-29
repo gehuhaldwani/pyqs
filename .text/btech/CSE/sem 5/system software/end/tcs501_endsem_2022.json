@@ -1,0 +1,414 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/system software/end/tcs501_endsem_2022.pdf",
+  "sha256": "18fc0f84a76d19a5e2e67bd2ebe3aaede98ecffe0de1ad2810200c3a3624af3e",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-501",
+  "subject": "System Software",
+  "course": "B. TECH. (CSE)",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, 2021-22",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) & (c) in each main question.",
+  "Total marks in each main questions are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss various instruction formats in SIC (XE) with example. Also discuss different dressing modes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the different types of softwares and licensing. Also discuss SIC machine architecture in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The addresses and corresponding memory contents are given. Find out the values that will be loaded into Accumulator after execution of the following Hex instructions :"
+      },
+      {
+       "type": "text",
+       "md": "Given : Memory Content"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Address",
+        "Content"
+       ],
+       "rows": [
+        [
+         "3030",
+         "003600"
+        ],
+        [
+         "3600",
+         "103000"
+        ],
+        [
+         "6390",
+         "00C303"
+        ],
+        [
+         ".",
+         "."
+        ],
+        [
+         ".",
+         "."
+        ],
+        [
+         "C303",
+         "003030"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Given : (B) = 006000"
+      },
+      {
+       "type": "text",
+       "md": "(PC) = 003000"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(X)",
+         "md": "= 000090"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Hex Instructions",
+        "Values of be loaded into Accumulator (₹)"
+       ],
+       "rows": [
+        [
+         "032600",
+         ""
+        ],
+        [
+         "03C300",
+         ""
+        ],
+        [
+         "022030",
+         ""
+        ],
+        [
+         "010030",
+         ""
+        ],
+        [
+         "003600",
+         ""
+        ],
+        [
+         "0310C303",
+         ""
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss program relocation with the help of an assembly program. Also compare with absolute program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the following with examples :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Literals"
+        },
+        {
+         "label": "(ii)",
+         "md": "Symbol defining statements"
+        },
+        {
+         "label": "(iii)",
+         "md": "Expressions"
+        },
+        {
+         "label": "(iv)",
+         "md": "Program blocks"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss forward referencing problem in assemblers with example and mention how it can be resolved. Also discuss load and go assembler with its strengths and limitations."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the functioning of Assembler and Go Loader and Bootstrap Loader."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose you have multiple control sections, then at the time of linking how linker link these sections. Discuss whole process with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on the user interface and the text editor. Also discuss dynamic linking with the help of a neat diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different types of data structures used in macroprocessor."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss one pass macroprocessor in detail. Also compare it with two pass macroprocessor."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain machine independent macroprocessor features in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Lex with general syntax and write a Lex program to check whether the number is even or odd."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss YACC in detail with the help of a block diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Lex-YACC program to check whether aaabbb is present or not in the given language. The Grammar is as follows :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to ASB \\mid \\varepsilon"
+      },
+      {
+       "type": "math",
+       "tex": "A \\to a"
+      },
+      {
+       "type": "math",
+       "tex": "B \\to b"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "9853fce8ccf4defaf0d2d8db02bc501340a408e52fbec5a915717b8e0f904293"
+ }
+}

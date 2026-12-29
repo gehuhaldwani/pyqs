@@ -1,0 +1,335 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/data structures with c/end/tcs302_endsem_2024_jan_8.pdf",
+  "sha256": "53f34a6976c53afbbd3749fe5e026f053b8f994c246e72587740e354cc35f3c7",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-302",
+  "subject": "Data Structure with ‘C’ language",
+  "course": "B.Tech (CSE)",
+  "semester": 3,
+  "title": "END SEMESTER Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jan",
+  "day": 8,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b & c in each main question."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a c function to insert a node in a circular singly linked list. Consider all the cases."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the following traversals, constructs the corresponding binary tree."
+      },
+      {
+       "type": "text",
+       "md": "INORDER : H K D B I L E A F C M J G"
+      },
+      {
+       "type": "text",
+       "md": "PREORDER : A B D H K E I L C F G J M"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write advantages of an AVL tree. Draw an AVL tree with following keys:"
+      },
+      {
+       "type": "text",
+       "md": "6,7,8,9,10,1,2,3,4,5"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO3",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The following list is to be sorted using quick sort : 10, 40, 5, 18, 22, 36, 7, 3, 16, 48, 30, 27. Show the sorting process by indicating how the data would appear in intermediate steps(do not write code)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw an expression tree using following expression"
+      },
+      {
+       "type": "text",
+       "md": "$(G*H)-P/Q-(R*S)+T^U$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give name and apply the graph traversal technique on the given graph, to find a path from A to G with minimum number of nodes in between.(Show all steps)"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        82,
+        142,
+        429,
+        499
+       ],
+       "alt": "graph",
+       "image": "tcs302_endsem_2024_jan_8-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO3",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Huffman's algorithm to find human's tree and code for $a=3,b=2,c=4,d=2,e=4,f=3,g=1$."
+      },
+      {
+       "type": "text",
+       "md": "Also find the minimum weighted path length."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain hash collision with an example. Consider a hash table of size $(m)$ 11. Using linear probing technique insert following keys 11,17,19,22,81,21,92,15, and 29 into the hash table."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a sorted single linked list, with a pointer P pointing the first node of the linked list. Write a C function to delete all nodes that have odd information in that linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO3",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain sequential organization and index sequential file organization with examples"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by spanning tree? Find minimal spanning tree from the given graph using Kurskal's algorithm (show all steps)."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        213,
+        185,
+        486,
+        729
+       ],
+       "alt": "weighted graph",
+       "image": "tcs302_endsem_2024_jan_8-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a single linked list with a pointer pointing to its head. Write a ‘C’ function to insert a node to the front of the list, after the last node, in between the list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain B and B+ Tree. Create a B-tree of order 4, when the keys arrive in the following order a, f, g, b, k, d, m, j, e, s, i, x, r, y"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by a connected graph? Give linked representation and memory representation of following graph."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        639,
+        272,
+        892,
+        726
+       ],
+       "alt": "graph",
+       "image": "tcs302_endsem_2024_jan_8-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a function to merge two single linked lists. The input lists have their elements in sorted order from lowest to highest. The output list should also be sorted from lowest to highest."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Terra did not: p1: NSTRUCTIONS TO STUDENTS"
+  ],
+  "digest": "95386f29d3de0f1d2f8f4d284d953961e0ed03d628a6a01aab622386add841e5"
+ }
+}

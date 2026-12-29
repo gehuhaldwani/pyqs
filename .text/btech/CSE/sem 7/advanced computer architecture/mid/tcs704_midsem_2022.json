@@ -1,0 +1,217 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/advanced computer architecture/mid/tcs704_midsem_2022.pdf",
+  "sha256": "ac528b9b8ad5139f95cc2f0740b494c35a23e8460e9bceb8c458fe7b2f5b988f",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TCS-704",
+  "subject": "Advanced Computer Architecture",
+  "course": "B.Tech",
+  "semester": 7,
+  "title": "Mid Semester Examination",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1-1/2 Hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions.",
+  "Each question carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe with a neat diagram different shared memory multiprocessor models."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by control flow and data flow computers? State advantages and disadvantages of data flow computing?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the Moore’s Law and its scope?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Amdahl’s law.Suppose we want to enhance the processor used for Web serving. The new processor is 20 times faster on computation in the Web serving application than the original processor. Assuming that the original processor is busy with computation $60\\%$ of the time and is waiting for I/O $40\\%$ of the time, what is the overall speedup gained or loss by incorporating the enhancement?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "List and explain four important technologies , which have led to the improvements in computer system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss which techniques are used to fast address translation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is dependability? Explain two main measures of dependability"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss ten advanced optimization of Cache Performance. What are different causes cache inconsistencies?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Coherence and locality properties with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define- i)Computer Architecture ii)Hardware iii)organization iv)bandwidth v)latency/response time vi) feature size vii)dynamic power viii)static power ix)dynamic energy x) learning curve xi) change in yield"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "96afb0b64135e7ce6a3fbb3a2f19186a15819d8ee41b2484e7a993583773db33"
+ }
+}

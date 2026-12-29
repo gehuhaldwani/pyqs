@@ -1,0 +1,276 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/daa/mid/tmc301_midsem_2024_oct.pdf",
+  "sha256": "433bf919c4b291632638794b3436e760bf425de32c3c8fe3a0a3ae565a441c26",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-301",
+  "subject": "Design and Analysis of Algorithms",
+  "course": "MCA",
+  "semester": 3,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various criteria used for analyzing algorithms. List the properties of various asymptotic notations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Merge sort algorithm and sort the following sequence $\\{23, 11, 5, 15, 68, 31, 4, 17\\}$ using merge sort."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are recurrence relations? Solve the following recurrence relation using substitution method:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$T(n) = T(n-1) + \\log_2 n$; if $n>1$ and $T(n)=1$; if $n=1$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$T(n) = T(n-1) * n$; if $n>1$ and $T(n)=1$; if $n=1$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the major differences between Merge sort and Quick sort? Write an algorithm for Randomized Quick sort & analyze its complexity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following recurrence relation."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$T(n) = 3T(n/2) + n^2$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$T(n) = 4T(n/2) + n^2$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Linear search and Binary search. Write the pseudocode for recursive binary search assuming that the given array elements are arranged in decreasing order. Also discuss the time complexity of Binary search."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the time complexity of following pseudocodes:"
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "A(n)\n{\n    if(n ≤ 1) return (1)\n    else\n        return (A(√n));\n}"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "main()\n{\n    while(n ≥ 1)\n    {\n        n = n/2;\n        n = n/3;\n    }\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is stable sorting algorithm? Which of the sorting algorithms we have seen are stable and which are unstable? Give name with explanation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the given recurrence relation using recursion tree method: $T(n) = T(2n/5) + T(3n/5) + n$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the pseudocode for Quicksort algorithm and analyze it to find its time complexity in worst case and average case. Apply Quicksort to sort the given array $\\{36, 2, 9, 20, 15, 1, 8\\}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "2c79482a58884d9e63de13986484cbb9d8c97a508d9d89adb12a696940b031ce"
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/advance dbms/tmd104_midsem_2025_sep.pdf",
+  "sha256": "39d8c1c974c6cef588a8d8b73328815dd2e38a745b5777d8949c0c45a3bed6ab",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMD-104",
+  "subject": "Advance Database Management System",
+  "course": "MCA AIDS",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Data Independence is achieved in modern databases using schemas, Exemplify the schema structure to achieve the above?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If you are a database analyst for Oracle Corporation, as a stake holder of the corporation to train the customer on database environment, list the functionalities and modules in DB."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Define strong and weak entities with suitable examples. Analyze why weak entities require the existence of a strong entity for identification."
+        },
+        {
+         "label": "ii.",
+         "md": "Explain the concept of Union compatibility with respect to set operations in relational algebra. Give example to justify your answer"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why keys are important in relational model? Explain about super key, candidate key, primary key and alternate key with proper example. What are integrity constraints in a relational model? Describe domain, entity integrity, and referential integrity constraints and explain their importance in maintaining database consistency."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concepts of specialization and generalization in the Enhanced Entity Relationship (EER) model. How do they differ? Also define the various constraints on specialization and generalization. Give examples of each type."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write queries for the following in relational algebra using the database below:"
+      },
+      {
+       "type": "text",
+       "md": "STUDENT (SID, Name, DeptID, Age)"
+      },
+      {
+       "type": "text",
+       "md": "DEPARTMENT (DeptID, DeptName)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "List the Name and Age of students who are older than 21 years"
+        },
+        {
+         "label": "(ii)",
+         "md": "Display the SID, Name, and DeptID of students belonging to department ‘CSE’."
+        },
+        {
+         "label": "(iii)",
+         "md": "Show the Name of all students along with their Department Name."
+        },
+        {
+         "label": "(iv)",
+         "md": "List name and age for all students whose SID lies in the range from 20 to 30."
+        },
+        {
+         "label": "(v)",
+         "md": "List the department name for deptid 40"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different steps briefly that are involved in processing a high-level query."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is normalization? Why it is required. Define 1NF, 2NF and 3NF with example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define decomposition in relational database design. Differentiate between lossy and lossless decomposition with the help of suitable examples. Why is lossless decomposition preferred?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "20",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose you are given the following requirements for a simple database for the National Hockey League (NHL):"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "The NHL has many teams,"
+        },
+        {
+         "label": "-",
+         "md": "each team has a name, a city, a coach, a captain, and a set of players,"
+        },
+        {
+         "label": "-",
+         "md": "each player belongs to only one team,"
+        },
+        {
+         "label": "-",
+         "md": "each player has a name, a position (such as left wing or goalie), a skill level, and a set of injury records,"
+        },
+        {
+         "label": "-",
+         "md": "a team captain is also a player,"
+        },
+        {
+         "label": "-",
+         "md": "a game is played between two teams (referred to as host_team and guest_team) and has a date (such as May 11th, 2017) and a score (such as 4 to 2)."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Construct a clean and concise ER diagram for the NHL database. List your assumptions and clearly indicate the cardinality mappings as well as any role indicators in your ER diagram. Minimize the number of tables and map the ER diagram into corresponding tables."
+      }
+     ],
+     "marks": 20
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "38467d8953d551f5ead900dadf528f4cd69e93603aabcef726ff3ba6b50f9c22"
+ }
+}

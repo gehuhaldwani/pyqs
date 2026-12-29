@@ -1,0 +1,347 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/data structures/end/tbc301_tbd301_endsem_2026_dec_3.pdf",
+  "sha256": "d18182d94133522805eb1f663f6256452a9600094a2de6b4aac3d402dce5e2b0",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC 301/TBD 301/TBL 301/TBI 303",
+  "subject": "Introduction to data structures",
+  "course": "BCA/BCA AIDS/BCA CSCL/BSC IT",
+  "semester": 3,
+  "title": "End Term (Odd Semester) Regular/Back Examination November 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "dec",
+  "day": 3,
+  "set": null,
+  "time": "3-hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concepts of Best Case, Average Case, and Worst-Case time complexity using the Linear Search algorithm as an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How are 1D arrays stored in computer memory? Write a C program to perform the insertion of an element at a user-specified position."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A 2D array $A[1..10][1..20]$ is stored in memory starting at base address 2000. If each element takes 4 bytes of memory, calculate the memory location of element $A[6][15]$ using: Row-Major Order and Column-Major Order."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the step-by-step algorithm to evaluate a Postfix expression using a stack. Trace the stack execution step-by-step for the following postfix expression: $6\\ 3\\ 2\\ 4\\ +\\ -\\ *$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following Infix expression to Postfix form using stack tracing table:"
+      },
+      {
+       "type": "text",
+       "md": "Infix: $(A+B)*C-(D-E)/(F+G)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a Queue data structure and list 4 real-world applications. Explain the primary operations Enqueue and Dequeue in circular queue."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is self-referential structure? Write an algorithm/function search (Struct Node* head, int key) that performs a linear search for a given key in a singly linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the structure of a Circular Singly Linked List (CSLL). Explain how maintaining a pointer to the last node allows insertion at both the beginning and the end of the list in $O(1)$ time. Illustrate the above operation with suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a singly linked list in which the address of the first node is stored in the pointer head."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        167,
+        101,
+        299,
+        835
+       ],
+       "alt": "singly linked list diagram",
+       "image": "tbc301_tbd301_endsem_2026_dec_3-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "Write C functions to perform the following operations:"
+      },
+      {
+       "type": "text",
+       "md": "I. Print the length of the linked list."
+      },
+      {
+       "type": "text",
+       "md": "II. Insert a new node at the end of the linked list."
+      },
+      {
+       "type": "text",
+       "md": "III. Delete a node from the beginning of the linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast Sequential Search (Linear Search) and Binary Search. Trace the step-by-step execution of Binary Search to locate the target $X = 37$ in the following pre-sorted array: Array: [12, 18, 23, 29, 37, 45, 52, 61, 74, 88]. Clearly state the values of Low, High, and Mid pointers for each iteration."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a Hash Table, Hash Function, and Load Factor. Explain the following hashing techniques: Division-Remainder Method, Mid-Square Method and Folding Method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Insertion Sort algorithm. Using Insertion Sort display the list after each pass. 45, 23, 67, 12, 34 and Sort the items in ascending order."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of trees data structure. Write C recursive functions for inorder(Node* root), preorder (Node* root) and postorder (Node* root) traversals of a binary tree."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Reconstruct the unique binary tree given the following traversal sequences:"
+      },
+      {
+       "type": "text",
+       "md": "In-order: D, B, E, A, F, C, G"
+      },
+      {
+       "type": "text",
+       "md": "Pre-order: A, B, D, E, C, F, G"
+      },
+      {
+       "type": "text",
+       "md": "Show the step-by-step root selection and subtree division process."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a Binary search tree for following items, 99, 45, 65, 73, 42, 66, 44, 97, 1, 34, 39"
+      },
+      {
+       "type": "text",
+       "md": "Then delete 45, delete 1, delete 97 and draw the final BST."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "8ec8d8096c48bfdaef8017e698e3b74dd99015c7b6cbe391e173cd1bf4533efc"
+ }
+}

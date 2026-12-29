@@ -1,0 +1,540 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/nlp and computer vision/mid/tcs564_midsem_2026_sep.pdf",
+  "sha256": "f42eca86200e11a078cbb7467ab66b52149632db59db4f302e73cbc7fb24cd76",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-564",
+  "subject": "Natural Language Processing and Computer Vision",
+  "course": "B. Tech CSE AI/ML",
+  "semester": 5,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ's. Attempt any 5. Each question carries 1 mark."
+    }
+   ],
+   "attempt": 5
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which process reduces a word to its base or root form by simply chopping off prefixes/suffixes, often without producing a valid dictionary word?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Lemmatization"
+      },
+      {
+       "label": "(b)",
+       "md": "Stemming"
+      },
+      {
+       "label": "(c)",
+       "md": "Tokenization"
+      },
+      {
+       "label": "(d)",
+       "md": "POS tagging"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "The process of splitting a sentence or document into individual words or tokens is called:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Parsing"
+      },
+      {
+       "label": "(b)",
+       "md": "Normalization"
+      },
+      {
+       "label": "(c)",
+       "md": "Tokenization"
+      },
+      {
+       "label": "(d)",
+       "md": "Stemming"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Regular expressions in text preprocessing are primarily used for:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Generating word embeddings"
+      },
+      {
+       "label": "(b)",
+       "md": "Pattern matching and text extraction"
+      },
+      {
+       "label": "(c)",
+       "md": "Training neural networks"
+      },
+      {
+       "label": "(d)",
+       "md": "Computing TF-IDF scores"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Removing frequently occurring words such as 'is', 'the', and 'and', which carry little semantic value, is known as:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Lemmatization"
+      },
+      {
+       "label": "(b)",
+       "md": "Stop word removal"
+      },
+      {
+       "label": "(c)",
+       "md": "Dependency parsing"
+      },
+      {
+       "label": "(d)",
+       "md": "Smoothing"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which technique assigns a grammatical category (noun, verb, adjective, etc.) to every word in a sentence?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Dependency parsing"
+      },
+      {
+       "label": "(b)",
+       "md": "Part-of-Speech (POS) tagging"
+      },
+      {
+       "label": "(c)",
+       "md": "Word2Vec"
+      },
+      {
+       "label": "(d)",
+       "md": "TF-IDF"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "6",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "An n-gram language model estimates the probability of the next word based on:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "The entire document at once"
+      },
+      {
+       "label": "(b)",
+       "md": "The previous n-1 words"
+      },
+      {
+       "label": "(c)",
+       "md": "Random sampling of the vocabulary"
+      },
+      {
+       "label": "(d)",
+       "md": "Image pixel intensities"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "7",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "TF-IDF (Term Frequency-Inverse Document Frequency) is primarily used to:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Detect edges in images"
+      },
+      {
+       "label": "(b)",
+       "md": "Represent how important a word is to a document within a corpus"
+      },
+      {
+       "label": "(c)",
+       "md": "Perform dependency parsing"
+      },
+      {
+       "label": "(d)",
+       "md": "Segment images into regions"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "8",
+   "page": 2,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which of the following embedding approaches produces context-dependent (contextual) word representations?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Word2Vec"
+      },
+      {
+       "label": "(b)",
+       "md": "GloVe"
+      },
+      {
+       "label": "(c)",
+       "md": "Bag of Words"
+      },
+      {
+       "label": "(d)",
+       "md": "Transformer-based embeddings"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the key challenges faced in Natural Language Processing, with suitable examples."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Differentiate between stemming and lemmatization with appropriate examples for each."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Write Python code using the NLTK library to perform tokenization, stop word removal, and stemming on the following text: \"Natural Language Processing enables computers to understand human language.\""
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Write Python code using the re module to extract all email addresses from the following text: \"Contact us at info@example.com or support@testsite.org for queries.\" Explain the role of regular expressions in pattern matching."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain Part-of-Speech (POS) tagging with a suitable example, and discuss its significance in NLP applications."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Differentiate between syntactic parsing and dependency parsing with suitable examples."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Write Python code using NLTK or spaCy to perform Part-of-Speech tagging on the sentence: \"The quick brown fox jumps over the lazy dog.\" Show the expected output."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Write Python code using scikit-learn to compute TF-IDF scores for the following corpus of 5 documents:"
+    },
+    {
+     "type": "text",
+     "md": "D1: \"Natural language processing enables machines to understand text.\""
+    },
+    {
+     "type": "text",
+     "md": "D2: \"Computer vision allows machines to interpret images and videos.\""
+    },
+    {
+     "type": "text",
+     "md": "D3: \"Machine learning is the foundation of both NLP and computer vision.\""
+    },
+    {
+     "type": "text",
+     "md": "D4: \"Tokenization is an important step in text pre-processing.\""
+    },
+    {
+     "type": "text",
+     "md": "D5: \"Deep learning models have improved image recognition accuracy.\""
+    },
+    {
+     "type": "text",
+     "md": "Using the vocabulary and IDF values learned from this corpus, compute and display the TF-IDF vector for the following new sentence:"
+    },
+    {
+     "type": "text",
+     "md": "Q: \"Deep learning improves natural language understanding.\""
+    }
+   ],
+   "marks": 5
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "c79548bc6c51001e4578e2f1b047b05d6250c4b092b2e92d63feb14e25778dbd"
+ }
+}

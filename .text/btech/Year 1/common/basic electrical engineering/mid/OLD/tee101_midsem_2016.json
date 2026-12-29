@@ -1,0 +1,320 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electrical engineering/mid/OLD/tee101_midsem_2016.pdf",
+  "sha256": "1f29773bfcb104a64865230fe7ea6ad77274f3e73cacc3b87369d5f2e00bb57e",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TEE-101",
+  "subject": "Basic Electrical Engg",
+  "course": "B. Tech. (All Branches)",
+  "semester": 1,
+  "title": "Mid Semester EXAMINATION, 2016",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2016,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Two Hours",
+  "marks": 60
+ },
+ "instructions": [
+  "This question paper contains *three* questions with alternative choice.",
+  "All questions are compulsory.",
+  "Each question carries four Parts (a), (b), (c) and (d). Attempt either Parts (a) and (b) or (c) and (d) of each question.",
+  "Each Part carries ten marks. Total marks assigned to each question are **twenty**.",
+  "Assume suitable data wherever it is necessary."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain expressions for the equivalent star network resistances for a delta network."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A network is arranged as shown in Fig. 1. Determine the value of the current in the 8 Ohm resistor, using mesh equations."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        721,
+        270,
+        938,
+        746
+       ],
+       "alt": "three-loop DC circuit with two voltage sources and five resistors (Fig. 1)",
+       "image": "tee101_midsem_2016-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "State Superposition theorem. Explain with a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the given circuit find the value of $R_L$ and determine the value of maximum power across that load resistance."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        304,
+        256,
+        468,
+        773
+       ],
+       "alt": "DC circuit with a voltage source, a current source, and resistors including load resistor (Fig. 2)",
+       "image": "tee101_midsem_2016-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with example :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Bilateral and Unilateral Elements"
+        },
+        {
+         "label": "(ii)",
+         "md": "Active and Passive Elements"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "An R-L-C series circuit with a resistance of $10\\ \\Omega$, inductance of $0.2\\text{ H}$ and a capacitance of $40\\ \\mu\\text{F}$ is supplied with a $100\\text{ V}$ supply at variable frequency. Find the following w. r. t. series resonant circuit :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "the frequency at which resonance takes place"
+        },
+        {
+         "label": "(ii)",
+         "md": "at resonance, find the current"
+        },
+        {
+         "label": "(iii)",
+         "md": "power"
+        },
+        {
+         "label": "(iv)",
+         "md": "power factor"
+        },
+        {
+         "label": "(v)",
+         "md": "voltage across R-L-C at that time"
+        },
+        {
+         "label": "(vi)",
+         "md": "quality factor"
+        },
+        {
+         "label": "(vii)",
+         "md": "half-power points"
+        },
+        {
+         "label": "(viii)",
+         "md": "resonance and phasor diagram"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss various characteristics of a series RLC resonant circuit. Derive mathematical expressions in support of your discussion."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "The following three sinusoidal currents flow into the junction :"
+      },
+      {
+       "type": "math",
+       "tex": "i_1 = 3\\sqrt{2}\\ \\sin\\ \\omega t,\\quad i_2 = 5\\sqrt{2}\\ \\sin(\\omega t + 30^\\circ)\\text{ and } i_3 = 6\\sqrt{2}\\ \\sin(\\omega t - 120^\\circ)."
+      },
+      {
+       "type": "text",
+       "md": "Find the expression for the resultant current which leaves the junction."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the advantages of three phase system ? Derive relation between line voltage and phase voltage in Star connection."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "By using source transformation, source combination and resistance combination convert the circuit shown in Fig. into a single voltage source and single resistance."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        679,
+        185,
+        873,
+        858
+       ],
+       "alt": "DC circuit with current sources, a voltage source, and resistors (Fig. 3)",
+       "image": "tee101_midsem_2016-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "State Norton theorem for dc circuit. Determine the Thevenin equivalent of given circuit shown in Fig."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        213,
+        327,
+        448,
+        657
+       ],
+       "alt": "DC circuit with a voltage source and two resistors (Fig. 4)",
+       "image": "tee101_midsem_2016-fig4.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the voltages $V$ in the circuit shown in Fig. Which makes the current in the $10\\text{ V}$ resistor zero by using nodal analysis."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        530,
+        169,
+        815,
+        852
+       ],
+       "alt": "DC circuit with two voltage sources and four resistors (Fig. 5)",
+       "image": "tee101_midsem_2016-fig5.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "73b2e3271d237aef86634c202ee0a55cdfc979f99b0733036202d4b14778a6f7"
+ }
+}

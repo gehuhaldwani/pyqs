@@ -1,0 +1,370 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/digital logic design/end/tbc204_tbi202_endsem_2022_jul.pdf",
+  "sha256": "9d17dcba05423f58b28dd6912528756c331305b97186aed8c6e095330d018f2a",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBC-204/TBI-202",
+  "subject": "Digital Electronics",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, July/August, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jul",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(652)_8 = ( )_2$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(25.32)_8 = ( )_{10}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(6864)_{10} = ( )_{16}$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(1011)_2 = ( )_8$"
+        },
+        {
+         "label": "(v)",
+         "md": "$(5D2)_{16} = ( )_8$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How is the error detection and correction carried out using parity method in digital data transmission ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain grey code and excess-3 code. Encode the following into grey code and excess-3 code :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "45"
+        },
+        {
+         "label": "(ii)",
+         "md": "26"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following Boolean function using K map :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$F(x,y,z)=\\Sigma(1,3,5,7)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$F(A,B,C,D)=\\Sigma(0,1,5,8,9)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the following logic gates with their truth tables :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "AND"
+        },
+        {
+         "label": "(ii)",
+         "md": "XNOR"
+        },
+        {
+         "label": "(iii)",
+         "md": "NAND"
+        },
+        {
+         "label": "(iv)",
+         "md": "X-OR"
+        },
+        {
+         "label": "(v)",
+         "md": "NOR"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the standard product of sum (POS) for the logic expression $F=(A+B'C)C$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design and explain $8 \\times 1$ MUX using $2 \\times 1$ MUX."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design $3 \\times 8$ decoder and explain its working."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design 4 bit binary adder/subtractor and explain its working."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is meant by race around condition ? How can it be avoided ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the logic diagram of J-K flip flop and explain it. What is the advantage of J-K flip flop over S-R flip flop.?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are registers and its types ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain a 3 bit asynchronous up counter. Draw the timing diagram and truth table."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the PIPO and PISO shift register with relevant logic diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design and explain ring counter."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "296917725639d1d776527db61b2425ab8e56a35b1bb9c46e1e722eb3a0463199"
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/java/mid/tmc202_midsem_2024_mar.pdf",
+  "sha256": "a700eebf95179904afa8863ec1c28503187a7d21555188625bb1c60a0d861965",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-202",
+  "subject": "Advanced Java Programming",
+  "course": "M. C. A.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain command line argument. Ask a user to enter the 10 digit number as a command line argument and calculate the sum of even digits of a number, define a separate method calculate sum (long num) which will return the sum of even digits of a number."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain inner class and types of inner class in Java. Is it possible to define a class inside a method ? Explain using suitable Java program."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the polymorphism feature. Also explain method overloading using suitable Java program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain method overriding. Also explain dynamic method dispatch using suitable Java code."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the use of a constructor. Differentiate between default and parameterized constructors using the Java program. Is it possible to define a constructor in an abstract class ? If yes, then explain the reason."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between abstract class and interface. Is it possible to implement multiple inheritance in Java ? Explain with suitable Java program."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Java standard library. Create a Java package named com.bank.accounts. Inside this package, define an abstract class account with private member variables for account number and balance. Implement getter and setter methods for these variables and declare an abstract method calculateInterest to calculate interest based on the account type. Write a Java program outside the package to demonstrate inheritance by creating subclasses SavingsAccount and Checking Account that extend the Account class."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between the mutability and immutability of string objects. Write Java program to reverse the string without using reverse() method of String Butter/StringBuilder class."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the use of inheritance. Also explain the types of inheritance. Demonstrate the use of ‘super’ keyword in inheritance using suitable Java program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the use of static import using suitable Java program. Differentiate between explicit and implicit import."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "f5c0e790d70c621159ec692559af65fd8e08d34d93268a78961d127a2fc0259d"
+ }
+}

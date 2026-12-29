@@ -1,0 +1,517 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/operating systems/end/tcs502_endsem_2023_jan.pdf",
+  "sha256": "2b3bc21f9be0494d33eed5351dfd773972f49f614bf686ec80b9232e4d3545eb",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-502",
+  "subject": "Operating System",
+  "course": "B. TECH. (CSE)",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is system call and its various types ? Also explain its dual mode of operation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Batch Operating System"
+        },
+        {
+         "label": "(ii)",
+         "md": "Distributed Operating System"
+        },
+        {
+         "label": "(iii)",
+         "md": "Multiprocessing Operating system"
+        },
+        {
+         "label": "(iv)",
+         "md": "Real Time Operating System"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain various components of an operating system in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Shortest Remaining Time First (SRTF) CPU Scheduling algorithm. Consider the processes, CPU burst time and arrival time given below :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Processes",
+        "CPU Burst Time (ns)",
+        "Arrival Time"
+       ],
+       "rows": [
+        [
+         "$\\text{P}_1$",
+         "8",
+         "2"
+        ],
+        [
+         "$\\text{P}_2$",
+         "1",
+         "7"
+        ],
+        [
+         "$\\text{P}_3$",
+         "2",
+         "6"
+        ],
+        [
+         "$\\text{P}_4$",
+         "6",
+         "3"
+        ],
+        [
+         "$\\text{P}_5$",
+         "4",
+         "5"
+        ],
+        [
+         "$\\text{P}_6$",
+         "2",
+         "3"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Draw the Gantt chart and calculate the following by using SRTF and Round Robin (Time Quantum = 2 ns) CPU scheduling algorithms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Average waiting time"
+        },
+        {
+         "label": "(ii)",
+         "md": "Average turnaround time"
+        },
+        {
+         "label": "(iii)",
+         "md": "CPU utilization"
+        },
+        {
+         "label": "(iv)",
+         "md": "CPU idleness"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Critical Section Problem ? State Reader-Writer problem and describe its solution using semaphores."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain process state diagram with the help of a suitable diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain paging scheme using translation look aside buffer (TLB). In a paging scheme using TLB, the TLB access takes 10 ns and a main memory access takes 50 ns. What is the effective access time (in ns) if the TLB hit ratio is 90% and there is no page fault."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following snapshot of a system :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Allocation: A",
+        "Allocation: B",
+        "Allocation: C",
+        "Allocation: D",
+        "Max: A",
+        "Max: B",
+        "Max: C",
+        "Max: D",
+        "Available: A",
+        "Available: B",
+        "Available: C",
+        "Available: D"
+       ],
+       "rows": [
+        [
+         "$\\text{P}_0$",
+         "2",
+         "0",
+         "0",
+         "1",
+         "4",
+         "2",
+         "1",
+         "2",
+         "3",
+         "3",
+         "2",
+         "1"
+        ],
+        [
+         "$\\text{P}_1$",
+         "3",
+         "1",
+         "2",
+         "1",
+         "5",
+         "2",
+         "5",
+         "2",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "$\\text{P}_2$",
+         "2",
+         "1",
+         "0",
+         "3",
+         "2",
+         "3",
+         "1",
+         "6",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "$\\text{P}_3$",
+         "1",
+         "3",
+         "1",
+         "2",
+         "1",
+         "4",
+         "2",
+         "4",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "$\\text{P}_4$",
+         "1",
+         "4",
+         "3",
+         "2",
+         "3",
+         "6",
+         "6",
+         "5",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Answer the following questions using the Banker's algorithm :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Illustrate that the system is in a safe state by demonstrating an order in which the processes may complete."
+        },
+        {
+         "label": "(ii)",
+         "md": "If a request from process $\\text{P}_1$ arrives for (1, 1, 0, 0), can the request be granted immediately ?"
+        },
+        {
+         "label": "(iii)",
+         "md": "If a request from process $\\text{P}_4$ arrives for (0, 0, 2, 0), can the request be granted immediately ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given free memory partitions of 100 K, 500 K, 200 K, 300 K and 600 K (in order), how would each of the First-fit, Best-fit and Worst fit algorithms place processes of 212 K, 417 K, 112 K and 426 K (in order) ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the most common schemes for defining the logical structure of a directory."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain contiguous and linked allocation methods of file storage."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 53. The queue of pending requests, in FIFO order, is 98, 183, 37, 122, 14, 124, 65, 67. Starting from the current head position, what is the total distance (in cylinders) that the disk arm moves to satisfy all the pending requests for each of the following disk-scheduling algorithms ?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "FCFS"
+        },
+        {
+         "label": "(ii)",
+         "md": "SSTF"
+        },
+        {
+         "label": "(iii)",
+         "md": "SCAN"
+        },
+        {
+         "label": "(iv)",
+         "md": "C-LOOK."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the various types of files in LINUX operating system ? Explain."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the command structure used in LINUX. Write a shell script to check the given number is a prime number or not a prime number."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain various design principles and components of a LINUX operating system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "65ff8fcebe24e91aa607bf2d6aa8234b51f8d9972aa8777588c312ad02acbf54"
+ }
+}

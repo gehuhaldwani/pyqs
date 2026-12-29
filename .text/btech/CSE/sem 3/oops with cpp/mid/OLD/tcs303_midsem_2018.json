@@ -1,0 +1,422 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/oops with cpp/mid/OLD/tcs303_midsem_2018.pdf",
+  "sha256": "f656cabe2571dd498243fb3645701b89afee959f13697642185be75d97b994b0",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS/TIT-303",
+  "subject": "OOPs USING C++",
+  "course": "B. TECH. (CSE/IT)",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, 2018",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "`int a = 10 + 20/30% 4-5 && 7 ! 2;` The value of a is .......... ."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "code",
+       "lang": null,
+       "text": "# include <studio.h>\n# include <stdbool.h>\nint main ( )\n{\n    int a = 10, b = 4;\n    bool res = ((a = = b))&& cout\n                            <<\"Hello\");\n    cout <<res;\n    return 0;\n}"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<isotream>\nusing namespace std;\nint main ( ) // Hint : int is taking 4 byte\n{\n    int a[]= \\ {10, 15, 20, 25, 30};\n    int *p1, *p2;\n    p1 = a;\n    p2 = &a[3];\n    cout <<p2-p1;\n    return 0;\n}"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<iostream>\nusing namespace std;\nvoid show(int a, int b = 10)\n{\n    cout <<a + b;\n}\nint main ( )\n{\n    show (20, 30);\n    return 0;\n}"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<iostream>\nusing namespace std;\nint n = 20;\nint main ( )\n{\n    int n = 40;\n    cout <<n;\n    cout<< \"\\n\"<<::n;\n    {\n        int n = 60;\n        cout<<n;\n        cout <<::n;\n    }\n    return 0;\n}"
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Find the output :"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Difference between Class and Structure in C++."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "How do the following statement differ ?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "`int const *ptr;`"
+        },
+        {
+         "label": "(ii)",
+         "md": "`int *const ptr;`"
+        }
+       ]
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is manipulator ? Give example of at least three manipulator."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain insertion and extraction operator with diagram."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain type casting (implicit and explicit) with example."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the importance of destructor in the program ?"
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts :"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Difference between Procedural Oriented and Object Oriented Programme (Don’t discuss principle of OOPs)."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Inline Function. What is the need of making a function inline with example."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a class in C++ with the following description :"
+      },
+      {
+       "type": "text",
+       "md": "Private Members"
+      },
+      {
+       "type": "text",
+       "md": "A data member Flight number of type integer"
+      },
+      {
+       "type": "text",
+       "md": "A data member Destination of type string"
+      },
+      {
+       "type": "text",
+       "md": "A data member Distance of type float"
+      },
+      {
+       "type": "text",
+       "md": "A data member Fuel of type float"
+      },
+      {
+       "type": "text",
+       "md": "A member function CALFUEL() to calculate the value of Fuel as per the following criteria :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Distance",
+        "Fuel"
+       ],
+       "rows": [
+        [
+         "<=1000",
+         "500"
+        ],
+        [
+         "more than 1000 and <=2000",
+         "1100"
+        ],
+        [
+         "more than 2000",
+         "2200"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Public Members"
+      },
+      {
+       "type": "text",
+       "md": "A function FEEDINFO ( ) to allow user to enter values for Flight Number. Destination, Distance and call function CALFUEL ( ) to calculate the quantity to Fuel"
+      },
+      {
+       "type": "text",
+       "md": "A function SHOWINFO ( ) to allow user to view that content of all the data members"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a class Time that has three integer data members for hours, minutes and seconds, define a number function to read the values, member function to add two time objects, member function to display time in HH : MM : SS format. Write a main function to create two time objects, add them and display the results in HH : MM : SS format."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Call by value, Call by address and Call by reference with the help of program."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Constructor. Write the properties of a Constructor. Explain its types with example of each."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Static data member and Static member function. Write a program to count number of objects created in a class."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a function POWER ( ) to raise a number m to a power n. The function takes a double value for m and an integer value for n and return the result correctly. Use default value of 2 for n to make the function to calculate square when this argument is omitted. Write a main function to read values for m and n from the user."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Can we use the same function name for a member function of a class and an outside function in the same program file ? If yes, how are they distinguished ? If no, give reasons."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "bb81754ed9e1626d347d0953b7e402ff3e82dfe4955504173260c8314bf1c5d9"
+ }
+}

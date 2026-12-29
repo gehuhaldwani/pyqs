@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/cs 2/mid/tcs201_midsem_2026_mar.pdf",
+  "sha256": "bec886747e6417586504be602945df4beb8757203809f543537796810fae788a",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-201",
+  "subject": "Programming for Problem solving",
+  "course": "B.Tech",
+  "semester": 2,
+  "title": "MID TERM EVEN SEMESTER EXAMINATION-2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions except Que(2) by choosing any one of the sub-questions.",
+  "All 5 sub-questions in Que(2) are compulsory.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain compile time and run time initialization of 2-D Arrays with an example for each using a C code. Draw a flowchart to read two binary-2-D arrays A and B of size M-rows and N-columns, where the elements are only 1s and 0s. Find & display the resultant 2-D array C by bitwise ANDing the elements of the A and B arrays."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a code to input a square matrix of order $m\\times n$. Find sum of each row of matrix having odd index."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Row Size: 4<br>Column Size: 3<br>Inputted Matrix: 2 4 1<br>6 2 9<br>3 7 5<br>8 3 2",
+         "Sum of row index 1: 7<br>Sum of row index 3: 15"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO3"
+   ],
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Predict the output of the following programs."
+    },
+    {
+     "type": "text",
+     "md": "1."
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include <stdio.h>\nvoid main()\n{\n    int i, m, n, s=0;\n    int mat[][3]={1,2,3,4,5,6,7,8,9};\n    for(i=0;i<3;i++)\n        s=s+mat[i][i];\n    printf(\"The sum is %d\", s);\n}"
+    },
+    {
+     "type": "text",
+     "md": "2."
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include <stdio.h>\nint main()\n{\n    int a[] = {10, 20, 30, 40};\n    int *p = &a[3];\n    int *q = &a[1];\n    printf(\"%ld\", p - q);\n    return 0;\n}"
+    },
+    {
+     "type": "text",
+     "md": "3."
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include <stdio.h>\nint main()\n{\n    int a[] = {1, 2, 3};\n    int *p = a;\n    printf(\"%d %d\", ++*p, *p);\n    return 0;\n}"
+    },
+    {
+     "type": "text",
+     "md": "4."
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include <stdio.h>\nint main()\n{\n    char str[] = \"abcdef\";\n    printf(\"%s\", str + 2);\n    return 0;\n}"
+    },
+    {
+     "type": "text",
+     "md": "5."
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include <stdio.h>\nvoid modify(char *p)\n{\n    p = \"Programming\";\n    printf(\"%s \",p);\n}\nint main()\n{\n    char str[] = \"Hello\";\n    modify(str);\n    printf(\"%s\", str);\n    return 0;\n}"
+    }
+   ],
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain at least five string manipulation library functions supported in C along with their syntax. Also, write a C program to read a string from the user and then reverse it without using an additional string and display the modified string."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input",
+        "Inputted String: Programming is easy"
+       ],
+       "rows": [
+        [
+         "Sample Output",
+         "ysae si gnimmargorP"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Arun stores name of n employees in a single string. His boss calls him and asks him to give a count of all the names starting with the alphabet given by him. Please help Arun to write a code so that he can easily find the count."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input",
+        "Inputted String: Ajay Manan Rajat Tejus Aarya Akshit Rashi Anuj<br>Inputted Alphabet: R"
+       ],
+       "rows": [
+        [
+         "Sample Output",
+         "Total words: 2"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to pass three test marks of a student into a function and function will return sum of test marks, average test marks and grade of student."
+      },
+      {
+       "type": "text",
+       "md": "Grade criteria:"
+      },
+      {
+       "type": "text",
+       "md": "if average >=75 then Grade = A"
+      },
+      {
+       "type": "text",
+       "md": "if average >=50 then Grade = B"
+      },
+      {
+       "type": "text",
+       "md": "Otherwise Grade = C"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to pass a string str into a function named encrypt(). The function will encrypt the string according to following criteria. Display the final encrypted string in main() function."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "All the vowels will replace by their capital case."
+        },
+        {
+         "label": "2.",
+         "md": "All the consonant will replace by their predecessor characters."
+        },
+        {
+         "label": "3.",
+         "md": "All the digits will be replaced by ‘#’ character."
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input",
+        "Sample Output"
+       ],
+       "rows": [
+        [
+         "Inputted String:<br>My house number is 157",
+         "Output String:<br>Lx gOUrE mUlaEq Ir ###"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms with a snippet of C code wherever possible."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Pointer to an array"
+        },
+        {
+         "label": "ii.",
+         "md": "NULL pointer"
+        },
+        {
+         "label": "iii.",
+         "md": "Wild Pointer"
+        },
+        {
+         "label": "iv.",
+         "md": "Dangling Pointer"
+        },
+        {
+         "label": "v.",
+         "md": "Memory Leak"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a code in C which passes a 1D array of n integer elements into a function replace() as a pointer. Function will replace all elements of array with their factorial. Print the final updated array in main() function."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q2: has 0 parts, every other question has 2"
+  ],
+  "digest": "bb51be3ee0c45fe536828a8465b2813f57845766e7b112f578fd6d402b7b8ed4"
+ }
+}

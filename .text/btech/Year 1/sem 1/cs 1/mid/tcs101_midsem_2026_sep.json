@@ -1,0 +1,492 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/mid/tcs101_midsem_2026_sep.pdf",
+  "sha256": "658eac400a40e742846ff4a73798244d15a8f00b0bdfc33c49fd5691ae2e0119",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamentals of Computers & Introduction to Programming",
+  "course": "B.Tech",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has 8 questions. Attempt any 5. Each question carries 1 mark."
+    }
+   ],
+   "attempt": 5
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "co": [
+    "CO3"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Predict the output:"
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include <stdio.h>\nint main()\n{\n    int x = 1;\n    if(x>0)\n        printf(\"Inside if\");\n    else if(x>0)\n        printf(\"Inside else\");\n    return 0;\n}"
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "co": [
+    "CO3"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Predict the output:"
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include<stdio.h>\nvoid main()\n{\n    int m, n, o, p = 12;\n    p += (m=7, n = m+3, o = m*n);\n    printf(\"%d %d %d %d\", m, n, o, p);\n}"
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "co": [
+    "CO3"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Predict the output:"
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include <stdio.h>\nint main()\n{\n    int a = 9;\n    char ch = 'A';\n    a = a+ ch + 24;\n    printf(\"%d %c %d %c\", ch, ch, a, a);\n    return 0;\n}"
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "co": [
+    "CO3"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Predict the output:"
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include<stdio.h>\nint main()\n{\n    int a = 2, b= 1, c, d;\n    c = a<b;\n    d = (a>b) && (c<b);\n    printf(\"%d %d\", c, d);\n    return 0;\n}"
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "co": [
+    "CO3"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Predict the output:"
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include<stdio.h>\nint main()\n{\n    int n1 = 55, n2 = 3;\n    if(n1 < n2);\n    printf(\"%d\", n1%n2);\n    return 0;\n}"
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "6",
+   "page": 1,
+   "co": [
+    "CO3"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Predict the output:"
+    },
+    {
+     "type": "code",
+     "lang": "c",
+     "text": "#include<stdio.h>\nint main()\n{\n    int y = 10000;\n    int y = 43;\n    printf(\"Hello! %d\", y);\n}"
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "7",
+   "page": 1,
+   "co": [
+    "CO3"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which of the following is NOT possible with any 2 operators in C?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "Different precedence, same associativity"
+      },
+      {
+       "label": "b)",
+       "md": "Different precedence, different associativity"
+      },
+      {
+       "label": "c)",
+       "md": "Same precedence, different associativity"
+      },
+      {
+       "label": "d)",
+       "md": "All of the mentioned"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "8",
+   "page": 1,
+   "co": [
+    "CO3"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "What is the purpose of the #include directive in a C program?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "To declare a main function"
+      },
+      {
+       "label": "b)",
+       "md": "To compile the program files"
+      },
+      {
+       "label": "c)",
+       "md": "To instruct the compiler to attach the contents of a header file"
+      },
+      {
+       "label": "d)",
+       "md": "To terminate the current executing process"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "What do you mean by High-Level Language and Low-Level Language? Differentiate them by at least five points. Also explain the different language translators along their uses."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "co": [
+    "CO3"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the following terms:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "1.",
+       "md": "Ladder else-if statement"
+      },
+      {
+       "label": "2.",
+       "md": "Qualifiers/modifiers"
+      }
+     ]
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Why is memory hierarchy important in a computer system? How does memory hierarchy improve computer performance? Differentiate primary and secondary memory."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "co": [
+    "CO3"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "The execution a C program involves multiple steps. Explain role of each stage (preprocessor, compiler, assembler, linker, loader) by drawing a neat diagram showing life cycle of C program."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "To grade the steel, we need to check three physical properties of steel and assign a grade according to following criteria:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "1.",
+       "md": "Hardness(H) > 50"
+      },
+      {
+       "label": "2.",
+       "md": "Carbon Content(C) > 0.7"
+      },
+      {
+       "label": "3.",
+       "md": "Tensile strength(T) > 5600"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "md": "Grade 10: If all the condition met"
+    },
+    {
+     "type": "text",
+     "md": "Grade 9: If 1 and 2 met"
+    },
+    {
+     "type": "text",
+     "md": "Grade 8: If 2 and 3 met"
+    },
+    {
+     "type": "text",
+     "md": "Grade 7: If 1 and 3 met"
+    },
+    {
+     "type": "text",
+     "md": "Grade 6: If any one condition met"
+    },
+    {
+     "type": "text",
+     "md": "Grade 5: If no condition met"
+    },
+    {
+     "type": "text",
+     "md": "Display flowchart to display the grade of steel."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "co": [
+    "CO3"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Develop a C code to input the number of electricity units consumed in a month and calculate the total electricity bill according to the following rate criteria:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "1.",
+       "md": "First 100 units: ₹2.50 per unit"
+      },
+      {
+       "label": "2.",
+       "md": "Next 100 units: ₹3.00 per unit"
+      },
+      {
+       "label": "3.",
+       "md": "Next 100 units: ₹3.50 per unit"
+      },
+      {
+       "label": "4.",
+       "md": "Thereafter: ₹4.00 per unit"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Sample Input:",
+      "Sample Output:"
+     ],
+     "rows": [
+      [
+       "Total number of units: 350",
+       "Final bill: 1100 (100*2.5 + 100*3.0 + 100*3.5 + 50*4.0)"
+      ]
+     ]
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Draw a flowchart to input three sides of a triangle. Check is triangle is valid or not. If the triangle is valid then display the type of triangle whether the triangle is \"Equilateral\", \"Isosceles\" or \"Scalene\" otherwise display a message that \"Triangle is not valid\"."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "co": [
+    "CO3"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Develop a C code for a number-based gaming challenge. The player enters a three-digit integer as their lucky number. If the lucky number is even, calculate and display the sum of its digits. If the lucky number is odd, calculate and display the product of its digits."
+    }
+   ],
+   "marks": 5
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "a53ef9fef90b423a291d40516a41b57be6cda25a0f9a20f0bb18b1d5264dff65"
+ }
+}

@@ -1,0 +1,331 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/cbnst/mid/tma502_midsem_2024_oct_22.pdf",
+  "sha256": "d90048a45c49b8ced4d5b3bf23bd6a037b92c9e4be20739384ee53b42e2bed27",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-502",
+  "subject": "Computer Based Numerical & Statistical Techniques",
+  "course": "B.Tech CSE",
+  "semester": 5,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": 22,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": ". If $\\Delta x = 0.005$, $\\Delta y = 0.001$ be the absolute errors in $x = 2.11$ and $y = 4.15$, find the relative and percentage error in the computation of $x + y$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Let $x = 0.458529 * 10^{-2}$. Find the absolute, relative & percentage error if $x$ is rounded-off to 3 decimal places."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the root of the equation $x^3 + x^2 + x + 7 = 0$ correct to 3 decimal places by bisection method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the real root of the equation $2x = \\cos x + 3$ using Newton Raphson method correct to 3 decimal places."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the real root of the equation $2x - \\log_e x = 6$ using Regula falsi method correct to 3 decimal places."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following system of linear equations by Gauss Jordan Method: $x + y + 2z = 4$; $3x + y - 3z = -4$; $2x - 3y - 5z = -5$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following system of linear equations by Gauss Seidal Method: $10x + y + z = 9$; $2x + 10y + z = 13$; $2x + 2y + 10z = 14$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In an examination, the number of candidates who secured marks between certain limits were as follows:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Marks:",
+        "0-19",
+        "20-39",
+        "40-59",
+        "60-79",
+        "80-99"
+       ],
+       "rows": [
+        [
+         "No. of Students:",
+         "41",
+         "62",
+         "65",
+         "50",
+         "17"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Estimate the number of candidates getting marks less than 70."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute the value of $Y$ when $X = 0.6538$ by using Gauss Forward formula, given that"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X:",
+        "0.62",
+        "0.63",
+        "0.64",
+        "0.65",
+        "0.66",
+        "0.67",
+        "0.68"
+       ],
+       "rows": [
+        [
+         "Y:",
+         "0.619411",
+         "0.627046",
+         "0.634857",
+         "0.642029",
+         "0.649376",
+         "0.656628",
+         "0.663782"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Newton’s Divided Difference formula to find the value of $F(5.60275)$ from the following table:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X:",
+        "5.600",
+        "5.602",
+        "5.605",
+        "5.607",
+        "5.608"
+       ],
+       "rows": [
+        [
+         "F(X):",
+         "0.775566",
+         "0.776827",
+         "0.778712",
+         "0.779966",
+         "0.780591"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Lagranges formula of interpolation to find the value of $Y(5.5)$, given that:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X:",
+        "0",
+        "3",
+        "4",
+        "6"
+       ],
+       "rows": [
+        [
+         "Y:",
+         "1",
+         "19",
+         "49",
+         "181"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "1f86d070469e36b48dcc8df18fc8b63e038029759dad06098c1055b2046be006"
+ }
+}

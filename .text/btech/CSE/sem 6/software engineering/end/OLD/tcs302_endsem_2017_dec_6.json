@@ -1,0 +1,351 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/software engineering/end/OLD/tcs302_endsem_2017_dec_6.pdf",
+  "sha256": "c1c2834a57bb86eb99244a6a3be21f39d67d59ec54789e0eff5fcedee7889ad0",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-302/TIT-302",
+  "subject": "Software Engineering",
+  "course": "B. Tech. (CS/IT)",
+  "semester": 3,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": "dec",
+  "day": 6,
+  "set": null,
+  "time": "Three Hours ]",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the concept of Halstead’s Software Science. For the following C program estimate the Halstead’s length and volume measures :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "void main( )\n{\n    float x, y, z, avg, sum = 0;"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "    scanf(“%f%f%f”, &x, &y, &z);\n    sum = x + y + z;\n    avg = sum/3.0;\n    printf(“average of numbers = %f”, avg);\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What did Fred Brooks mean by the terms Accidental and Essential Complexity ? Can you define any recent improvement in terms of essential complexity, post the introduction of the Object Oriented Software Languages ? Any specific case study can be used."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Requirement Engineering in detail, including in detail, all of the underlying tasks."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why is Cyclomatic Complexity used ? Draw a control flow graph for the program given below :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "insertion_procedure (int a[ ], int p[ ], int N)\n{\n    int i, j, k;\n    for (i = 0; i <= N; i ++) p [i] = i;\n    for (i = 2; i <= N; i ++)\n    {\n        k = p [i];\n        j = 1;\n        while (a[p[j − 1]] > a [k]) {p [j] =\n                                  p [j − 1]; j − −)\n        p [j] = k;\n    }\n}"
+      },
+      {
+       "type": "text",
+       "md": "Find cyclomatic complexity based on CFG of the above mentioned code section. Assume there is no error in the program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss all levels of the CMMI Model in detail. Make your answer sound relevant and understandable, not just jargon filled. Analogies should help."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different types of maintenance that a software product might need ? Why are these required ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe Function based metrics for measuring the functionality delivered by a system. Consider a project with the following functional unit :"
+      },
+      {
+       "type": "text",
+       "md": "Number of user input = 100"
+      },
+      {
+       "type": "text",
+       "md": "Number of user output = 80"
+      },
+      {
+       "type": "text",
+       "md": "Number of inquiries by user = 70"
+      },
+      {
+       "type": "text",
+       "md": "Number of user files = 12"
+      },
+      {
+       "type": "text",
+       "md": "Number of external interface = 08"
+      },
+      {
+       "type": "text",
+       "md": "Assume all Complexity Adjustment Factors and Weighing Factors as average. Calculate the Function Point for the aforementioned system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a black-box test suite for a function named “quadratic solver”. The function accepts three floating point numbers (a, b, c) representing a quadratic equation of the form :"
+      },
+      {
+       "type": "math",
+       "tex": "a(x)^2+bx+c=0"
+      },
+      {
+       "type": "text",
+       "md": "It computes and displays the solution."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are your views on the usage levels of the software development methodologies in the actual software industry ? Do you believe that developers and testers are really worried about the compliance with the standards of their software development methodoloy ? If yes, why and if no, then why not. Also, do these relevance standards differ for product based organizations and service based organizations. If yes, why and if no, why not ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "In a scenario where you are a job aspirant as a developer in a reputed software firm, you encounter a major MNC hiring for the role of a Software Tester at your campus. You face the question “Why Testing are not development ?” In such a scenario, explain in detail all possible arguments to convience the interviewer that being hired as a tester offers you more opportunities on the technical and financial front."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Sotware Re-Engineering"
+        },
+        {
+         "label": "(ii)",
+         "md": "Difference between Cohesion and Coupling"
+        },
+        {
+         "label": "(iii)",
+         "md": "Automation Test Cases"
+        },
+        {
+         "label": "(iv)",
+         "md": "Equivalence Class Testing"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the salient points of design engineering in detail. Also differentiate between top down and bottom up approach."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "“The requirement traceability matrix is an important tool in adjudging the completeness of the flist.” Justify this statement. Clarify whether or not the RTM is an evolutionary artifact. Give reasons to support your answer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Uncover five important shortcomings or problems with the AGILE development model in the current industry scenario. Also, discuss, what would in your opinion, be the next big thing in software development methodologies."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a detailed comparison between Classical Waterfall Model and Iterative Waterfall Model. Which one of the two is the more preferred format and why ? Also, discuss the various advantages that the category of “Iterative” models enjoy in general."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "50f29e1ea5f16853fb38f8f110ec02692a85c368a4bb7d74e6b83f0466bb60db"
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/machine learning/mid/tcs509_midsem_2025_sep.pdf",
+  "sha256": "fbf5d97d2308f9776ad3ea8def3cdd7d575789b01bb3f20af6c8dd893a77c1fe",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TCS-509",
+  "subject": "Machine Learning",
+  "course": "B. TECH(CSE)",
+  "semester": 5,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5-hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is meant by an outlier? How do outliers affect the mean and standard deviation? Can two different datasets have the same mean but different standard deviations? Give an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the Given dataset: 5, 8, 10, 15, 18, 22, 34, 46"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the mean, median, and mode."
+        },
+        {
+         "label": "(ii)",
+         "md": "Compute the average deviation from mean."
+        },
+        {
+         "label": "(iii)",
+         "md": "Compute the standard deviation and total sum of squares"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of Machine Learning. Discuss the types of Machine Learning with examples. How do Supervised and Unsupervised Learning differ in their approach and applications?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between supervised, unsupervised, and reinforcement learning with suitable examples. Why is reinforcement learning referred to as learning by trial and error?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a dataset with missing and inconsistent values, demonstrate the steps you would take to clean and transform the data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain any five types of data Visualization used in Exploratory Data Analysis (EDA) using Matplotlib."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the basics of dictionaries. Define a Python function ‘orangecap(d)’ which reads a dictionary ‘d’ of the following form and identifies the player with the highest total score. The function should return a pair (playername, topscore), where playername is the name of the player with the highest score and topscore is the total runs scored by the player. Input: orangecap( { ‘test1’: { ‘Dhoni’:74, ‘Kohli’:150 },’test2’: { ‘Dhoni’:29, ‘Pujara’:42} })"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Read the file into a string and split it to obtain all the words in the file. Build a dictionary that maps each word to the number of its occurrences in file. Print the dictionary and the word that has the most occurrences in the file."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is exploratory data analysis (EDA), and why is it necessary?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "a",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Numpy"
+        },
+        {
+         "label": "(ii)",
+         "md": "Scikit-learn"
+        },
+        {
+         "label": "(iii)",
+         "md": "Seaborn"
+        },
+        {
+         "label": "(iv)",
+         "md": "Pandas"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "34e9a5a9fde760f2936c882febd759f089b5a47a631319e50444f3507513b2f4"
+ }
+}

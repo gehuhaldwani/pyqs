@@ -1,0 +1,326 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/data structures with c/end/tcs302_endsem_2024_dec_26.pdf",
+  "sha256": "c67385649f374bba90ee8dcb5dab98df82a29c54472445210e27be88ff158a56",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-302",
+  "subject": "Data Structures with ‘C’",
+  "course": "B.Tech (CSE)",
+  "semester": 3,
+  "title": "END SEMESTER Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": 26,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b & c in each main question.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assuming that you have single linked list with pointer ptr at first node. Write a c function to deleteall the nodeshaving even information in the linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write advantages of an AVL tree. Draw an AVL tree with following keys:"
+      },
+      {
+       "type": "text",
+       "md": "16,17,20,6,7,18,19,25,23,21."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw an expression tree using following expression:(A-B*C) + D%E - (F+G)-H^M"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO3",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain B and B+ Trees. Draw a B-tree of order 4, when the keys arrive in the following order 4,9,8,3,1,10,2,15,20,25,30,12,35."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Huffman's algorithm to find human's tree and code for using following signal: abacdefabcdfecfdea, also find the minimum weighted path length."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain hash collision with an example. Consider a hash table of size (m) 12. Using linear probing technique insert following keys 21,12,24,30,80,25,95,55,33,88 and 39 into the hash table."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO3",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Dijkstra's algorithm to find the shortest path from source vertex A to all other vertices inthe given weighted graph."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        126,
+        136,
+        410,
+        608
+       ],
+       "alt": "weighted undirected graph with vertices A, C, D, E, F, G, H, M",
+       "image": "tcs302_endsem_2024_dec_26-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply mergesort technique to sort the following sequence:16, 45, 5, 88, 22, 56, 77, 13, 30,55,25, 89, Show the sorting process by indicating how the data would appear in intermediate steps (do not write code)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm to delete a node from a binary search tree. Discuss algorithm with an example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO3",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give name and apply the graph traversal technique on the given graph, to find a path from"
+      },
+      {
+       "type": "text",
+       "md": "M to S with minimum number of nodes in between. (Show all steps)"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        646,
+        155,
+        943,
+        633
+       ],
+       "alt": "unweighted undirected graph with vertices M, N, O, P, R, S, T, U",
+       "image": "tcs302_endsem_2024_dec_26-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a single linked list with a pointer ptr at first node. Writea c function to print the Nth node form last in the linked list."
+      },
+      {
+       "type": "text",
+       "md": "Example :Input:10 -> 20 -> 30 -> 40->50, and N = 2"
+      },
+      {
+       "type": "text",
+       "md": "Output: 40"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following infix expression into the postfix expression using stack (show all the steps). (A*B-C)/(D%E*F)-G^H"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "A",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain sequential organization and index sequential file organization with examples"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by spanning tree? Find minimal spanning tree from the given graph using Kurskal's algorithm (show all steps)."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        338,
+        150,
+        629,
+        791
+       ],
+       "alt": "weighted directed graph with vertices A, B, C, D, E, F, G",
+       "image": "tcs302_endsem_2024_dec_26-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a ‘C’ function to create a binary search tree and write another function to count the nodes having same parent in the BST."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Helium did not: p1: NSTRUCTIONS TO STUDENTS"
+  ],
+  "digest": "1a09ff32c452594d696b09e179c84c7ea2a637174c351ae162ac83a4de7f7364"
+ }
+}

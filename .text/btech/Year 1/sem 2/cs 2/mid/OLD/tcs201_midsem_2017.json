@@ -1,0 +1,368 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/cs 2/mid/OLD/tcs201_midsem_2017.pdf",
+  "sha256": "12f93a5d83a1fda7bfd6221ddd596c128a2df32a52dc0a9f40702d1ab95b5b82",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-201",
+  "subject": "Programming in ‘c’",
+  "course": "B. Tech. (All Branches)",
+  "semester": 2,
+  "title": "Mid Semester EXAMINATION, 2017",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "In C all functions except main ( ) can be called recursively."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A function may have any number of return statements each returning different values."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Is the following declaration same ?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int fun ( int ar []);\nint fun ( int ar [2]);"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The expression Arr[1] designates the very first element in the array."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "It is necessary to initialize the array at the time of declaration."
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "State True or False :"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the output of the following code :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nvoid fun(int);\nint main ( )\n{\n  int a=3;\n  fun(a);\n  return 0;\n}\nvoid fun (int n)\n{\n    if (n>0)\n    {\n        fun(--n)\n        printf(“%d”,n);\n        fun(--n);\n    }\n}"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nint fun(int);\nint main ( )\n{\n  int k=35;\n  k=func(k=func(k=func(k)));\n}\nint func(intx)\n{\nx++;\nreturn x;\n{"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nint addmult(int,int);\nint main ()\n{\n  int i=3, j=4,k, l;\n  k=addmult(i,j);\n  l=addmult(i,j);\n  printf(“%d%d”,k,l);\n  return 0;\n}\nint addmult(int ii, int jj)\n{\n    int kk ,ll;\n    kk=ii+jj;\n    ll=ii*jj;"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "    return (kk,ll);\n}"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "body": [
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nint fun();\nint i;\nint main ()\n{\n  while (i);\n  {\n  fun();\n  main ();\n  }\n  printf(“Hello”);\n  return 0;\n}\nint fun ( )\n{\n  printf(“Hi”);\n}"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 3,
+     "body": [
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nint main ( );\n{\n  char str 1 []=”Hello”;\n  char str 2 []=”Hello”;\n  if(str1==str2)\n      printf(“Equal”);\n  else\n      printf(“unequal”)\n}"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 4,
+     "body": [
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nint main ( );\n{\n    int arr[5], i=0;\n    while(i<5)\n    arr[i]=++i;\n    for (i=0;i<5;i++)\n    printf(“%d”,arr[i]);\n    return 0;\n}"
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts :"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is need of functions ? Explain different methods to create user define function."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to calculate $a^b$ by using user define function."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to pass an integer number as an argument to a function and check whether that number is perfect or not, if it is then return 1 otherwise return 0."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by static memory allocation ? List the various disadvantages of static memory allocation."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to add two 1D arrays of unequal size into third array."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a recursive function to find sum of digits of a number."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain different types of storage classes in detail."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the difference between 1-D and 2-D array. Explain different initialization methods for 1-D array and 2-D array."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to find sum of each column of a matrix."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "ea4f25145140d888058d96ffd32eb53f2949d67758d4ebe140e280950a7e0f60"
+ }
+}

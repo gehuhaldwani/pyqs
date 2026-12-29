@@ -1,0 +1,474 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/python programming/end/tcs346_endsem_2024_dec.pdf",
+  "sha256": "d07dbf6320ebbf9289d7c9e386a6ad89ee3ca65c10dd5d1ab0057b17a0a9f7d4",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-346",
+  "subject": "Python Programming",
+  "course": "B.TECH CSE (AI/ML SPECIALIZATION)",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty). Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are various data types in Python? Explain the following inbuilt functions of Python with a piece of code:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "print()"
+        },
+        {
+         "label": "ii.",
+         "md": "input()"
+        },
+        {
+         "label": "iii.",
+         "md": "type()"
+        },
+        {
+         "label": "iv.",
+         "md": "id()"
+        },
+        {
+         "label": "v.",
+         "md": "len()"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Also explain membership and identity operators in Python along with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program in Python which contains two functions with the following criteria:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "First function accepts any number of positional arguments"
+        },
+        {
+         "label": "ii.",
+         "md": "Second function accepts any number of keyword arguments"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Write a Python program to calculate the sum of digits of a number. Additionally, explain lambda function."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "What do you mean by exception handling in Python? Explain the role of the following keywords through ZeroDivisionError:"
+        },
+        {
+         "label": "-",
+         "md": "try"
+        },
+        {
+         "label": "-",
+         "md": "except"
+        },
+        {
+         "label": "-",
+         "md": "finally"
+        },
+        {
+         "label": "-",
+         "md": "assert"
+        },
+        {
+         "label": "ii.",
+         "md": "Write a Python program to create a calculator module named **calculator.py** that performs the following operations:"
+        },
+        {
+         "label": "-",
+         "md": "Addition"
+        },
+        {
+         "label": "-",
+         "md": "Subtraction"
+        },
+        {
+         "label": "-",
+         "md": "Multiplication"
+        },
+        {
+         "label": "-",
+         "md": "Division"
+        },
+        {
+         "label": "-",
+         "md": "Exponentiation"
+        },
+        {
+         "label": "-",
+         "md": "Square root"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Then, write a main program to import and use this module."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by lists in Python? Explain slicing in brief with reference to lists with an example. Create a list by taking input from user and perform the following operations:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Reverse the created list"
+        },
+        {
+         "label": "ii.",
+         "md": "Delete the last element of the list"
+        },
+        {
+         "label": "iii.",
+         "md": "Add an element in the list at a specified index"
+        },
+        {
+         "label": "iv.",
+         "md": "Sort the list"
+        },
+        {
+         "label": "v.",
+         "md": "Delete all the elements of list"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Write a python program to show the usage of for loop to retrieve the elements of a dictionary. Also write a piece of Python code to check whether a key exists in the dictionary or not."
+        },
+        {
+         "label": "ii.",
+         "md": "Draw a comparative table stating five differences between tuples and dictionaries."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between the following modes of opening a file: r, w, and a? Explain with example. What happens if you try to open a file in write mode (w) but the file does not exist?"
+      },
+      {
+       "type": "text",
+       "md": "Write a python program to create a file, write into the same file and then print the file's content."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the main pillars of OOPS? State the significance of creation of objects and also state the consequence if we do not create an object of a class. Create a class student with the following attributes and methods:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Attributes: name, roll_num, marks"
+        },
+        {
+         "label": "ii.",
+         "md": "Methods: set() for assigning the values, get() for printing the values"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Also create an object and call the created methods through object."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by method overriding? How can we overcome it? Also explain operator overloading through '+' & 'len()'. State and explain types of inheritance with example?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Write a Python program that demonstrates the use of an interface to define a common structure for different classes. Implement an interface to represent a shape, and create two classes: Circle and Rectangle that implement the interface. Each class should have a method area() to compute the area of the shape."
+        },
+        {
+         "label": "ii.",
+         "md": "Describe encapsulation. What role does the access specifiers play in data hiding? Explain with supportive examples."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the NumPy library and how does it differ from Python lists? Create a NumPy array of shape (3, 4), filled with random integers between 0 and 100. Explain how NumPy handles missing data using NaN. Provide an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How does Pandas simplify data manipulation? What is a Pandas DataFrame, and how is it different from a Pandas Series? Explain how to merge two DataFrames using merge() and concat(). Demonstrate with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the significance of the following AI/ML libraries with respect to their features:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Matplotlib"
+        },
+        {
+         "label": "ii.",
+         "md": "Seaborn"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Data Science? Explain the significance of data cleaning. Additionally explain few techniques to clean data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain (with help of example) various methods to find the summary of data sets using statistics."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is meant by data visualization? Explain any two visualization techniques."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "cbf9d3eceb73072952898fb0ecfcd659692c9a155cf5bd5b8dad082182bcca82"
+ }
+}

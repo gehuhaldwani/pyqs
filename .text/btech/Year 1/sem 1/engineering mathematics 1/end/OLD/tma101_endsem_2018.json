@@ -1,0 +1,320 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/engineering mathematics 1/end/OLD/tma101_endsem_2018.pdf",
+  "sha256": "894b37dfe9c4be828b702f8098130fbef486ca2fadc08d5425910487bebc749e",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMA-101",
+  "subject": "Engineering Mathematics",
+  "course": "B. TECH. (NON-CS)",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Each question carries three Parts (a), (b), and (c). Attempt any *two* question of each Part.",
+  "Each Part carries **ten** marks. Total marks assigned to each question are **twenty**."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Eigen value and Eigen vector of the matrix. Find the Eigen value of the matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{pmatrix} 2 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find for what values of $\\lambda$ and $\\mu$ the system of linear equations $x + y + z = 6$, $x + 2y + 5z = 10$ and $2x + 3y + \\lambda z = \\mu$ has"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "a unique solution"
+        },
+        {
+         "label": "(ii)",
+         "md": "no solution"
+        },
+        {
+         "label": "(iii)",
+         "md": "infinite no solution"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A square matrix $A$ is defined by $A = \\begin{pmatrix} 1 & 2 & -2 \\\\ 1 & 2 & 1 \\\\ -1 & -1 & 0 \\end{pmatrix}$. Find the modal matrix $P$ and the resulting diagonal matrix $D$ of $A$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Leibnitz's theorem, and if $y = (x^2 - 1)^n$, prove that :"
+      },
+      {
+       "type": "text",
+       "md": "$(x^2 - 1)y_{n+2} + 2xy_{n+1} - n(n+1)y_n = 0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Cauchy's root test, and test for convergence of the series whose $n$th term is $\\frac{n^{n^2}}{(n+1)^{n^2}}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $z = f(x, y)$ is a homogeneous function of $x$ and $y$ of degree $n$, then :"
+      },
+      {
+       "type": "math",
+       "tex": "x^2 \\frac{\\partial^2 z}{\\partial x^2} + 2xy \\frac{\\partial^2 z}{\\partial x \\partial y} + y^2 \\frac{\\partial^2 z}{\\partial y^2} = n(n-1)z"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u^3 + v^3 = x + y$, $u^2 + v^2 = x^3 + y^3$, then prove that : $\\frac{\\partial(u, v)}{\\partial(x, y)} = \\frac{y^2 - x^2}{2uv(u - v)}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Divide 120 into three parts so that the sum of their products taken two at a time shall be maximum."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use the method of the Lagrange's multipliers to find the volume of the largest rectangular parallelepiped that can be inscribed in the ellipsoid $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} + \\frac{z^2}{c^2} = 1$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\oint \\bar{F} \\cdot dr$ where $\\bar{F} = x^2\\hat{i} + xy\\hat{j}$ and $C$ is the boundary of the square in the plane $z = 0$ and bounded by the lines $x = 0$, $y = 0$, $x = a$ and $y = a$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\oint \\bar{F} \\cdot dr$ by Stokes' Theorem, where $\\bar{F} = (x^2 + y^2)\\hat{i} - 2xy\\hat{j}$ and $C$ is the boundary of the rectangle $x = \\pm a$, $y = 0$ and $y = b$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that $\\operatorname{div}(\\operatorname{grad} r^n) = n(n+1)r^{n-2}$, where $r^2 = x^2 + y^2 + z^2$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find by double integration the whole area of the curve $a^2 x^2 = y^3(2a - y)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "To prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\Gamma m \\Gamma \\left(m + \\frac{1}{2}\\right) = \\frac{\\sqrt{\\pi}}{2^{2m-1}} \\Gamma 2m"
+      },
+      {
+       "type": "text",
+       "md": "where $m$ is positive."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Change the order of integration of :"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_0^a \\int_{\\sqrt{a^2-y^2}}^{y+a} f(x, y)\\, dx dy."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "802ed0cdb5eb33a9651e1ba1fbf4bc085f28a8dfc416cf5b81a4eae4bf9a4898"
+ }
+}

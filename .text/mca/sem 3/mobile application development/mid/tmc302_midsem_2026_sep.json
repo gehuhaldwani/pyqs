@@ -1,0 +1,499 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/mobile application development/mid/tmc302_midsem_2026_sep.pdf",
+  "sha256": "f657d58cd9327228f9d34a649cf6b2d09ef54f3e57a2164fd56dd8eb63d4aca2",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-302",
+  "subject": "Mobile Application Development",
+  "course": "MCA",
+  "semester": 3,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which layout would you use to arrange buttons vertically in an app?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "RelativeLayout"
+        },
+        {
+         "label": "ii.",
+         "md": "LinearLayout"
+        },
+        {
+         "label": "iii.",
+         "md": "FrameLayout"
+        },
+        {
+         "label": "iv.",
+         "md": "ConstraintLayout"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which component is most suitable for playing music in the background?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Activity"
+        },
+        {
+         "label": "ii.",
+         "md": "Service"
+        },
+        {
+         "label": "iii.",
+         "md": "Broadcast Receiver"
+        },
+        {
+         "label": "iv.",
+         "md": "Content Provider"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "To navigate from one screen to another, you use:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Intent"
+        },
+        {
+         "label": "ii.",
+         "md": "Fragment"
+        },
+        {
+         "label": "iii.",
+         "md": "Service"
+        },
+        {
+         "label": "iv.",
+         "md": "Adapter"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which type of Intent is used to open the phone dialer with a number?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Explicit Intent"
+        },
+        {
+         "label": "ii.",
+         "md": "Implicit Intent"
+        },
+        {
+         "label": "iii.",
+         "md": "Pending Intent"
+        },
+        {
+         "label": "iv.",
+         "md": "Service Intent"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which file defines the app’s permissions (like internet access)?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "build.gradle"
+        },
+        {
+         "label": "ii.",
+         "md": "AndroidManifest.xml"
+        },
+        {
+         "label": "iii.",
+         "md": "strings.xml"
+        },
+        {
+         "label": "iv.",
+         "md": "styles.xml"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "f",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which method is called when the user presses the Home button and the Activity goes into the background?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "onPause()"
+        },
+        {
+         "label": "ii.",
+         "md": "onStop()"
+        },
+        {
+         "label": "iii.",
+         "md": "onDestroy()"
+        },
+        {
+         "label": "iv.",
+         "md": "onResume()"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "g",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which Android tool is used to test apps on a virtual device?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Emulator"
+        },
+        {
+         "label": "ii.",
+         "md": "Simulator"
+        },
+        {
+         "label": "iii.",
+         "md": "Compiler"
+        },
+        {
+         "label": "iv.",
+         "md": "Debugger"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "h",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which Android component is triggered when an SMS is received?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Activity"
+        },
+        {
+         "label": "ii.",
+         "md": "Service"
+        },
+        {
+         "label": "iii.",
+         "md": "Broadcast Receiver"
+        },
+        {
+         "label": "iv.",
+         "md": "Content Provider"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ’s. Attempt any 5. Each question carries 1 mark."
+    }
+   ],
+   "attempt": 5,
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Android Operating System, its history, versions and major features. Also discuss the advantages of Android."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Android Architecture with a neat diagram. Describe the role of the major layers/components of Android architecture."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Android application components: Activity, Service, Broadcast Receiver and Content Provider. Give one suitable use of each."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the process of configuring the Android development environment. Discuss JDK, Android Studio, SDK, Gradle, AVD and Emulator."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "section": "C",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Activity Lifecycle with a suitable diagram. Describe the purpose of the major lifecycle callback methods."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Explicit and Implicit Intents? Differentiate between them and explain how Intents are used for linking activities."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain LinearLayout, RelativeLayout, AbsoluteLayout, TableLayout, FrameLayout and ScrollView. Compare their uses in Android UI design."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the basic Android Views TextView, EditText, Button, ImageView, RadioButton, RadioGroup and CheckBox. Also discuss the purpose of TimePicker and DatePicker."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "0d3799ec3aa15729d21ebfc4fa15c17d3d76f804a85598e8bb6a81ee24b2f3cd"
+ }
+}

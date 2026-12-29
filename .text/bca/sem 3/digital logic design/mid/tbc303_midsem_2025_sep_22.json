@@ -1,0 +1,277 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/digital logic design/mid/tbc303_midsem_2025_sep_22.pdf",
+  "sha256": "3417f3f89932939aa62fd5acc09e4e67010934e14541dc129ec0b2d0e6dea547",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TBC-303",
+  "subject": "Digital Logic Design",
+  "course": "Bachelor of Computer Applications",
+  "semester": null,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": 22,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform following conversions"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(110101)_2 \\rightarrow (\\quad)_{10}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(737)_8 \\rightarrow (\\quad)_2$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(CF3)_{16} \\rightarrow (\\quad)_8$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(245)_{10} \\rightarrow (\\quad)_{16}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the subtraction $(110011)_2-(101001)_2$ using 2’s complement method and verify the result using direct binary subtraction."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the Boolean expression using theorems only"
+      },
+      {
+       "type": "math",
+       "tex": "Y=AB+ABCD'+ABC'+ABC'D'"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Express the following function in canonical SOP and POS form"
+      },
+      {
+       "type": "math",
+       "tex": "Y=A+B'C"
+      },
+      {
+       "type": "math",
+       "tex": "Y=(A+B)(A+C')"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Represent the decimal number 130 in BCD and Gray code. Verify that the Gray code is known as unit distance code."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the following Boolean function using K-map method:"
+      },
+      {
+       "type": "math",
+       "tex": "F(A,B,C,D)=\\Sigma m(0,2,3,8,10,11,12,14)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove NAND is a universal gate by implementing all basic gates using only NAND gate."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use K-map to minimize:"
+      },
+      {
+       "type": "math",
+       "tex": "F(A,B,C,D)=\\pi M(1,2,3,7,8,9,11,15)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Realize the following Boolean expression using only NAND gates:"
+      },
+      {
+       "type": "math",
+       "tex": "F(A,B,C)=AB'+A'C."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove Demorgan’s theorem with the help of truth tables."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "151e87d4ddedc93c36ea9253565b5ee7a550a4b73db865174870f7ab35b70d6d"
+ }
+}

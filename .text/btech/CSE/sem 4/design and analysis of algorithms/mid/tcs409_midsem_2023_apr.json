@@ -1,0 +1,232 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/design and analysis of algorithms/mid/tcs409_midsem_2023_apr.pdf",
+  "sha256": "cc206527b60aaf7740da7a0c72cf788b5c0d00d7650784b22d252b9cc355a342",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TCS-409",
+  "subject": "Design and analysis of Algorithm",
+  "course": "B.Tech (CSE)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION APRIL 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "90 Minutes",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the subs questions.",
+  "Each questions carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following recurrence relation: -"
+      },
+      {
+       "type": "math",
+       "tex": "T(n) = T(\\sqrt{n}) + \\log(n)"
+      },
+      {
+       "type": "math",
+       "tex": "T(1) = 1"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the pseudo-code to find $a^n$, i.e., a raise to the power n in $\\log(n)$ time complexity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove mathematically after writing the pseudo-code that complexity of Quick sort is $O(n*\\log(n))$ in average case."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and show how Quick sort will work on the following array of numbers if we take last element as pivot. Show only iteration after partition method (No need to show each step of partition)."
+      },
+      {
+       "type": "text",
+       "md": "36, 2, 9, 20, 17, 15, 30, 29, 1."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write build-heap pseudo code. Show how build-heap takes $O(n)$ time. Build-heap uses to convert any given array to heap (min/max)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a heap in form of array, write pseudo code to sort the array using heap sort."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare bubble, insertion, and selection sort on the basis of number of swaps and time and space complexity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the recursive code for finding $n^{th}$ Fibonacci and find the time and space complexity of the algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write pseudo code for binary search. What are the strength and limitations of binary search?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given 5 integers say A, B, C, D, and E which represents the cubic equation $Ax^3 + Bx^2 + Cx + D = E$, the task is to find the integral solution for this equation. How will you find the value of x. (Only explanation, no code is required)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "350ace3dc28587e4bfcf5bb9c526b51b8a9fe8a2e239761e7e561273e012af28"
+ }
+}

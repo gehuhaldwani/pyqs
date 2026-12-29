@@ -1,0 +1,346 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 4/microprocessor/end/tbc402_endsem_2024_jun.pdf",
+  "sha256": "ff1fcf05b3e684611b36844db55f8601a482bd78b9c0cb9d8917a397973eb564",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TBC-402",
+  "subject": "Microprocessor",
+  "course": "BCA",
+  "semester": 1,
+  "title": "End Semoster Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hour’s",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory.",
+  "Answer any two sub questions among a, b, and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the microprocessor and discuss the evolution of INTEL microprocessors."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the neat diagram of internal architecture of the 8085 microprocessor."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "List and explain all Interrupt signals of 8085 microprocessor."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the flag registers of 8085 microprocessor."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Memory Mapped I/O"
+        },
+        {
+         "label": "(ii)",
+         "md": "Peripheral I/O"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Calculate the address range of RAM size 16 kB and 32 kB interfaced with microprocessor 8085."
+        },
+        {
+         "label": "(ii)",
+         "md": "Calculate the execution time required for the instruction MVI A, 32H in microprocessor 8085, if the clock frequency is 2Mhz."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the control word of 8255 if,"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "All A, B, C ports are outputs and port A and B are in mode 0."
+        },
+        {
+         "label": "(ii)",
+         "md": "All A, B, C ports are inputs and port A and B are in mode 0."
+        },
+        {
+         "label": "(iii)",
+         "md": "PA=Output, PB=Input, PCH=Output, PCL=Input and port A and B are in mode 1."
+        },
+        {
+         "label": "(iv)",
+         "md": "PA=Input, PB=Output, PCH=Input, PCL=Output and port A and B are in mode 0."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by DMA? Draw and discuss internal block diagram of DMA controller."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain internal block diagram of programmable interval timer and explain its modes of operation in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain all the addressing modes in 8085 with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following 8085 instructions with suitable example."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "STA & LDA"
+        },
+        {
+         "label": "2.",
+         "md": "ADD & SUB"
+        },
+        {
+         "label": "3.",
+         "md": "CMP & CPI"
+        },
+        {
+         "label": "4.",
+         "md": "JMP & JNC"
+        },
+        {
+         "label": "5.",
+         "md": "HLT & NOP"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write an 8085-assembly language program and draw flowchart to add two 8- bit numbers (with and without carry) and store 8-bit result in register C."
+        },
+        {
+         "label": "(ii)",
+         "md": "Write an 8085-assembly language program and draw flowchart to swap the content of memory location 3000H & 3051H."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Sketch the architecture of the 8051 microcontroller and describe its features and applications."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the pin diagram of 8051 and explain its all-ports pins (P0-P3)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "How many types of interrupts in 8051 and explain the steps in executing an interrupt."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "95d687ac1028616dfc54d97f4e1610d9db00bb86ee8240cbac6e31f0c041cc61"
+ }
+}

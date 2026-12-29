@@ -1,0 +1,548 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/cbnst/mid/OLD/tcs401_midsem_2014.pdf",
+  "sha256": "0129c91bc0553d46bdaa3c7e9e048103aa405c7a905cd527e51eb9649e61eeee",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-401",
+  "subject": "Computer Based Numerical and Statistical Techniques",
+  "course": "B. Tech. (CS)",
+  "semester": 4,
+  "title": "Mid Semester EXAMINATION, 2014",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2014,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Two Hours",
+  "marks": 60
+ },
+ "instructions": [
+  "This question paper contains two Sections : Section A and Section B.",
+  "Answer all questions in Section A by choosing the correct option from multiple choices. Each question carries 2 marks.",
+  "Answer any four questions from Section B. Each question carries 12 marks."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "printedMarks": "2 each",
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "printedMarks": "12 (6+6) each",
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any four of the following questions."
+    }
+   ],
+   "attempt": 4
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt all multiple choice questions, choosing the correct option."
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(i)",
+       "md": "If a number is correct to $n$ significant digits, then the relative error is :"
+      },
+      {
+       "label": "(a)",
+       "md": "$\\frac{1}{2} 10^n$"
+      },
+      {
+       "label": "(b)",
+       "md": "$\\frac{1}{2} 10^{n-1}$"
+      },
+      {
+       "label": "(c)",
+       "md": "$\\le \\frac{1}{2} 10^{-n}$"
+      },
+      {
+       "label": "(d)",
+       "md": "$< \\frac{1}{2} 10^{n-1}$"
+      },
+      {
+       "label": "(ii)",
+       "md": "The iterative formula to find $\\sqrt{\\text{N}}$ is :"
+      },
+      {
+       "label": "(a)",
+       "md": "$x_{n+1} = x_n (2 - \\text{N} x_n)$"
+      },
+      {
+       "label": "(b)",
+       "md": "$x_{n+1} = x_n (2 + \\text{N} x_n)$"
+      },
+      {
+       "label": "(c)",
+       "md": "$x_{n+1} = \\frac{1}{2} \\left( x_n + \\frac{\\text{N}}{x_n} \\right)$"
+      },
+      {
+       "label": "(d)",
+       "md": "None of these"
+      },
+      {
+       "label": "(iii)",
+       "md": "The equation $x^7 - 3 x^4 + 2 x^3 - 1 = 0$ has :"
+      },
+      {
+       "label": "(a)",
+       "md": "Four positive roots"
+      },
+      {
+       "label": "(b)",
+       "md": "Three positive and four negative roots"
+      },
+      {
+       "label": "(c)",
+       "md": "Three positive and four imaginary roots"
+      },
+      {
+       "label": "(d)",
+       "md": "None of these"
+      },
+      {
+       "label": "(iv)",
+       "md": "The relation between the operator $\\delta$ and E is :"
+      },
+      {
+       "label": "(a)",
+       "md": "$\\delta = \\text{E}^{\\frac{1}{2}} - \\text{E}^{-\\frac{1}{2}}$"
+      },
+      {
+       "label": "(b)",
+       "md": "$\\delta = \\text{E}^{\\frac{1}{2}} + \\text{E}^{-\\frac{1}{2}}$"
+      },
+      {
+       "label": "(c)",
+       "md": "$\\delta^2 = \\text{E}^{\\frac{1}{2}} - \\text{E}^{-\\frac{1}{2}}$"
+      },
+      {
+       "label": "(d)",
+       "md": "None of these"
+      },
+      {
+       "label": "(v)",
+       "md": "The value of $\\Delta^2 (ab^x)$ is :"
+      },
+      {
+       "label": "(a)",
+       "md": "$a(b - 1)b^x$"
+      },
+      {
+       "label": "(b)",
+       "md": "$a^2(b - 1)b^x$"
+      },
+      {
+       "label": "(c)",
+       "md": "$a(b - 1)^2 b^x$"
+      },
+      {
+       "label": "(d)",
+       "md": "None of these"
+      },
+      {
+       "label": "(vi)",
+       "md": "The rate of convergence of Newton-Raphson method is :"
+      },
+      {
+       "label": "(a)",
+       "md": "2"
+      },
+      {
+       "label": "(b)",
+       "md": "1.316"
+      },
+      {
+       "label": "(c)",
+       "md": "1.6"
+      },
+      {
+       "label": "(d)",
+       "md": "None of these"
+      }
+     ]
+    }
+   ],
+   "marks": 12
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using iteration method, find a root of the equation $x^3 + x^2 - 1 = 0$ correct to four decimal places."
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\mu^2 = \\frac{\\delta^2}{4} + 1"
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "body": [],
+   "marks": 12
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Stirling formula to evaluate $f(1.22)$ given :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$f(x)$"
+       ],
+       "rows": [
+        [
+         "1.0",
+         "8.403"
+        ],
+        [
+         "1.1",
+         "8.781"
+        ],
+        [
+         "1.2",
+         "9.129"
+        ],
+        [
+         "1.3",
+         "9.451"
+        ]
+       ]
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the value of $(48)^{\\frac{1}{3}}$, correct to three decimal places by Newton-Raphson method."
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "body": [],
+   "marks": 12
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Newton-divided difference formula to calculate $f(x)$ from the following table :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$f(x)$"
+       ],
+       "rows": [
+        [
+         "0",
+         "1"
+        ],
+        [
+         "1",
+         "14"
+        ],
+        [
+         "2",
+         "15"
+        ],
+        [
+         "4",
+         "5"
+        ],
+        [
+         "5",
+         "6"
+        ],
+        [
+         "6",
+         "19"
+        ]
+       ]
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the missing values in the following table :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$y$"
+       ],
+       "rows": [
+        [
+         "45",
+         "3"
+        ],
+        [
+         "50",
+         "—"
+        ],
+        [
+         "55",
+         "2"
+        ],
+        [
+         "60",
+         "—"
+        ],
+        [
+         "65",
+         "$-2.4$"
+        ]
+       ]
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "body": [],
+   "marks": 12
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the absolute error if the number $X = .00545828$ is :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Truncated to three decimal digits"
+        },
+        {
+         "label": "(ii)",
+         "md": "Rounded off to three decimal digits"
+        }
+       ]
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "The function $f(x) = \\cos x$ can be expanded as :"
+      },
+      {
+       "type": "math",
+       "tex": "\\cos x = 1 - \\frac{x^2}{2!} + \\frac{x^4}{4!} - \\frac{x^6}{6!} + \\dots"
+      },
+      {
+       "type": "text",
+       "md": "Compute the number of terms required to estimate $\\cos \\left(\\frac{\\pi}{4}\\right)$ so that the result is correct to at least two significant digits."
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "body": [],
+   "marks": 12
+  },
+  {
+   "no": "6",
+   "page": 4,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Lagrange's formula to evaluate the value of $f(4)$ given :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$f(x)$"
+       ],
+       "rows": [
+        [
+         "0",
+         "$-4$"
+        ],
+        [
+         "2",
+         "2"
+        ],
+        [
+         "3",
+         "14"
+        ],
+        [
+         "6",
+         "158"
+        ]
+       ]
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u = \\frac{4 x^2 y^3}{z^4}$ and errors in $x, y, z$ be $0.001$, compute the relative maximum error in $u$ when $x = y = z = 1$."
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "body": [],
+   "marks": 12
+  },
+  {
+   "no": "7",
+   "page": 4,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "From the following table, evaluate $f(3.8)$ using Newton backward Interpolartion formula :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$f(x)$"
+       ],
+       "rows": [
+        [
+         "0",
+         "1.00"
+        ],
+        [
+         "1",
+         "1.50"
+        ],
+        [
+         "2",
+         "2.20"
+        ],
+        [
+         "3",
+         "3.10"
+        ],
+        [
+         "4",
+         "4.60"
+        ]
+       ]
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the root of the equation $x^3 - 5x - 7 = 0$ which lies between 2 and 3 by the method of false position."
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "body": [],
+   "marks": 12
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "a15faa1c52efc7ac38679e9330ba29f27910b6c8083c6383d67d9979f2cd88bf"
+ }
+}

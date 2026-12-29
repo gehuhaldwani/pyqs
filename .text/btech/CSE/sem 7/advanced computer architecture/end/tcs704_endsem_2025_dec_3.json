@@ -1,0 +1,301 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/advanced computer architecture/end/tcs704_endsem_2025_dec_3.pdf",
+  "sha256": "51357b4b310c324479606041fe9fea00d6b81ec521d80a45e3beab06ef06d6eb",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-704",
+  "subject": "Advanced Computer Architecture",
+  "course": "B.Tech",
+  "semester": 7,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": 3,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Moore's Law. Discuss how technology scaling has influenced processor performance, power consumption, and fabrication yield over the last two decades."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the Iron Law of Performance? Using a numerical example, show how CPI, Instruction Count, and Clock Cycle Time determine system performance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO5",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A company plans to upgrade from a single-core processor to a multi-core processor for its data analytics workload. Analyze the performance improvement using Amdahl's Law, assuming 75% parallel portion and 4 processors. Also discuss the limitations of relying solely on Amdahl's Law for real systems."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the principles of locality (temporal & spatial). How do these principles influence the design of cache memory hierarchy?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe different cache organizations (direct-mapped, fully associative, set associative). Compare their hit rate, access time, and complexity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO5",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Your program suffers high cache miss rates. Recommend three cache optimization techniques (such as blocking, prefetching, write strategies, replacement strategies) and justify how each technique reduces miss penalty or miss rate."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the classic five-stage RISC pipeline with a neat diagram. Describe the role of each stage."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss data hazards (RAW, WAR, WAW) and structural hazards in pipelining. Suggest methods to reduce or eliminate pipeline hazards."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a pipelined CPU where branch instructions cause frequent pipeline stalls. Propose methods (such as forwarding, hazard detection, branch handling techniques) to reduce these stalls. Explain how each method improves pipeline performance."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is branch prediction? Explain direction predictors and hierarchical predictors with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Instruction Level Parallelism (ILP). Explain RAW and WAW dependencies and how compiler or hardware techniques can overcome these limitations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Your processor frequently mispredicts conditional branches in a loop-heavy program. Discuss how if-conversion, conditional move, and advanced branch predictors can reduce mispredictions and improve performance."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the taxonomy of parallel architectures. Compare centralized shared-memory and distributed shared-memory systems with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss message-passing architecture. Compare message passing with shared-memory communication in terms of speed, programmability, and scalability."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A scientific computing application must run on a cluster. Recommend whether a distributed shared-memory or message-passing architecture is more suitable. Justify your selection considering communication overhead, cost, and scalability."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "7733b4280091f09902fcd03eae5e7dc624a2a17083ac52722668901d161c476e"
+ }
+}

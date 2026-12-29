@@ -1,0 +1,629 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/python programming/end/tcs346_endsem_2025_dec.pdf",
+  "sha256": "e0453dbad97d8fe9b53b43a391f3ff4a0d9b37081631d60c386a8d06279aaf25",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-346",
+  "subject": "Python Programming",
+  "course": "B.Tech CSE",
+  "semester": 3,
+  "title": "End (Odd) Semester Theory Examination- Nov-Dec 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question are 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a Python module named stringutils.py containing the following functions:"
+      },
+      {
+       "type": "text",
+       "md": "count_words() – Returns the count of words in a given string."
+      },
+      {
+       "type": "text",
+       "md": "reverse_string() – Returns the reversed version of the input string."
+      },
+      {
+       "type": "text",
+       "md": "Import this module in another Python file and call all functions. Also implement exception handling to manage invalid inputs."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following types of Python function arguments with suitable examples:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Positional Arguments"
+        },
+        {
+         "label": "-",
+         "md": "Keyword Arguments"
+        },
+        {
+         "label": "-",
+         "md": "Default Arguments"
+        },
+        {
+         "label": "-",
+         "md": "Arbitrary Arguments (*args and **kwargs)"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Also explain different forms of return statements in Python."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Differentiate between break and continue statements with appropriate examples."
+        },
+        {
+         "label": "ii)",
+         "md": "Write a Python program to read a paragraph from the user and perform the following operations:"
+        },
+        {
+         "label": "-",
+         "md": "Count total consonants"
+        },
+        {
+         "label": "-",
+         "md": "Count uppercase and lowercase letters"
+        },
+        {
+         "label": "-",
+         "md": "Convert the entire paragraph into lowercase."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain strings, lists and tuples in Python with appropriate examples. Compare them in terms of:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Mutability"
+        },
+        {
+         "label": "-",
+         "md": "Ordering"
+        },
+        {
+         "label": "-",
+         "md": "Indexing"
+        },
+        {
+         "label": "-",
+         "md": "Functions supported (Provide two built-in functions for each)."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to read a text file and:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Identify the longest word and shortest word."
+        },
+        {
+         "label": "(ii)",
+         "md": "Save both results into a new output file."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Also explain the role of open(), read(), write(), and close() in file handling."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python program that:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Takes a list of integers from the user."
+        },
+        {
+         "label": "(ii)",
+         "md": "Computes the square of each number using lambda function."
+        },
+        {
+         "label": "(iii)",
+         "md": "Sorts the list in ascending order."
+        },
+        {
+         "label": "(iv)",
+         "md": "Removes numbers less than 10."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the concept of encapsulation in Python. Explain how public and private members are defined and accessed. Provide an appropriate Python example that demonstrates how private attributes can be accessed within a class."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a program for a library system. Create a base class Book with attributes:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Title"
+        },
+        {
+         "label": "-",
+         "md": "Author"
+        },
+        {
+         "label": "-",
+         "md": "price"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Include a method calculate_total(qty) to compute the total cost."
+      },
+      {
+       "type": "text",
+       "md": "Create subclasses EBook and PrintedBook with the following conditions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "EBooks get a 10% discount."
+        },
+        {
+         "label": "2.",
+         "md": "Printed books include an additional ₹50 printing charge per unit."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Demonstrate polymorphism using calculate_total()."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A bank wants to create a program to manage different customer accounts using inheritance."
+      },
+      {
+       "type": "text",
+       "md": "Base Class – Account"
+      },
+      {
+       "type": "text",
+       "md": "Attributes: account_number, holder_name, balance"
+      },
+      {
+       "type": "text",
+       "md": "Methods:"
+      },
+      {
+       "type": "text",
+       "md": "deposit(amount) – Add money to the account"
+      },
+      {
+       "type": "text",
+       "md": "withdraw(amount) – Deduct money if balance is sufficient"
+      },
+      {
+       "type": "text",
+       "md": "show_balance() – Display current account balance"
+      },
+      {
+       "type": "text",
+       "md": "Derived Class – SavingsAccount"
+      },
+      {
+       "type": "text",
+       "md": "Additional Attribute: interest_rate"
+      },
+      {
+       "type": "text",
+       "md": "Method:"
+      },
+      {
+       "type": "text",
+       "md": "add_interest() – Calculate interest using interest_rate and add it to the balance"
+      },
+      {
+       "type": "text",
+       "md": "Write a Python program that:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Creates an object of SavingsAccount."
+        },
+        {
+         "label": "(ii)",
+         "md": "Performs deposit and withdrawal operations."
+        },
+        {
+         "label": "(iii)",
+         "md": "Adds interest using the method in SavingsAccount.."
+        },
+        {
+         "label": "(iv)",
+         "md": "Displays the updated balance after each operation."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using NumPy, develop a python program that:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Creates a 3×3 matrix"
+        },
+        {
+         "label": "(ii)",
+         "md": "Displays its data type, size, and number of dimensions"
+        },
+        {
+         "label": "(iii)",
+         "md": "Performs slicing on middle row"
+        },
+        {
+         "label": "(iv)",
+         "md": "Computes element-wise multiplication by 2"
+        },
+        {
+         "label": "(v)",
+         "md": "Flattens the array into a 1-D vector"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Python program using Pandas to:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Create a DataFrame with StudentID, Course, and Marks for 5 students"
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the total number of students enrolled."
+        },
+        {
+         "label": "(iii)",
+         "md": "Find maximum marks per course."
+        },
+        {
+         "label": "(iv)",
+         "md": "Join with another DataFrame containing StudentID and AttendancePercentage."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict output of the code snippets given below."
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "data = [3, 7]\ndata.insert(1, [9, 8])\ndata += [10, 11]\nprint(data)"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "t = (\"A\", \"B\", \"C\", \"D\", \"E\")\nprint(t[0:3])\nprint(t[-4:-1])\nprint(t[::-1])"
+      },
+      {
+       "type": "text",
+       "md": "(iii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "import numpy as np\narr = np.array([2, 4, 6, 8, 10])\nprint(arr + 3)\nprint(arr[1:4])"
+      },
+      {
+       "type": "text",
+       "md": "(iv)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "import pandas as pd\ndf = pd.DataFrame([1, 2, 3, 4])\nf = lambda x: x**3\nprint(f(df))"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Exploratory Data Analysis (EDA). Discuss why EDA is important and describe its major steps in detail. Write a Python program using Seaborn to plot a histogram for the Age column of a sample dataset containing CustomerID, Age and AnnualIncome."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of a diagram, explain the key parts of a boxplot. How does a boxplot help in identifying outliers?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a dataset with columns CustomerID, Gender, Age, Income, and PurchaseAmount. Write a Python program to:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Replace missing Income values using median imputation."
+        },
+        {
+         "label": "(ii)",
+         "md": "Remove rows having missing values."
+        },
+        {
+         "label": "(iii)",
+         "md": "Compute correlation between Income and PurchaseAmount and interpret it."
+        },
+        {
+         "label": "(iv)",
+         "md": "Display all customers with PurchaseAmount > 500."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "page 3 has a paper heading of its own, so this PDF may hold more than one paper"
+  ],
+  "digest": "899a09ea2145a4e96892572725ae1235e5129bcc4b568eec8ce21e2c6e1fcb2d"
+ }
+}

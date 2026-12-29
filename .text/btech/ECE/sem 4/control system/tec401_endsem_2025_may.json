@@ -1,0 +1,298 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 4/control system/tec401_endsem_2025_may.pdf",
+  "sha256": "aa246f1f49630f7bca9731ddcfd0e4b864aac3bea445acb32bbd3043f94e236a",
+  "pages": 2
+ },
+ "paper": {
+  "code": "",
+  "subject": "Control system",
+  "course": null,
+  "semester": null,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain control system components using block diagram of feedback control system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between open loop and closed loop system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw signal flow graph for the following set of simultaneous equations and determine its transfer function using Mason's Gain Formula"
+      },
+      {
+       "type": "math",
+       "tex": "X_2 = 6X_1 + 5X_2"
+      },
+      {
+       "type": "math",
+       "tex": "X_3 = 2X_1 + 3X_2 + 4X_3"
+      },
+      {
+       "type": "math",
+       "tex": "X_4 = X_2 + 7X_3"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Check the following system for its linearity and time variance"
+      },
+      {
+       "type": "math",
+       "tex": "Y(t) = 3x(t) + 6x(t-1)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A second-order system has the transfer function $G(s) = 25/(s^2 + 6s + 25)$. Determine the rise time and peak time."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are static error coefficients? Explain Kp, Kv, and Ka."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Routh-Hurwitz criterion, determine the stability of a system with characteristic equation"
+      },
+      {
+       "type": "math",
+       "tex": "s^4 + 2s^3 + 3s^2 + 4s + 5 = 0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Sketch the (i) polar plot (ii) root locus plot of a system with $G(s) = 10/(s+1)(s+2)$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on (i) Lead compensators (ii) static error coefficients"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive formulae for rise time and settling time in an under damped unit step response of a second order system"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A unity feedback system has $G(s) = 10/(s(s+2))$. Calculate the steady state error for a unit ramp input."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive controller function and describe the working of PID controllers."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5",
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive and explain the state-space model for a second order system"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define state variable representation and list its advantages."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following transfer function into state space model:"
+      },
+      {
+       "type": "math",
+       "tex": "G(s) = (2s + 3)/(s^2 + 4s + 5)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [
+   "printed code  does not match the file name"
+  ],
+  "digest": "1bfed3e6b1d450b90b1161fc03fe301789c69b4ec78f7342dff07968efad4f2f"
+ }
+}

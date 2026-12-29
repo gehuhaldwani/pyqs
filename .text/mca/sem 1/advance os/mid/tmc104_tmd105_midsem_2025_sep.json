@@ -1,0 +1,358 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/advance os/mid/tmc104_tmd105_midsem_2025_sep.pdf",
+  "sha256": "ce5d91820ac60db2e186709127f15780b97f2ee8a504811afa46ae838eddc7d4",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-104/TMD-105",
+  "subject": "Advance Operating System",
+  "course": "MCA",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between kernel and shell. Explain their roles in operating system design."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain files and file systems. Discuss different types of file organization and access methods."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a)",
+         "md": "Domain of Protection"
+        },
+        {
+         "label": "b)",
+         "md": "Access Control"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following Processes:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival Time",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "8"
+        ],
+        [
+         "P2",
+         "1",
+         "4"
+        ],
+        [
+         "P3",
+         "2",
+         "9"
+        ],
+        [
+         "P4",
+         "3",
+         "5"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Using FCFS algorithm, Prepare the Gantt chart."
+        },
+        {
+         "label": "-",
+         "md": "Calculate Turnaround Time (TAT), Waiting Time (WT), and their averages."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Single-level and multi-level directories"
+        },
+        {
+         "label": "ii)",
+         "md": "Disk fragmentation and management techniques"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is starvation in SJF? Suggest a method / Algorithm to overcome it."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a detailed note on SVR3 scheduling algorithms and their importance in modern systems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following processes waiting for CPU. Now using Round Robin Scheduling, where processes are given, AT and BT is also given then with Time Quantum of 2 ms then find the following terms :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival Time",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "5"
+        ],
+        [
+         "P2",
+         "1",
+         "4"
+        ],
+        [
+         "P3",
+         "2",
+         "6"
+        ],
+        [
+         "P4",
+         "3",
+         "3"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Prepare the Gantt chart."
+        },
+        {
+         "label": "-",
+         "md": "Calculate WT, TAT, and Response Time for each process."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with examples how CPU scheduling affects system performance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare Round Robin with FCFS and SJF in terms of:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Fairness"
+        },
+        {
+         "label": "-",
+         "md": "Throughput"
+        },
+        {
+         "label": "-",
+         "md": "Average waiting time"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "81f8d73222e356768c45e56ef22fbdb915ad89df82fc23f3368bb3d4016ba927"
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/mid/tcs101_midsem_2023_jan.pdf",
+  "sha256": "243575ef4a969f6538bed80c8f4aeb270ed586940febecd54edbfb4b9445f468",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamentals of Computers and Introduction to Programming",
+  "course": "B. TECH. (CSE)",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the generations of computers taking into account the parameters such as size, speed, performance and application areas when comparing with its prior generations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain with a neat diagram the memory hierarchy by considering the factors such as the capacity, access time, performance and cost per bit."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the Von Neumann Architecture of a computer system with a neat diagram. Briefly discuss the working of any two input and output devices used in a computer system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Elaborate on the categories of software supported by a computer system with examples for each. Anit-virus, Data Backup, File Management Software, Compression Tool are which category of software ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "A recording studio generates a data of 72 TB of data in 8 hours per day. Calculate the rate of recording data and express in GB/sec ?"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Assume $1\\text{ kB} = 1000$ bytes for calculation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are C tokens ? Explain AND, OR and Complement operation using bitwise operators with an illustration for each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss explicit and implicit type conversion. In the given snippet of code below, explain the type of conversion."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "float var = 11.0/3;\nprintf(\"var =%0.2f\", var);"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "List the characteristics of a good algorithm. Write an algorithm to find and display whether the year accepted from the user is a leap year or not. Ensure a constraint : year > = 1900 and less than < = 9999."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Bogilal likes to buy N cartons of mangoes from a fruit seller. If the fruit seller had Q Kgs of mangoes and each carton can hold 50 Kgs of mangoes, Cost per Kgs is ₹ 60, then find the total amount paid by"
+      },
+      {
+       "type": "text",
+       "md": "Bogilal in Rupees to the fruit seller and also the cost of inventory (balance managoes worth left) with the fruitseller. Draw a flowchart for the same."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "With a neat diagram elaborate on the life cycle of a C program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give the valid C expression for the following sub-parts from (i) to (v) :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A = \\frac{6x + 2y}{a - b}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$B = \\sqrt{s(s - a)(s - b)(s - c)}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$\\text{Desc} = \\sqrt{b^2 - 4ac}$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$x^{35} + y^{15}$"
+        },
+        {
+         "label": "(v)",
+         "md": "$C = \\log(x + y)$"
+        },
+        {
+         "label": "(vi)",
+         "md": "Predict the final values of x and y :"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int M = -7, N = -2;\nM = (--N) - (M--);\nN = (3 * M--) + (N/3) + 10;\nprintf(\"M=%d M=%d\", M, N);"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "1e669d441a1aebdff616560c38b69fa3397974ba463763f569715116b42b730c"
+ }
+}

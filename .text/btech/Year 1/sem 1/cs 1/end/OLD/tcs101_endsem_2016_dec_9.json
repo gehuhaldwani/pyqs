@@ -1,0 +1,433 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/end/OLD/tcs101_endsem_2016_dec_9.pdf",
+  "sha256": "e8df9277136b545ed468d78f4650c9aab21b0623a3d3b94ac3b298ff7d30a457",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamental of Computer and Introduction to 'c' Programming",
+  "course": "B. Tech. (All Branches)",
+  "semester": 1,
+  "title": "End Semester EXAMINATION, 2016",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2016,
+  "month": "dec",
+  "day": 9,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "2×5=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(11011.001)_2 = (\\ )_{10}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(\\text{A}4\\text{D}31)_{16} = (\\ )_{10}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(237.25)_8 = (\\ )_{10}$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(734)_8 = (\\ )_{16}$"
+        },
+        {
+         "label": "(v)",
+         "md": "$(125.34)_{10} = (\\ )_3$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to find smallest four numbers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to input number of days and convert it into year, month, week and days. Consider : 1 year = 365 days, 1 month = 30 days, 1 week = 7 days"
+      },
+      {
+       "type": "text",
+       "md": "Example :"
+      },
+      {
+       "type": "text",
+       "md": "Input (Number of Days) : 500"
+      },
+      {
+       "type": "text",
+       "md": "Output : 1 Year, 4 Months, 2Weeks, 1 Day."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the role of input device in computer system ? List various input devices. Explain working of keyboard. Also explain various keys of keyboard."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to count first $n$ odd numbers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Input a number and write a menu driven program in 'C' to perform the following operations using switch case :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Check whether inputted number is Even or Odd."
+        },
+        {
+         "label": "(ii)",
+         "md": "Check whether inputted number is Positive, Negative or Zero."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Operating System ? What are the various functions of Operating System ? Differentiate GUI *vs.* CUI."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain various Looping Construct in 'C' with example. What do you mean by Entry Controlled Loop and Exit Controlled Loop ? Explain with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a 'C' program to generate the following pattern :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "1\n1 2\n1 2 3\n1 2 3 4\n1 2 3 4 5"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Computer Network ? Explain various types of network and topologies. Differentiate Internet and Intranet."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "2½×4=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Find output of the following codes :"
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int main( )\n{\n  int n = 15, sum = 0;"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "  for (; ;)\n  {\n    sum + = n;\n    if(sum > 100)\n      break;\n    printf(\"%d\", sum);\n  }\n  return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int main( )\n{\n  int i = 1;\n  while(i < 10)\n  {\n    if (i == 3)\n      continue;\n    printf(\"%d\", i);\n    i ++;\n  }\n  return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int main( )\n{\n  char ch = 'A';\n  switch(ch)\n  {\n    case 'A';\n    case 'B': ch++;\n    case 'C': ch++;\n  }\n  printf(\"%d\", ch);\n  return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iv)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int main( )\n{\n  int a = 0;\n  if (a = 0)\n    printf(\"Good Morning\");\n  else\n    printf(\"Good Night\");\n  return 0;\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a 'C' program to input a multi digit number and print it into words :"
+      },
+      {
+       "type": "text",
+       "md": "Example :"
+      },
+      {
+       "type": "text",
+       "md": "Input : 157"
+      },
+      {
+       "type": "text",
+       "md": "Output : One Five Seven"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain memory hierarchy. Compare Primary and Secondary memory. Explain, how read/write operation in performed in optical disk."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain ternary and bitwise operator. (4)"
+        },
+        {
+         "label": "(ii)",
+         "md": "(3)"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int main( )\n{\n  int a, b, c, d;\n  a=b=c=d=4;\n  a*=b+1;\n  c+=d*=3;\n  printf(\"%d%d\", a, c);\n  return 0;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(iii)",
+         "md": "(3)"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int main( )\n{\n  int x, y, z, k=10;\n  k + = (x=5, y=x+2, z=x+y);\n  printf(\"%d %d %d %d\", x, y, z, k);\n  return 0;\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a 'C' program to calculate sum of the following series :"
+      },
+      {
+       "type": "text",
+       "md": "$1! + 2! + 3! + 4! + 5! + \\dots\\dots\\dots \\text{ upto } n!$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "d7afd7ea5955977b9d06f213295623d12b0d3058c2552a0e0b015bf5f53195d3"
+ }
+}

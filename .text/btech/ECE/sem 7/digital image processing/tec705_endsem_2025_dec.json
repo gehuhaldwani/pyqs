@@ -1,0 +1,313 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 7/digital image processing/tec705_endsem_2025_dec.pdf",
+  "sha256": "84845a6ea678e7544d31e53284a52c0d3788d101abfea2ce776ba9f1c2835d70",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-705",
+  "subject": "Digital Image Processing",
+  "course": "B.Tech",
+  "semester": 7,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the basic steps involved in a typical Digital Image Processing System with a neat block diagram"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the process of image sampling and quantization with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "An image has $256 \\times 256$ pixels, each pixel can take 64 gray levels, (i) Calculate the number of bits required to store the image, (ii) Calculate the size of the image in kilobytes."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Histogram Equalization and its role in image contrast improvement."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Smoothing Spatial Filters and Sharpening Spatial Filters. Provide examples of each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a gray-level image with pixel values [52, 55, 61, 59, 79, 61, 76, 61], compute the equalized histogram assuming 8 levels (0–7)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Model of Image Degradation/Restoration Process with a neat block diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare Inverse Filtering and Wiener Filtering methods for image restoration."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A degraded image is modeled as"
+      },
+      {
+       "type": "math",
+       "tex": "g(x, y) = f(x, y) * h(x, y) + n(x, y)"
+      },
+      {
+       "type": "text",
+       "md": "where $h(x, y)$is a $3 \\times 3$ averaging filter and $n(x, y)$ is Gaussian noise with variance $0.001$. Compute the restored image estimate using the **Wiener filter** conceptually and express the mathematical form."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define and explain Erosion and Dilation with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe Opening and Closing operations and discuss their practical applications."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a binary image, Perform **Erosion** of A by B ($\\text{A} \\ominus \\text{B}$)."
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 0 & 1 & 1 & 0 \\\\ 1 & 1 & 0 & 0 \\\\ 0 & 1 & 1 & 0 \\\\ 0 & 0 & 1 & 1 \\end{bmatrix}, \\quad B = \\begin{bmatrix} 1 & 1 \\\\ 1 & 1 \\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Edge Detection process and discuss Sobel and Prewitt operators."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe Region-based segmentation techniques and their advantages."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Chain Code and Shape Number techniques for boundary representation in image segmentation. Discuss their importance in object recognition."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [
+   "Q4c: mentions a figure but none was marked"
+  ],
+  "digest": "019821078459edd06931661d811572765fef5c082331e5ef5efa059ec89eba65"
+ }
+}

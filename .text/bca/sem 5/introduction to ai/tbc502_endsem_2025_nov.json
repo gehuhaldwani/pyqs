@@ -1,0 +1,552 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/introduction to ai/tbc502_endsem_2025_nov.pdf",
+  "sha256": "15fb02aa378a3c0d59f710d5d5a405805c38f42bd0c207e05770fd24d901271e",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBC-502",
+  "subject": "Introduction to Artificial Intelligent",
+  "course": "BCA",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between supervised and unsupervised learning with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Why AI is important in modern era? Give some important application areas where AI has significant importance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the following"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Deep learning"
+        },
+        {
+         "label": "ii.",
+         "md": "Computer vision"
+        },
+        {
+         "label": "iii.",
+         "md": "Natural language processing"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss and draw the architecture of intelligent agent. Explain goal based and learning agent with real life examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider following statements:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Ravi likes all kind of food."
+        },
+        {
+         "label": "2.",
+         "md": "Apples and chicken are food"
+        },
+        {
+         "label": "3.",
+         "md": "Anything anyone eats and is not killed is food"
+        },
+        {
+         "label": "4.",
+         "md": "Ajay eats peanuts and is still alive"
+        },
+        {
+         "label": "5.",
+         "md": "Rita eats everything that Ajay eats."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Prove by resolution that Ravi likes peanuts using resolution."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform k-means clustering on the following 2-D dataset with $k = 2$. Use initial centroids = first two points (i.e. $\\text{centroid}_1 = (1,1)$, $\\text{centroid}_2 = (1.5,2)$). Run k-means until convergence. Show all distance calculations, assignments, centroid re-computations, and compute the final SSE."
+      },
+      {
+       "type": "text",
+       "md": "Points: $P1 = (1, 1), P2 = (1.5, 2), P3 = (3, 4), P4 = (5, 7), P5 = (3.5, 5), P6 = (4.5, 5)$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the architecture of pattern recognition. Explain the various concepts for pattern recognition system with suitable examples. Discuss the various applications for pattern recognition."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider following dataset:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Name",
+        "Age",
+        "Gender",
+        "Sport"
+       ],
+       "rows": [
+        [
+         "Ajay",
+         "32",
+         "M",
+         "Football"
+        ],
+        [
+         "Mark",
+         "40",
+         "M",
+         "Neither"
+        ],
+        [
+         "Sara",
+         "16",
+         "F",
+         "Cricket"
+        ],
+        [
+         "Zara",
+         "34",
+         "F",
+         "Cricket"
+        ],
+        [
+         "Sachin",
+         "55",
+         "M",
+         "Neither"
+        ],
+        [
+         "Rahul",
+         "40",
+         "M",
+         "Cricket"
+        ],
+        [
+         "Pooja",
+         "20",
+         "F",
+         "Neither"
+        ],
+        [
+         "Smith",
+         "15",
+         "M",
+         "Cricket"
+        ],
+        [
+         "Laxmi",
+         "55",
+         "F",
+         "Football"
+        ],
+        [
+         "Michael",
+         "15",
+         "M",
+         "Football"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Using K-Nearest Neighbor algorithm, Classify sample {Name = Angelina, Age=5, Gender = F}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The following is a game tree showing the possible moves for a two-player minimax game (MAX and MIN). The terminal (leaf) nodes represent the utility values for the MAX player."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "      (A)\n     /   \\\n    /     \\\n   (B)   (C)\n  / \\    / \\\n (D) (E) (F) (G)\n /\\  /\\  /\\  /\\\n3 5 6 9 1 2 0 -1"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Using the Minimax algorithm, determine the value of the root node (A)."
+        },
+        {
+         "label": "ii.",
+         "md": "Redraw the same tree and apply Alpha–Beta pruning to show which branches are not evaluated."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different types of knowledge? Explain various Knowledge Representation issues in detail by using associated example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State and explain A* algorithm. Consider the following graph:"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        716,
+        229,
+        956,
+        703
+       ],
+       "alt": "weighted graph with labeled nodes and heuristic values",
+       "image": "tbc502_endsem_2025_nov-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "Find the most cost-effective path from start state A to final state using A* algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the support vector machine (SVM) in detail. What are support vectors. Differentiate between hard and soft margin in SVM."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "S. No.",
+        "Color",
+        "Legs",
+        "Height",
+        "Smelly",
+        "Species"
+       ],
+       "rows": [
+        [
+         "1",
+         "White",
+         "3",
+         "Short",
+         "Yes",
+         "M"
+        ],
+        [
+         "2",
+         "Green",
+         "2",
+         "Tall",
+         "No",
+         "M"
+        ],
+        [
+         "3",
+         "Green",
+         "3",
+         "Short",
+         "Yes",
+         "M"
+        ],
+        [
+         "4",
+         "White",
+         "3",
+         "Short",
+         "Yes",
+         "M"
+        ],
+        [
+         "5",
+         "Green",
+         "2",
+         "Short",
+         "No",
+         "H"
+        ],
+        [
+         "6",
+         "White",
+         "2",
+         "Tall",
+         "No",
+         "H"
+        ],
+        [
+         "7",
+         "White",
+         "2",
+         "Tall",
+         "No",
+         "H"
+        ],
+        [
+         "8",
+         "White",
+         "2",
+         "Short",
+         "Yes",
+         "H"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Classify the sample: X={Color=Green, Legs=2, Height=Tall, Smelly=No} using Naïve Bayes Classifier."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between uninformed and informed search strategy algorithms. Give suitable example for each category."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the following using suitable example:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Principle component analysis (PCA)"
+        },
+        {
+         "label": "2.",
+         "md": "Linear Decrementing Analysis (LDA)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "18313334bca2a6b5be88079e466f2c530cd97e6cc35413d0ba5fb6986143ad70"
+ }
+}

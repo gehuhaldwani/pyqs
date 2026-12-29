@@ -1,0 +1,325 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/end/OLD/tcs405_endsem_2019.pdf",
+  "sha256": "449e1cf4c9a54112fbca77491e8f1c90cebbb03cef285b0fb99cf752ec715507",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS/TIT-405",
+  "subject": "Theory of Computation",
+  "course": "B. TECH. (CS&IT)",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, 2019",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2019,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by finite automata? Discuss the types of finite automata with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define set and function. Explain the various types of function."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the steps of pumping lemma for regular languages."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a DFA recognizing all signed floating point numbers. Also describe all the tuples of the is DFA."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the following DFA :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        721,
+        153,
+        893,
+        744
+       ],
+       "alt": "state diagram of a DFA with states A, B, C, D, E, F",
+       "image": "tcs405_endsem_2019-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a DFA over $\\Sigma = \\{a, b\\}$ such that the strings starts with ab and third symbol from right is “a”."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a moore machine to perform 2's complement of a given binary number. Also convert this to equivalent mealy machine."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a DFA for the following regular expression :"
+      },
+      {
+       "type": "math",
+       "tex": "\\text{R.E.} = (01 + 10)11 + 001 + 1^*0^*."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the language $L = \\{a^p / p \\text{ is a prime no.}\\}$ is not regular."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a CFG for accepting :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "No. of a's are three times the no. of b's over $\\Sigma = \\{a, b\\}$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Palindrome string over $\\Sigma = \\{0, 1\\}$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a PDA for the following languages :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$L = \\{a^n b^m c^n / n, m \\ge 1\\}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$L = \\{a^i b^j c^k / i + k = j / i, j, k \\ge 0\\}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the pumping lemma for context-free language."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Turing machine that recognizes the following language :"
+      },
+      {
+       "type": "math",
+       "tex": "L = \\{0^n 1^n 2^n / n > 1\\}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the Halting problem in turing machine. Prove that it is undecidable with the help of diagonalization method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the design variants of turing machine in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "191758a7caf674609e0d17dfa3db90f2a75d4433edba6ce732767a89cef8cef2"
+ }
+}

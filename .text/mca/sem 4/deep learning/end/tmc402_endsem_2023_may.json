@@ -1,0 +1,347 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 4/deep learning/end/tmc402_endsem_2023_may.pdf",
+  "sha256": "92a7ea18458f2a0ff0f4265df4e12188133bb6e4e26080889d9aeab31fbd5621",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-402",
+  "subject": "Deep Learning",
+  "course": "M. C. A.",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, May, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the main objective of gradient descent ? Explain in detail along with the challenges in gradient descent."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define computational graph. Explain its types along with suitable diagram in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Which of the activation gives unbounded output for an unbounded input ? Write expression along with its graphical representation."
+        },
+        {
+         "label": "(ii)",
+         "md": "Calculate $\\frac{df}{dx}$, where $f = |x|$ and $x \\neq 0$. ($|x|$ means absolute value of $x$)."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the functional units of ANN for pattern recognition tasks ? Explain in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Compute the output of a perceptron with three inputs and weight values 1, 2 and 3 (there is no threshold function). There is also a bias weight of $-0.5$. The input is $(1, 1, 1)$."
+        },
+        {
+         "label": "(ii)",
+         "md": "In a simple MLP model with 8 neurons in the input layer, 5 neurons in the hidden layer and 1 neuron in the output layer. What is the size of the weight matrices between : hidden and output layer and input and hidden layer ?"
+        },
+        {
+         "label": "(iii)",
+         "md": "The number of nodes in the input layer is 10 and the hidden layer is 5. What will be the maximum number of connections from the input layer to the hidden layer ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of perceptron with the help of mathematical expression in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Which of the autoencoder uses corrupted versions of input ? Explain in detail."
+        },
+        {
+         "label": "(ii)",
+         "md": "Define that autoencoder which strictly has fewer hidden neurons than the input neurons ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write and explain the concept of Back propagation learning in detail with mathematical expressions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Greedy layerwise training in Deep neural networks."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by CNN ? Explain along with architecture and applications."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The input image has been converted into a matrix of size $232 \\times 232$ and a kernel/filter of size $5 \\times 5$ with a stride of 1 and no padding. What will be the size of the convoluted matrix ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Why do you think convolution layer has lesser number of parameters than fully connected layer ? Write appropriate reason."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "RNN"
+        },
+        {
+         "label": "(ii)",
+         "md": "LSTM"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Deep belief nets."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write deep learning applications in vision, speech, and natural language processing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is generative model ? Explain Restrictive Boltzmann Machines."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "45516355c363fc0eefd2ff6b1d254e2a1aea6852411f127c38c71ff433b74fa3"
+ }
+}

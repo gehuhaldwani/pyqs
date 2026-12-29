@@ -1,0 +1,452 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/dbms/mid/tcs503_midsem_2024_oct.pdf",
+  "sha256": "5ff80d142e8242c076bcd51cf559823f704f160097e18af37bd5abf23ceb9f5f",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-503",
+  "subject": "Database Management Systems",
+  "course": "B. Tech.",
+  "semester": 5,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How DBMS is useful to access and manipulate the data? Discuss the main characteristics of the database approach and specify how it differs from traditional file system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain three- schema architecture with diagram. Also illustrate the steps involved in designing a database with an appropriate example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following case study describing the academic functioning of your college."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "A college has many departments."
+        },
+        {
+         "label": "-",
+         "md": "A department would have many students as well as many faculty members."
+        },
+        {
+         "label": "-",
+         "md": "A student can register into various courses; similarly a course can be registered by many students."
+        },
+        {
+         "label": "-",
+         "md": "A student lives in a single hostel but a hostel accommodates many students."
+        },
+        {
+         "label": "-",
+         "md": "A department offers many courses but a particular course is offered by a particular department."
+        },
+        {
+         "label": "-",
+         "md": "A faculty teaches many courses. A course is taught by many faculties."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Model an E-R diagram for the above scenario. (You need to define all the necessary entities along with the set of attributes associated with each entity. Moreover you also need to define the relationship between entities according to the case study and then model an E-R diagram accordingly)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate how the composite and multi-valued attributes are stored into the relational model? Consider the given requirement analysis based upon two entities (Emp and Dept)."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Every employee works for exactly one department."
+        },
+        {
+         "label": "-",
+         "md": "A department can have many employee working in it."
+        },
+        {
+         "label": "-",
+         "md": "A newly formed department need not have any employee working in it."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "For the above requirement analysis draw the min-max representation of an E-R model and find out the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the degree of a relationship?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What is the cardinality ratio of an entity employee and a department?"
+        },
+        {
+         "label": "(iii)",
+         "md": "What is the participation or existence constraint of employee and department?"
+        },
+        {
+         "label": "(iv)",
+         "md": "What is the minimum number of tables required to convert the given requirement analysis into the relational model?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the given relational schema"
+      },
+      {
+       "type": "text",
+       "md": "**STUDENT (S_RollNo, Std_Name, Std_Age, Std_Marks, Std_City)**"
+      },
+      {
+       "type": "text",
+       "md": "For the given schema apply the following data types with constraints while designing the schema."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "For the S_RollNo field, set the data type as integer with primary key constraint. This field will also allow all the roll numbers should be greater than zero."
+        },
+        {
+         "label": "-",
+         "md": "For the Std_Name field, set the data type as VARCHAR (20) and it will not allow null values."
+        },
+        {
+         "label": "-",
+         "md": "For Std_Age field, set the data type as integer. Moreover, this field will not allow any student having age less than 18 years."
+        },
+        {
+         "label": "-",
+         "md": "For the field Std_Marks set the data type as integer with default marks as 75."
+        },
+        {
+         "label": "-",
+         "md": "For the field Std_City set the data type as VARCHAR (25)."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Using the above schema, write the SQL query for the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Insert the following data into the STUDENT table"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "[(10, ‘Aditya’, 19, 70, ‘Dehradun’), (11, ‘John’, 20, 85, ‘Delhi’), (12, ‘Bob’, 23, 65, ‘Mumbai’)]"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Display the student’s record who belong to the city Delhi or Mumbai using IN operator."
+        },
+        {
+         "label": "(iii)",
+         "md": "Display the total marks obtained by all the students."
+        },
+        {
+         "label": "(iv)",
+         "md": "Update the student name from ‘Aditya’ to ‘Aditya Raj’."
+        },
+        {
+         "label": "(v)",
+         "md": "Display the student’s record whose names start with letter ‘A’ or whose city names ends with letter ‘i’."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the given relational schema with set of attributes followed by data types defined:"
+      },
+      {
+       "type": "text",
+       "md": "**DEPARTMENT (Did: integer, D_name: string, D_location: string)**"
+      },
+      {
+       "type": "text",
+       "md": "**EMPLOYEE (empId: integer, Emp_name: string, Emp_salary: integer, Emp_city: string, Did: integer)**"
+      },
+      {
+       "type": "text",
+       "md": "Perform the following SQL query on the above schema:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Retrieve the employee name, department name, and city name for those employees who are working in a department."
+        },
+        {
+         "label": "(ii)",
+         "md": "Retrieve the employee information who are getting the same salary."
+        },
+        {
+         "label": "(iii)",
+         "md": "Count the total number of employee city-wise."
+        },
+        {
+         "label": "(iv)",
+         "md": "Display the names of employees who belong to the same city (use IN operator)."
+        },
+        {
+         "label": "(v)",
+         "md": "Display the employee name and salary (city-wise) for employees, who are getting salary greater than or equal to 50000."
+        },
+        {
+         "label": "(vi)",
+         "md": "Display the top three employee’s information who are getting the highest salary."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by a key? How key play a crucial role to access and manipulate the data in the relational database system? Justify your answer. Also explain the various types of keys used in DBMS with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why the constraints are important to apply on schema design in order to achieve the data integrity, data accuracy and data consistency? Justify your answer. Also explain various types of integrity constraints in DBMS with proper example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain weak entity and a strong entity. Why the participation of a weak entity in the relationship with the strong entity is always total? Justify your answer with an appropriate example. Also list out at least five aggregate functions used in SQL? You can assume any entity for your reference to explain all the aggregate functions with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with two examples why the set **{$\\sigma$, $\\Pi$, U, -, X}** is called the complete set of relational algebra operation. Consider the given relational schema:"
+      },
+      {
+       "type": "text",
+       "md": "**STUDENT (SId, S_name, S_age, S_gender, S_city)**"
+      },
+      {
+       "type": "text",
+       "md": "Write the queries for the following in relational algebra."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Display the student id and student city name."
+        },
+        {
+         "label": "(ii)",
+         "md": "Display the student name whose city is ‘Mumbai’."
+        },
+        {
+         "label": "(iii)",
+         "md": "Display the student city name whose id is 1 and name is ‘Reena’."
+        },
+        {
+         "label": "(iv)",
+         "md": "Retrieve the student’s detail till student id 10."
+        },
+        {
+         "label": "(v)",
+         "md": "Display the student gender whose id is 20 and city name is ‘Mumbai’."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "e40bd4a83d3c76767759616fcc72fb835f8c8d865dc876c9064b924343e76751"
+ }
+}

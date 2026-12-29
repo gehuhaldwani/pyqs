@@ -1,0 +1,244 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/nlp and computer vision/mid/tcs564_midsem_2025_sep.pdf",
+  "sha256": "4b9b02b808dfaf6c0bd0cd414495223bf6d1cf08ce9ec9c954ee68e8d538c32c",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-564",
+  "subject": "Natural Language Processing and Computer Vision",
+  "course": "BTech CSE (AI & ML Specialization)",
+  "semester": 5,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What makes working with Natural Language difficult? Briefly discuss few applications of NLP."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Inflectional and Derivational forms of words. What differentiates Stemming from Lemmatization?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why Smoothening techniques are necessary? Briefly describe any two smoothening techniques."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how GloVe uses the word co-occurrence matrix to learn word embeddings. Compare GloVe with Word2Vec in terms of how they capture word semantics."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "“Overstemming leads to loss of Precision.” – Explain this statement with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write code in spaCy to perform the following tasks: Lemmatization, POS tagging (both coarse grained and fine grained), Named Entity Recognition."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "You are given the three following sentences:"
+      },
+      {
+       "type": "text",
+       "md": "The cat sat on the mat."
+      },
+      {
+       "type": "text",
+       "md": "The dog barked at the cat."
+      },
+      {
+       "type": "text",
+       "md": "The dog chased the ball."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Create a Bag of Words matrix for the above. (ii) Write code (either using NLTK or spaCy) for the same."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "You are given the three following sentences:"
+      },
+      {
+       "type": "text",
+       "md": "The cat sat on the mat."
+      },
+      {
+       "type": "text",
+       "md": "The dog sat on the log."
+      },
+      {
+       "type": "text",
+       "md": "The cat chased the dog."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Calculate the term frequency of each word in each sentence. (ii) Calculate the Inverse Document Frequency of each word."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Dependency Parsing using an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are ngrams? Explain unigram, bigrams and trigrams using examples. Consider the sentence: “I saw a movie yesterday with my friend” Using the chain rule of probability, express the joint probability of the sentence in terms of conditional probabilities. Apply the bigram ($n=2$) Markov assumption to simplify the expression."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "c0b296f5c9623fc4e5b7015a66e51a4f5830ead9be90fcd9c858040955a1f7ab"
+ }
+}

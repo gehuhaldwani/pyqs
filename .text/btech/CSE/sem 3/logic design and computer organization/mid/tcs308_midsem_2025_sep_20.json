@@ -1,0 +1,232 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/mid/tcs308_midsem_2025_sep_20.pdf",
+  "sha256": "80421eba84c46ce73d5843c7a0ad61f5c88d656dd67371a1f92055ef7850df9c",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TCS-308",
+  "subject": "Logic Design & Computer Organization",
+  "course": "B.Tech( CSE)",
+  "semester": null,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": 20,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the 5-variable function $F(A,B,C,D,E)=\\Sigma m(1,3,7,11,15,16,17,19,23,27,31) + d=\\Sigma m(2,6,10,14)$ using K-maps."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a 4 bit binary adder- subtractor."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Realize the function $F(A,B,C) = AB + \\overline{C}$ using NAND and NOR gates."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design the Boolean expression $F(A,B,C)=\\Sigma m(1,3,6,7)$ by using 4X1 MUX and 2X1MUX."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement 2bit X 2bit binary Multiplier."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using a 3×8 decoder, implement the two functions: $F1(A,B,C)=\\Sigma m(1,2,5,7)$ and $F2(A,B,C)=\\Sigma m(0,3,4,6)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between a) Latch and Flip flop b) combinational and sequential circuits."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a T flip-flop using a JK flip-flop. Derive the logic equation and draw the circuit diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the characteristic equation and truth table of a D flip-flop. Show how it avoids the invalid state of an SR flip-flop."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the characteristic equations of SR, JK, D, and T flip-flops from their truth tables."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "8f558981517e2f66589ef72d18a63c1a29b6268be25afa6135c75e71368c1dc4"
+ }
+}

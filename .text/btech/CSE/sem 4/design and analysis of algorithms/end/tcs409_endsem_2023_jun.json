@@ -1,0 +1,432 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/design and analysis of algorithms/end/tcs409_endsem_2023_jun.pdf",
+  "sha256": "78fc1775e88607d6b534be472c2686765f49fbb03732f9622189dc8585817a8e",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TCS-409",
+  "subject": "Design and Analysis of Algorithms",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks.",
+  "Write code in C, C++, Java or Python only."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is merge sort ? Explain with code. Use merge sort on the following numbers and show how this divide and conquer algorithm works."
+      },
+      {
+       "type": "text",
+       "md": "Numbers : 9, 11, 4, 2, 3, 6, 8, 12"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between DFS and BFS. Write the code for topological sort and apply on the following graph :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        195,
+        307,
+        468,
+        821
+       ],
+       "alt": "directed graph with numbered nodes",
+       "image": "tcs409_endsem_2023_jun-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Match each algorithm below with the tightest asymptotic upper bound for its worst-case running time by inserting one of the letters A, B, ....., G into the corresponding box. For sorting algorithms, $n$ is the number of input elements. For matrix algorithms, the input matrix has size $n \\times n$. For graph algorithms, the number of vertices is $n$, and the number of edges is $\\theta(n)$."
+      },
+      {
+       "type": "text",
+       "md": "You need not justify your answers. Some running times may be used multiple times or not at all."
+      },
+      {
+       "type": "text",
+       "md": "[ ] Bubble sort          A : $O(\\lg n)$"
+      },
+      {
+       "type": "text",
+       "md": "[ ] Heap sort            B : $O(n^2)$"
+      },
+      {
+       "type": "text",
+       "md": "[ ] BUILD-HEAP           C : $O(n \\lg n)$"
+      },
+      {
+       "type": "text",
+       "md": "[ ] Bellman-Ford         D : $O(n)$"
+      },
+      {
+       "type": "text",
+       "md": "[ ] Prim's               E : $O(E + V)$"
+      },
+      {
+       "type": "text",
+       "md": "[ ] Depth-first search   F : $O(n^{2.5})$"
+      },
+      {
+       "type": "text",
+       "md": "[ ] Floyd-Warshall       G : $O(n^3)$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Rabin Karp Algorithm ? How does it work ? Explain with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Complete the following using bottom up dynamic programming for Longest common subsequence."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int LCS(string s1, string s2, int m, int n);"
+      },
+      {
+       "type": "text",
+       "md": "where s1 and s2 are input strings, and, m and n are their lengths respectively."
+      },
+      {
+       "type": "text",
+       "md": "Fill the table created using dynamic programming for the following strings."
+      },
+      {
+       "type": "text",
+       "md": "S1 = \"aabcdacdbb\""
+      },
+      {
+       "type": "text",
+       "md": "S2 = \"abcdbcdabc\""
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Complete the following function for calculating min operation for matrix chain multiplication using dynamic programming :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int matrixChainMultiplication (int *p, int i, j);"
+      },
+      {
+       "type": "text",
+       "md": "p is the array having the information about the matrices dimensions initially i is 1 and j is $n - 1$, where n is the number of matrix."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A file contains the following characters and their corresponding frequencies as shown below :"
+      },
+      {
+       "type": "text",
+       "md": "a : 36, b : 24, c : 19, d : 18, e : 15, f : 23"
+      },
+      {
+       "type": "text",
+       "md": "We use Huffman coding for data comparisons, generate the encoding for a, b, c, d, e, f using Huffman encoding and find the average length of a character after compression."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve each of the following recurrences for tight asymptotic upper bound"
+      },
+      {
+       "type": "text",
+       "md": "(O notation). Take base case as $T(1) = 1$, until specified otherwise."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$T(n) = T\\left(\\frac{n}{8}\\right) + \\sqrt[3]{n}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$T(n) = T\\left(\\frac{n}{3}\\right) + T\\left(\\frac{n}{4}\\right) + 5n$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the algorithm for insertion sort and explain why insertion sort is better than merge or quick sort in case of almost sorted array."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        444,
+        151,
+        797,
+        878
+       ],
+       "alt": "blank binary search tree with NIL leaves",
+       "image": "tcs409_endsem_2023_jun-fig2.webp"
+      },
+      {
+       "type": "text",
+       "md": "Fill the above tree for BST using the following keys :"
+      },
+      {
+       "type": "text",
+       "md": "17, 87, 19, 13, 14, 44, 56, 80, 90, 101"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is hashing ? Define collision and different collision handling techniques."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the use of Bellman-Ford algorithm ? Write the function for the same. Can we apply Bellman Ford on negative weight edge. If yes, apply on the following graph :"
+      },
+      {
+       "type": "figure",
+       "page": 6,
+       "box": [
+        418,
+        257,
+        698,
+        717
+       ],
+       "alt": "weighted directed graph with four nodes",
+       "image": "tcs409_endsem_2023_jun-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the pseudo code of bubble sort. What will be the output after 5 iterations of bubble sort on the following numbers ?"
+      },
+      {
+       "type": "text",
+       "md": "5, 7, 1, 2, 3, 9, 0, 4, 6"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between P, NP, NP-Complete, NP- Hard. Explain travelling salesman problem and its approximate solution."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between greedy and dynamic programming. Write code for fractional knapsack and 0/1 knapsack."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Helium did not: p1: RollNo. 21.9.4.026"
+  ],
+  "digest": "46e5eef2312af2e615c22d6266647df82a896dde9adf1654c1ec71b9f425090b"
+ }
+}

@@ -1,0 +1,383 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/deep learning/tcs464_endsem_2026_may.pdf",
+  "sha256": "1b2111801d0167046983fba768ea10ab6b9ae846d73f8cd154365e033b3f0855",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-464",
+  "subject": "Deep Learning",
+  "course": "B.Tech",
+  "semester": 4,
+  "title": "End Term (Even) Semester Regular/Back Examination May 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": ". Define the following terms in the context of neural networks:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a)",
+         "md": "Perceptron"
+        },
+        {
+         "label": "b)",
+         "md": "Activation function"
+        },
+        {
+         "label": "c)",
+         "md": "Loss function"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a simple Multi-Layer Perceptron (MLP) with one hidden layer. Explain the process of **forward propagation** step-by-step and analyze how activation functions influence the output of the network. Provide a small numerical or schematic example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare different **optimization algorithms (Gradient Descent, Stochastic Gradient Descent, Adam)** used in training neural networks."
+      },
+      {
+       "type": "text",
+       "md": "Which optimizer would you choose for training a deep MLP and why?."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the basic architecture of a CNN with a neat diagram description."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "c.",
+         "md": "Consider an image classification task using a CNN."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Explain how the **convolution and pooling layers** work step-by-step to extract features from an input image."
+      },
+      {
+       "type": "text",
+       "md": "Analyze how increasing the number of filters affects image recognition performance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare CNNs with traditional fully connected neural networks for image processing tasks. Evaluate why CNNs perform better in image recognition applications."
+      },
+      {
+       "type": "text",
+       "md": "Design a simple CNN architecture for classifying handwritten digits (like MNIST), specifying layers such as convolution, pooling, and fully connected layers."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following terms in the context of Recurrent Neural Networks (RNNs):"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a)",
+         "md": "RNN (Recurrent Neural Network)"
+        },
+        {
+         "label": "b)",
+         "md": "Vanishing gradient problem"
+        },
+        {
+         "label": "c)",
+         "md": "LSTM (Long Short-Term Memory network)."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a sentence processing task using an RNN."
+      },
+      {
+       "type": "text",
+       "md": "Explain how the **vanishing and exploding gradient problems** occur during training. Analyze why standard RNNs struggle with long-term dependencies in sequential data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a simple LSTM-based architecture for a text prediction or sentiment analysis task."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain in simple terms how an **Autoencoder** works."
+      },
+      {
+       "type": "text",
+       "md": "Also, describe the basic idea behind **GANs (Generator and Discriminator)**."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Give one real-world application each for:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a)",
+         "md": "Autoencoders"
+        },
+        {
+         "label": "b)",
+         "md": "GANs"
+        },
+        {
+         "label": "c)",
+         "md": "Transfer Learning"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is **Transfer Learning** in deep learning?"
+      },
+      {
+       "type": "text",
+       "md": "Explain its advantage with one simple example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Wshat is Natural Language Processing (NLP)? Give one simple real-world application of NLP."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an autonomous vehicle? Mention any two technologies used in self-driving cars."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is medical image analysis in deep learning? Give one example where it is used in healthcare."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "12f00ca2757df9cf96b504da0a87490763c38f76d2cf19fbe616ca3f8bba7e2b"
+ }
+}

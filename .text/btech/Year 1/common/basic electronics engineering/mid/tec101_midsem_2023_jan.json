@@ -1,0 +1,422 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/mid/tec101_midsem_2023_jan.pdf",
+  "sha256": "91a44d0e03a258d0d52bd35d0cb51c71ddc203b2e923aab5671daf2516d3dcea",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-101",
+  "subject": "Basic Electronics Engineering",
+  "course": "B.Tech",
+  "semester": 1,
+  "title": "Mid Semester Examination 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all questions by choosing any one of the sub questions (either part a or part b)",
+  "Each question carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the following number system conversions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(45.2)$[illegible] $=(?)_{10}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(11001010)_2=(?)_{16}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(789)_{10}=(?)$[illegible]"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(33)_{10}-(13)_{10}$ in Binary using 1’s complement."
+        },
+        {
+         "label": "(v)",
+         "md": "$(12)_{10}-(20)_{10}$ in Binary using 2’s complement."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are universal logic gates and why they are called so? Realize the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Ex-OR gate using NAND gates"
+        },
+        {
+         "label": "(ii)",
+         "md": "$A'BC+A'B'C'+AB'C'$ using NAND gates."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "State and prove DeMorgan’s laws of Boolean Algebra."
+        },
+        {
+         "label": "(ii)",
+         "md": "Realize the following Boolean functions using basic gates:"
+        },
+        {
+         "label": "(i)",
+         "md": "$A+B.C$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\overline{B}.C+\\overline{A}.B$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(A+B).\\overline{C}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the topics given below:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "SOP and POS form of logic expression"
+        },
+        {
+         "label": "(ii)",
+         "md": "canonical form of logical expression"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following expression using K-Map and realize the logic circuit using basic gates."
+      },
+      {
+       "type": "text",
+       "md": "$F(A,B,C,D)=\\sum m(0,2,4,6,9,12)+\\sum d(11,14)$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the given truth table express output Y in minimized SOP and minimized POS form."
+      },
+      {
+       "type": "table",
+       "head": [
+        "A",
+        "B",
+        "C",
+        "Y"
+       ],
+       "rows": [
+        [
+         "[illegible]",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "0",
+         "0",
+         "1",
+         "0"
+        ],
+        [
+         "[illegible]",
+         "1",
+         "0",
+         "0"
+        ],
+        [
+         "0",
+         "1",
+         "1",
+         "1"
+        ],
+        [
+         "1",
+         "0",
+         "0",
+         "1"
+        ],
+        [
+         "1",
+         "0",
+         "1",
+         "0"
+        ],
+        [
+         "1",
+         "1",
+         "0",
+         "0"
+        ],
+        [
+         "1",
+         "1",
+         "1",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is significance of doping in semiconductors. With the help of neat diagram explain formation of n type semiconductor by doping."
+      },
+      {
+       "type": "text",
+       "md": "Calculate the drift current produced in an intrinsic Ge semiconductor having area of cross section $2cm^2$ and length [illegible]. The concentration of free electron is $2\\times10$[illegible] and a battery of 2 Volts is applied across its length. Given that mobility of free electrons and holes is $0.36m^2/V$-sec and $0.17m^2/V$-sec respectively."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly explain mass action law in semiconductors."
+      },
+      {
+       "type": "text",
+       "md": "Assuming that the two diodes D1 and D2 used in the electric circuit shown in the figure are ideal, find out the value of the current flowing through $1\\Omega$ resistor."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        530,
+        412,
+        635,
+        581
+       ],
+       "alt": "circuit with diodes, resistors and voltage source",
+       "image": "tec101_midsem_2023_jan-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Mobility"
+        },
+        {
+         "label": "(ii)",
+         "md": "Conductivity"
+        },
+        {
+         "label": "(iii)",
+         "md": "Drift velocity"
+        },
+        {
+         "label": "(iv)",
+         "md": "Drift and Diffusion currents"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how a depletion region is formed in a junction diode. How does its width change when the junction is"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "forward biased, and"
+        },
+        {
+         "label": "(ii)",
+         "md": "reverse biased?"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "A Si diode has reverse saturation current of $2.5\\mu A$ at room temperature. Determine forward voltage to obtain a forward current of 10 mA."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "6 place(s) marked illegible"
+  ],
+  "digest": "c9e03d782810cc612cd5318aa7c3c776d740683489d5aae3ee804a2889b9220f"
+ }
+}

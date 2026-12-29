@@ -1,0 +1,398 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ME/sem 3/engineering mathematics 3/tma303_endsem_2025_dec.pdf",
+  "sha256": "527e937688aa00faaf585329e91438adb1f0d0bdf43f4f22900b79057a41403f",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-303",
+  "subject": "Engineering Mathematics-III",
+  "course": "B.Tech.(Mechanical Engineering)",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination : November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from (a), (b) and (c) in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the partial differential equation $x(y^2 + z)p - y(x^2 + z)q = z(x^2 - y^2)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $(mz - ny)\\frac{\\partial z}{\\partial x} + (nx - lz)\\frac{\\partial z}{\\partial y} = (ly - mx)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the wave-equation $\\frac{\\partial^2 y}{\\partial t^2} = c^2 \\frac{\\partial^2 y}{\\partial x^2}$ by D'Alembert's Method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using iterative method, find a positive root of the equation $e^{-x} - \\sin x$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply $4_{\\text{th}}$ order Runge-Kutta method, solve the boundary value problem :"
+      },
+      {
+       "type": "text",
+       "md": "$5\\frac{dy}{dx} = x^2 + y^2$; $y(0) = 0$ for finding the value of $y$ in the interval $0 \\le x \\le 0.2$. Use step length $h = 0.2$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\int_0^1 e^{-x^2} dx$ using Simpson's one-third rule by taking step length $h = 0.1$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that $\\int_0^\\infty \\frac{e^{-t} - e^{-3t}}{t} dt = \\log 3$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Laplace Transforms of the function:"
+      },
+      {
+       "type": "math",
+       "tex": "f(z) = \\begin{cases} t/T & \\text{for } 0 < t < T, \\\\ 1 & \\text{for } t > T. \\end{cases}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Laplace Transforms to solve the following differential equations:"
+      },
+      {
+       "type": "text",
+       "md": "$\\frac{d^2 y}{dx^2} - 2\\frac{dy}{dx} + 2y = 0$, with initial condition $y = \\frac{dy}{dx} = 0$ at $x = 0$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose 3% of bolts made by a machine are defective, the defects occurring at random during production. If bolts are packaged 50 per box, find :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "exact probability, and"
+        },
+        {
+         "label": "(ii)",
+         "md": "Poisson approximation to it, that a given box will contain 5 defectives."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Students of a class were given an aptitude test. Their marks were found to be normally distributed with mean 60 and standard deviation 5. What percentage of students scored more than 60 marks?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the mean and standard deviation of Binomial distribution."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe Skewness and Kurtosis for any data set. If the first four moments of a distribution are 0, 2.5, 0.7, and 18.75. Examine the skewness and kurtosis of the distribution."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The demand for a particular spare part in a factory was found to vary from day-to-day. In a sample study, the following information was obtained :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Days",
+        "Mon",
+        "Tues",
+        "Wed",
+        "Thurs",
+        "Frid",
+        "Sat"
+       ],
+       "rows": [
+        [
+         "No. of parts demanded",
+         "1124",
+         "1125",
+         "1110",
+         "1120",
+         "1125",
+         "1116"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Use $\\chi^2$-Test to test the hypothesis that the number of parts demanded does not depend on the day of the week at 5% level of significance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "To assess the significance of possible variation in the performance of an antibiotic after its administration to TB patients of different hospitals of a city, a common test was performed on a number of patients taken at random from each of the four hospitals. The results are as follows:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "S.No.",
+        "Hospitals: A",
+        "Hospitals: B",
+        "Hospitals: C",
+        "Hospitals: D"
+       ],
+       "rows": [
+        [
+         "1",
+         "20",
+         "25",
+         "24",
+         "23"
+        ],
+        [
+         "2",
+         "19",
+         "23",
+         "20",
+         "20"
+        ],
+        [
+         "3",
+         "21",
+         "21",
+         "22",
+         "20"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Make an analysis of variance (ANOVA) of the data and given $F_{0.05}(3, 8) = 8.83$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "6a3877c24d2a08513e00deabb73eabce77f918010608e9b6faf3f4855c4ac5a8"
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/advance os/mid/tmc104_midsem_2024_oct.pdf",
+  "sha256": "4d8bd1c048b5730886e50538a5f2a28b6ff538918e1c830e0b271e065eb7ce3e",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TMC-104",
+  "subject": "Advance Operating System",
+  "course": "MCA-1ST",
+  "semester": null,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5-hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define an operating system and provide an explanation of the layered architecture of an operating system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "directory and Sub directory (ii) Boot block, (iii) Inode block (iv) Super block (v) Group descriptor."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various file systems used in different operating systems. Compare and contrast sequential, direct, and indexed file organization methods."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the access permissions available in LINUX. What do you understand by access matrix"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between following (i) System Calls Vs Functions, (ii) Windows Vs Linux"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different types of attributes and operations related to file."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different types of real time operating system. Also explain the different characteristics of RTOS"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a real-time system with three tasks, each with its execution time (C), period (T). The tasks are scheduled using the rate monotonic scheduling algorithm."
+      },
+      {
+       "type": "text",
+       "md": "Task A: C = 2 ms, T = 8 ms"
+      },
+      {
+       "type": "text",
+       "md": "Task B: C = 3 ms, T = 6 ms"
+      },
+      {
+       "type": "text",
+       "md": "Task C: C = 1 ms, T = 12 ms"
+      },
+      {
+       "type": "text",
+       "md": "Check whether the task can be scheduled or not"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A disk has 200 cylinders, numbered from 0 to 199. The disk arm is currently at cylinder 100. The queue of pending disk requests contains the following cylinder numbers: 37, 83, 27, 122, 18, 124 Calculate the total head movement using the First come first serve (FCFS) and Shortest Seek Time First (SSTF) disk scheduling algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on (i) Data Protection and security goals of operating system, (ii) Access permissions of files and directories."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "f4eba98924fa202513611678f1341f714f8726c4269fa85989a4c82c56c984a5"
+ }
+}

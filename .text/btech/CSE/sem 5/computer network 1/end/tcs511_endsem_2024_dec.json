@@ -1,0 +1,344 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer network 1/end/tcs511_endsem_2024_dec.pdf",
+  "sha256": "44d1250ee356627809ca4a4a9ac35060ac52f792dd5e37575e187c8d075e5ccc",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-511",
+  "subject": "Computer Networks",
+  "course": "B. Tech Computer Science and Engineering",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For the network provided in the figure with given link costs, apply Dijkstra's shortest-path algorithm as used in link-state routing to compute the shortest paths from node A to all other network nodes"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        421,
+        108,
+        586,
+        673
+       ],
+       "alt": "weighted undirected network graph with nodes A to G",
+       "image": "tcs511_endsem_2024_dec-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a message that is $10\\text{x}10^6$ bits long, that is to be sent from source to destination (connected via 3 routers and assume links are uncongested), the transmission rate of all the links present in between is 4Mbps each, how long does it take to move the complete file from source to destination using message segmentation with each packet size 10000 bits long (disregard processing and propagation delay)?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply the concept of NAT protocol in Graphic Era Hill University to avoid the miss use Public IP address for accessing Internet in the University and explain the difference between public and private IP address."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain in detail the functionalities, characteristics, and differences of the BGP, OSPF, and RIP routing protocols?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "An organization is granted a block 125.238.0.0/16. The administrator wants to create 512 subnets:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the subnet mask required"
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the number of addresses in each subnet"
+        },
+        {
+         "label": "(iii)",
+         "md": "Find the first and last allocatable addresses in the 1st subnet"
+        },
+        {
+         "label": "(iv)",
+         "md": "Find the first and last allocatable addresses in the 14th subnet"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How does the vulnerability window differ in Pure ALOHA and Slotted ALOHA, and what are the implications?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare the effectiveness of CRC with other error detection techniques, such as checksums or parity checking. Highlight the advantages and limitations of CRC in ensuring data integrity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the **HTTP** protocol with a focus on **persistent** and **non-persistent** connections. Which type is more efficient for modern web traffic and also explain Conditional GET method used by HTTP using a scenario?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is **DNS**? Describe how the **Domain Name System** resolves domain names to IP addresses using both the approaches and DNS data base hierarchy."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A packet has arrived in which the offset value is 100, the value of HLEN is 15, and the value of the total length is 200. What are the numbers of the first byte and the last byte? How did CSMA/CD contribute to the early success of Ethernet networks?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the **peer-to-peer (P2P) architecture** used by BitTorrent and how it differs from traditional client-server models and also explain how a newly joined peer gets its first chunk."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the architecture of electronic mail application and Compare POP3 and IMAP protocols. In what scenarios would you prefer using one over the other for email management?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Which subnet does this IP (131.107.32.1, 255.255.224.0) belong to?"
+        },
+        {
+         "label": "(ii)",
+         "md": "How many subnets and hosts per subnet can you get from the network 192.168.89.0/28?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly describe TWO possible methods for enabling a smooth transition from IPv4 to IPv6. Briefly comment on their suitability."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the **Go-Back N ARQ protocol**. How does it ensure reliable data transmission, and what are its limitations compared to other ARQ protocols?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "question marks add up to 80, paper says 100"
+  ],
+  "digest": "e7bbc54844c1f0abd4ad598917ae375c4f1710c04ef13f0dba301355bbea05b4"
+ }
+}

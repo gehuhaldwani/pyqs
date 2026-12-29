@@ -1,0 +1,452 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/java programming/end/OLD/tcs501_endsem_2017_dec_1.pdf",
+  "sha256": "cf6b895ebddaadfb8047c879f1e4c46c3ac69291378f9339ab48a441d030fcef",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-501/TIT-501",
+  "subject": "Java Programming",
+  "course": "B. Tech. (CS/IT)",
+  "semester": 5,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": "dec",
+  "day": 1,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10x2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Can a java program run on any machine ? What is needed to run java program on a computer ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Import and Static import"
+        },
+        {
+         "label": "(ii)",
+         "md": "Command Line Arguments"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly explain the following"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Why main method is static ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Can we execute a program without main( ) method ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "10x2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the static Java int method, longest Run( ), which takes an array of numbers and returns the length of the longest run in the array. A run is a sequence of one or more occurrences of the same value all next to each other. An array with no elements has a longest run of 0."
+      },
+      {
+       "type": "text",
+       "md": "Examples :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "nums",
+        "longestRun (nums)"
+       ],
+       "rows": [
+        [
+         "(i)",
+         "[4, 12, 4, 4]",
+         "2"
+        ],
+        [
+         "(ii)",
+         "[10, 10, 10]",
+         "3"
+        ],
+        [
+         "(iii)",
+         "[20, 20, 5, 10, 10, 18]",
+         "2"
+        ],
+        [
+         "(iv)",
+         "[5, 5, 3, 3, 3, 3, 7, 7, 7]",
+         "4"
+        ],
+        [
+         "(v)",
+         "[12, 8, 17]",
+         "1"
+        ],
+        [
+         "(vi)",
+         "[32]",
+         "1"
+        ],
+        [
+         "(vii)",
+         "[]",
+         "0"
+        ],
+        [
+         "(viii)",
+         "public static int longest Run(int[ ] nums)",
+         "{ }"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between the following"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Boxing and Unboxing"
+        },
+        {
+         "label": "(ii)",
+         "md": "Abstract class and Interface"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Package act as a container for classes and other subordinate packages. Because of the interplay between packages and classes, JAVA addresses four categories of visibility (private, protected, default and public) for class members. Find the difference between public and default access specifier with suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "10x2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Java Layout Manager ? Explain each with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Anonymous Classes"
+        },
+        {
+         "label": "(ii)",
+         "md": "Adapter Classes"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate shipment cost for an order which may either be placed by a wholesaler or a retailer. For a customer, the cost is calculated as :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "For units",
+        "Price for Wholesellers (per unit)",
+        "Price for Retailers (per unit)"
+       ],
+       "rows": [
+        [
+         "1—15",
+         "₹ 50",
+         "₹ 60"
+        ],
+        [
+         "16—20",
+         "₹ 45",
+         "₹ 55"
+        ],
+        [
+         "21—30",
+         "₹ 40",
+         "₹ 50"
+        ],
+        [
+         "31—50",
+         "₹ 35",
+         "₹ 45"
+        ],
+        [
+         "> 50",
+         "₹ 30",
+         "₹ 40"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Special customer are given a discount of 10%."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        96,
+        132,
+        488,
+        868
+       ],
+       "alt": "GUI window screenshot for Brilliant Packaging Company shipment cost calculator",
+       "image": "tcs501_endsem_2017_dec_1-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "10x2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to demonstrate Producer-Consumer problem using the concept of inter thread communication (i. e. multi-threading)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Multithreading. Also describe in detail about the thread priorities and thread synchronization."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define an exception called “MyNation” that is thrown when a string is not equal to “jai hind” or “JAI HIND”. Write a program that implements this exception."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "printedMarks": "10x2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program in Java to demonstrate communication using TCP/IP i. e. using sockets :"
+      },
+      {
+       "type": "text",
+       "md": "Write a separate code for a server and client program. The program should read and display the data passed back to it from the server."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is JDBC Driver ? Explain the different types of JDBC driver with their pros and cons."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an application that displays the records of Department table (DEPT) by clicking on given navigational button. As per the snapshot given below :"
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        582,
+        123,
+        936,
+        877
+       ],
+       "alt": "GUI window screenshot displaying Department table record with navigation buttons",
+       "image": "tcs501_endsem_2017_dec_1-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "4c6cc5feb5826645aa8f933330de11c937574bfcefe415169eb33d7ac4ac1524"
+ }
+}

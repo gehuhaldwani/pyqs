@@ -1,0 +1,395 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/end/tma316_endsem_2023_dec_29.pdf",
+  "sha256": "7eeeb3edc7e9174f8d9dcff82e7cb4f9f5d2b34ab9b1c649ab228a489690426c",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TMA-316",
+  "subject": "Discrete Mathematical Structures and Combinatorics",
+  "course": "B. TECH.",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": 29,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define transitive closure of relation. Let $A = \\{1, 2, 3\\}$ and $R = \\{(1, 2), (2, 3), (3, 1)\\}$. Find the transitive closure of $R$ using Warshall's algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a Lattice. Give an example of an infinite lattice with :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "neither a least nor a greatest element."
+        },
+        {
+         "label": "(ii)",
+         "md": "a least but not a greatest element."
+        },
+        {
+         "label": "(iii)",
+         "md": "a greatest but not a least element."
+        },
+        {
+         "label": "(iv)",
+         "md": "both a least and a greatest element."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $f : R \\to R$ and $g : R \\to R$, where $R$ is the set of real numbers. Find $f \\circ g$ and $g \\circ f$, where $f(x) = x^2$ and $g(x) = x + 4$. State whether functions are injective, surjective of bijective."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In a bolt factory, three machines $M_1$, $M_2$, and $M_3$ manufacture 2000, 2500, and 4000 bolts every day. Of their output 3%, 4%, and 2.5% are defective bolts. One of the bolts is drawn very randomly from a day's production and is found to be defective. What is the probability that it was produced by machine $M_2$?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A die is thrown 6 times. If “getting an odd number” is a “success”. What is the probability of :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "5 successes"
+        },
+        {
+         "label": "(ii)",
+         "md": "at least 5 successes"
+        },
+        {
+         "label": "(iii)",
+         "md": "at most 5 successes"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable has the following probability distribution :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$P(x)$"
+       ],
+       "rows": [
+        [
+         "4",
+         "0.1"
+        ],
+        [
+         "5",
+         "0.3"
+        ],
+        [
+         "6",
+         "0.4"
+        ],
+        [
+         "8",
+         "0.2"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Find the expectation and Standard Deviation of random variable."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a valid argument. Check the validity of the following argument : If I take breakfast, then I go to school. I do not take breakfast. Therefore, I do not go to school."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain quantifiers. Symbolize the following sentence using (i) universe of discourse and (ii) without universe of discourse :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(1)",
+         "md": "All states in India are not highly populated."
+        },
+        {
+         "label": "(2)",
+         "md": "Some students are tall but not healthy."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using mathematical induction prove that $6^{n+2} + 7^{2n+1}$ is divisible by 43 for each positive integer $n$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the set $Q$ of rational numbers, and let $*$ be the operation on $Q$ defined by $a * b = ab / 2$. Check whether $(Q, *)$ is an abelian group ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the solution of the recurrence relation :"
+      },
+      {
+       "type": "math",
+       "tex": "a_n + 2a_{n-1} - 3a_{n-2} = 2^n"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a cyclic group. If $G$ is a cyclic group, then prove that $G$ has exactly two generators."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a connected graph. A disconnected simple graph $G$ (without self-loops and parallel edges) with $n$ vertices and $k$ components can have at most $\\frac{(n-k)(n-k+1)}{2}$ edges."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the minimum height of a full binary tree with $n$ vertices is $\\lceil \\log_2(n+1) - 1 \\rceil$, where $\\lceil x \\rceil$ is the smallest integer greater than or equal to $x$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Euler and Hamiltonian Graphs and give the example of graph :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Euler but not Hamiltonian"
+        },
+        {
+         "label": "(ii)",
+         "md": "Hamiltonian but not Euler"
+        },
+        {
+         "label": "(iii)",
+         "md": "Both Euler and Hamiltonian"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "0dbea683fe1efb9a5e8384744a4f7e41e5eebb9333bc1fc9eb41127583321374"
+ }
+}

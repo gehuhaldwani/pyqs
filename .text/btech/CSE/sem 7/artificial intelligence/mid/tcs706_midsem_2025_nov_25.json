@@ -1,0 +1,229 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/artificial intelligence/mid/tcs706_midsem_2025_nov_25.pdf",
+  "sha256": "30e37e7f61788b6fe4d018f6758a475212633bed4479e3171952b8f4718c5e11",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-706",
+  "subject": "Artificial Intelligence",
+  "course": "B. Tech., CSE",
+  "semester": 7,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": 25,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by the term “Artificial Intelligence”? Explain, how simulation of intelligent behavior is achieved in AI systems. Explain with the help of an appropriate examples from at least two different domains such as healthcare, gaming, or robotics."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "List out four applications of artificial intelligence. Consider the given directed graph and apply $\\text{A}^*$ algorithm to compute the optimal cost from source node to destination node. Given that, the value on all the edges indicate the actual cost and the value inside the vertices indicate heuristic estimation cost of that node."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        511,
+        285,
+        718,
+        695
+       ],
+       "alt": "directed graph with heuristic values inside nodes and edge costs",
+       "image": "tcs706_midsem_2025_nov_25-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe parsing techniques used in Natural Language Processing (NLP). Differentiate between top-down parsing and bottom-up parsing with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of context-free grammars (CFGs) in the context of NLP. Design a CFG for the following English sentences and also show the parse tree for any one of the sentences: \"The man eats a Mango.\", \"The boys plays the guitar.\""
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "According to many computer scientists, “Natural language processing, visual perception, and automated reasoning are crucial for developing an intelligent systems.” Justify this statement by explaining how these three components interact in a real-world AI application such as self-driving cars or robotics."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how automated reasoning works in artificial intelligence. Also discuss forward chaining and backward chaining with an appropriate examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between heuristic algorithms and solution-guaranteed algorithms in AI. Also give two examples of each and explain in which situations each type is more suitable and why?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "In the context of problem-solving in games, explain the working of Min-Max algorithm with suitable example. Also explain how heuristic techniques improve its efficiency?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between grammar-based analyzers and grammar-free analyzers in NLP. Also, describe how they are used in sentence generation and translation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "With an appropriate example, explain Shank’s Conceptual Dependency Theory. Also explain how it is used to represent the meaning of a sentence."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "4489eca6aeec5910bea88b5aec5eeb3d16d1ee11d2b99c2f3a2c4b622daa9246"
+ }
+}

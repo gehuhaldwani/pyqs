@@ -1,0 +1,454 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/operating systems/end/tcs502_endsem_2024_dec_21.pdf",
+  "sha256": "c82c4bfebe814497913312853d2579c7d6413031751def40f5d2fa102345d08a",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-502",
+  "subject": "Operating System",
+  "course": "B. Tech. CSE",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": 21,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the booting process sequence in order to explain how operating system takes control on computer system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the purpose of system calls? What system calls have to be executed by a command interpreter or shell in order to start a new process?"
+      },
+      {
+       "type": "text",
+       "md": "A process executes the following code-"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "main()\n{\n  fork();\n  printf(“Hello”);\n  fork();\n  printf(“Linux”);\n  fork();\n  printf(“RedHat”);\n}"
+      },
+      {
+       "type": "text",
+       "md": "How many total number of child processes will be created and what will be the output?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following instructions should be privileged?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Write the program Counter"
+        },
+        {
+         "label": "ii.",
+         "md": "Read the clock"
+        },
+        {
+         "label": "iii.",
+         "md": "Reboot"
+        },
+        {
+         "label": "iv.",
+         "md": "Change processor priority"
+        },
+        {
+         "label": "v.",
+         "md": "Set OS mode to kernel mode."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Explain your answer."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by critical section problem? What necessary conditions should a solution to critical section problem should satisfy? What are the limitations of Peterson’s solution?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider three processes, all arriving at time zero, with total execution time of 10, 20 and 30 units, respectively. Each process spends the first 20% of execution time doing I/O, the next 70% of time doing computation, and the last 10% of time doing I/O again. The operating system uses a shortest remaining compute time first scheduling algorithm and schedules a new process either when the running process gets blocked on I/O or when the running process finishes its compute burst. Assume that all I/O operations can be overlapped as much as possible. For what percentage of time does the CPU remain idle?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "We wish to schedule three processes P1, P2 and P3 on a uniprocessor system. The priorities, CPU time requirements and arrival times of the processes are as shown below:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Priority",
+        "CPU Time Required (sec)",
+        "Arrival time (hh:mm:ss)"
+       ],
+       "rows": [
+        [
+         "P1",
+         "10 (highest)",
+         "20",
+         "00:00:05"
+        ],
+        [
+         "P2",
+         "9",
+         "10",
+         "00:00:03"
+        ],
+        [
+         "P3",
+         "8",
+         "15",
+         "00:00:00"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "We have a choice of preemptive or non-preemptive scheduling. In preemptive scheduling, a late-arriving higher priority process can preempt a currently running process with lower priority. In non-preemptive scheduling, a late-arriving higher priority process must wait for the currently executing process to complete before it can be scheduled on the processor. What are the turnaround times of P2 using preemptive and non-preemptive scheduling respectively?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following resource-allocation policy. Requests for and releases of resources are allowed at any time. If a request for resources cannot be satisfied because the resources are not available, then we check any processes that are blocked waiting for resources. If a blocked process has the desired resources, then these resources are taken away from it and are given to the requesting process. The vector of resources for which the blocked process is waiting is increased to include the resources that were taken away."
+      },
+      {
+       "type": "text",
+       "md": "A system has three resource types, and the vector Available is initialized to (4,2,2). If process P0 asks for (2,2,1), it gets them. If P1 asks for (1,0,1), it gets them. Then, if P0 asks for (0,0,1), it is blocked (resource not available). If P2 now asks for (2,0,0), it gets the available one (1,0,0), as well as one that was allocated to P0 (since P0 is blocked). P0’s Allocation vector goes down to (1,2,1), and its Need vector goes up to (1,0,1)."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Can deadlock occur? If you answer “yes,” give an example. If you answer “no,” specify which necessary condition cannot occur."
+        },
+        {
+         "label": "(ii)",
+         "md": "Can indefinite blocking occur? Explain your answer."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A student Soham of B.Tech 5th sem gave the following solution for producer consumer problem using semaphores:"
+      },
+      {
+       "type": "text",
+       "md": "semaphore mutex=1, empty=n, full=0; (n is the size of buffer)"
+      },
+      {
+       "type": "text",
+       "md": "Producer"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "while(1)\n{\n  //produce item\n  wait (mutex);\n  //line 1\n  wait(empty);\n  //line 2\n  ……..\n  ……..\n  // add item to buffer\n  ……….\n  signal(mutex);\n  signal(full);\n}"
+      },
+      {
+       "type": "text",
+       "md": "Consumer"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "do\n{\n  wait (mutex);\n  //line 3\n  wait(full);\n  //line 4\n  ……….\n  // consume item from buffer\n  ……….\n  signal(mutex);\n  signal(empty);\n} while(1);"
+      },
+      {
+       "type": "text",
+       "md": "His friend Aarav told to him that above solution given by Amit is incorrect. It has a problem. But Amit refuses to accept it. Do you think this code has problem? If yes, identify and explain that problem and give the correct code for producer and consumer. If no, then show that this solution works correctly."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following Resource allocation graph for a system"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        217,
+        248,
+        380,
+        722
+       ],
+       "alt": "Resource allocation graph for a system",
+       "image": "tcs502_endsem_2024_dec_21-fig1.webp"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find if the system is in a deadlock state"
+        },
+        {
+         "label": "(ii)",
+         "md": "Otherwise, find a safe sequence"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following page reference string -"
+      },
+      {
+       "type": "text",
+       "md": "1, 2, 3, 4, 5, 5, 3, 4, 1, 6, 7, 8, 7, 8, 9, 7, 8, 9, 5, 4, 5, 4, 2"
+      },
+      {
+       "type": "text",
+       "md": "How many page faults would occur for the following replacement algorithm, assuming three frames? (all frames are initially empty)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "LRU Replacement"
+        },
+        {
+         "label": "(ii)",
+         "md": "Optimal Replacement"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "On scanning primary memory (variable size partitioning), we find holes of the following sizes 10K, 15K, 5K, 32K and 2K. In what order would the allocation happen if we need to allocate segments having sizes 2K, 7K, 27K and 1K if we followed"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "First fit policy"
+        },
+        {
+         "label": "(ii)",
+         "md": "Best fit policy"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Illustrate with the help of diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the segmented paging scheme of memory management and the hardware required to support the system. Suppose that a total of 64 MB memory is available in a system. This memory space is partitioned into 8 fixed size slot of 8 MB each. Assume 8 processes are currently requesting memory usage with sizes indicated as below: 2 MB, 4 MB, 3 MB, 7 MB, 9 MB, 6MB, 1 MB, 8 MB. Calculate the size of memory wasted due to external and internal fragmentation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the disk queue with I/O requests on the following cylinders in their arriving order: 67, 12, 15, 45, 48, 50, 109, 89, 56, 59, 34, 88, 130, 24. The disk head is assumed be at cylinder 80 and moving in the direction of increasing number of cylinders. The disk consists of total 150 cylinders."
+      },
+      {
+       "type": "text",
+       "md": "Show the disk head movement with diagram using FCFS, SSTF and C-SCAN scheduling algorithms. Calculate the total head movements."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the Contiguous, Linked, Index and Multilevel Indexing file allocation schemes. Which allocation scheme will minimize the amount of space required in directory structure and why?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define external fragmentation? What are the causes of external fragmentation? Differentiate between external and Internal fragmentation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "dd9f2fdd111d349ae9bd374bbe9d714956e77e082fbf78428a092e725ab74b2b"
+ }
+}

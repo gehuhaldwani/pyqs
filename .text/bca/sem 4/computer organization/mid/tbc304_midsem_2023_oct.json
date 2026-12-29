@@ -1,0 +1,312 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 4/computer organization/mid/tbc304_midsem_2023_oct.pdf",
+  "sha256": "8b9e42361f4618a209467ceb9b4284b0755c16bd5bb7324b9c2fac9b0f30d512",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-304/TBI-304",
+  "subject": "Computer Organization and Architecture",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain in brief arithmetic and logical microoperations with examples of each microoperation. (CO1)"
+        },
+        {
+         "label": "(ii)",
+         "md": "The 8 bit values of registers R1 and R2 are given below. Tell how many opcodes and operands are being used and what will be the final value stored in register R2."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$R1 = 01001111, R2 = 10011101$"
+      },
+      {
+       "type": "text",
+       "md": "$R2 \\leftarrow [{(R1\\ \\mathrm{XNOR}\\ R2)' + (R1' + 1)} \\land (R1'\\ \\mathrm{XOR}\\ R2')']$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain in brief shift microoperations with examples of each micro-operation. (CO1)"
+        },
+        {
+         "label": "(ii)",
+         "md": "The 8 bit values of registers R1 and R2 are given below. Tell how many opcodes and operands are being used and what will be the final content stored in register R1."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$R1 = 11101011, R2 = 01011011$"
+      },
+      {
+       "type": "text",
+       "md": "$R1 \\leftarrow [{(R1 + 1)' \\lor (R2' + 1)'}\\ \\mathrm{XOR}\\ (R1\\ \\mathrm{XNOR}\\ R2)']$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is a bus in terms of computer systems ? Explain in brief bus line with three state buffers. (CO1)"
+        },
+        {
+         "label": "(ii)",
+         "md": "What will be value of the final content stored in the accumulator $AC = 10010111, R1 = 00111011$ ?"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$AC \\leftarrow {(AC + 1) \\land (R1' + 1)'}'$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain in brief the concept of memory transfer. Describe different computer registers. (CO1)"
+        },
+        {
+         "label": "(ii)",
+         "md": "What kind of operation is being done below ?"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$DR \\leftarrow M[AR], M[AR] \\leftarrow R1$"
+      },
+      {
+       "type": "text",
+       "md": "If $R1 = 110011, DR = 10111$."
+      },
+      {
+       "type": "text",
+       "md": "What will be the final value in DR ?"
+      },
+      {
+       "type": "text",
+       "md": "$DR \\leftarrow {(DR' + 1)'\\ \\mathrm{XNOR}\\ (R1' + 1)}'$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Tell what kind of memory reference instruction is pointing to :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$DR \\leftarrow M[AR], AC \\leftarrow AC \\land DR, SC \\leftarrow 0$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$DR \\leftarrow M[AR], AC \\leftarrow AC + DR, SC \\leftarrow 0$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$DR \\leftarrow M[AR], AC \\leftarrow DR, SC \\leftarrow 0$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$PC \\leftarrow AC, SC \\leftarrow 0$"
+        },
+        {
+         "label": "(v)",
+         "md": "$M[AR] \\leftarrow PC, PC \\leftarrow AR + 1$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an instruction cycle ? Explain flowchart for instruction cycle with the time executed at each step of the cycle."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an assembly language program to add and subtract two numbers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an assembly language program to perform multiplication and division of two numbers."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are subroutines ? Write a program to demonstrate the use of subroutines."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is microprogrammed control ? Draw the block diagram of computer hardware configuration."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "efbb672c0c6e67032570cca800643e43b4d78ed85c9ef58853d39262a5dfd735"
+ }
+}

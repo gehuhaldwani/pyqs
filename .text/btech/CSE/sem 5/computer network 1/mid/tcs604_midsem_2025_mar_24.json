@@ -1,0 +1,249 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer network 1/mid/tcs604_midsem_2025_mar_24.pdf",
+  "sha256": "80898c598340f7542ef36cf29291d219c8cd3f69868b14fe5827a3e93ddcdda4",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-604",
+  "subject": "Computer Networks I",
+  "course": "B.Tech (CSE Core)",
+  "semester": 6,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": 24,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the TCP/IP model in detail, including its layers, functionalities, and comparison with the OSI model."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A telephone circuit-switching system has a call setup time of 3 seconds. Once the circuit is established, a 5 MB file is transmitted over a 1 Mbps link. The propagation delay of the link is 40 ms. Calculate the total time required to send the file."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A 2 GB file is sent over a 250 Mbps link. The network has 3 routers (4 links total), and the propagation delay per link is 20 ms. Compare total delay in two scenarios:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "No segmentation"
+        },
+        {
+         "label": "ii.",
+         "md": "Segmentation into 100 MB packets"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A user enters \"www.cousera.com\" into their browser. Explain step by step how an iterative query process would resolve this domain."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "How do POP (Post Office Protocol) and IMAP (Internet Message Access Protocol) interact with SMTP in retrieving emails?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "How does MIME extend SMTP to support attachments, multimedia content, and different character encodings?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A new peer joins a BitTorrent swarm with no uploaded data. How does it get unchoked by other peers?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a Scenario Where a Web Page Contains 10 Embedded Objects (Images, CSS, JS, etc.)."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "How many TCP connections are required if the client uses Non-Persistent HTTP?"
+        },
+        {
+         "label": "-",
+         "md": "How does this number change if Persistent HTTP is used?"
+        },
+        {
+         "label": "-",
+         "md": "Calculate the total delay in both cases, considering TCP handshake time and object transfer time."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the key components of a DNS tuple (e.g., Name, Type, Class, TTL, Data)?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A 35 GB software update needs to be sent to various clients. The server has a 1 Gbps upload link, while each client can download at 10 Mbps and upload at 500 Kbps, 2 Mbps, or 8 Mbps."
+      },
+      {
+       "type": "text",
+       "md": "For N = 100, 1000, and 10000, compute:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "The total distribution time for client-server"
+        },
+        {
+         "label": "ii.",
+         "md": "The total distribution time for P2P"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "2188dd2e58820fe5fbe95c5e7cef6dfcf5df3d5a2efdc335a3ab7716fe46e1e8"
+ }
+}

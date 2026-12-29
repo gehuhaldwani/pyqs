@@ -1,0 +1,303 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/java programming/end/tbc303_tbi303_endsem_2023_dec.pdf",
+  "sha256": "725138beb3fb56a174b2c82dd12ec7aa1f188a39f8fae89fa8376a2fe7301123",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TBC-303/TBI-303",
+  "subject": "Java Programming",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain JVM and its components with neat and clean diagram .............. ."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain package in java. How can we create user define package ? Also explain static import using java program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Object Serialization and Deserialization with java code."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between throw and throws keywords. Ask a user to enter 6 digit integer. If the length of the number is less then 6 then throw user define exception “Too Short Number Exception (“Please enter valid 6 digit number”)” and if the length of the number is greater then 6 then throw “TooLargeNumberException (“Please enter valid 6 digit number”) ” else print “valid number”."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how we can create the jagged array in Java. Create a 2D array with 3 rows and 3 columns. Ask a user to enter the elements using Scanner class. Now calculate the some of each row and print the same."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Array List and Set. Write a java program to demonstrate the Union, Intersection operation on two Sets."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain thread synchronization. Create a class “DrawPattern”. Define a public method draw(char c). Suppose the value of c is “*” then draw(char c) method will draw the following pattern :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "*****\n ****\n  ***\n   **\n    *"
+      },
+      {
+       "type": "text",
+       "md": "Create two thread classes named “MyThread1” and “MyThread2”. Now create thread “t1” of “MyThread1” and thread “t2” of “MyThread2”. For the t1 thread draw(char c ) will draw the pattern for the “*” symbol and for the thread t2 draw(char (c) method will print the pattern “#”. Also, explain how thread synchronization helps in drawing two separate patterns in this program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the join() and sleep(t) methods of Thread. Write a Java program to demonstrate join() and sleep() methods in which you have to create two threads “t1” and “main” threads. The job of the main thread is to print ten times the “parent thread” and the job for child thread “t1 is to print 10 times the “child thread”. The child thread will wait till the main completes its execution(invoke join() method on the main thread)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the thread life cycle and also explain thread priorities. How we can get and set the thread priority ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between FileWriter and PrintWriter class. Assume two files “one.txt” and “two.txt” files with contenet. Write a Java code to merge the content of both the files into “three.txt”."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume a login table in mysql/oracle database with user name and password. Create a GUI application in Applet using awt components with two text fields for user name and password and one login button. On click login button match the text fields “t1” and “t2” values with login table record. If the record found then display valid user in label otherwise display invalid user."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain applet life cycle. Also explain how we can pass parameter in applet."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume a table “cellphone” with the following fields. “product id”, ‘brandname” and “price”. Ask a user to enter five cell phone details using the Scanner class. Now create the object of PreparedStatement and enter these five details in “cellphone” table."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume a table “cellphone” with the following fields. “product id” ‘brandname” and “price” with 10 records. Ask a user to enter the number of specific records. Now using absolute() method of ResultSet fetch the required record from the table and print all the details."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume a “student” table with roll, name, and fee. Create a procedure with IN and OUT parameter, fetchName(IN r int, OUT n VARCHAR(10)). The procedure will return the name of the specified roll number. Write a JDBC program to invoke fetchName() procedure using CallableStatement."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "6ac8693341fd670dd99ff5571f6c05711f5e6b1cfeea81f279e66660094c4bab"
+ }
+}

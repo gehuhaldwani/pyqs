@@ -1,0 +1,463 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/computer network 2/end/OLD/tcs505_endsem_2018.pdf",
+  "sha256": "af2f7f87ed7b5bcaf0bd2ab1a82a4b08b87b7a8306abf3dfb7b6455ee9899ddc",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS 505 / TIT 505",
+  "subject": "Computer Network -II",
+  "course": "B.Tech. (CS/IT)",
+  "semester": null,
+  "title": "End Semester Examination, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Each question contains three parts a, b, c. Attempt any two out of three parts.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "2+8",
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose nodes A, B, and C each attach to the same broadcast LAN (through their adapters). If A sends thousands of IP datagrams to B with each encapsulating frame addressed to the MAC address of B, will C's adapter process these frames? If so, will C's adapter pass the IP datagrams in these frames to the network layer C? How would your answers change if A sends frames with the MAC broadcast address?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "5+3+2",
+     "body": [
+      {
+       "type": "text",
+       "md": "A bit stream 110011101 is transmitted using the standard CRC method described in the text. The generator polynomial is $x^4 + x + 1$. Show the actual bit string transmitted. Suppose that the third bit from the left is inverted during transmission. Show that this error is detected at the receiver's end. Give an example of bit errors in the bit string transmitted that will not be detected by the receiver."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "2+2+2+2+2",
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose nodes A and B are on the same 10 Mbps broadcast channel, and the propagation delay between the two nodes is 245 bit times. Suppose A and B send Ethernet frames at the same time, the frames collide, and then A and B choose different values of K in the CSMA/CD algorithm. Assuming no other nodes are active, can the retransmissions from A and B collide? Suppose A and B begin transmission at $t = 0$ bit times. They both detect collisions at $t = 245$ bit times. Suppose $K_A = 0$ and $K_B = 1$. At what time does B schedule its retransmission? At what time does A begin transmission? At what time does A's signal reach B? Does B refrain from transmitting at its scheduled time?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "5+5",
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i).",
+         "md": "Show that two-dimensional parity checks can correct and detect a single bit error. Show (give an example of) a double-bit error that can be detected but not corrected."
+        },
+        {
+         "label": "ii).",
+         "md": "Explain the Point-to-Point Protocol (PPP) frame format."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "5+5",
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i).",
+         "md": "We have sampled a low-pass signal with a bandwidth of 200 KHz using 1024 levels of quantization. Calculate the bit rate of the digitized signal and the PCM bandwidth of this signal."
+        },
+        {
+         "label": "ii).",
+         "md": "Ten signals, each requiring 4000 Hz, are multiplexed onto a single channel using FDM. What is the minimum bandwidth required for the multiplexed channel? Assume that the guard bands are 400 Hz wide."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5+5",
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the graph of the Manchester and Differential Manchester schemes for the following data streams, assuming that the last signal level has been positive. From the graphs, guess the bandwidth for this scheme using the average number of changes in the signal level."
+      },
+      {
+       "type": "text",
+       "md": "1001011000101"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5+5",
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i).",
+         "md": "The telephone line has 4 KHz bandwidth. What is the maximum number of bits we can send using each of the following techniques? Let $d = 0$."
+        },
+        {
+         "label": "(i)",
+         "md": "ASK"
+        },
+        {
+         "label": "(ii)",
+         "md": "FSK"
+        },
+        {
+         "label": "(iii)",
+         "md": "QPSK"
+        },
+        {
+         "label": "(iv)",
+         "md": "16-QAM"
+        },
+        {
+         "label": "(v)",
+         "md": "64-QAM"
+        },
+        {
+         "label": "ii).",
+         "md": "Explain the term Transmission impairment. Explain the various causes of impairment in media."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5+5",
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the figure below. Suppose that video is encoded at a fixed bit rate, and thus each video block contains video frames that are to be played out over the same fixed amount of time, $\\Delta$. The server transmits the first video block at $\\Delta$, the second block at $t_0 + \\Delta$, the third block at $t_0 + 2\\Delta$, and so on. Once the client begins playout, each block should be played out $\\Delta$ time units after the previous block."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        368,
+        230,
+        583,
+        691
+       ],
+       "alt": "step graph showing constant bit rate video transmission by server and video reception at client over time",
+       "image": "tcs505_endsem_2018-fig1.webp"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Suppose that the client begins playout as soon as the first block arrives at $t_1$. In the figure below, how many blocks of video (including the first block) will have arrived at the client in time for their playout? Explain how you arrived at your answer."
+        },
+        {
+         "label": "ii)",
+         "md": "Suppose that the client begins playout now at $t_0 + \\Delta$. How many blocks of video (including the first block) will have arrived at the client in time for their playout? Explain how you arrived at your answer."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the figure below. Answer the following questions:"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        44,
+        207,
+        227,
+        851
+       ],
+       "alt": "timeline diagram showing packet arrivals, packet in service, and departures",
+       "image": "tcs505_endsem_2018-fig2.webp"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Assuming priority service, and assume that odd-numbered packets are high priority, and even-numbered packets are low priority. Indicate the time at which packets 2 through 12 each leave the queue. For each packet, what is the delay between its arrival and the beginning of the slot in which it is transmitted? What is the average of this delay over all 12 packets?",
+         "marks": 5
+        },
+        {
+         "label": "ii.",
+         "md": "Now assume round robin service. Assume that packets 1, 2, 3, 6, 11, and 12 are from class 1, and packets 4, 5, 7, 8, 9, and 10 are from class 2. Indicate the time at which packets 2 through 12 each leave the queue. For each packet, what is the delay between its arrival and its departure? What is the average delay over all 12 packets?",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i).",
+         "md": "Suppose Alice has a message that she is ready to send to anyone who asks. Thousands of people want to obtain Alice's message, but each wants to be sure of the integrity of the message. In this context, do you think a MAC-based or a digital-signature-based integrity scheme is more suitable? Why?",
+         "marks": 5
+        },
+        {
+         "label": "ii).",
+         "md": "Suppose that Bob receives a PGP message from Alice. How does Bob know for sure that Alice created the message (rather than, say, Trudy)? Does PGP use a MAC for message integrity?",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "3+3+4",
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the RSA key generation algorithm. Consider RSA with $p = 11$ and $q = 17$ than find the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i).",
+         "md": "What are $n$ and $z$ or $\\phi(n)$?"
+        },
+        {
+         "label": "ii).",
+         "md": "Let $e$ be 3. Why is this an acceptable choice for $e$?"
+        },
+        {
+         "label": "iii).",
+         "md": "Find $d$ such that $de = 1 \\pmod{z}$ and $d < 160$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "2+3+3",
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the 3-bit block cipher in Table below. Suppose the plaintext is 100100100."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Initially assume that CBC is not used. What is the resulting ciphertext?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Suppose Trudy sniffs the ciphertext. Assuming she knows that a 3-bit block cipher without CBC is being employed (but doesn't know the specific cipher), what can she surmise?"
+        },
+        {
+         "label": "(iii)",
+         "md": "Now suppose that CBC is used with $IV = 111$. What is the resulting ciphertext?"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "input",
+        "output",
+        "input",
+        "output"
+       ],
+       "rows": [
+        [
+         "000",
+         "110",
+         "100",
+         "011"
+        ],
+        [
+         "001",
+         "111",
+         "101",
+         "010"
+        ],
+        [
+         "010",
+         "101",
+         "110",
+         "000"
+        ],
+        [
+         "011",
+         "100",
+         "111",
+         "001"
+        ]
+       ]
+      }
+     ],
+     "marks": 8
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "5+5",
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the format of the 802.15.1 Bluetooth frame. You will have to do some reading outside of the text to find this information. Is there anything in the frame format that inherently limits the number of active nodes in an 802.15.1 network to eight active nodes? Explain."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "5+5",
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i).",
+         "md": "Suppose that A, B, C and D are simultaneously transmitting 0 bits, using a CDMA system with the chip sequences of station A, B, C and D are defined as, $A = (-1\\ -1\\ -1\\ +1\\ +1\\ -1\\ +1\\ +1)$, $B = (-1\\ -1\\ +1\\ -1\\ +1\\ +1\\ +1\\ -1)$, $C = (-1\\ +1\\ -1\\ +1\\ +1\\ +1\\ -1\\ -1)$ and $D = (-1\\ +1\\ -1\\ -1\\ -1\\ -1\\ +1\\ -1)$ respectively. What is the resulting chip sequence?"
+        },
+        {
+         "label": "ii).",
+         "md": "Explain the various steps involve in routing / communication between Mobile Host (MH)/ Mobile Node (MN) and Remote Host (RH)."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "printedMarks": "5+5",
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Consider two mobile nodes in a foreign network having a foreign agent. Is it possible for the two mobile nodes to use the same care-of address in mobile IP? Explain your answer."
+        },
+        {
+         "label": "ii).",
+         "md": "If a node has a wireless connection to the Internet, does that node have to be mobile? Explain. Suppose that a user with a laptop walks around her house with her laptop, and always accesses the Internet through the same access point. Is this user mobile from a network standpoint? Explain."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "bc2a51e97324ea998605cde0a86893fa7050c18d2cbf7d0eb9bb60d53585a15b"
+ }
+}

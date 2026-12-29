@@ -1,0 +1,422 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/compiler design/mid/tcs601_midsem_2024_mar.pdf",
+  "sha256": "a4662a960e2548488801cf8fb148ba88a197feff3d875da6351fc74379fea1b7",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-601",
+  "subject": "Compiler Design",
+  "course": "B. TECH. (CSE)",
+  "semester": 6,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the given single line source code :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "a = b + c * d;"
+      },
+      {
+       "type": "text",
+       "md": "Show the action taken by every phase of Compiler in order to convert the source code from high level to machine level."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following grammars :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$S \\to ABCD$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$A \\to a/\\varepsilon$"
+      },
+      {
+       "type": "text",
+       "md": "$B \\to b/\\varepsilon$"
+      },
+      {
+       "type": "text",
+       "md": "$C \\to c$"
+      },
+      {
+       "type": "text",
+       "md": "$D \\to d/\\varepsilon$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "$S \\to aBDh$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$B \\to cC$"
+      },
+      {
+       "type": "text",
+       "md": "$C \\to bC/\\varepsilon$"
+      },
+      {
+       "type": "text",
+       "md": "$D \\to EF$"
+      },
+      {
+       "type": "text",
+       "md": "$E \\to g/\\varepsilon$"
+      },
+      {
+       "type": "text",
+       "md": "$F \\to f/\\varepsilon$"
+      },
+      {
+       "type": "text",
+       "md": "For the above grammar productions, compute the FIRST() and FOLLOW() set."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Define symbol table. Illustrate how the given single line of source code is going to store inside the symbol table ?"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int arr[5] = {10, 11, 12, 13, 14};"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Design a LEX program to display the integer number, floating point number and a valid identifier."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Identify and remove left recursion and left factoring from the following grammar :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$S \\to A$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$A \\to Ad/Ae/aB/ac$"
+      },
+      {
+       "type": "text",
+       "md": "$B \\to bBc/f$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "$X \\to XSb/Sa/b$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$S \\to Sb/Xa/a$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(iii)",
+         "md": "$S \\to a/ab/abc/abcd$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$S \\to aAd/aB$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$A \\to a/ab$"
+      },
+      {
+       "type": "text",
+       "md": "$B \\to ccd/ddc$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following grammar :"
+      },
+      {
+       "type": "text",
+       "md": "$E \\to E + T/T$"
+      },
+      {
+       "type": "text",
+       "md": "$T \\to T*F/F$"
+      },
+      {
+       "type": "text",
+       "md": "$F \\to (F)/a/b/c/id$"
+      },
+      {
+       "type": "text",
+       "md": "For the above grammar construct the predictive parsing table."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "At lexical analysis phase, illustrate how the tokens are being generated and recognized ? Identify and count the number of tokens present in the given C code."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "void main()\n{\n  int a,b,c,d;\n  b=10;\n  c=20;\n  d=30;\n// Compute a=b+c*d\n  a= b+c*d;\n// printing the value of a.\n  printf(“%d”, a);\n  getch();\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by input buffer scheme ? Illustrate the benefits of two buffer scheme over one buffer scheme. For the given source code show, how one buffer scheme works ?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int a = 20, b = 30, c = 40;"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by ambiguous grammar ? To verify whether the given grammar is ambiguous or not ?"
+      },
+      {
+       "type": "text",
+       "md": "$E \\to E + E/E * E/id$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following grammar :"
+      },
+      {
+       "type": "text",
+       "md": "$S \\to AA$"
+      },
+      {
+       "type": "text",
+       "md": "$A \\to aA/b$"
+      },
+      {
+       "type": "text",
+       "md": "To check whether the given grammar is SLR(1) or not."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following grammar."
+      },
+      {
+       "type": "text",
+       "md": "$S \\to AaAb/BbBa$"
+      },
+      {
+       "type": "text",
+       "md": "$A \\to \\varepsilon$"
+      },
+      {
+       "type": "text",
+       "md": "$B \\to \\varepsilon$"
+      },
+      {
+       "type": "text",
+       "md": "To check whether the given grammar is CLR(1) or not."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "01d2951958adae9ebf9f69b6dd423b9ebfdefed525284ae052ee5b7d32485c02"
+ }
+}

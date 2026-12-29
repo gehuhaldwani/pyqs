@@ -1,0 +1,229 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/cryptography and network security/mid/tit704_midsem_2024_oct.pdf",
+  "sha256": "5455dd9da38c00230013a5b8a3888f7cb12c2ced8eceeb8de1950fe989701c6c",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TIT-704",
+  "subject": "Cryptography and Network Security",
+  "course": "B.Tech",
+  "semester": 7,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various types of security attacks. How do they differ from one another in terms of their objectives and techniques?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the concept of security services. Illustrate with examples how confidentiality, integrity, and availability are maintained in a secure system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define and differentiate between security mechanisms and services. Provide examples to explain how security mechanisms support security services.?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If a system uses a 128-bit block cipher, and you have a 512-bit message, how many blocks are needed to encrypt the entire message using block cipher encryption? Show the calculations."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For a stream cipher, the key length is 10 bits, and the plaintext is \"HELLO\" represented in binary. If the key stream is \"0110100110\", perform the XOR operation and show the resulting ciphertext."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "You are using a substitution cipher with a key that shifts each letter by 4 positions in the alphabet. If the ciphertext is \"XLI PMR XLIEX\", what is the original plaintext? Show the decryption process."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define and explain Shannon's theory of confusion and diffusion. How are these concepts applied in modern block cipher algorithms like AES?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is reinforcement learning, and how does it differ from supervised learning? Explain the concepts of reward, policy, and value function in reinforcement learning, and discuss how an agent can learn optimal behavior through interaction with its environment."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Advanced Encryption Standard (AES) algorithm, focusing on its structure and key operations (e.g., SubBytes, ShiftRows, MixColumns, and AddRoundKey)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define and differentiate between true random number generators (TRNGs) and pseudo-random number generators (PRNGs). What are the security implications of using PRNGs in cryptographic systems?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "f4e5607f6b8dda87b8f89ca04b71134eda7af8326f42e9d9696138e83cdd3dc6"
+ }
+}

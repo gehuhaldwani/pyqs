@@ -1,0 +1,607 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/data warehousing and mining/end/tmc403_endsem_2022_may.pdf",
+  "sha256": "086b5536b7cb03a81ad7836a7f46efd8729cfd4fe8837c0ffb840b9973715693",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TMC-403(5)",
+  "subject": "Data Mining and Warehousing",
+  "course": "M. C. A.",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, May, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Data Mining ? With the neat diagram, explain the steps involved in KDD. List the different challenges that motivate the development of data mining."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Diagrammatically illustrate and discuss the architecture of a data warehouse."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Stars and Snowflake"
+        },
+        {
+         "label": "(ii)",
+         "md": "OLTP and OLAP"
+        },
+        {
+         "label": "(iii)",
+         "md": "Features of Data Warehouse"
+        },
+        {
+         "label": "(iv)",
+         "md": "OLAP operations"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that the data for analysis include the attribute the frequency of stop words in documents. The values are given in increasing order :"
+      },
+      {
+       "type": "text",
+       "md": "13, 15, 16, 16, 19, 20, 20, 21, 22, 22, 25, 25, 25, 25, 30, 33, 33, 35, 35, 35, 35, 36, 40, 45, 46, 52, 70."
+      },
+      {
+       "type": "text",
+       "md": "Apply the following methods :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Use smoothing by bins with a depth of 3."
+        },
+        {
+         "label": "(ii)",
+         "md": "Use smoothing by bin boundaries."
+        },
+        {
+         "label": "(iii)",
+         "md": "Use min-max normalization to transform the value 35 into the range from 0.0 to 1.0."
+        },
+        {
+         "label": "(iv)",
+         "md": "Use Z-score to transform the value 35 where the standard deviation of the above frequency is 12.94."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Data Pre-processing ? Why is it required ? List and explain different steps involved in data pre-processing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write shot notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Pearson's Coefficient of correlation"
+        },
+        {
+         "label": "(ii)",
+         "md": "Chi-square test"
+        },
+        {
+         "label": "(iii)",
+         "md": "No quality data, no quality mining results. Justify"
+        },
+        {
+         "label": "(iv)",
+         "md": "Data Characterization and Data Discrimination"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Data Mining System Classification. Explain the integration schemes for integrating a Data Mining System with a DW System."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Types of Data"
+        },
+        {
+         "label": "(ii)",
+         "md": "KDD"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following database has twelve transactions. Let min_support = 25% and find all frequent item set using Apriori algorithm :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "TID",
+        "List of Items"
+       ],
+       "rows": [
+        [
+         "T1",
+         "I1, I2, I5"
+        ],
+        [
+         "T2",
+         "I2, I4, I6"
+        ],
+        [
+         "T3",
+         "I2, I3"
+        ],
+        [
+         "T4",
+         "I1, I2, I4"
+        ],
+        [
+         "T5",
+         "I1, I3"
+        ],
+        [
+         "T6",
+         "I2, I3"
+        ],
+        [
+         "T7",
+         "I1, I3"
+        ],
+        [
+         "T8",
+         "I1, I2, I3, I5"
+        ],
+        [
+         "T9",
+         "I1, I2, I3"
+        ],
+        [
+         "T10",
+         "I1, I2, I4, I6"
+        ],
+        [
+         "T11",
+         "I5, I6"
+        ],
+        [
+         "T12",
+         "I3, I4, I5"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Use 0.3 for the minimum support value."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Entropy and Information Gain"
+        },
+        {
+         "label": "(ii)",
+         "md": "Agglomerative and Divisive"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is clustering ? How is it different than classification ? In what situations clustering can be useful ? List and explain the desired features of cluster analysis."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Bayes classification theorem ? Classify the tuple X = (age = youth, income = medium, student = yes, credit-rating = fair) using Naïve-Bayesian classification for the following data set."
+      },
+      {
+       "type": "text",
+       "md": "The class label attribute, buys-computer, has two distinct values {yes, no} :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "ID",
+        "Age",
+        "Income",
+        "Student",
+        "Credit-rating",
+        "Class (buys-computer)"
+       ],
+       "rows": [
+        [
+         "1",
+         "youth",
+         "High",
+         "no",
+         "fair",
+         "no"
+        ],
+        [
+         "2",
+         "youth",
+         "High",
+         "no",
+         "excellent",
+         "no"
+        ],
+        [
+         "3",
+         "middle-aged",
+         "High",
+         "no",
+         "fair",
+         "yes"
+        ],
+        [
+         "4",
+         "senior",
+         "medium",
+         "no",
+         "fair",
+         "yes"
+        ],
+        [
+         "5",
+         "senior",
+         "low",
+         "yes",
+         "fair",
+         "yes"
+        ],
+        [
+         "6",
+         "senior",
+         "low",
+         "yes",
+         "excellent",
+         "no"
+        ],
+        [
+         "7",
+         "middle-aged",
+         "low",
+         "yes",
+         "excellent",
+         "yes"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "8",
+         "youth",
+         "medium",
+         "no",
+         "fair",
+         "no"
+        ],
+        [
+         "9",
+         "youth",
+         "low",
+         "yes",
+         "fair",
+         "yes"
+        ],
+        [
+         "10",
+         "senior",
+         "medium",
+         "yes",
+         "fair",
+         "yes"
+        ],
+        [
+         "11",
+         "youth",
+         "medium",
+         "yes",
+         "excellent",
+         "yes"
+        ],
+        [
+         "12",
+         "middle-aged",
+         "medium",
+         "no",
+         "excellent",
+         "yes"
+        ],
+        [
+         "13",
+         "middle-aged",
+         "high",
+         "yes",
+         "fair",
+         "yes"
+        ],
+        [
+         "14",
+         "senior",
+         "medium",
+         "no",
+         "excellent",
+         "no"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Web Mining. Explain the types of Web Mining."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain in detail about text mining and its applications."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Why do spatial data Mining ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Multimedia data mining"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "12e5da6d032c3970f49576fb1dbf343e46b815f1ad709b82cfb75f92dee99b8a"
+ }
+}

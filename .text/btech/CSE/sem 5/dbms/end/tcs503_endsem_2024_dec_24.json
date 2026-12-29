@@ -1,0 +1,667 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/dbms/end/tcs503_endsem_2024_dec_24.pdf",
+  "sha256": "bfe43543866863617b30009ce561a6932ee3c75c7353b06cad1ff8ba0e30f360",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-503",
+  "subject": "Dbms",
+  "course": "B.Tech",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": 24,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Classify about applications of Database Systems? Also describe about the purpose of Database Systems?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Summarize the database models and distinguish different types of client server Architecture of database?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate the reason why do we need mapping between schema levels? Also correlate how do we achieve data independence with schema architecture."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze when the concept of a weak entity used in data modelling? Also Differentiate between weak entity and strong entity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the minimum number of tables required for the following ER diagram in relational model. Also mention attributes of tables. Illustrate your answer with proper explanation."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        523,
+        144,
+        610,
+        600
+       ],
+       "alt": "ER diagram",
+       "image": "tcs503_endsem_2024_dec_24-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume we have the following application that models soccer teams, the games they play, and the players in each team. In the design, we want to capture the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "We have a set of teams, each team has an ID (unique identifier), name, main stadium, and to which city this team belongs."
+        },
+        {
+         "label": "-",
+         "md": "Each team has many players, and each player belongs to one team. Each player has a number (unique identifier), name, DoB, start year, and shirt number that he uses."
+        },
+        {
+         "label": "-",
+         "md": "Teams play matches, in each match there is a host team and a guest team. The match takes place in the stadium of the host team."
+        },
+        {
+         "label": "-",
+         "md": "For each match we need to keep track of the following:\no The date on which the game is played"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "o The final result of the match"
+      },
+      {
+       "type": "text",
+       "md": "o The players participated in the match. For each player, how many goals he scored, whether or not he took yellow card, and whether or not he took red card."
+      },
+      {
+       "type": "text",
+       "md": "o During the match, one player may substitute another player. We want to capture this substitution and the time at which it took place."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Each match has exactly three referees. For each referee we have an ID (unique identifier), name, DoB, years of experience. One referee is the main referee and the other two are assistant referee."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Design an ER diagram to capture the above requirements. State any assumptions you have that affects your design. Make sure cardinalities and primary keys are clear."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a database that has the relation schema CR(StudentName, CourseName). An instance of the schema CR is as given below."
+      },
+      {
+       "type": "table",
+       "head": [
+        "StudentName",
+        "CourseName"
+       ],
+       "rows": [
+        [
+         "SA",
+         "CA"
+        ],
+        [
+         "SA",
+         "CB"
+        ],
+        [
+         "SA",
+         "CC"
+        ],
+        [
+         "SB",
+         "CB"
+        ],
+        [
+         "SB",
+         "CC"
+        ],
+        [
+         "SC",
+         "CA"
+        ],
+        [
+         "SC",
+         "CB"
+        ],
+        [
+         "SC",
+         "CC"
+        ],
+        [
+         "SD",
+         "CA"
+        ],
+        [
+         "SD",
+         "CB"
+        ],
+        [
+         "SD",
+         "CC"
+        ],
+        [
+         "SD",
+         "CD"
+        ],
+        [
+         "SE",
+         "CD"
+        ],
+        [
+         "SE",
+         "CA"
+        ],
+        [
+         "SE",
+         "CB"
+        ],
+        [
+         "SF",
+         "CA"
+        ],
+        [
+         "SF",
+         "CB"
+        ],
+        [
+         "SF",
+         "CC"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "The following query is made on the database."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "$T1 \\leftarrow \\pi_{CourseName}(\\sigma_{StudentName=SA}(CR))$"
+        },
+        {
+         "label": "-",
+         "md": "$T2 \\leftarrow CR \\div T1$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "The number of rows in T2 is ________"
+      },
+      {
+       "type": "text",
+       "md": "Reframe your answer with proper explanation Also inspect about all relational algebra operators used here."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following tables T1 and T2."
+      },
+      {
+       "type": "table",
+       "head": [
+        "T1: P",
+        "T1: Q"
+       ],
+       "rows": [
+        [
+         "2",
+         "2"
+        ],
+        [
+         "3",
+         "8"
+        ],
+        [
+         "7",
+         "3"
+        ],
+        [
+         "5",
+         "8"
+        ],
+        [
+         "6",
+         "9"
+        ],
+        [
+         "8",
+         "5"
+        ],
+        [
+         "9",
+         "8"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "T2: R",
+        "T2: S"
+       ],
+       "rows": [
+        [
+         "2",
+         "2"
+        ],
+        [
+         "8",
+         "3"
+        ],
+        [
+         "3",
+         "2"
+        ],
+        [
+         "9",
+         "7"
+        ],
+        [
+         "5",
+         "7"
+        ],
+        [
+         "7",
+         "2"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "In table T1, P is the primary key and Q is the foreign key referencing R in table T2 with ondelete cascade and on-update cascade. In table T2, R is the primary key and S is the foreign key referencing P in table T1 on-delete set NULL and on-update cascade. In order to delete record (3,8) from table T1, the number of additional records that need to be deleted from table T1 is _____."
+      },
+      {
+       "type": "text",
+       "md": "Justify your answer with proper explanation."
+      },
+      {
+       "type": "text",
+       "md": "Also contrast the concept of constraints in relational model."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following relation X(S,Si, C) and Y(S,P, D)"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X: S",
+        "X: Si",
+        "X: C"
+       ],
+       "rows": [
+        [
+         "J",
+         "1",
+         "M"
+        ],
+        [
+         "B",
+         "2",
+         "N"
+        ],
+        [
+         "R",
+         "3",
+         "H"
+        ],
+        [
+         "T",
+         "4",
+         "G"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Y: S",
+        "Y: P",
+        "Y: D"
+       ],
+       "rows": [
+        [
+         "J",
+         "S₁",
+         "CA"
+        ],
+        [
+         "B",
+         "P₁",
+         "AB"
+        ],
+        [
+         "R",
+         "D₁",
+         "DC"
+        ],
+        [
+         "A",
+         "H₁",
+         "MD"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "With the help of above tables describe the concept of inner and outer join."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A relation R (A , C , D , E , H) is having two functional dependencies sets F and G as shown-"
+      },
+      {
+       "type": "text",
+       "md": "Set F-"
+      },
+      {
+       "type": "text",
+       "md": "$A \\to C$"
+      },
+      {
+       "type": "text",
+       "md": "$AC \\to D$"
+      },
+      {
+       "type": "text",
+       "md": "$E \\to AD$"
+      },
+      {
+       "type": "text",
+       "md": "$E \\to H$"
+      },
+      {
+       "type": "text",
+       "md": "Set G-"
+      },
+      {
+       "type": "text",
+       "md": "$A \\to CD$"
+      },
+      {
+       "type": "text",
+       "md": "$E \\to AH$"
+      },
+      {
+       "type": "text",
+       "md": "Show whether Fand G are equivalent or not."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State true or false with proper explanation to support your answer."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "A relation with only two attributes is always in BCNF."
+        },
+        {
+         "label": "2.",
+         "md": "BCNF decompositions preserve functional dependencies."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the schema R(A,B,C,D) and the functional dependencies $A\\to B,C\\to D$. If the decomposition is made as R1(A,B)and R2(C,D)."
+      },
+      {
+       "type": "text",
+       "md": "Inspect with proper explanation whether the decomposition is lossless or lossy and whether functional dependency preserving or not."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a simple checkpoint protocol and the following set of operations in the log. (start,T2); (start, T1); (write, T2, y, 4, 7); (write, T1, x, 6, 8); (commit, T2); (commit, T1); (checkpoint); (start, T3); (start, T4); (write, T4, z, 2, 4); (write, T3, z, 5, 7); (commit, T4);"
+      },
+      {
+       "type": "text",
+       "md": "If a crash happens now and the system tries to recover using both undo and redo operations, tabulate the list of contents of the undo and redo operations after crash?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Outline ACID properties. Which ACID property this statement state “Once the DBMS informs the user that a transaction has been successfully completed, its effect should persist even if the system crashes before all its changes are reflected on disk”. Evaluate your answer with proper explanation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define 2PL. Strict two-phase locking protocol generates conflict serializable schedules that are also recoverable. Argue whether the statement true or false."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "6fdaf037f00afc471b883cf9a9ba572e69336cad7541fa952bb9be5859e7229b"
+ }
+}

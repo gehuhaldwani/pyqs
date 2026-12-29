@@ -1,0 +1,262 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/computer network 2/mid/tcs614_midsem_2026_feb_25.pdf",
+  "sha256": "756ab0a0a1dab5c931e5a8c6d39749d30880bd6919651c5360d8d8dd7eca2ca2",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-614",
+  "subject": "Computer Networks – II",
+  "course": ".Tech (CSE)",
+  "semester": 6,
+  "title": "Term Evaluation Theory (Even) Semester Regular Examination February 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "feb",
+  "day": 25,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the Route Information Protocol (RIP) routing in detail. Differentiate between RIP and OSPF protocols."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Classify the routing protocols. Explain advantages and disadvantages of each class of routing protocols."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply the Link State (LS) Routing algorithm on the given network graph and construct the routing table of router 'A'."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        505,
+        327,
+        623,
+        617
+       ],
+       "alt": "undirected weighted network graph with nodes A through G",
+       "image": "tcs614_midsem_2026_feb_25-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Distance Vector (DV) routing algorithm on the graph below by selecting 'A' as the starting router. Check whether the DV algorithm is able to find a negative weight cycle present in the graph."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        670,
+        254,
+        793,
+        700
+       ],
+       "alt": "undirected weighted network graph with nodes A through E and a negative weight edge",
+       "image": "tcs614_midsem_2026_feb_25-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the detailed working of BGP as an Inter-networking protocol. Also explain the eBGP and iBGP sessions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Estimate the channel efficiency in pure and slotted ALOHA channels."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an algorithm to generate transmitted bits $T(x)$ using Message Polynomial $M(x)$ and Generating Polynomial $G(x)$ by using CRC technique."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are some of the possible services that a data link-layer protocol can offer to the network layer? Which of these data link-layer services have corresponding services in IP? In TCP?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A bit string, 0111101111101111110, needs to be transmitted at the data link layer. What is the string actually transmitted after bit stuffing?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Suppose that a message 1001 1100 1010 0011 is transmitted using Internet Checksum (4-bit word). What is the value of the checksum?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are various services provided by connecting devices (i) Switch and (ii) router. Also differentiate between these two connecting devices."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "971b892bc2daf3bd852ead3e768043edc1ff377d5c9308432934e3c7cf9c66d7"
+ }
+}

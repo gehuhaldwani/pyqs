@@ -1,0 +1,298 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/advance os/mid/tmc104_tmd105_midsem_2025_nov.pdf",
+  "sha256": "b16e6d4e78505ccad0c23bc7f5a39e9f3ef46e68c4614314144f97a0fc83e163",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TMC 104/TMD 105",
+  "subject": "Advanced Operating Systems",
+  "course": "MCA / MCA (AI/DS)",
+  "semester": 1,
+  "title": "Term Evaluation Theory (Odd)-(Late/Lateral Admission) Exam Nov. 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "1.5-hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define an operating system. Also explain the layered architecture of an operating system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate Average waiting time, Average TAT, throughput, CPU utilization using FCFS for the following:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival Time",
+        "CPU Burst Time (in millisec.)"
+       ],
+       "rows": [
+        [
+         "P0",
+         "3",
+         "2"
+        ],
+        [
+         "P1",
+         "2",
+         "4"
+        ],
+        [
+         "P2",
+         "0",
+         "6"
+        ],
+        [
+         "P3",
+         "1",
+         "4"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various file systems used in different operating systems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on Access Control. Also explain the access permissions available in LINUX."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by kernel of an OS. Also explain the different types kernels."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different types of attributes and operations related to files."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note of (i) SVR3,(ii) Domain of protection."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on (i) non-preemptive (ii) Preemptive"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following set of processes with their arrival and burst times. Use Round Robin Scheduling with a Time Quantum = 2 units to calculate: Completion Time (CT), , Turnaround Time (TAT), Waiting Time (WT), Draw the Gantt Chart"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival Time",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "5"
+        ],
+        [
+         "P2",
+         "1",
+         "4"
+        ],
+        [
+         "P3",
+         "2",
+         "2"
+        ],
+        [
+         "P4",
+         "3",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between (i) Multiprogramming and Multitasking Operating Systems"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Kernel and Shell"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "b2cd73598328dd513819ede2257e6321c4cf26ad8b4b474828992f29f9dadd37"
+ }
+}

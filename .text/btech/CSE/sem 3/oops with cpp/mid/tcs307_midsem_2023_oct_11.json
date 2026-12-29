@@ -1,0 +1,299 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/oops with cpp/mid/tcs307_midsem_2023_oct_11.pdf",
+  "sha256": "d2027832766214ef519a2a0e34f93d12530f71249442d3f6cf2a003ef39e4fde",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-307",
+  "subject": "Object Oriented Programming with C++",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": 11,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Attempt (i) and (ii) both parts (each carries 5 marks) :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "“We cannot have multiple variables with the same name in same scope in a C++ program.” However, if we wish to have such a scenario, what could be, its solution ? Elaborate the solution using a proper C++ program."
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a C++ program of rotating an array by k positions. Accept array elements and k from the user."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Example :"
+      },
+      {
+       "type": "text",
+       "md": "input array : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+      },
+      {
+       "type": "text",
+       "md": "and k=3"
+      },
+      {
+       "type": "text",
+       "md": "then, output array : [4, 5, 6, 7, 8, 9, 10, 1, 2, 3]"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C++ program to overload ++ operator (prefix and postfix both)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an array ? Explain its advantages. Create a 2d array with 4 rows and 3 columns taken from the user. Print the row and column with the maximum sum."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about these with suitable code :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Inline functions"
+        },
+        {
+         "label": "(ii)",
+         "md": "Default Arguments"
+        },
+        {
+         "label": "(iii)",
+         "md": "Static data members"
+        },
+        {
+         "label": "(iv)",
+         "md": "Header files"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain 4 major concepts of OOPS. Make sure to provide all suitable code with proper explanations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program that will take ten strings and sort them in dictionary order. {note : do not use any in-built function]."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C++ program to demonstrate how a banking system works. Customers provide information such as their customs name, account number, balance, and country name to the bank. We assumed the clients were all from India. To perform various operations in a banking system, functions such as insert( ), deposit( ), withdrawal( ), checkBalance( ), and display( ) are available. Using the deposit( ) and withdrawal( ) methods, we can deposit and withdraw money from our account. The insert( ) method is used to assign various customer details, and the display( ) method is used to display customer details. The checkBalance( ) method returns the current balance of customer's account."
+      },
+      {
+       "type": "text",
+       "md": "Write a C++ program to design the scenario described above. Also, adhere to the best memory management approach."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a friend function ? Write a C++ program to add 2 private variables belonging to 2 different classes using friend function."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Destructors using C++ code. Explain three differences between constructors and destructors. Which sequence do destructors follow when multiple objects leave the scope ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Attempt (i) and (ii) both parts (each carries 5 marks) :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "How will a programmer copy the values of data members from one object to another during instantiation ? Write a program to solve this problem."
+        },
+        {
+         "label": "(ii)",
+         "md": "What is the issue that arises when the name of a member function's local variable becomes the same as the name of the instance variable ? How do programmers deal with this problem ? Discuss with the help of C++ Program."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "af85f0162f7693fed71201a84cfafc76204a495fe8e088b7a1aeba2ccb0060b3"
+ }
+}

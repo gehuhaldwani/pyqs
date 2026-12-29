@@ -1,0 +1,320 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/microprocessors/mid/tcs403_midsem_2023_apr.pdf",
+  "sha256": "e5e0f60ce53a247e63f964a03de3a94e1d6b61389b7efe38e7ccbe69a1f5ae09",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-403",
+  "subject": "Microprocessors",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the programming model of 8085. Discuss all 8085 registers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Why 8085 is called an 8-bit microprocessor?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain why the total addressable memory size in 8085 is limited to 64 kilobytes."
+        },
+        {
+         "label": "(iii)",
+         "md": "Discuss the role of ALE signal of 8085."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the function of following pins of 8085:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "SID"
+        },
+        {
+         "label": "(ii)",
+         "md": "$X_1, X_2$"
+        },
+        {
+         "label": "(iii)",
+         "md": "RST 7.5"
+        },
+        {
+         "label": "(iv)",
+         "md": "$S_0, S_1$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss, with a suitable example, how the interfacing circuit is designed to connect memory with 8085."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the contents of accumulator and status of all flags for each of the following operations performed by the ALU of 8085:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(F7)_H + (A8)_H$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(8D)_H - (5E)_H$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by address bus, data bus, and control bus of microprocessor? Draw the circuit for generation of memory read, memory write, I/O read, I/O write control signals."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between vectored and non-vectored interrupts of 8085? Discuss how 8085 processes a non-vectored interrupt request."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Twelve bytes are stored in contiguous memory locations starting at address 20F0H. Write an 8085 assembly language programme to find the greatest byte. Store the result at address 30F0H."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For each of following instructions, name the addressing mode and mention the instruction size (bytes):"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "LDAX D"
+        },
+        {
+         "label": "(ii)",
+         "md": "SUB C"
+        },
+        {
+         "label": "(iii)",
+         "md": "STA 4FF0H"
+        },
+        {
+         "label": "(iv)",
+         "md": "MVI D, 80H"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Also draw the timing diagram of an opcode fetch cycle taking a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss with examples, the following 8085 instructions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "PUSH"
+        },
+        {
+         "label": "(ii)",
+         "md": "XRA"
+        },
+        {
+         "label": "(iii)",
+         "md": "DAA"
+        },
+        {
+         "label": "(iv)",
+         "md": "CMA"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "1a2e991c9b71cd04d5dc1b133fb95ef1d327982e50adeab564c5a037bb35a91d"
+ }
+}

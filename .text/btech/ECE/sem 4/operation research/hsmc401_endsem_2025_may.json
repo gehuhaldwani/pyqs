@@ -1,0 +1,664 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 4/operation research/hsmc401_endsem_2025_may.pdf",
+  "sha256": "73670d3ec988907399c88cef4af0d321b795f9dbe78a6627e528ef1e4bce4dc0",
+  "pages": 3
+ },
+ "paper": {
+  "code": "HSMC-401",
+  "subject": "Operation Research",
+  "course": "B-Tech ECE",
+  "semester": 4,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the key features that define Operations Research as a problem-solving approach? Explain with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the historical background of OR in at least 350 words."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the algorithm for simplex method. Solve the following LPP by Simplex method"
+      },
+      {
+       "type": "math",
+       "tex": "\\mathrm{Max}\\ Z=3x_1+5x_2+4x_3"
+      },
+      {
+       "type": "text",
+       "md": "Subject to"
+      },
+      {
+       "type": "math",
+       "tex": "2x_1+3x_2\\leq 8"
+      },
+      {
+       "type": "math",
+       "tex": "2x_2+5x_3\\leq 10"
+      },
+      {
+       "type": "math",
+       "tex": "3x_1+2x_2+4x_3\\leq 15"
+      },
+      {
+       "type": "text",
+       "md": "And $x_1,x_2,x_3\\geq 0$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following transportation problem, also obtain optimal cost."
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "$a_i$"
+       ],
+       "rows": [
+        [
+         "O1",
+         "6",
+         "1",
+         "9",
+         "3",
+         "70"
+        ],
+        [
+         "O2",
+         "11",
+         "5",
+         "2",
+         "8",
+         "50"
+        ],
+        [
+         "O3",
+         "10",
+         "12",
+         "4",
+         "7",
+         "80"
+        ],
+        [
+         "$b_j$",
+         "85",
+         "35",
+         "50",
+         "45",
+         ""
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A small garments making unit has five tailors stitching five different types of garments. All the five tailors are capable of stitching all the five types of garments. The output per day per tailor and the profit (in rupees) for each type of garment are given below:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Garments: 1",
+        "Garments: 2",
+        "Garments: 3",
+        "Garments: 4",
+        "Garments: 5"
+       ],
+       "rows": [
+        [
+         "Tailors: A",
+         "7",
+         "9",
+         "4",
+         "8",
+         "6"
+        ],
+        [
+         "Tailors: B",
+         "4",
+         "9",
+         "5",
+         "7",
+         "8"
+        ],
+        [
+         "Tailors: C",
+         "8",
+         "5",
+         "2",
+         "9",
+         "8"
+        ],
+        [
+         "Tailors: D",
+         "6",
+         "5",
+         "8",
+         "10",
+         "10"
+        ],
+        [
+         "Tailors: E",
+         "7",
+         "8",
+         "10",
+         "9",
+         "9"
+        ],
+        [
+         "Profit per garments",
+         "2",
+         "3",
+         "2",
+         "3",
+         "4"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Which type of garment should be assigned to which tailor in order to maximize profit assuming that there there are no constraints?"
+        },
+        {
+         "label": "(ii)",
+         "md": "If tailor D is absent for a specified period and no other substitute tailor is available, what should be the optimal assignment."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the sequence that minimize the total elapsed time require to complete the jobs. Also calculate idle time for each machine"
+      },
+      {
+       "type": "table",
+       "head": [
+        "JOB",
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "rows": [
+        [
+         "Machine $M_1$",
+         "18",
+         "17",
+         "11",
+         "20"
+        ],
+        [
+         "Machine $M_2$",
+         "8",
+         "6",
+         "5",
+         "4"
+        ],
+        [
+         "Machine $M_3$",
+         "7",
+         "9",
+         "8",
+         "3"
+        ],
+        [
+         "Machine $M_4$",
+         "2",
+         "6",
+         "5",
+         "4"
+        ],
+        [
+         "Machine $M_5$",
+         "10",
+         "8",
+         "7",
+         "8"
+        ],
+        [
+         "Machine $M_6$",
+         "25",
+         "19",
+         "15",
+         "12"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define project and write its characteristics. Also explain the different phase of project."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the rules of network construction. Tasks A, B, C, ..., H, I, constitute a project. The precedence relationships are $A<D$; $A<E$; $B<F$; $D<F$; $C<G$; $C<H$; $F<I$; $G<I$. Draw a network to represent the project and find the minimum time of completion of the project when time, in days, of each task is as follows:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Task",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+       ],
+       "rows": [
+        [
+         "Time",
+         "8",
+         "10",
+         "8",
+         "10",
+         "16",
+         "17",
+         "18",
+         "14",
+         "9"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Also identify critical path."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "The time estimates (in days) for the activities of a PERT network are given below. Construct the network diagram and determine the critical path and probabilities of meeting the scheduled dates for the specified events. Tabulate the results and determine the variance for each event."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Activity",
+        "$t_o$",
+        "$t_m$",
+        "$t_p$"
+       ],
+       "rows": [
+        [
+         "1-2",
+         "2",
+         "4",
+         "12"
+        ],
+        [
+         "1-3",
+         "2",
+         "4",
+         "25"
+        ],
+        [
+         "2-11",
+         "1",
+         "5",
+         "8"
+        ],
+        [
+         "3-4",
+         "1",
+         "3",
+         "6"
+        ],
+        [
+         "3-5",
+         "1",
+         "4",
+         "9"
+        ],
+        [
+         "3-6",
+         "2",
+         "5",
+         "12"
+        ],
+        [
+         "3-7",
+         "2",
+         "3",
+         "5"
+        ],
+        [
+         "4-8",
+         "5",
+         "6",
+         "14"
+        ],
+        [
+         "5-12",
+         "3",
+         "6",
+         "9"
+        ],
+        [
+         "6-9",
+         "4",
+         "6",
+         "10"
+        ],
+        [
+         "7-10",
+         "4",
+         "5",
+         "7"
+        ],
+        [
+         "8-11",
+         "2",
+         "4",
+         "6"
+        ],
+        [
+         "9-12",
+         "1",
+         "2",
+         "4"
+        ],
+        [
+         "10-12",
+         "1",
+         "4",
+         "8"
+        ],
+        [
+         "11-12",
+         "3",
+         "4",
+         "11"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the steady state probability for the generalized Poisson queuing model. Also find the average number of units in the system and average queue length."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following game after reducing it by dominance method:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Player B",
+        "Player B",
+        "Player B",
+        "Player B"
+       ],
+       "rows": [
+        [
+         "6",
+         "4",
+         "8",
+         "0"
+        ],
+        [
+         "6",
+         "8",
+         "4",
+         "8"
+        ],
+        [
+         "8",
+         "4",
+         "8",
+         "0"
+        ],
+        [
+         "0",
+         "8",
+         "0",
+         "16"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Player A"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the followings:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Mixed Strategy"
+        },
+        {
+         "label": "(ii)",
+         "md": "Pure Strategy"
+        },
+        {
+         "label": "(iii)",
+         "md": "Two-person zero sum game"
+        },
+        {
+         "label": "(iv)",
+         "md": "Saddle point"
+        },
+        {
+         "label": "(v)",
+         "md": "Dominance Rule"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "How do deterioration rates affect holding and ordering costs in inventory systems? Explain."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the model to determine the optimal inventory level of spare parts for equipment with random failure rates?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Classify the inventory models in details."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "cd3140ed4aef9d4eb33f5761a67cb19bd1a6d994b86d43852831ae464a6482b7"
+ }
+}

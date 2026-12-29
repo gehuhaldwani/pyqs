@@ -1,0 +1,433 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/mid/OLD/tcs101_midsem_2017.pdf",
+  "sha256": "9142858f2e06fb11d6d66e544da8f93116b0409136769736392ed3a34ec042d3",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamentals of Computer and Programming in C",
+  "course": "B.Tech (All Branch)",
+  "semester": 1,
+  "title": "Mid Semester Examination 2017",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two sections.",
+  "Both sections are compulsory.",
+  "Assume that the each programming code is compiled on 16 bit Machine."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": "Each question contains three parts a, b & c. Attempt any two parts of choice from each question.",
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1 x 5 = 5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the following memories in their increasing order of access time:"
+      },
+      {
+       "type": "text",
+       "md": "SRAM, DRAM, Register, Hard-disk."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The value of -13 % -7 is ........"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Integrated circuits are used in ........generation of computer."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Is main() is predefined function. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the following C expression:"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int x;\nx = 2 + 5 < 7 % 4 * 6 / 7 + 1 > 2;"
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt all"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "3 x 5 = 15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Rules for defining Identifier."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following operations are INCORRECT (16 bit machine)?"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int i = 35; i = i%5\nlong int k = 365L; k = k\nfloat a = 3.14; a = a%3"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "High Level Language v/s Low level Language"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Advantages and Disadvantages of Mesh & Ring Topology"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use of Primary & Secondary Memory"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the output of following code in 16 bit Machine-"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "(1.5)"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "void main()\n{\nint i = 3;\nfloat j;\nj = i/5;\nprintf(\"i=%d j=%f\", i, j);\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "ii)",
+         "md": "(1.5)"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "void main()\n{\nint b=15, c=5, d=8, e=8, a;\na = b>c ? c>d ?12 : d>e ? 13 : 14 : 15;\nprintf(\"%d\", a);\n}"
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "5 x 2 = 10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain various characteristics and Tokens of 'C' language?"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to input threeinteger numbers divide the largest no by the second smaller no. Need to take care of boundary conditions."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flow chart to calculate the value of f(x) if x has different ranges of value as below-"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "$F(x) = x^2 + 6$",
+         "If",
+         "$0 <= x <= 8$"
+        ],
+        [
+         "$F(x) = x^2 + 2x$",
+         "If",
+         "$9 <= x <= 20$"
+        ],
+        [
+         "$F(x) = x^3 + 3x^2$",
+         "If",
+         "$21 <= x <= 30$"
+        ],
+        [
+         "$F(x) = 0$",
+         "If",
+         "$x > 30$"
+        ]
+       ]
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5 x 2 = 10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Flow-Chart? What are the advantages of using flow-charts? Explain various symbol of flow-chart with an example."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "In a town, the percentage of men is 52. The percentage of total literacy is 48. If total percentage of literate men is 35 of the total population, write a C program to find the total number of Illiterate men and women if the population of the town is 80,000."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a Flowchart for the multiplication of digits (3 digits no only) in a given decimal number. Discard all the zeros if present in the number. Example: number =248 then answer is=64, number =208 then answer is=16, number =48 then answer is=wrong number"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "5 x 2 = 10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is operating system? Explain its function in detail."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a computer network? Categorize the computer network on the basis of their area coverage and explain them."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the output of following code in 16 bit Machine-"
+      },
+      {
+       "type": "text",
+       "md": "i)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#define FUNCT(A) A*A*A+A*A+A\n#include<stdio.h>\nint main()\n{\nprintf(\"%d\\n\",FUNCT(5+1));\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "ii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int main()\n{\nint i=2;\n{\nint i=4,j=5;\nprintf(\"%d,%d\",i,j);\n}\nprintf(\"%d,%d\",i,j);\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "iii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int main()\n{\nint a=0;\nif(a=0)\nprintf(\"a is Zero\");\nprintf(\"\\nEnd of If\");\nif(a==0)\nprintf(\"a is Value is Zero\");\nprintf(\"\\nEnd of Second If\");\nreturn 0;\n}"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "72d9d681c6bc24e713828f6b93a0b3793e164826732bad9fb7d72ef3a31be22e"
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/cryptography and network security/mid/tit704_midsem_2025_dec_27.pdf",
+  "sha256": "8a771851fbad8157fb7da9357eb940364b5d255c27cd53ae2114935e99faea64",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TIT-704",
+  "subject": "Cryptography and Network Security",
+  "course": "B.Tech (CSE)",
+  "semester": 7,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": 27,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about Digital Signature Standard with the help of a neat diagram. Also state how it is different than RSA approach?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast the roles of confusion and diffusion in enhancing security in block ciphers."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the value of Private and public key pair using RSA algorithm, given that $p=7$; $q=11$. Also show the Encryption and decryption steps using the plain text value of $M=5$. Write all the steps involved."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Authentication? How it is different from Integrity. How Authentication works in Federated Identity Management."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare the security of Single DES and Double DES. Why is Double DES not significantly more secure than DES?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the Playfair Cipher and list the basic rules used for encrypting a pair of letters. Explain how the $5×5$ key matrix is constructed in a Playfair Cipher using a given keyword."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a simple symmetric encryption model using substitution and transposition techniques. Explain how your model can protect message confidentiality."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate how security mechanisms such as encryption, authentication, and digital signatures can be used to enforce security policies."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A multinational company needs to secure its communication between employees working in different countries. When employees within the same office share confidential files with each other daily, the company decides to use a fast encryption method that requires less computational power. However, when files are exchanged between offices across the world, the company is worried about securely sharing the secret key over the internet. Therefore, they decide to use a method where each employee has a public key and a private key."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(a)",
+         "md": "Identify which scenario uses symmetric cryptography and which uses asymmetric cryptography."
+        },
+        {
+         "label": "(b)",
+         "md": "Justify why each method is appropriate for its scenario."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Intrusion detection system"
+        },
+        {
+         "label": "2.",
+         "md": "Gateway"
+        },
+        {
+         "label": "3.",
+         "md": "Distributed Denial of Service Attack"
+        },
+        {
+         "label": "4.",
+         "md": "Rule based Firewall"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "bc35482a1c53729a4aef73d5d10633d6fe83c6a975cf5b93aa448975360ba186"
+ }
+}

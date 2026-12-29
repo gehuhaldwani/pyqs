@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/compiler design/mid/tcs601_midsem_2022_may.pdf",
+  "sha256": "587cacba26eef7d117b970c277b51ab37c9d37c2b0a3a262cd667f444d0d135c",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-601",
+  "subject": "Compiler Design",
+  "course": "B. TECH.",
+  "semester": 6,
+  "title": "MID SEMESTER EXAMINATION, April/May, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain different stages of compiler and discuss their role in compilation process with a suitable example. Also discuss why is it needed to break the compilation process into front end and back end ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of the symbol table in context of its handling of scopes within a computer program. Design an abstract symbol table with a hashtable and linked lists."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain left-recursion elimination with an example. Eliminate left-recursion from the following grammar :"
+      },
+      {
+       "type": "text",
+       "md": "$L \\to L+T$"
+      },
+      {
+       "type": "text",
+       "md": "$L \\to L-T$"
+      },
+      {
+       "type": "text",
+       "md": "$L \\to T$"
+      },
+      {
+       "type": "text",
+       "md": "$T \\to T*F$"
+      },
+      {
+       "type": "text",
+       "md": "$T \\to T/F$"
+      },
+      {
+       "type": "text",
+       "md": "$T \\to F$"
+      },
+      {
+       "type": "text",
+       "md": "$F \\to D\\mid(L)$"
+      },
+      {
+       "type": "text",
+       "md": "$D \\to 0\\mid1\\mid2\\mid3\\mid4\\mid5\\mid6\\mid7\\mid8\\mid9$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working principle of operator precedence parsing algorithm. Explain the parshing action for the input string id-id/id*id-id with reference to the following grammar :"
+      },
+      {
+       "type": "text",
+       "md": "$E \\to E-E\\mid E/E\\mid E*E\\mid id$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define syntax directed definition. Explain the role of semantic rules and semantic actions in syntax directed translation with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are S-attributed and L-attributed SDT definitions ? Explain S-attributed translation definition of infix to postfix conversion with an example considering only $\\{+,-\\}$ operators."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Why do we use finite automata for recognizing tokens in the lexical analyzer phase of the compiler design ? Create an FA for recognizing a floating point integer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the use of ‘lex’ as a tool in compiler design ? Discuss the structure of a lex program in detail and write a lex code to recognize an identifier in an input string."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following grammar :"
+      },
+      {
+       "type": "text",
+       "md": "$E \\to (L)\\mid a$"
+      },
+      {
+       "type": "text",
+       "md": "$L \\to L,E\\mid E$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Construct the DFA for the LR(0) items for this grammar."
+        },
+        {
+         "label": "(ii)",
+         "md": "Construct SLR(1) parsing table."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Predictive parsing. Explain why predictive parsing doesn’t include backtracking."
+      },
+      {
+       "type": "text",
+       "md": "Given the CFG $G = \\{S, \\{S, U, V, W\\}, \\{a, b, c, d\\}, P\\}$ with P given as shown below :"
+      },
+      {
+       "type": "text",
+       "md": "$S \\to UVW$"
+      },
+      {
+       "type": "text",
+       "md": "$U \\to (S)\\mid aSb\\mid d$"
+      },
+      {
+       "type": "text",
+       "md": "$V \\to aV\\mid \\varepsilon$"
+      },
+      {
+       "type": "text",
+       "md": "$W \\to cW\\mid \\varepsilon$"
+      },
+      {
+       "type": "text",
+       "md": "Find FIRST( ) and FOLLOW( ) of the variables S, U, V, W."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "1d9be2d296d875d8f310bf10e3a5834c6d7eb995a6af127156f54599dc69447e"
+ }
+}

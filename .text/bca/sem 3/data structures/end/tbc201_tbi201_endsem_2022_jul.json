@@ -1,0 +1,352 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/data structures/end/tbc201_tbi201_endsem_2022_jul.pdf",
+  "sha256": "13e991e07a286caba1b6310a936339eede0e6ef7a7a21ccfc1fc57c24d1ae331",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-201/TBI-201",
+  "subject": "Data Structures and File Organization",
+  "course": "B. C. A./B. Sc. (IT)",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, July/Aug., 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jul",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define data structure. Explain primitive and non-primitive data structures in details."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a brief note on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Array"
+        },
+        {
+         "label": "(ii)",
+         "md": "Pointers"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to show deletion process in single dimensional Array."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is polish notation ? Solve the following arithmetic expression written in postfix notation by stack :"
+      },
+      {
+       "type": "text",
+       "md": "5, 6, 2, +, *, 12, 4, /, -"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Stack ? Explain linked representation of Stack with the help of 'C' program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert following arithmetic infix expression into postfix by using stack :"
+      },
+      {
+       "type": "text",
+       "md": "A*(b + c) + (b/d)* a + z * u"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a function in 'C' to find an element form a given linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How circular linked list can be used to implement circular queue ? explain with the help of a program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is double linked list ? What are its applications ? Explain how an element can be deleted from doubly linked list using C program."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How binary search is different from linear search ?"
+      },
+      {
+       "type": "text",
+       "md": "Apply binary search to find item 89 in the sorted array :"
+      },
+      {
+       "type": "text",
+       "md": "7, 14, 28, 34, 41, 50, 60, 66, 80, 89, 100"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to perform insertion sort."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simulate the bubble sort sorting algorithm and show the step by step procedure to sort the given data values in ascending order."
+      },
+      {
+       "type": "text",
+       "md": "23, 11, 37, 28, 15, 19, 55, 9"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Inorder, Preorder, Postorder traversal of given binary tree."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        157,
+        299,
+        442,
+        724
+       ],
+       "alt": "binary tree with lettered nodes",
+       "image": "tbc201_tbi201_endsem_2022_jul-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different file organization concepts using proper examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write brief note on following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Binary Tree"
+        },
+        {
+         "label": "(ii)",
+         "md": "Complete Binary Tree"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "4b89b0a255cdb004955641270e31054541b46c03eed4cd0a143c641e50e19e26"
+ }
+}

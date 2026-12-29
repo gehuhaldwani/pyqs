@@ -1,0 +1,320 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/advanced computer architecture/mid/OLD/tcs802_midsem_2017_jun.pdf",
+  "sha256": "95334b13b38c3877ab8dab2b054d9b80b360e5a43b079ef74101730eb78907ac",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-802",
+  "subject": "Advanced Computer Architecture",
+  "course": "B. Tech. (CSE)",
+  "semester": 8,
+  "title": "Mid Semester EXAMINATION, June, 2017",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Two Hours",
+  "marks": 60
+ },
+ "instructions": [
+  "This question paper contains three questions with alternative choice.",
+  "All questions are compulsory.",
+  "Each question carries four Parts (a), (b), (c) and (d). Attempt either Parts (a) and (b) or (c) and (d) of each question.",
+  "Each Part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Flynn's Taxonomy of computer architecture."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "How are CISC processors different from RISC processors ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "State Amdahl's law and explain the concept of overall speed up."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that we want to enhance the processor used for web serving. The new processor is 10 times faster on computation in the web serving application than the original processor. Assuming that the original processor is busy with computation 40% of the time and is waiting for I/O 60% of the time. What is the overall speedup gained by incorporating the enhancement ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Data Hazard in pipelining and how to handle it ? Explain with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "The delays of various pipeline stages required in a processor to execute instructions are shown below :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Stage",
+        "Symbol",
+        "Delay"
+       ],
+       "rows": [
+        [
+         "Instruction Fetch",
+         "IF",
+         "10 ns"
+        ],
+        [
+         "Decode",
+         "ID",
+         "6 ns"
+        ],
+        [
+         "ALU Operation",
+         "EX",
+         "8 ns"
+        ],
+        [
+         "Data Memory Read/Write",
+         "M",
+         "10 ns"
+        ],
+        [
+         "Register File Write",
+         "WB",
+         "4 ns"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "If the latch delay is 2 ns, ignoring other pipeline overheads, compute the pipeline Speedup and Throughput with respect to non-pipelined processor."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you know about RAW and WAW hazards in pipelining concept ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Answer the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Discuss Shore's classification on Computer Architecture.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Discuss the WAR hazard in pipelining.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss conditional and unconditional branch hazards in pipelining with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Justify the statement - for a pipelining processor with number of stages = $k$, the maximum speed-up can be '$k$' (with expressions)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is 'Instruction pipelining' ? Explain these terms in pipelining concepts : speed-up, throughput and efficiency."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a 4-stage pipeline with below mentioned data (I = instructions, S = resource/stages) : [ Times are in ns]"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+       ],
+       "rows": [
+        [
+         "I1",
+         "2",
+         "3",
+         "2",
+         "1"
+        ],
+        [
+         "I2",
+         "1",
+         "2",
+         "1",
+         "2"
+        ],
+        [
+         "I3",
+         "2",
+         "2",
+         "3",
+         "2"
+        ],
+        [
+         "I4",
+         "1",
+         "2",
+         "2",
+         "1"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "How much time is required to complete the execution of these instructions ?",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Calculate the Speed-Up, efficiency and throughput.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "619075b4c9755b589032fdff9ae9513b7f91698c8cca73fe8d944b3766fa7896"
+ }
+}

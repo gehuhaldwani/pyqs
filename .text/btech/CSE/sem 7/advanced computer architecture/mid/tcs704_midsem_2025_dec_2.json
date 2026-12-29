@@ -1,0 +1,345 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/advanced computer architecture/mid/tcs704_midsem_2025_dec_2.pdf",
+  "sha256": "53bcced9e510a6dbc9ad94b08f8492a23b5b0613be84f9c66c3f72886e4133ff",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-704",
+  "subject": "Advanced Computer Architecture",
+  "course": "B.Tech",
+  "semester": 7,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": 2,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A CPU runs at 2 GHz with a CPI of 2 and executes a program with $10^9$ instructions."
+      },
+      {
+       "type": "text",
+       "md": "I. Calculate execution time."
+      },
+      {
+       "type": "text",
+       "md": "II. If the clock speed is doubled to 4 GHz but CPI remains the same, calculate the new execution time."
+      },
+      {
+       "type": "text",
+       "md": "III. Now assume 30% of the instructions suffer a memory stall of 50 ns (unchanged with faster clock). Recalculate the execution time and compare."
+      },
+      {
+       "type": "text",
+       "md": "IV. Why is the expected performance gain not achieved? Relate this to the Myopic View of Computer Architecture."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A CPU has a two-level cache hierarchy:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "L1 cache hit time = 1 ns, hit rate = 90%"
+        },
+        {
+         "label": "-",
+         "md": "L2 cache hit time = 10 ns, hit rate = 95% (for remaining 10%)"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Main memory access time = 100 ns"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Calculate the average memory access time(AMAT). (ii) If L1 hit rate improves to 95%, recalculate AMAT. Comment on the performance improvement."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between temporal locality and spatial locality. Illustrate each with an example. For a loop that repeatedly accesses A[5], explain how temporal locality helps."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Amdahl's Law? A program spends 40% of its time in a parallelizable section. Using Amdahl's Law:"
+      },
+      {
+       "type": "text",
+       "md": "I. Calculate speedup for 4 processors."
+      },
+      {
+       "type": "text",
+       "md": "II. Calculate speedup for 8 processors."
+      },
+      {
+       "type": "text",
+       "md": "III. Comment on diminishing returns."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Classify parallel computers. For each type, give a numerical example:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "If a task of size 1000 operations is executed, estimate execution time assuming each architecture processes operations at different parallelism levels (you may assume SISD = serial, SIMD = 4 ops/cycle, MISD = redundant execution, MIMD = 4 processors)."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A dual-core system shares a cache. One core writes a value $X = 5$ into cache, while the other core reads X from memory as 3."
+      },
+      {
+       "type": "text",
+       "md": "I. Explain the cache coherence problem."
+      },
+      {
+       "type": "text",
+       "md": "II. Illustrate with an example how the MESI protocol (or any one protocol) solves this issue."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Moore's Law states transistor count doubles approximately every 18–24 months."
+      },
+      {
+       "type": "text",
+       "md": "I. If a processor had 1 million transistors in 1980, estimate transistor count in 2000."
+      },
+      {
+       "type": "text",
+       "md": "II. Discuss why physical scaling has slowed in modern era and its implications."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare direct-mapped, fully associative, and set-associative cache organizations."
+      },
+      {
+       "type": "text",
+       "md": "If you have 16 blocks of main memory and 4 cache lines, show how block 6 would be placed in each organization."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define dependability in computer architecture."
+      },
+      {
+       "type": "text",
+       "md": "I. If a system has MTBF = 200 hours and MTTR = 2 hours, calculate availability."
+      },
+      {
+       "type": "text",
+       "md": "Discuss how energy, power, and cost constraints affect system dependability."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the principle of Virtual Memory."
+      },
+      {
+       "type": "text",
+       "md": "I. A system has 32-bit virtual addresses and 4 KB page size. Calculate:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a.",
+         "md": "Number of pages in virtual address space."
+        },
+        {
+         "label": "b.",
+         "md": "Number of offset bits."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "II. Explain how paging helps efficient memory utilization."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "a786cce9307f8b9f72b7c4f18573724386a5f00913ae24da23ec57bab6feaa49"
+ }
+}

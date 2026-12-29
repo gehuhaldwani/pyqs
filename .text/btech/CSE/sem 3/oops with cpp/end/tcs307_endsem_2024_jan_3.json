@@ -1,0 +1,466 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/oops with cpp/end/tcs307_endsem_2024_jan_3.pdf",
+  "sha256": "65992a40ca3ad59bd7cbda781775614245c8646d5c412bba1918b03855b15b47",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TCS-307",
+  "subject": "Object Oriented Programming with C++",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jan",
+  "day": 3,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the importance of namespaces. How does it help to resolve the confliction of similar classes, functions or variables when using in a same namespace ? Discuss with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Print a given matrix in spiral from using C++ program. Example :"
+      },
+      {
+       "type": "text",
+       "md": "Sample Input :"
+      },
+      {
+       "type": "text",
+       "md": "{{1, 2, 3, 4},"
+      },
+      {
+       "type": "text",
+       "md": "{5, 6, 7, 8},"
+      },
+      {
+       "type": "text",
+       "md": "{9, 10, 11, 12},"
+      },
+      {
+       "type": "text",
+       "md": "{13, 14, 15, 16}}"
+      },
+      {
+       "type": "text",
+       "md": "Sample Output : 1 2 3 4 8 12 16 15 14 13 9 5 6 7 11 10"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Why do we prefer object oriented programming instead of procedural programming ? Discuss various concepts of OOPs with proper example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the importance of constructors and destructors with codes. Also discuss dynamic objects, how they are different from static objects ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the requirement of operator overloading. Write a program to overload greater than operator (“>”) using friend function to compare two objects having one integer instance variable."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C++ program to create a vector with five elements and perform the following operations :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Add a new element at end and show the capacity,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Remove from end and show the size,"
+        },
+        {
+         "label": "(iii)",
+         "md": "Add element at start and 3rd position,"
+        },
+        {
+         "label": "(iv)",
+         "md": "Remove all elements and then show the capacity again."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "“Inheritance can be used to promote reusability of the code.” Explain this statement with the help of a real-world example along with appropriate C++ code. Also explain multiple inheritance, and the ambiguity that might arise with it. Also discuss the solution for this."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss diamond problem with the help of a real-world example. Explain the solution for this problem highlighting the advantages and potential drawbacks as well. Use appropriate code wherever required."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain public, private, and protected modes of inheriting a class. Explain how inheritance causes tight dependency between classes which causes problem in code maintenance."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the following with suitable code :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Virtual functions"
+        },
+        {
+         "label": "(ii)",
+         "md": "Pure virtual functions"
+        },
+        {
+         "label": "(iii)",
+         "md": "Abstract classes"
+        },
+        {
+         "label": "(iv)",
+         "md": "Function overriding"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the major differences between normal and virtual destructors using suitable code. Along with that, explain the need of choosing to use virtual destructor instead of the normal destructors in run-time polymorphism."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following problem by using Runtime polymorphism :"
+      },
+      {
+       "type": "text",
+       "md": "Following tables outlines the major credit cards you might want to validate, along with their allowed prefixes and lengths."
+      },
+      {
+       "type": "text",
+       "md": "Major Credit Cards, Their Prefixes, and Lengths."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Card Type",
+        "Prefixes",
+        "Length"
+       ],
+       "rows": [
+        [
+         "Master Card",
+         "51–55",
+         "16"
+        ],
+        [
+         "Visa",
+         "4",
+         "13,16"
+        ],
+        [
+         "American Express",
+         "34,37",
+         "15"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Sample valid Credit Card Numbers"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Card Type",
+        "Sample Number",
+        "Output"
+       ],
+       "rows": [
+        [
+         "MasterCard",
+         "5500 0000 0000 0004",
+         "Valid Card"
+        ],
+        [
+         "Visa",
+         "4111 1111 1111 1111",
+         "Valid Card"
+        ],
+        [
+         "American Express",
+         "3400 0000 0000 009",
+         "Valid Card"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Sample Invalid Credit Card Numbers"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Card Type",
+        "Sample Number",
+        "Output"
+       ],
+       "rows": [
+        [
+         "MasterCard",
+         "5800 0000 0000 0004",
+         "Invalid Card"
+        ],
+        [
+         "Visa",
+         "7111 1111 1111 1111",
+         "Invalid Card"
+        ],
+        [
+         "American Express",
+         "1900 0000 0000 009",
+         "Invalid Card"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the advantages of function templates. Create a function called swaps () the interchanges the values of the two arguments provided to it. Make the function into a template, so it can be used with various data types like char, int and float. Write a main() program to exercise the function with various data types."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a user defined exception for the following scenario :"
+      },
+      {
+       "type": "text",
+       "md": "Many people use banks. The clients have a name, account number, and balance, among other details. The deposit() and withdrawal() functions let clients to make deposits and withdrawals from their accounts, respectively. In the event that a client requests a larger withdrawal from their account than what is available, a “LowBalance Exception” will take place."
+      },
+      {
+       "type": "text",
+       "md": "The client will see a If client will try to withdrawal 2000 INR then output is :"
+      },
+      {
+       "type": "text",
+       "md": "“Low balance exception.”"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various file opening modes that are defined in C++. Also write a program to read text from the keyboard, then write it to some text file like “Abc.txt”. Then read this content and write back to the console."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "3e1437e0d8f32a064059ba3a333be5f905e416668c7247fb7a798d4f65ef1133"
+ }
+}

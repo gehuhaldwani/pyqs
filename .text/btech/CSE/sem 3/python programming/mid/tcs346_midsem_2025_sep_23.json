@@ -1,0 +1,286 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/python programming/mid/tcs346_midsem_2025_sep_23.pdf",
+  "sha256": "312a914c046a951da4e9fb6f58f5fc44800a2a9b66c2b6c71836ddf37219513f",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-346",
+  "subject": "Python Programming",
+  "course": "B.Tech",
+  "semester": 3,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": 23,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Ravi is new to Python and often confuses syntax errors with semantic errors. Define and differentiate these two errors with suitable Python examples to help Ravi."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Karan’s teacher asked him to calculate factorial using a recursive function. Develop a recursive solution and justify the importance of the base case in recursion."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "While learning Python, many beginners get confused about lists. Define a Python list and illustrate with examples how to create, index, and slice it. Explain with a program how to use at least 3 list methods (like append(), remove(), sort()) to manage the collection."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A file must be created to store the names of students. Write a Python program to store 5 names in a text file and then read the file content to display them."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A log file entry looks like this: \"ERROR: Disk full at 10:30\". Write a regex program to extract only the time from such log entries."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A tuple of roll numbers (101, 102, 103, 104) is given. Demonstrate through code that tuples cannot be modified. Analyze why tuples are used instead of lists in storing fixed data like roll numbers."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A Sensor is a device which collects readings or data in form a number. Now the data is stored in a list. Develop a program and create function which performs operations :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "computing average,"
+        },
+        {
+         "label": "ii.",
+         "md": "finding maximum value,"
+        },
+        {
+         "label": "iii.",
+         "md": "counting how many readings exceed a threshold."
+        },
+        {
+         "label": "iv.",
+         "md": "counting how many readings exceed a threshold. Example input: [12, 14, 26, 25, 30], threshold= 20"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A set of integers is given. Construct a recursive function that finds the sum of all elements."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Example input: [1, 2, 3, 4]. Expected output: 10"
+        },
+        {
+         "label": "ii.",
+         "md": "Also explain the role of the base case in recursion."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a function to take a number as input and return its square root. Add exception handling for invalid inputs (like negative numbers)."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Example input: -25"
+        },
+        {
+         "label": "ii.",
+         "md": "Expected output: Square root not defined for negative numbers."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3",
+      "CO4"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a function separate_days(days_tuple) that takes a tuple of days (\"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\", \"Sat\", \"Sun\") and returns two lists: weekdays and weekends. Explain why a tuple is suitable for storing days of the week."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "4f92522581051e90edfc93e632fb5f966e5fd842630370c5ceb5f879a36d7448"
+ }
+}

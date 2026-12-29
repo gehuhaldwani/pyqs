@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/data structures with c/end/tcs302_endsem_2026_dec_3.pdf",
+  "sha256": "c1dc754fefc8a6034e222149bcdfa6d3949e73a277f771c1403da1abca670c35",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-302",
+  "subject": "Data Structure with 'C' language",
+  "course": "B.Tech (CSE)",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination December 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "dec",
+  "day": 3,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO2",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do mean by a height-balanced binary search tree? You have a height balanced binary search tree. Insert 18 and 30 in the given tree and rebalance it wherever required."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        499,
+        146,
+        703,
+        606
+       ],
+       "alt": "binary search tree with numbered nodes",
+       "image": "tcs302_endsem_2026_dec_3-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a sorted single linked list. The first node of linked list is pointed by a pointer P. Write a C function to delete all the duplicate node in the linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The following list is to be sorted using insertion sort: 15, 2, 25, 20, 30, 10, 8, and 3, show the sorting process by indicating how the data would appear in intermediate steps (do not write code)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function that concatenates two circulars singly linked lists, ensuring the result is also circular list. Also handle cases where one of the lists is empty."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose you have 6 elements (0 through 5), each starting in its own set (parent = [0, 1, 2, 3, 4, 5]). Perform the following operations, union (0, 1), union (2, 3), union (1, 2), union (4, 5) and union (0, 4) then combine them union by rank method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A university is building a local power micro-grid to link campus buildings. Laying underground power lines between any two buildings has a known installation cost. The goal is to connect all buildings so power can reach every building at the minimum total cabling cost. Name and apply an algorithm to find a network that connects them with the minimum total cable cost."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        339,
+        268,
+        576,
+        778
+       ],
+       "alt": "undirected weighted graph with lettered vertices",
+       "image": "tcs302_endsem_2026_dec_3-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give name and apply the graph traversal technique on the given graph, to find a path from node P to X with minimum number of nodes in between. (Show all steps)"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        641,
+        174,
+        955,
+        715
+       ],
+       "alt": "directed graph with lettered vertices",
+       "image": "tcs302_endsem_2026_dec_3-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a balanced multi-way search tree of order 3. Insert the following keys in the given order: 10,4,9,15,20,11,12,30,35,14."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a single linked list and a key value. The first node of linked list is pointed by a pointer P. Write a C function to delete the nodes having information greater than the key value in the linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain hash collision with an example. Consider a hash table of size (m) 11. Using linear probing technique with remainder division method (h(key) = key mod table size), insert following keys: 14,22,33,15,80,55,8,10, and 50 into the hash table."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Which algorithm would you use to compress data by assigning shorter codes to more frequent items? Find the code for each item in the given data, using that algorithm, aacdefecdefbbecbbd."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a binary search tree(BST) with pointer Root. Perform the following operations on the given BST. You have to redraw tree after each operation."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        524,
+        121,
+        751,
+        599
+       ],
+       "alt": "binary search tree with numbered nodes",
+       "image": "tcs302_endsem_2026_dec_3-fig4.webp"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Delete 25 and redraw the tree."
+        },
+        {
+         "label": "ii)",
+         "md": "Delete 95 and redraw the tree."
+        },
+        {
+         "label": "iii)",
+         "md": "Delete 50 and redraw the tree."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Name and apply the algorithm on the following connected weighted (non negative) graph to find the shortest path from source vertex P to all vertices. (Show all steps)."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        323,
+        118,
+        506,
+        620
+       ],
+       "alt": "undirected weighted graph with lettered vertices",
+       "image": "tcs302_endsem_2026_dec_3-fig5.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a binary search tree(BST) with pointer root. Write a C function to print the node having largest information in the BST."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have two singly linked lists. Pointers P and Q are pointing to the first node of the linked lists respectively. Write a C function to merge the given linked lists by creating third linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "a1e277734124965aece79abbfa678fc24597ed9cd0794b0a92a273d9e8b04aab"
+ }
+}

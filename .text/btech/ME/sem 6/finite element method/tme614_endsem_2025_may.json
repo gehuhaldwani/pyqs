@@ -1,0 +1,302 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ME/sem 6/finite element method/tme614_endsem_2025_may.pdf",
+  "sha256": "8a970a77cfc46dee0ad51d5ed833a202cc1e0781d81ef8100ae69d4219222bb5",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TME-614",
+  "subject": "Finite Element Method",
+  "course": "B. Tech",
+  "semester": 6,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by discretization finite element method? Discretize this geometry into ten elements and explain why you did that discretization."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        410,
+        116,
+        546,
+        321
+       ],
+       "alt": "plate with a hole under axial load",
+       "image": "tme614_endsem_2025_may-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain post processing in finite element procedure?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the key applications of finite element method?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a spring element? How many nodes and dimensions does it have and how are the forces applied on it? Can it support bending?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "How do you treat non-homogeneous boundary condition?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        680,
+        148,
+        728,
+        565
+       ],
+       "alt": "series of four springs fixed at both ends with a force at node 3",
+       "image": "tme614_endsem_2025_may-fig2.webp"
+      },
+      {
+       "type": "text",
+       "md": "Determine nodal displacements, stress in elements and reaction force."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the matrix to represent a vector in a rotated coordinate system in 2D."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the displacement components of node 3, the reaction force components at nodes 1 and 2, and the element displacements, stresses, and forces. The elements have modulus of elasticity $E1 = E2 = 10 \\times 106\\text{ lb/in}^2$ and cross-sectional areas $A1 = A2 = 1.5\\text{ in}^2$."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        195,
+        129,
+        388,
+        446
+       ],
+       "alt": "two-bar truss fixed at two nodes with applied forces at node 3",
+       "image": "tme614_endsem_2025_may-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the global stiffness matrix for the system below."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        413,
+        135,
+        502,
+        361
+       ],
+       "alt": "spring-and-rigid-bar system fixed at walls with an applied force",
+       "image": "tme614_endsem_2025_may-fig4.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a diagram of beam element, explain why it has four degrees of freedom? Can it take bending loads?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Combine two beam elements to form a simply supported beam. Derive the global stiffness matrix."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Combine two beam elements to form cantilever beam. Derive the global stiffness matrix."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain what is a plane stress problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "How many degrees of freedom does a triangular element has? Explain with diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why does a bar element has four degrees of freedom in 2D plane?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "049b5eb5a5414424428441aee0b3d50ac30939826eb2d242f2aaa3878f6de1ac"
+ }
+}

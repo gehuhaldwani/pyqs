@@ -1,0 +1,637 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/operating systems/mid/OLD/tcs503_midsem_2018.pdf",
+  "sha256": "c41b762f0b230bfdf1dc2e4bb3335567398aee1c5d10c205ced2a686f1a62717",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TCS/TIT-503",
+  "subject": "Operating System",
+  "course": "B. TECH. (CS/IT)",
+  "semester": 5,
+  "title": "MID SEMESTER EXAMINATION, 2018",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "............ is the unit of execution within a process."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The interval from the time of submission of a process to the time of completion is termed as ..........."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The processes that are residing in main memory and are ready and waiting to execute are kept on a list called ........"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Time quantum is defined in ........"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "..... memory is assigned to a process in New state."
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Fill in the blanks :"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "For each of the following transitions between process states, indicate whether or not the transition is possible. If it is possible, give an example of one thing that would causes it :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Ready $\\rightarrow$ Run"
+        },
+        {
+         "label": "(ii)",
+         "md": "Ready $\\rightarrow$ Swapped-Blocked"
+        },
+        {
+         "label": "(iii)",
+         "md": "Wait $\\rightarrow$ Run"
+        },
+        {
+         "label": "(iv)",
+         "md": "Wait $\\rightarrow$ Ready"
+        },
+        {
+         "label": "(v)",
+         "md": "Swapped Blocked $\\rightarrow$ Swapped Ready"
+        },
+        {
+         "label": "(vi)",
+         "md": "New $\\rightarrow$ Run"
+        }
+       ]
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of Virtual Machine. Support your answer by giving a example of virtual machine which you use in day to day life."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by the Context Switch ? Consider three CPU Intensive processes, which require 10, 20 and 30 time units and arrive at times 0, 2 and 6, respectively. How many context switches are needed if the O. S. implements a shortest remaining time first scheduling algorithm ? Do not count the Context Switch at time zero and at the end."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why is Process Control Block (PCB) required ? Explain the detailed concept of PCB by giving a suitable figure."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a figure and show how a program looks like in memory ?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 3,
+     "body": [
+      {
+       "type": "code",
+       "lang": null,
+       "text": "fork();\nfork();\n(fork();"
+      },
+      {
+       "type": "text",
+       "md": "The total number of child processes created for above is ? Explain by making a tree for it."
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts :"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider 3 processes P1, P2 and P3 with compute burst time as given in above table. Consider the First Come First Serve scheduling algorithm. Find out the Average Turn Around Time, Average Response Time, Average Waiting Time, Throughput and CPU Utilization."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "How many processes would be generated after execution of this program ? Explain your answer by making a proper tree :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "# include < stdio.h>\n# include < unistd.h>\nint main()\n{   fork();\n    fork() && fork() || fork();\n    fork();\n    printf (\"forked\\n\");\n    return 0;\n}"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a process ? How is it different from program ? Draw a neat labelled Process state diagram. Explain each and every state separately."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Process",
+      "Burst Time",
+      "Arrival Time",
+      "I/O Burst"
+     ],
+     "rows": [
+      [
+       "P1",
+       "3, 6",
+       "0",
+       "7"
+      ],
+      [
+       "P2",
+       "3, 1",
+       "1",
+       "8"
+      ],
+      [
+       "P3",
+       "1, 1",
+       "2",
+       "8"
+      ]
+     ]
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "There are 4 processes with process id P1, P2, P3 and P4."
+      },
+      {
+       "type": "text",
+       "md": "The Burst time and Arrival Time for all are given in table."
+      },
+      {
+       "type": "text",
+       "md": "By using Shortest Job First algorithm (both for pre-emptive and non-pre-emptive) calculate the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Average Response Time"
+        },
+        {
+         "label": "(ii)",
+         "md": "Average Waiting Time"
+        },
+        {
+         "label": "(iii)",
+         "md": "Average Turn-around Time"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival Time",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0.0",
+         "5.5"
+        ],
+        [
+         "P2",
+         "0.5",
+         "6.5"
+        ],
+        [
+         "P3",
+         "1.5",
+         "1.5"
+        ],
+        [
+         "P4",
+         "2.5",
+         "3.5"
+        ]
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "There are 4 processes with process id P1, P2, P3, P4. The relevant information for each is given in table. Priority based scheduling algorithm is used with pre-emption. Find out the following : Average Waiting Time, Average Response Time, Average Turn-around Time, Throughput and CPU utilization :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Burst Time",
+        "Arrival Time",
+        "Priority"
+       ],
+       "rows": [
+        [
+         "P1",
+         "5",
+         "0",
+         "3"
+        ],
+        [
+         "P2",
+         "7",
+         "1",
+         "2"
+        ],
+        [
+         "P3",
+         "3",
+         "2",
+         "4"
+        ],
+        [
+         "P4",
+         "10",
+         "3",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Long Term Scheduler, Middle Term Scheduler and Shortest Term Scheduler. Also, explain the role of Dispatcher."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the processes listed in table, draw a Gantt chart illustrating their executing using :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "First Come First Served"
+        },
+        {
+         "label": "(ii)",
+         "md": "Shortest Job First"
+        },
+        {
+         "label": "(iii)",
+         "md": "Shortest Remaining Time"
+        },
+        {
+         "label": "(iv)",
+         "md": "Round Robin (Time Quanta $= 2$)"
+        },
+        {
+         "label": "(v)",
+         "md": "Round Robin (Time Quanta $= 1$)"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival Time",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0.000",
+         "3"
+        ],
+        [
+         "P2",
+         "1.001",
+         "6"
+        ],
+        [
+         "P3",
+         "4.001",
+         "4"
+        ],
+        [
+         "P4",
+         "6.001",
+         "2"
+        ]
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "By using the multi-level queue scheduling, calculate the average waiting time and average turn around time for the following processes given in table :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "P. No.",
+        "Arrival Time",
+        "Burst Time",
+        "Type",
+        "Scheduling"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "2",
+         "System",
+         "Round Robin (TQ =1ms)"
+        ],
+        [
+         "P2",
+         "1",
+         "2",
+         "System",
+         "Round Robin"
+        ],
+        [
+         "P3",
+         "1",
+         "3",
+         "Staff",
+         "FCFS"
+        ],
+        [
+         "P4",
+         "1",
+         "4",
+         "Staff",
+         "FCFS"
+        ],
+        [
+         "P5",
+         "2",
+         "5",
+         "User",
+         "Round Robin (TQ = 4 ms)"
+        ]
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following (any five) :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Degree of Multi-programming"
+        },
+        {
+         "label": "(ii)",
+         "md": "Interrupt (Software and Hardware)"
+        },
+        {
+         "label": "(iii)",
+         "md": "Thread (kernel and user both)"
+        },
+        {
+         "label": "(iv)",
+         "md": "System Call"
+        },
+        {
+         "label": "(v)",
+         "md": "Bootstrap Program"
+        },
+        {
+         "label": "(vi)",
+         "md": "Multi-programming, Multi-tasking and Multi-processing"
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "03cdf730e5f3fa16d047d3517e9d2ebc90160f19dfe23516b32c1fb76ecf19e4"
+ }
+}

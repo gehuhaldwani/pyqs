@@ -1,0 +1,284 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/data structures with c/mid/tcs302_midsem_2024_oct.pdf",
+  "sha256": "ebe45d5e86c8d99d7cebfe5989be92ab9f126e77b788ad15b08a4e8e6b41a7e5",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS 302/IBTCS 302",
+  "subject": "Data Structure with 'C'",
+  "course": "B. Tech CSE (III), B. Tech CSE Integrated (VII)",
+  "semester": null,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Each question carries two parts a or b. Attempt either parts a or b of each question.",
+  "Total marks assigned to each question are ten."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10*1",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a single linked list. Write a C functions to find the $2^{\\text{nd}}$ smallest node in the linked list."
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the following postfix expression using stack show (all the steps)"
+      },
+      {
+       "type": "text",
+       "md": "8, 2, +, 3, -, 6, 4, 3,*, +,* (Here comma is used as separator only)."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10*1",
+   "co": [
+    "CO1",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a Circular linked list with a pointer, Ptr. Write a C function to delete the node pointed by pointer Ptr, in the linked list."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        629,
+        173,
+        758,
+        907
+       ],
+       "alt": "circular linked list diagram with five nodes",
+       "image": "tcs302_midsem_2024_oct-fig1.webp"
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by a dynamic array? Write a 'C' function to create a dynamic array and input N elements in it then check whether the sequence of elements is in A.P or not. Ex. Input: 1,2,3,4,5,6 is in A.P."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10*1",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare two data structures used one for linear and other for direct access also describe which will be used where?"
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a double linked list, with five nodes, nodes are pointed by the following pointers ,M,N,O,P and Q."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        217,
+        77,
+        295,
+        936
+       ],
+       "alt": "double linked list diagram with five nodes",
+       "image": "tcs302_midsem_2024_oct-fig2.webp"
+      },
+      {
+       "type": "text",
+       "md": "Write steps to delete the node pointed by pointer P."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10*1",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a single linked list with address start, stores a number in each node; write a C function to add least significant digits of all numbers present in the linked list. e.g."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        466,
+        94,
+        544,
+        605
+       ],
+       "alt": "single linked list diagram with three nodes",
+       "image": "tcs302_midsem_2024_oct-fig3.webp"
+      },
+      {
+       "type": "text",
+       "md": "Output: $4 + 9 + 0 = 13$"
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a single linked list. Write a C function to convert that single linked list into a circular linked list."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10*1",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "printedMarks": "2.5*4=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write notes on the followings:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Static memory allocation."
+        },
+        {
+         "label": "(ii)",
+         "md": "Classification of data structure."
+        },
+        {
+         "label": "(iii)",
+         "md": "ADT"
+        },
+        {
+         "label": "(iv)",
+         "md": "Functions to allocate dynamic memory."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a single linked list. Write a C function to return the value of the $n^{\\text{th}}$ node (given by the user) from the start of the linked list."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "8f2aa212ca6c90264b34e84d41bfc82d797d5df71983160c1fdaeb6c20c2592f"
+ }
+}

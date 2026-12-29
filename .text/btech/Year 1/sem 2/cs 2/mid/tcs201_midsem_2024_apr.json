@@ -1,0 +1,344 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/cs 2/mid/tcs201_midsem_2024_apr.pdf",
+  "sha256": "af8b125be65814b140a9f97ea702f1b4995ea9158afffa31ef177d6274384c6e",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TCS-201",
+  "subject": "Programming for Problem Solving",
+  "course": "B. TECH.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "$1\\frac{1}{2}$ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any *one* of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain the concept of a row major and column major form of a 2-D array with an example showing the evaluation performed by the compiler to access an element of any array."
+        },
+        {
+         "label": "(ii)",
+         "md": "Develop a C program to read the integer elements of a matrix of size M-row and N-columns from the user and then swap the elements of first column with the elements of the last column. Display the modified matrix to the output screen."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart and write a C program to read two square matrices of order $\\text{M} \\times \\text{M}$ and then find the remainder by dividing the elements of the first matrix with the elements of the second matrix and store the result in the third matrix. Print the resultant matrix to the screen."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Illustrate the concept of 1-D character array to store a string in C. What is the significance of a Null character ? Give a snippet of a C code to read a string containing spaces from the keyboard."
+        },
+        {
+         "label": "(ii)",
+         "md": "Design a user defined function (UDF) to return the modified string by replacing all the white spaces contained in it with a ‘#’ character. Implement a C program to read a sentence from the user and display the modified string."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Demonstrate and briefly explain with a snippet of C code the use of library functions to find the length of a string, eopy a string to another string, and compare two strings."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Illustrate concept of a pointer in C. Write a program in C to demonstrate the meaning of call by reference."
+        },
+        {
+         "label": "(ii)",
+         "md": "Develop a C program to read a string and print the number of vowels and consonants present in it using a pointer to the console."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Design a UDF to reverse a string passed to it using a pointer and store it back into the same. Write a C program to read a string in the main program and display it in reverse to the console."
+        },
+        {
+         "label": "(ii)",
+         "md": "Develop a C program to find the maximum and minimum element of an array of size N using a pointer."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Programmer can optimize the usage of runtime memory by implementing the dynamic memory allocation function. Illustrate with an example of the use of functions to allocate, resize and free the memory."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate briefly with a snippet of code the meaning of the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Null Pointer"
+        },
+        {
+         "label": "(ii)",
+         "md": "Dangling pointer"
+        },
+        {
+         "label": "(iii)",
+         "md": "Void pointer"
+        },
+        {
+         "label": "(iv)",
+         "md": "Wild pointer"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO1",
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output of following program code :"
+      },
+      {
+       "type": "text",
+       "md": "Note : All the given C program are free of syntax errors. Assume appropriate tokens if any missing."
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\nvoid main ()\n{\n    char str [] = \"peace\";\n    char *s = str;\n    printf (\"%s\\n\", ++s + 1);\n}"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\nvoid main()\n{\n    char s[] = \"Program/0ming is fun\";\n    printf(\"\\n%s\", str + 3);\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "void main()\n{\n    int *ptr []= {11, 22, 33, 44};\n    int i = 1;\n    while (i < 4)\n    { printf(\"%d\\t\", * (ptr + (i -1)));\n      i++;\n    }\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iv)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "char fun 1 (char s1 [])\n{\n    return (s1 [0]);\n}\nchar fun2 (char s2 [])\n{\n    return (s2 [4]);\n}\nvoid main()\n{\n    printf(\"%c%c\", ful 1 (\"Graphic\"),\n    fun 2 (\"Grafest\"));\n}"
+      },
+      {
+       "type": "text",
+       "md": "(v)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\ninclude<string.h>\nvoid main ()\n{\n    char *str={''Secretes are hidden like streasures\");\n    printf(\"%s+%d\",\n            str+12,strlen(str+12));\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "co": [
+      "CO1",
+      "CO2",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a UDF using pointer to reverse elements of 1-D array passed to it. Write a C program to read the N numbers of the 1-D array in the main program and then print the modified array after calling the function."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "b81618a0f9141d0c83f9d9c4cfadd2bb85e380b4ab9006f2f267f0ee2602ae21"
+ }
+}

@@ -1,0 +1,359 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/data structures with c/end/OLD/tcs301_endsem_2017.pdf",
+  "sha256": "c2c19497b63dfcc370e661162a561859b9a2971201614f462e1dbde75b09de66",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-301",
+  "subject": "Data Structure using 'C' language",
+  "course": "B.Tech (CSE)",
+  "semester": 3,
+  "title": "End Semester Examination 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert following infix expression to postfix equivalent using stack"
+      },
+      {
+       "type": "math",
+       "tex": "5 - (3 * 8 / 2) \\wedge 3"
+      },
+      {
+       "type": "text",
+       "md": "and then evaluate that expression using stack."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a function to connect three singly linked lists having pointers p1, p2 and p3. $2^{\\text{nd}}$ linked list should be connected after $1^{\\text{st}}$ and $3^{\\text{rd}}$ list after $2^{\\text{nd}}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do mean by minimum spanning tree. Find minimum spanning tree of the following graph using kurskal's algorithm"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        514,
+        196,
+        711,
+        674
+       ],
+       "alt": "weighted undirected graph with seven labeled vertices",
+       "image": "tcs301_endsem_2017-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give memory representation for following graph."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        766,
+        193,
+        907,
+        535
+       ],
+       "alt": "directed graph with four labeled vertices",
+       "image": "tcs301_endsem_2017-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do mean by AVL tree. Draw AVL tree with following keys"
+      },
+      {
+       "type": "text",
+       "md": "33,14,12,22,61,17,23,2,6,64,70"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function to print elements of linked list in reverse order. (Assume that first node of the linked list is pointed by a pointer P)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do mean by threaded binary tree. Perform left and right threading on following tree"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        166,
+        255,
+        454,
+        658
+       ],
+       "alt": "binary tree with labeled integer nodes",
+       "image": "tcs301_endsem_2017-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function to sort an array. Also Show the steps of quick sort on the following set of elements:"
+      },
+      {
+       "type": "text",
+       "md": "15, 12, 38, 11, 3, 112, 444, 399,111."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain index sequential file organization also explain suitable data structure to implement it."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give linked representation of following graph"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        605,
+        182,
+        956,
+        605
+       ],
+       "alt": "directed graph with eleven labeled vertices",
+       "image": "tcs301_endsem_2017-fig4.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the B-tree of order 3 which is created by inserting the following data arriving in sequence: 4,6,3,10,15,11,2,1,5,20,13,14"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have two singly linked list having address P1 and P2. Write a 'C' function to create a new Linked List Q that contains elements alternately from P1 and P2 beginning with the first element of P1. If you run out of elements in one of the lists, then append the remaining elements of the other list to Q."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write applications of Huffman's algorithm. Using Huffman's algorithm encode following signal."
+      },
+      {
+       "type": "text",
+       "md": "d d d e e e c c c a a a a b c a b c b a b c b a b e b e b e b c"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply a traversal technique from a source node P to destination node Y so that in between there are minimum number of nodes."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        560,
+        173,
+        822,
+        735
+       ],
+       "alt": "directed graph with nine labeled vertices",
+       "image": "tcs301_endsem_2017-fig5.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function to Create a binary search tree of integers and then write a C function to count all those nodes which has right child only."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "0799481a7149c81711a00c2814bcd6a957574c332de0bb633d62258bb2934597"
+ }
+}

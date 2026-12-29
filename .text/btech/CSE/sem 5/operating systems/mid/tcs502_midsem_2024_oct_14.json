@@ -1,0 +1,344 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/operating systems/mid/tcs502_midsem_2024_oct_14.pdf",
+  "sha256": "fbb9fda88d1c0b907b0d6460d5797d43d7e8de0a603987b1d2ee960b94bd9c3e",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-502",
+  "subject": "Operating System",
+  "course": "B. TECH",
+  "semester": null,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": 14,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the major functions of an Operating System (OS) and its role in system performance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the layered structure of an Operating System with a suitable diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are system calls in an Operating System? Explain the types of system calls with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Unix command structure, including internal and external commands with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the different types of Operating Systems, providing examples for each. Explain their key characteristics."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the need of process synchronization. How can the inter process communication be achieved."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A system has the following processes to be executed with their respective **arrival times** and **burst times**:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "process",
+        "Arrival time",
+        "Burst time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "7"
+        ],
+        [
+         "P2",
+         "2",
+         "4"
+        ],
+        [
+         "P3",
+         "4",
+         "1"
+        ],
+        [
+         "P4",
+         "5",
+         "4"
+        ],
+        [
+         "P5",
+         "6",
+         "3"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Perform the CPU scheduling using the following algorithms:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "FCFS (First Come First Serve)"
+        },
+        {
+         "label": "2.",
+         "md": "SJF (Shortest Job First - Non-preemptive)"
+        },
+        {
+         "label": "3.",
+         "md": "SRTF (Shortest Remaining Time First - Preemptive)"
+        },
+        {
+         "label": "4.",
+         "md": "Round Robin (RR) with a time quantum of 2 ms"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Calculate the Average Waiting Time (AWT) and Average Turnaround Time (ATAT) for each algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Semaphore? Give the implementation of Bounded Buffer Producer Consumer Problem using Semaphore."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A system has a counting semaphore **S** initialized to 5. There are 3 processes $P_1$, $P_2$, and $P_3$ that execute the following sequence:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "$P_1$ executes 2 wait(S) operations."
+        },
+        {
+         "label": "-",
+         "md": "$P_2$ executes 3 wait(S) operations."
+        },
+        {
+         "label": "-",
+         "md": "$P_3$ executes 1 wait(S) operation."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "After the execution of the above operations:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "$P_1$ executes 1 signal(S) operation."
+        },
+        {
+         "label": "-",
+         "md": "$P_2$ executes 2 signal(S) operations."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Find:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "(a) The value of the semaphore after all the operations."
+        },
+        {
+         "label": "-",
+         "md": "(b) Which processes, if any, are blocked?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the Process State Diagram and the Role of the Scheduler."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "aa6fa91fb0bdafb67f80be40fcb46cf94775fb7e306706df33f397fa4eb3fee5"
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/full stack web development/mid/tcs693_midsem_2023_apr.pdf",
+  "sha256": "0a57ee0489313517c8bf5bb97952b70ba008b9455d75732e7bf97f8b40b2f506",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-693",
+  "subject": "Full Stack Web Development",
+  "course": "B. TECH. (CSE)",
+  "semester": 6,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between <strong>, <b> and <em>, <i> tags ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Frame output of given table format and also find the number of rows in each column and the number of columns in each row are :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "< table border =1>"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "<tr>\n<td rowspan=2> ab </td>\n<td colspan=2> cd </td>\n</tr>\n<tr>\n<td> ef </td>\n<td rowspan=2> gh </td>\n</tr>\n<tr> <td colspan=2> ik </td>\n</tr>\n</table>"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain different ways to select HTML elements for CSS style with proper code snippet. Also write code with the help of pseudo element selector for the following condition :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "First letter of paragraph is in red color with large font size."
+        },
+        {
+         "label": "(ii)",
+         "md": "First line is in bold letters."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate the use of Class and id Selector in CSS. Also Explain the different Measurement units in CSS."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between <meter> tag and <progress> tag ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain new input types provided by HTML5 for forms."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write code for a web page :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Border of left top corner rounded by 50px other corners with same Rounded property 20px."
+        },
+        {
+         "label": "(ii)",
+         "md": "Take some dummy text and apply font shorthand property on it."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate with proper code :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Inherit and initial of Display property"
+        },
+        {
+         "label": "(ii)",
+         "md": "Cover and contain of background property"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "There are many elements which are depreciated from HTML 5. Some of them are listed below. Explain with proper example how to use these deprecated elements in HTML5 :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Center"
+        },
+        {
+         "label": "(ii)",
+         "md": "Font tag"
+        },
+        {
+         "label": "(iii)",
+         "md": "Frameset tag"
+        },
+        {
+         "label": "(iv)",
+         "md": "Strike tag"
+        },
+        {
+         "label": "(v)",
+         "md": "Big tag"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "How to style table with and without use of CSS3 ? Explain with proper code."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "d6de92d2a5fc720f78d1ef0e929ad9efce80a458049b18dfc04fa68e37558119"
+ }
+}

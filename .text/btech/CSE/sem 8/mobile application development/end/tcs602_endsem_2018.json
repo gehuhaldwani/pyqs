@@ -1,0 +1,317 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 8/mobile application development/end/tcs602_endsem_2018.pdf",
+  "sha256": "99aeaab9d60fec5242ed9888cac5996b8affa7090b6503f585d5b14b430c93b1",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-602",
+  "subject": "Mobile Application Development",
+  "course": "B. TECH. (CS)",
+  "semester": 6,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Android ? How to create apps for Android platform ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Distinguish among the following terminologies and explain each of them in detail :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "ADB vs. AVD."
+        },
+        {
+         "label": "(ii)",
+         "md": "Native vs. Hybrid apps."
+        },
+        {
+         "label": "(iii)",
+         "md": "Android Studio vs Android SDK tools."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are android SDK tools ? Explain some of them."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why was the Linux Kernel chosen for Android ? Explain the Android OS Architecture in brief."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the boot process of Android OS on a mobile device. What are the different stages of booting and what purpose do these stages serve ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Zygote ? How does a zygote create Virtual Machines on Android ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Services in Android ? Write a suitable code to create a started Service in Android."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are some of the different layouts used in Android development ? Differentiate between Grid layout and Relative layout with diagrams. Elaborate about resources in android."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the Android App. components ? Discuss the life cycle of Activity using different callbacks that OS fires in different stages of an Activity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is multithreading ? Explain the scenarios of use of threads in android apps. Why does threading provides an efficient framework as compared to services on main thread."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a code for android device to choose from a group of toggle buttons where these toggle buttons give choices for \"Your Favourite Car Brands\" with options :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Mercedes"
+        },
+        {
+         "label": "(ii)",
+         "md": "Mustang"
+        },
+        {
+         "label": "(iii)",
+         "md": "BMW"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Display the choice in a toast."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "How to use the <ListView> element to display a list of items contained within an array ? Discuss the role of adapters in displaying lists."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by persistent storage for any Android application ? What is SQLite and is it a native implementation or java code implementation in Android ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the JDBC Open Helper and DBAdapter classes for working with SQLite Databases. What are their advantages over simple database create and manipulation ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a login interface in android with two text boxes username and password, One button \"submit\" and a textview element. On submitting username and password if the pair matches with one of the database entries textview should show \"welcome\" message."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "dadb5711fa995cfb6f98d9d25f3f5ecf1cb947706b8062a67299dbe5ee4a0492"
+ }
+}

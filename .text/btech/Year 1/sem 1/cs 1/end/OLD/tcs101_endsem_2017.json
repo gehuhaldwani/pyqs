@@ -1,0 +1,442 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/end/OLD/tcs101_endsem_2017.pdf",
+  "sha256": "71086b0f456f7a6c235438cf9d432a7602a3d61c513998534c07b433820b8ffb",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamental of Computers and Introduction to C Programming",
+  "course": "B. Tech",
+  "semester": 1,
+  "title": "B. Tech End Semester Examination 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output of following code: (assume 16 bits compiler)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "3 Marks"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "main()\n{\nint i=0;\nfor( ;i<20;i++)\n  {\n    switch(i)\n    {\n      case 0:i+=5;\n      case 1:i+=2;\n      case 5:i+=5;\n      default:i+=4;\n      break;\n    }\n    printf(\"%d\\n\",i);\n  }\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "3 Marks"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "main()\n{\nint a,b,c,d;\na=b=c=d=5;\na*=b+1;\nc+=d*=3;\nprintf(\"%d%d\",a,c);\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(iii)",
+         "md": "4 Marks"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int reset(void);\nint ret10(void);\nmain()\n{\n  auto int i = 0;\n  printf(\"%d\\n\",i);\n  {\n    int i = 2;\n    printf(\"%d\\n\",i);\n    {\n      i+=1;\n      printf(\"%d\\n\",i);\n    }\n    printf(\"%d\\n\",i);\n  }\n  printf(\"%d\\n\",i);\n  printf(\"%d\\n\",reset());\n  printf(\"%d\\n\",ret10());"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "  printf(\"%d\\n\",reset());\n  printf(\"%d\\n\",ret10());\n}\nint reset()\n{\nint j = 0;\nreturn(j);\n}\nint ret10()\n{\nstatic int i = 10;\ni+=1;\nreturn(i);\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain computer memory hierarchy with help of block diagram.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain translators in programming languages?",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to find sum of following series:"
+      },
+      {
+       "type": "text",
+       "md": "$1-\\frac{1}{3}+\\frac{1}{5}-\\frac{1}{7}+\\ldots$ up to n terms"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show different phases (compilation steps) in life of a C program using a neat and full page block diagram also mention all the Text and Binary files generated during these phases."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart and write a C program to calculate $x^y$ without using pow() function."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "4 x 2.5 Marks=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Short notes on following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": ". Macro functions"
+        },
+        {
+         "label": "(ii)",
+         "md": ". Constant and symbolic constant"
+        },
+        {
+         "label": "(iii)",
+         "md": ". Type conversion in C"
+        },
+        {
+         "label": "(iv)",
+         "md": ". Rules for a valid identifier"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to print following pattern using for loop:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "      *\n    ***\n  *****\n*******"
+      },
+      {
+       "type": "text",
+       "md": "Upto n line"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5 Marks+ 5",
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between entry control and exit control loops in C, Write a C program to print square of n random numbers inputted by user."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5+2.5+2.5",
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the advantages and limitations of switch over if-else ladder? Predict the output of following:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{\nint i=0;\nwhile(i<10)\n{  i++;\n   if(i==3)\n   continue;\n   printf(\"%d\",i);\n}\nreturn 0;\n}"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "void main()\n{\n  int i = 0, j = 0;\n  for (i = 0;i < 3; i++)\n  {\n    for (j = 0;j < 3; j++)\n    {\n      if (i > 1)\n        break;\n      printf(\"Hello \\n\");\n    }\n    printf(\"Hi \\n\");\n  }\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain memory layout of a C program with help of block diagram that shows different areas of C program memory and where different types of variables are stored."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program having a function find prime that returns 1 if its argument is a prime number and returns 0 otherwise. (Without function 5 marks will be deducted)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give some key difference between Recursion and Iteration. Write a C program to find sum of a digits of a given number using recursion."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "5+5",
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Short circuiting related to logical operators in C. Predict the output of following:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{\n  int i = 0;\n  int a=5, b=6;\n  if (a/b && (++i < 50)) {\n    printf(\"Short Circuit and Logical AND\\n\");\n    printf(\"%d\\n\",i);\n  }\n  if (b/a || (++i < 50)) {\n    printf(\"Short Circuit and Logical OR\\n\");\n    printf(\"%d\\n\",i);\n  }\n  return 0;\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain any 6 categories of operators in C with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "5 x 2 Marks= 10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output of following code: (assume 16 bits compiler)"
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{\n  extern int i;\n  i=20;\n  printf(\"%d\\n\",sizeof(i));\n  return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{\n  int a;\n  a = (1,45,012);\n  printf(\"%d\", a);\n  return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{\n  int a= 0;int b = 20;char x =1;char y =10;\n  if(y,b,x,a)\n    printf(\"hello\");\n  else\n    printf(\"goodbye\");\n  return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iv)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{\n  int i=-3, j=2, k=0, m;\n  m = ++i && ++j && ++k;\n  printf(\"%d, %d, %d, %d\\n\", i, j, k, m);\n  return 0;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(v)",
+         "md": "Predict value of z1 and z2."
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int i=3, j=3, k=4, m=1;\nz1=i++ - j--;\nz2=++k % -- m;"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "017d19742784df4f4011909d389102c6fcad8838869d19bc5dcb603d78d98640"
+ }
+}

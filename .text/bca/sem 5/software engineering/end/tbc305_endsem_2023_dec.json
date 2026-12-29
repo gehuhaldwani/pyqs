@@ -1,0 +1,330 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/software engineering/end/tbc305_endsem_2023_dec.pdf",
+  "sha256": "8b19ca422c8cd4c37e61860e7585fceb51e2573bebb8993dfb12b5742b57c682",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TBC-305/TBI-305",
+  "subject": "Software Engineering",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define software engineering and explain its significance in the modern world. Discuss the evolving role of software."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the key characteristics of software and its components. How do software applications vary in their nature and purpose ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast the Waterfall Model and Spiral Model."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the process of requirements elicitation and the role of problem analysis in software development. Why are clear requirement specifications important ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss design principles in software engineering. Compare top-down and bottom-up design approaches. What is the significance of cohesion and coupling in design ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw flowchart, a two level DFD and ER diagram for student attendance management system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different testing strategies involves in testing phase. Also explain different types of testing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of software maintenance. What are the different types of maintenance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design the test suites for valid and invalid test cases for score of students in examination. Use the equivalnce and boundary values analysis :"
+      },
+      {
+       "type": "text",
+       "md": "$90 <= \\text{score} <= 100$ : Message is grade 'O'"
+      },
+      {
+       "type": "text",
+       "md": "$80 <= \\text{score} < 90$ : Message is grade 'A'"
+      },
+      {
+       "type": "text",
+       "md": "$70 <= \\text{score} < 80$ : Message is grade 'B'"
+      },
+      {
+       "type": "text",
+       "md": "$60 <= \\text{score} < 70$ : Message is grade 'C'"
+      },
+      {
+       "type": "text",
+       "md": "$0 <= \\text{score} < 60$ : Message is grade 'D'"
+      },
+      {
+       "type": "text",
+       "md": "All other values considered as invalid including positive and negative : Message is grade 'INVALID'."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between ISO and CMM. Also explain software quality assurance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explore reliability issues in software engineering and discuss common reliability metrics. How do matrices and measurements contribute to quality assurance ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose you have a critical server in a data center. You have collected data and determined the following :"
+      },
+      {
+       "type": "text",
+       "md": "MTBF (Mean Time Between Failures) for the server is 400 hours."
+      },
+      {
+       "type": "text",
+       "md": "MTTR (Mean Time To Repair) for the server is 2 hours."
+      },
+      {
+       "type": "text",
+       "md": "Now, let's calculate the availability of the server."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the management spectrum in software project management, highlighting the role of management in software development."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the importance of software configuration management and quality assurance in software project management. How does project monitoring contribute to project success ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define CASE and its scope in the software development process. Explain how CASE supports documentation and project management."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "76402049c08205e52127efd54f670a0013d16ef8030c7bcbbc334143b0405572"
+ }
+}

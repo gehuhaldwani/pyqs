@@ -1,0 +1,330 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/theory of computation and compiler construction/mid/tmc302_midsem_2023_oct.pdf",
+  "sha256": "07b2047fd619b5e850e2250679d0813d03ac5ae73275367e5079659e6405a4d2",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-302",
+  "subject": "Automata Theory and Compiler Construction",
+  "course": "MCA",
+  "semester": 3,
+  "title": "Mid Semester Examination",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1-1/2 Hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions.",
+  "Each question carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the term finite automata? How many types of finite automata? Explain with Suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a DFA for the following language:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$L=(ab \\cup aba)^*$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$L=\\{a^n b^m\\mid m,n>1\\}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$L=\\{a^n b^m\\mid m,n\\text{ is an even number}\\}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss and differentiate between moore and mealy machine. Design a moore machine which calculates a 1’s compliments of binary number."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following mealy machine into equivalent moore machine:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "I/P a",
+        "O/P",
+        "I/P b",
+        "O/P"
+       ],
+       "rows": [
+        [
+         "q0",
+         "q3",
+         "0",
+         "q1",
+         "1"
+        ],
+        [
+         "q1",
+         "q0",
+         "1",
+         "q3",
+         "0"
+        ],
+        [
+         "q2",
+         "q2",
+         "1",
+         "q2",
+         "0"
+        ],
+        [
+         "q3",
+         "q1",
+         "0",
+         "q0",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct the minimized DFA for the following NFA:"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        649,
+        197,
+        753,
+        684
+       ],
+       "alt": "state diagram of an NFA",
+       "image": "tmc302_midsem_2023_oct-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find out the NFA without empty move for the following NFA with empty move:"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        772,
+        186,
+        900,
+        657
+       ],
+       "alt": "state diagram of an NFA",
+       "image": "tmc302_midsem_2023_oct-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Chomsky hierarchy of languages with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the regular expression corresponding to the DFA:"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        67,
+        245,
+        167,
+        702
+       ],
+       "alt": "state diagram of a DFA",
+       "image": "tmc302_midsem_2023_oct-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Pumping Lemma? Show that the language $L=\\{ww^R\\mid w\\in(0,1)^*\\}$ is not a regular language."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the regular expression over $\\Sigma=\\{a,b\\}$ for the following languages:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$L=\\{b^mab^n\\mid m,n>0\\}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$L=\\{a^m b^m\\mid m>0\\}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$L=\\{a^{2n}b^{2m+1}\\mid m,n>=0\\}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Terra did not: p2: Question paper should have questions from both the unit covering the felated COs",
+   "Oracle read this but Terra did not: p2: Subquestions (a) and (h) can be further divided if required"
+  ],
+  "digest": "76dc55f8598d83d2c746781f04a420bb667c31fd0e39a06c8dd059df0e622120"
+ }
+}

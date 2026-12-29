@@ -1,0 +1,217 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/machine learning/mid/tcs509_midsem_2024_oct_16.pdf",
+  "sha256": "5eaf52d519965d7d0a0d798777d4ae5393e9e284c7a05fc2a52d1b4b0eab2c0d",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TCS-509",
+  "subject": "Machine Learning",
+  "course": "B.Tech.(CSE)",
+  "semester": 5,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": 16,
+  "set": null,
+  "time": "1.5 Hour",
+  "marks": 50
+ },
+ "instructions": [
+  "All Questions are compulsory.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain five potential applications of Machine Learning. Establish technical flow of machine learning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are different challenges to achieve Machine Learning? Provide proper example for the same."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a list of numbers: [4, 6, 2, 8, 4, 10, 4, 6, 2], write Python code to calculate the mean and mode of the dataset. If there are multiple modes, display all of them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Python code to calculate the standard deviation of the following dataset: [12, 15, 14, 10, 18, 20, 16, 19, 17]. Explain what the standard deviation tells you about the data."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Reinforcement learning with the help of proper example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between machine learning and deep learning? Explain with example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a dataset with a date column, write Python code to extract meaningful features from the date, such as the year, month, day, day of the week, and whether it's a weekend. Also, create a new feature that represents the difference in days between two date columns (if available)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Load a dataset and calculate the correlation matrix between the numerical columns. Then, create a heatmap to visualize the correlations and identify which features are highly correlated."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "You are given a dataset containing missing values in various columns. Write a Python function to identify the number of missing values in each column, and then handle them by either removing the rows with missing values or filling them with the mean/median/mode, based on the data type of the column."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Python code to detect outliers in the dataset using the Interquartile Range (IQR) method. Once detected, either remove or replace the outliers, and visualize the data before and after the outlier treatment."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "476a2c4365f1426635937167148b038cf285ca95454984b29d20a9a1147e9ea4"
+ }
+}

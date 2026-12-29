@@ -1,0 +1,305 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/OTHERS/computer organization/mid/tcs404_midsem_2022_apr.pdf",
+  "sha256": "9be11bea0edb70ff6861eced9f8ab4b60dc617547337c06560ce33bdda87603f",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-404",
+  "subject": "Computer Organization",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, April/May, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Stored Program computer with respect to Von Neumann Architecture ? What is meant by Von Neumann bottleneck ? How can it be resolved ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What are the advantages of 2’s complement over 1’s complement and sign magnitude representation."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the addition of the no. given below in 2’s complement representation showing all calculations with overflow generated or underflow generated if any (8 bit range) :"
+        },
+        {
+         "label": "(I)",
+         "md": "$(-40) + (-45)$"
+        },
+        {
+         "label": "(II)",
+         "md": "$(+45) + (-65)$"
+        },
+        {
+         "label": "(III)",
+         "md": "$(-103) + (-69)$"
+        },
+        {
+         "label": "(IV)",
+         "md": "$(-120) + (-27)$"
+        },
+        {
+         "label": "(V)",
+         "md": "$(+150) + (+101)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the Booth’s algorithm for multiplication of $-22 * -19$. Draw a tracing table for the implementation of the Booth’s algorithm for determining the product of two 12-bit signed numbers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Given the following binary number in 32 bit (single precision) IEEE-754 format :"
+        },
+        {
+         "label": "00111110011011010000000000000000.",
+         "md": "Find the decimal value closest to this floating-point number."
+        },
+        {
+         "label": "(ii)",
+         "md": "Consider three registers R1, R2 and R3 that store number in IEEE-754 single precision floating point format. Assume that R1 and R2 contain the values (in hexadecimal notation) $0 \\times 42200000$ and $0 \\times C1200000$, respectively, If R = R1/R2, what is the value stored in R3 in IEEE-754 single precision floating point format ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "You have a main memory which has 1024 locations and each location contains the contents of 2 bytes. A program is loaded from memory address 500 (in decimal)."
+      },
+      {
+       "type": "text",
+       "md": "The format of instruction assumed in question is :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Mode bit",
+        "Opcode",
+        "Address part"
+       ],
+       "rows": []
+      },
+      {
+       "type": "text",
+       "md": "The instruction stored at memory address 500 is :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "1",
+        "MOV",
+        "R1,900"
+       ],
+       "rows": []
+      },
+      {
+       "type": "text",
+       "md": "Content at memory address 250, 900, 1000 is 450, 1000, 25 respectively. What will be the contents inside PC, MAR, MDR, IR registers after the execution of the instruction at address 500."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is addressing mode ? Explain different types of addressing mode. Solve the following numerical : An instruction is stored at location 500 with its address field at location 501. The address field has the value 600. A processor register R1 contains the number 200. Evaluate the effective address if the address mode of the instruction is (a) direct (b) immediate (c) relative (d) register indirect (e) index with R1 as the index register."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various factors affecting the performance of computer ? Suppose a program (or a program task) takes 1 billion instructions to execute on a processor running at 2 GHz. Suppose also that 50% of the instructions execute in 3 clock cycles, 30% execute in 4 clock cycles, and 20% execute in 5 clock cycles. What is the execution time for the program or task ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "An 8-bit register contains the binary value 10011100. What is the register value after an arithmetic shift right ? Starting from the initial number 10011100, determine the register value after an arithmetic shift left, and state whether there is an overflow now."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is instruction ? What do you understand by the term instruction cycle explain with the diagram ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the bus in context to computer system ? Explain the single bus organization with diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "4455c4c8e9691252c6259e052704a5ace6c78d910bd7bf2a7eb3a422ad2bb16d"
+ }
+}

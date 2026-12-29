@@ -1,0 +1,227 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/introduction to cryptography/mid/tcs491_midsem_2023_apr.pdf",
+  "sha256": "5a6293d30e5ef08a0b42326b2704309c065a8b9538d7a48194b1c28a29e9f8d0",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-491",
+  "subject": "Introduction to Cryptography",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between Passive and Active security attacks ? Explain each type by giving two examples of each type."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the two types of Classical Cipher ? Explain the working with one example of each type."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Network Security Model ? Write about the various components of the Network Security Models."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by OSI security Architecture ? Write about 5 security services and 8 security mechanism."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of a diagram briefly discuss the functions performed in S-DES. Explain the key generation and Encryption process with the help of necessary block diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with the help of suitable diagram the 8 bit round key generation process of S-DES cipher using a 10 bit main key."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the round keys(sub keys) K1, K2 from the key $\\text{K} = 1010101010$ using S-DES algorithm. Given the values of $\\text{P10} = \\{3, 5, 2, 7, 4, 10, 1, 9, 8, 6\\}$ and $\\text{P8} = \\{6, 3, 7, 4, 8, 5, 10, 9\\}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about double DES and Triple DES with suitable block diagrams and the keys used."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show the Encryption and Decryption calculations of plain text \"MEETING AT FIVE\" use the value of Key = 5 using CAESAR CIPHER. Show the necessary steps for converting Plain text to cipher text. Write the relevant formulae."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Encrypt the message \"ATTACK AT TWO\" using Play fair cipher using the key \"GRAPH\". Show the necessary steps for converting Plain text to Cipher text."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "576db5db286c358d5d2fadfb1e4290f932f54425ea776c4333d1b4029741e062"
+ }
+}

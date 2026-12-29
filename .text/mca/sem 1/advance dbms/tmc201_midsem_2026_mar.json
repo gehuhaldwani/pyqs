@@ -1,0 +1,349 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/advance dbms/tmc201_midsem_2026_mar.pdf",
+  "sha256": "4e8610f0cce0fe7c2274128d41536d9e2618b56115890689a9a997e19b839a80",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-201",
+  "subject": "Advance Database Management System",
+  "course": "MCA",
+  "semester": 2,
+  "title": "Term Evaluation Theory (Even) Semester Regular Examination February 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the three-schema architecture of database. How the different layers of the three-schema architecture related to the concept of data independence?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If you are a database analyst for Oracle Corporation, as a stake holder of the corporation to train the customer on database environment, list the functionalities and components of database system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different concepts of Extended ER diagram. Define the various constraints that can be specified while using generalization."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following terms:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Cardinality Ratio"
+        },
+        {
+         "label": "ii.",
+         "md": "Participation constraint"
+        },
+        {
+         "label": "iii.",
+         "md": "Three codd’s rule."
+        },
+        {
+         "label": "iv.",
+         "md": "Domain Integrity Constraint"
+        },
+        {
+         "label": "v.",
+         "md": "Referential Integrity Contraint"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw an ER Diagram for the following Scenario"
+      },
+      {
+       "type": "text",
+       "md": "“An academic institution is affiliated to a university. The institution possesses several departments; each department offer several courses. Each department has its own infrastructure where several teachers teach several students”."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Transform your ER diagram into relational database."
+        },
+        {
+         "label": "ii.",
+         "md": "Specify the rules that are applied to minimize the number of tables while transforming ER diagram to database."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Discuss the role of database administrator."
+        },
+        {
+         "label": "ii.",
+         "md": "As per the rules of the company, how can you limit the entry of such ambiguous data in to the table at the database level? Illustrate with Constraints for the following statements"
+        },
+        {
+         "label": "i.",
+         "md": "Every supplier should have a name."
+        },
+        {
+         "label": "ii.",
+         "md": "Every supplier should have a supplier code that is distinct, and the length of the supplier code should be equal to six digits."
+        },
+        {
+         "label": "iii.",
+         "md": "Quantity of product supplied should be greater than zero and less than 200."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Iv. Order date should be less than the current date."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different steps briefly that are involved in processing a high-level query."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the relational algebra expression:"
+      },
+      {
+       "type": "math",
+       "tex": "\\sigma_{\\mathrm{Dept}=\\text{\"CSE\"}}(\\mathrm{Employee}\\bowtie\\mathrm{Department})"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(a)",
+         "md": "Explain how the query is evaluated."
+        },
+        {
+         "label": "(b)",
+         "md": "Apply query transformation rules to optimize it."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write queries for the following in SQL using the database below:"
+      },
+      {
+       "type": "text",
+       "md": "Employee (EID, Name, DeptID, Sal)"
+      },
+      {
+       "type": "text",
+       "md": "DEPARTMENT (DeptID, DeptName)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Create the above tables implementing foreign key relationship."
+        },
+        {
+         "label": "ii.",
+         "md": "List the Name and salary of employees having salary between 1000 and 5000"
+        },
+        {
+         "label": "iii.",
+         "md": "Display the EID, Name, and DeptID of employees belonging to department ‘CSE’."
+        },
+        {
+         "label": "iv.",
+         "md": "Show the Name of all employees along with their Department Name."
+        },
+        {
+         "label": "v.",
+         "md": "List the employees whose name do not include ‘a’."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is normalization? Why it is required. Define 1NF, 2NF and 3NF with example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "d9c9c435e4d723dd9bd357afb200c10d6a435a2c7b6a457464c7221ba7ceffdb"
+ }
+}

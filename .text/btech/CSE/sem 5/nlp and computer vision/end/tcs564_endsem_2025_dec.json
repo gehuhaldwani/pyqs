@@ -1,0 +1,297 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/nlp and computer vision/end/tcs564_endsem_2025_dec.pdf",
+  "sha256": "cb9800fda5da4c2cd42288496c5f0ddf6836200e380eee387beb69dfbec0559d",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-564",
+  "subject": "Natural Language Processing and Computer Vision",
+  "course": "BTech-CSE(AI and ML Specialization)",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Tokenization is a fundamental step in NLP, but informal texts challenge standard tokenizers. Examples are: Strong emotions like “goooood”, Emojis, Hashtags (#MondayMotivation)."
+      },
+      {
+       "type": "text",
+       "md": "Suggest how will you improve tokenization for such social media text. Then explain how your improvement will affect the entire NLP pipeline."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Chunking in multi-language Hinglish text (mixing of Hindi and English) requires different approach. Propose how will you handle such multi language while performing chunking."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python program that compares recall between stemming and no stemming in a simple retrieval task."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define and Discuss Cosine Similarity. Find the cosine similarity between the following documents:"
+      },
+      {
+       "type": "text",
+       "md": "Doc1: Antarctica is the fifth largest continent, roughly twice the size of Australia."
+      },
+      {
+       "type": "text",
+       "md": "Doc2: The largest continent is Asia, more than five times bigger than Australia and three times than Antarctica."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Word Embeddings? Differentiate between CBOW and Skip-gram using appropriate example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the example sentences below, compute the TF-IDF weight of each word in each document:"
+      },
+      {
+       "type": "text",
+       "md": "S1: The cat loves to chase the laser pointer."
+      },
+      {
+       "type": "text",
+       "md": "S2: Dogs bark loudly at the cat every night."
+      },
+      {
+       "type": "text",
+       "md": "S3: The laser pointer is red and fun for cats."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Computer Vision and why do we use Computer Vision? Discuss some applications of Computer Vision. “Images also have ambiguity”. – Explain this statement very briefly."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Hue, Brightness and Saturation. Explain the JPEG algorithm in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write complete code to perform sentiment analysis using NLTK or spaCy. Assume that you have a dataset of reviews of Restaurants in a TSV file. The dataset contains two columns, one contains the reviews and the other a value (1 or 0), 1 indicates positive review and 0 indicates negative review. There are total 1500 reviews. Perform all necessary preprocessing work. Make any other assumptions you require."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "“Image Segmentation is subjective in nature for humans”- What are the different criteria based on which humans find segments in images? Explain either the k-means segmentation or mean shift segmentation technique using an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Linear Shift Invariant System (LSIS)? Given that $f(x)$ convolves with $h(x)$ to produce $g(x)$, how can you obtain $h(x)$? Give a brief idea as to how the idea of Convolution is used in Image Processing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Sobel and Canny edge detection. Name an edge detection technique that uses double integration in place of single integration."
+      },
+      {
+       "type": "text",
+       "md": "Write code in OpenCV for Canny and Sobel Edge detection."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the working principle of YOLO? Explain the YOLO architecture. List three improvements made in the current YOLO version."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "List some popular object detection frameworks. Write code in OpenCV for detecting a face in an image using Haar Cascades."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Provide the working principles of the following cues: Relative Size, Texture Gradient, Interposition, Linear Perspective, Height in Plane, Light and Shadow, Binocular Disparity, Binocular Convergence"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "842cc25a76b937a2e57c749ccfa7bd984a23128eba1d991c6c3845c314662d52"
+ }
+}

@@ -1,0 +1,567 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/probability and statistics/end/tmc111_endsem_2025_dec.pdf",
+  "sha256": "0a795eafdc724c338e5f31962742f3c5713598f4d44524fb07bb9b0a511d561a",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-111",
+  "subject": "Probability and Statistics",
+  "course": "MCA",
+  "semester": 1,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define probability. Then solve: From the digits 1, 2, 3, 4, 5 we choose one digit first and then a second digit from the remaining four. All 20 ordered outcomes are equally likely. Find the probability that an odd digit is chosen"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "on the first draw,"
+        },
+        {
+         "label": "(ii)",
+         "md": "on the second draw,"
+        },
+        {
+         "label": "(iii)",
+         "md": "on both draws."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is random variable? If a pair of dice is rolled, find the probability distribution for getting their sum 2, 3, 4, 5, 6, 7 and 8."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following in brief."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Law of expectation,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Baye's theorem."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define probability density function. If the variable $x$ has the probability density"
+      },
+      {
+       "type": "math",
+       "tex": "F(x) = \\begin{cases} Ke^{-3x} & x > 0 \\\\ 0 & \\text{otherwise} \\end{cases}."
+      },
+      {
+       "type": "text",
+       "md": "Find the value of K."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Geometric distribution and find the formula for $1^{\\text{st}}$ and $2^{\\text{nd}}$ moment."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following in brief."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Binomial distribution,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Normal distribution."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Correlation,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Regression,"
+        },
+        {
+         "label": "(iii)",
+         "md": "Karl Pearson's coefficient of correlation,"
+        },
+        {
+         "label": "(iv)",
+         "md": "Multiple regression."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute Spearman's rank correlation coefficient r for the following data."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Person",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+       ],
+       "rows": [
+        [
+         "Rank in Maths",
+         "9",
+         "10",
+         "6",
+         "5",
+         "7",
+         "2",
+         "4",
+         "8",
+         "1",
+         "3"
+        ],
+        [
+         "Rank in Physics",
+         "1",
+         "2",
+         "3",
+         "4",
+         "5",
+         "6",
+         "7",
+         "8",
+         "9",
+         "10"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the regression line of $y$ on $x$ and $x$ on $y$ for the following data."
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "1",
+        "3",
+        "4",
+        "6",
+        "8",
+        "9",
+        "11",
+        "14"
+       ],
+       "rows": [
+        [
+         "$y$",
+         "1",
+         "2",
+         "4",
+         "4",
+         "5",
+         "7",
+         "8",
+         "9"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Population,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Sample,"
+        },
+        {
+         "label": "(iii)",
+         "md": "Null hypothesis,"
+        },
+        {
+         "label": "(iv)",
+         "md": "Test of significance."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "In a sample of 1000 people, 540 are rice eaters and the rest are wheat eaters. Can we assume that both rice and wheat are equally popular at 1% level of significance. Given that the z value at 1% level of significance for two tailed test is 2.58."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Two investigators study the income of group of persons by the method of sampling. Following results were obtained by them. Test whether any investigator is suspected? Given $\\chi^2_{0.05}(2) = 5.991$."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Investigator",
+        "Poor",
+        "Middle Class",
+        "Well to do"
+       ],
+       "rows": [
+        [
+         "A",
+         "160",
+         "30",
+         "10"
+        ],
+        [
+         "B",
+         "140",
+         "120",
+         "40"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define time series and its component. Also calculate the five yearly moving average of the following."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Year",
+        "1950",
+        "1951",
+        "1952",
+        "1953",
+        "1954",
+        "1955",
+        "1956"
+       ],
+       "rows": [
+        [
+         "Values",
+         "105",
+         "115",
+         "100",
+         "90",
+         "80",
+         "95",
+         "85"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Fit a trend line to the following data by the least square method and find the production in 1995."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Year",
+        "1985",
+        "1987",
+        "1989",
+        "1991",
+        "1993"
+       ],
+       "rows": [
+        [
+         "Production",
+         "18",
+         "21",
+         "23",
+         "27",
+         "16"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use the monthly averages to determine the monthly indices for the following data of production of a commodity for the year 2002, 2003, 2004."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Month",
+        "Jan",
+        "Feb",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+       ],
+       "rows": [
+        [
+         "Year 2002",
+         "12",
+         "11",
+         "10",
+         "14",
+         "15",
+         "15",
+         "16",
+         "13",
+         "11",
+         "10",
+         "12",
+         "13"
+        ],
+        [
+         "Year 2003",
+         "15",
+         "14",
+         "13",
+         "16",
+         "16",
+         "15",
+         "17",
+         "12",
+         "13",
+         "12",
+         "13",
+         "14"
+        ],
+        [
+         "Year 2004",
+         "16",
+         "15",
+         "14",
+         "16",
+         "15",
+         "17",
+         "16",
+         "13",
+         "10",
+         "10",
+         "11",
+         "15"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "530f606fe34e8e609fd8279b4ea5bcc9ee8024334664847c83d452ce311de4f5"
+ }
+}

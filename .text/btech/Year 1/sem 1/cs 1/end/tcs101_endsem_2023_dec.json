@@ -1,0 +1,323 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/end/tcs101_endsem_2023_dec.pdf",
+  "sha256": "8cd0e37216b784c942fcf6e75f190ddcdc458c6930f9b78ba78b9e904afb77fa",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamentals of Computers and Introduction to Programming",
+  "course": "B. TECH.",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Von Neumann architecture with a neat sketch depicting the essential units of a computer system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flow chart to generate prime numbers between a range (between R1 to R2) of numbers accepted from the user to the output screen."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm to find whether a positive integer accepted from the user is Armstrong number or not. Validate the user is input for reading only positive integers."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the use of ternary operator. Write a C program to find the biggest of three integers using a ternary operator."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart and design a program in C to swap to integers read from the keyboard using bit-wise operators."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Features of C language"
+        },
+        {
+         "label": "(ii)",
+         "md": "Special operators"
+        },
+        {
+         "label": "(iii)",
+         "md": "Implicit Conversion Hierarchy"
+        },
+        {
+         "label": "(iv)",
+         "md": "Switch case statement"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an algorithm and develop a C program to compute and print the sum of the following series :"
+      },
+      {
+       "type": "math",
+       "tex": "1+(1+2)+(1+2+3)+(1+2+3+4)+....................(1+2+3......N)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Entry controlled and Exit controlled loops with appropriate examples. Design a C program to find and display the square root of numbers read from the user. The program stops i.e., exits whenever the user types in a negative number."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "2½×4=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output of the following code with proper justification of the same :"
+      },
+      {
+       "type": "text",
+       "md": "Note : All the given C programs are free of syntax errors. Assume appropriate tokens if a missing."
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nvoid main()\n{\n    char ch= '9';\n    ch=(ch-'0') +'A';\n    switch(ch)\n    {\n        case 70 :\n        case 71 :\n        case 72 :\n            printf(\"%ch”, ch + 2);\n    }\n}"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nvoid main()\n{\n    int n=-1;\n    if(! n)\n        printf(\"%c”, n + 10);\n    else\n        printf(\"%d”,! n);"
+      },
+      {
+       "type": "text",
+       "md": "(iii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nvoid main()\n{\n    int False=4;\n    while(! False)\n    {\n        printf(\"World of C”);\n        False --;\n    }\n    printf(\"%d”, ! False );\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iv)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nvoid main()\n{   int x[4]={0},y;\n    x[0]=2; x[1]=3;\n    for(; ! x[2];)\n    { y=x[2] + 1;\n      printf(\"%d \\n”,y);\n      x[2]=y;\n    }\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate with an example the compile time and run time initialization of 2-D arrays. Implement a C program using arrays to read N characters from the keyboard and then convert them into uppercase if in lowercase and vice-versa. Print the modified array to the con sole."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to search an element using Binary Search algorithm. Read the N numbers and search Rev element from the user."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a C program to swap the elements about the principal diagonal of a square matrix of order $M \\times M$. After swapping display all the elements of the matrix to the output screen."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "List the categories of user defined functions (UDF) based on their return types. Design a UDF that returns 1 if the integer is a Perfect number else returns 0 to the calling program."
+      },
+      {
+       "type": "text",
+       "md": "Display appropriate message in the calling program."
+      },
+      {
+       "type": "text",
+       "md": "(For ex. $6=1+2+3=6$ is a perfect number as its sum of divisors equals the number itself)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the storage classes auto, register, static and extern with an appropriate snippet of C code for each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the memory layout of a C program and elaborate on different sections of its segments. Indicate which segment of the C memory block is used by dynamic memory allocation module."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "cd7edafb8dd2edfe2ace4f97f78d46958a56f2783bb0d8ce624cb5b33821dbba"
+ }
+}

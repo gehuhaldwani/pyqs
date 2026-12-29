@@ -1,0 +1,494 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/oops with cpp/end/OLD/tcs303_endsem_2017.pdf",
+  "sha256": "38c243cdae4436de7089c7eab6ab8f04f78834f83201663faf03f06a3421345d",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TCS-303/TIT-303",
+  "subject": "Oops with C++",
+  "course": "B. Tech. (CS/IT)",
+  "semester": 3,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an object and its use ? Discuss the various concepts of object oriented programming with neat diagrams."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following with examples :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "scope resolution operator"
+        },
+        {
+         "label": "(ii)",
+         "md": "this pointer"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Examine the following code snippets, on each line state whether valid or invalid and if invalid write the reason and correct statement wherever applicable :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(I)",
+         "md": "CODE 1"
+        },
+        {
+         "label": "(i)",
+         "md": "void main( ){"
+        },
+        {
+         "label": "(ii)",
+         "md": "void *gp; // gp is generic pointer"
+        },
+        {
+         "label": "(iii)",
+         "md": "int *ip;"
+        },
+        {
+         "label": "(iv)",
+         "md": "ip = gp;"
+        },
+        {
+         "label": "(v)",
+         "md": "gp = ip;"
+        },
+        {
+         "label": "(vi)",
+         "md": "void *ptr1; // generic pointer"
+        },
+        {
+         "label": "(vii)",
+         "md": "char *ptr2; // char pointer"
+        },
+        {
+         "label": "(viii)",
+         "md": "ptr1 = ptr2;"
+        },
+        {
+         "label": "(ix)",
+         "md": "ptr2 = ptr1;"
+        },
+        {
+         "label": "(x)",
+         "md": "}"
+        },
+        {
+         "label": "(II)",
+         "md": "CODE 2"
+        },
+        {
+         "label": "(i)",
+         "md": "void main( ){"
+        },
+        {
+         "label": "(ii)",
+         "md": "int x, y;"
+        },
+        {
+         "label": "(iii)",
+         "md": "x = 10; y = 20;"
+        },
+        {
+         "label": "(iv)",
+         "md": "int * const iptr = &x; // constant pointer"
+        },
+        {
+         "label": "(v)",
+         "md": "iptr = &y;"
+        },
+        {
+         "label": "(vi)",
+         "md": "const float p = 2.5;"
+        },
+        {
+         "label": "(vii)",
+         "md": "float const * fptr = &p; // pointer to constant float"
+        },
+        {
+         "label": "(viii)",
+         "md": "fptr ++;"
+        },
+        {
+         "label": "(ix)",
+         "md": "(*fptr) ++; }"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the constructors and destructors ? Write the constructors (default parameterized, copy) and a destructor for the class with the following data members :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "class Shopping{\n    char item[20];\n    int qty;\n    float price;\n    ................\n};"
+      },
+      {
+       "type": "text",
+       "md": "In the main function, create objects in such a manner that each constructor is invoked at least once."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a class to represent a bank account which stores acc number, type of account and balance amount. Write member functions for assigning initial values, depositing an amount, withdraw an amount after checking the balance and an output function. Write a main function for handling 5 customers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the implications of using the public and private access specifiers with different members of a class ? How can you access a private member function ? Explain with a program code."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is function overloading ? What type of polymorphism does function overloading depict ?",
+         "marks": 3
+        },
+        {
+         "label": "(ii)",
+         "md": "WAP that calculates the area for square, rectangle and triangle using function overloading. The corresponding formulae are S*S, L*B, sqroot(s(s – a)(s – b) s – c)), where s = (a + b + c)/2.",
+         "marks": 7
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "List out three features of a friend function.",
+         "marks": 3
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a program to add two matrices using friend functions. The function should return an object of the class matrix.",
+         "marks": 7
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is Operator Overloading ? What are the operators that cannot be overloaded in C++ ?",
+         "marks": 3
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a program to overload the ‘+’ operator to add two vectors without the use of friend functions.",
+         "marks": 7
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is Inheritance ? Explain any two types using block diagrams and syntax or skeletal code.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "How are exceptions handled in C++ ? Can you have multiple catch statements associated with a single try statement ? Explain.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What are virtual functions ? Also define a pure virtual function and abstract class.",
+         "marks": 4
+        },
+        {
+         "label": "(ii)",
+         "md": "Modify and complete the following program by adding main( ) program so that it exhibits run-time polymorphism :",
+         "marks": 6
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "class Media{\n    protected :\n    int id;\n    char name[20];\n    public :\n        void indata( );\n        void display( );\n};\nclass CD : public Media{\n    protected :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "    int time;\n    float price;\npublic :\n    void indata( );\n    void display( ){\n    }\n};\nclass Book :public Media{\nprotected :\n    int page;\n    float price;\n    public :\n        void indata( );\n        void display( );\n};"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "How can we solve ambiguity in case of multiple inheritance ? Illustrate with example.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a note on STL (Standard Template Library) in C++.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the use of Template in C++. Write a calculator class template program that will work with different data types. It should have three functions called add, subtract and multiply."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain the different modes of opening a file.",
+         "marks": 4
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a program which opens two text files, read the contents of one file and then copy them into the second file.",
+         "marks": 6
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a class Student. Write a menu based program to perform the following operations on a binary file :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write a Student object into a file."
+        },
+        {
+         "label": "(ii)",
+         "md": "Read Student objects from a file."
+        },
+        {
+         "label": "(iii)",
+         "md": "Search a Student object in a file and return the position."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "a3db087f1ed84249f3aaf9eb3a8a8422597819dc861b499ee8bb14a434554d49"
+ }
+}

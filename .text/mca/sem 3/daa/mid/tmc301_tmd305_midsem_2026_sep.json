@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/daa/mid/tmc301_tmd305_midsem_2026_sep.pdf",
+  "sha256": "081ff552b2112f1d567c9c1c3ecfae28a5c48c3bc4dd8f42b6e2108b6953a906",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMC-301/TMD-305",
+  "subject": "Design and Analysis of Algorithms",
+  "course": "MCA/MCA AIDS",
+  "semester": 3,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ's. Attempt any 5. Each question carries 1 mark."
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 sub-questions out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the time complexity of the following pseudocode?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "i ← 1\nwhile i ≤ n do\n    print(i)\n    i ← 2 × i\nend while"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "$O(1)$"
+        },
+        {
+         "label": "ii)",
+         "md": "$O(\\log n)$"
+        },
+        {
+         "label": "iii)",
+         "md": "$O(n)$"
+        },
+        {
+         "label": "iv)",
+         "md": "$O(n \\log n)$"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A permutation generator is used to generate all possible arrangements of 5 distinct elements. How many different permutations will be generated?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "25"
+        },
+        {
+         "label": "ii)",
+         "md": "60"
+        },
+        {
+         "label": "iii)",
+         "md": "120"
+        },
+        {
+         "label": "iv)",
+         "md": "125"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a sorted array containing n elements. What is the worst-case time complexity of Binary Search?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "$O(1)$"
+        },
+        {
+         "label": "ii)",
+         "md": "$O(\\log n)$"
+        },
+        {
+         "label": "iii)",
+         "md": "$O(n)$"
+        },
+        {
+         "label": "iv)",
+         "md": "$O(n \\log n)$"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following array of keys:"
+      },
+      {
+       "type": "math",
+       "tex": "[4, 2, 3, 2, 4, 1, 3, 2]"
+      },
+      {
+       "type": "text",
+       "md": "What is the value of the cumulative count for key 3 after applying Counting Sort?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "3"
+        },
+        {
+         "label": "ii)",
+         "md": "4"
+        },
+        {
+         "label": "iii)",
+         "md": "6"
+        },
+        {
+         "label": "iv)",
+         "md": "8"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Radix Sort processes d digits using a stable sorting algorithm such as Counting Sort. If there are n elements and the radix is k, what is the time complexity?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "$O(n \\log n)$"
+        },
+        {
+         "label": "ii)",
+         "md": "$O(n^2)$"
+        },
+        {
+         "label": "iii)",
+         "md": "$O(d(n + k))$"
+        },
+        {
+         "label": "iv)",
+         "md": "$O(2^n)$"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the time complexity of the following pseudocode?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "i ← 1\nwhile i ≤ n do\n    j ← 1\n    while j ≤ n do\n        print(i, j)\n        j ← 2 × j\n    end while\n    i ← i + 1\nend while"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "$O(\\log n)$"
+        },
+        {
+         "label": "ii)",
+         "md": "$O(n)$"
+        },
+        {
+         "label": "iii)",
+         "md": "$O(n \\log n)$"
+        },
+        {
+         "label": "iv)",
+         "md": "$O(n^2)$"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "g",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following statement about Quick Sort: if the pivot divides the array into two nearly equal parts at every step, what is its time complexity?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "$O(\\log n)$"
+        },
+        {
+         "label": "ii)",
+         "md": "$O(n)$"
+        },
+        {
+         "label": "iii)",
+         "md": "$O(n \\log n)$"
+        },
+        {
+         "label": "iv)",
+         "md": "$O(n^2)$"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "h",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Quick Select is applied to the array ([18, 7, 12, 3, 15, 9, 5, 20, 10]) to find the 5th smallest element. If the first partition selects 12 as the pivot, which subarray should Quick Select continue with after partitioning?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "([3, 7, 5, 9, 10])"
+        },
+        {
+         "label": "ii)",
+         "md": "([15, 18, 20])"
+        },
+        {
+         "label": "iii)",
+         "md": "([3, 7, 5])"
+        },
+        {
+         "label": "iv)",
+         "md": "([15, 18, 9, 20, 10])"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [],
+   "attempt": 5,
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State and explain the Master Theorem used for solving recurrence relations of divide-and-conquer algorithms. Using the Master Theorem, solve the recurrence: $T(n)=2T(n/2) + n\\log n$, with $T(1)=1$, and determine its tight asymptotic time complexity."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A disk-transfer puzzle is solved using the Tower of Hanoi algorithm. For $(n=4)$ disks, determine the recurrence relation and base case, calculate the exact number of moves required, and draw the recursive call tree for $(n=3)$, indicating the number of nodes at each level. Based on the recurrence relation and call tree, determine the time and space complexity of the Tower of Hanoi algorithm."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the growth of functions and the asymptotic notations with suitable graphs. For the following functions, determine the appropriate asymptotic complexity and arrange them in increasing order of growth:"
+      },
+      {
+       "type": "text",
+       "md": "$f1(n)=5n+10$,"
+      },
+      {
+       "type": "text",
+       "md": "$f2(n)=2n^2+3n+1$,"
+      },
+      {
+       "type": "text",
+       "md": "$f3(n)=3\\log n$,"
+      },
+      {
+       "type": "text",
+       "md": "$f4(n)=2^n$"
+      },
+      {
+       "type": "text",
+       "md": "Justify your answer by identifying the dominant term of each function."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a recursive algorithm to calculate the factorial of a positive integer (n). Formulate the corresponding recurrence relation with its base case and determine the time complexity of the recursive factorial algorithm using the substitution method."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "section": "C",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A hospital system receives the following patient-priority keys: ([4, 2, 7, 3, 5, 2, 8, 4, 3, 6, 2, 5, 4, 7, 3]). Apply Counting Sort to sort the given sequence. Show all the steps by constructing the count array, computing the cumulative count array, and obtaining the final sorted sequence. Also state the time complexity of Counting Sort in terms of (n) and (k), where (k) represents the range of key values."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A database contains the unsorted values ([17, 3, 12, 5, 9, 21, 8, 14, 6, 10, 2]). Using the deterministic Selection algorithm with the median-of-medians technique, determine the 6th smallest element. Show the major steps of the selection process and state the worst-case time complexity of the algorithm."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the array (A=[9,4,7,3,10,5,1,8]). Apply the Randomized Quick Sort algorithm, assuming 7 is selected as the pivot in the first partition. Perform the partition and show the resulting subarrays. Explain how random pivot selection reduces the likelihood of consistently poor partitions. Compare the time and space complexities of Randomized Quick Sort with ordinary Quick Sort."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A sensor network must find both the maximum and minimum temperature readings from [12, 7, 19, 3, 15, 2, 20, 9]. Using the Divide-and-Conquer Max-Min algorithm, split the array recursively, solve the subproblems, and combine the results. Show the comparison steps and determine the maximum and minimum. Also give the asymptotic time complexity and compare the number of comparisons with the straightforward approach."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "8e9921c3c4d8322dfb6e7247fcfce118edd72afc3df325188902a2563a65f4dc"
+ }
+}

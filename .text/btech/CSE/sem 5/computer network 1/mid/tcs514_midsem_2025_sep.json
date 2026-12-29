@@ -1,0 +1,256 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer network 1/mid/tcs514_midsem_2025_sep.pdf",
+  "sha256": "7b004b1df18523b764f08d41534ab3d2cb7171ca568b89153946c9911573c519",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-514",
+  "subject": "Computer Networks I",
+  "course": "B. Tech Computer Science and Engineering",
+  "semester": null,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the TCP/IP Protocol Stack and how it facilitates data communication using all the layers present in it at the network edge and core."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a message that is $10\\times10^6$ bits long, that is to be sent from source to destination (connected via 3 routers and assume links are uncongested), the transmission rate of all the links present in between is 4Mbps each, how long does it take to move the complete file from source to destination using message segmentation with each packet size 10000 bits long (disregard processing and propagation delay)?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is DNS? Describe how the Domain Name System resolves domain names to IP addresses using both the approaches and DNS data base hierarchy."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare the two application architectures and discuss the efficiency of each method based on the calculated distribution times of a particular file. (assume data if required to explain)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the HTTP protocol with a focus on persistent and non-persistent connections. Which type is more efficient for modern web traffic and also explain Conditional GET method used by HTTP using a scenario?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Packet Switching and explain how it works. Compare it with Circuit Switching and provide examples of where each is used."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the peer-to-peer (P2P) architecture used by BitTorrent and how it differs from traditional client-server models and also explain how a newly joined peer gets its first chunk."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the architecture of electronic mail application and Compare POP3 and IMAP protocols. In what scenarios would you prefer using one over the other for email management?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "How long does it take a packet of length 1,000 bytes to propagate over a link of distance 2,500 km, propagation speed $2.5 \\times 10^8$ m/s, and transmission rate 2 Mbps? More generally, how long does it take a packet of length $L$ to propagate over a link of distance $d$, propagation speed $s$, and transmission rate $R$ bps? Does this delay depend on packet length? Does this delay depend on transmission rate?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Match the following to one or more layers of the OSI model:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Reliable process-to-process message delivery"
+        },
+        {
+         "label": "-",
+         "md": "Route selection"
+        },
+        {
+         "label": "-",
+         "md": "Defines frames"
+        },
+        {
+         "label": "-",
+         "md": "Provides user services such as e-mail and file transfer"
+        },
+        {
+         "label": "-",
+         "md": "Transmission of bit stream across physical medium"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "b0a0768f24b1686abcea0b85b7629b77c8559426547b981bac38899211f3982a"
+ }
+}

@@ -1,0 +1,372 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electrical engineering/mid/tee201_midsem_2024_mar.pdf",
+  "sha256": "ff90e12009c2195c184ac3366546e7aca340ee3c552813bceb55656c95dfc1b6",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TEE-201",
+  "subject": "Basic Electrical Engineering",
+  "course": "B. TECH.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1½ Hrs.",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using mesh analysis, find the value of the currents $I_1$, $I_2$ and $I_3$ flowing clockwise in the first, second and third mesh respectively."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        623,
+        63,
+        839,
+        751
+       ],
+       "alt": "electrical circuit with resistors and voltage sources",
+       "image": "tee201_midsem_2024_mar-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate current in 1 ohm using nodal analysis."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        186,
+        184,
+        362,
+        853
+       ],
+       "alt": "electrical circuit with resistors and sources",
+       "image": "tee201_midsem_2024_mar-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the current flowing through $20\\ \\Omega$ using the superposition theorem."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        430,
+        154,
+        590,
+        889
+       ],
+       "alt": "electrical circuit with resistors and sources",
+       "image": "tee201_midsem_2024_mar-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the current through the load resistance $(R_L) = 5\\ \\Omega$ using Thevenin’s theorem."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        741,
+        131,
+        926,
+        871
+       ],
+       "alt": "electrical circuit with resistors and voltage source",
+       "image": "tee201_midsem_2024_mar-fig4.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A capacitor of C farads is charged with $q$ Coulomb. What is the stored energy ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "A heating element is marked $210\\ V$, $630\\ V$. Find the resistance of the element when connected to a $210\\ V$ d.c. source."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain Kirchhoff’s law with example."
+        },
+        {
+         "label": "(ii)",
+         "md": "Differentiate between the following :"
+        },
+        {
+         "label": "(1)",
+         "md": "Dependent and independent sources"
+        },
+        {
+         "label": "(2)",
+         "md": "Loop and Mesh"
+        },
+        {
+         "label": "(3)",
+         "md": "Unilateral and Bilateral elements"
+        },
+        {
+         "label": "(4)",
+         "md": "Linear and Non-linear elements"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Plot a graph showing the variation of capacitive reactance with the change in the frequency of the AC source."
+        },
+        {
+         "label": "(ii)",
+         "md": "In the network shown in figure, calculate the current through the load resistor $R_L$ by using Norton’s Theorem."
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        250,
+        78,
+        493,
+        839
+       ],
+       "alt": "electrical circuit with resistors and voltage source",
+       "image": "tee201_midsem_2024_mar-fig5.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "By using Kirchhoff’s voltage law (KVL)/Mesh analysis, find the current flowing through a $10\\ \\Omega$ resistor."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        675,
+        101,
+        955,
+        922
+       ],
+       "alt": "electrical circuit with resistors and voltage sources",
+       "image": "tee201_midsem_2024_mar-fig6.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "RMS and Average of AC"
+        },
+        {
+         "label": "(ii)",
+         "md": "Instantaneous value of AC"
+        },
+        {
+         "label": "(iii)",
+         "md": "Phase and frequency"
+        },
+        {
+         "label": "(iv)",
+         "md": "Form factor and peak factor"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "An alternating current has RMS value of $50\\ A$ and frequency $60\\ Hz$. Find the time taken to reach $50\\ A$ for the first time."
+        },
+        {
+         "label": "(ii)",
+         "md": "If the form factor of a current wave form is 2 and the peak factor is 2.5, find the average value of the current if the maximum value of the current is $500\\ A$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "cbba4dd3ecc169f2b7deddab6ac058ff164a354eeffd6c15d1587c31cbc5a76c"
+ }
+}

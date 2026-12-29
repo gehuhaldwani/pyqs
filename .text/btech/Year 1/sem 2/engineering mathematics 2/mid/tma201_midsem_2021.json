@@ -1,0 +1,259 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/engineering mathematics 2/mid/tma201_midsem_2021.pdf",
+  "sha256": "0d11b29377dc680e925153503e2b5b101d349801b48c19217190ea0c2c923d71",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMA-201",
+  "subject": "Engineering Mathematics-II",
+  "course": "B. TECH.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, 2021-22",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2021,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any *one* of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{dy}{dx} = \\sin(x + y) + \\cos(x + y)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\left(1 + ae^{x/y}\\right)dx + ae^{x/y}\\left(1 - \\frac{x}{y}\\right)dy = 0"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\left(\\text{D}^4 - 1\\right)y = e^x \\cos x"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "x(x - 1)\\frac{dy}{dx} - (x - 2)y = x^2(2x - 1)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^3y}{dx^3} - 3\\frac{d^2y}{dx^2} + 4\\frac{dy}{dx} - 2y = e^x + \\cos x"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $\\frac{d^2y}{dx^2} + y = \\sec x$ by using variation of parameters method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Laplace transform of $\\frac{\\cos at - \\cos bt}{t}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the graph of periodic function :"
+      },
+      {
+       "type": "math",
+       "tex": "f(t) = \\begin{cases} t & , \\quad 0 < t < \\pi \\\\ \\pi - t, & \\quad \\pi < t < 2\\pi \\end{cases}"
+      },
+      {
+       "type": "text",
+       "md": "and find its Laplace transform."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find inverse Laplace transform of $\\frac{1}{s^2 - 5s + 6}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Convolution Theorem, find :"
+      },
+      {
+       "type": "math",
+       "tex": "\\text{L}^{-1}\\left\\{\\frac{s^2}{(s^2 + a^2)(s^2 + b^2)}\\right\\}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "f68547cce5990b9ef8c45186fa35d6433a8d727fd94b3e5380d211a610204947"
+ }
+}

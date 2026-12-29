@@ -1,0 +1,239 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/java/mid/tmc202_midsem_2025_mar.pdf",
+  "sha256": "3f8eab15280bea153fd4197ae46744293ec4f811bba20a0897dbb385480c9a46",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-202",
+  "subject": "Advanced Java Programming",
+  "course": "MCA",
+  "semester": 2,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Provide a detailed explanation of the Java Virtual Machine (JVM) and its various components. Additionally, include a well-structured, clear, and neatly labeled diagram that visually represents the JVM and its key components to enhance understanding."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define any three terms in the context of Java:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Class"
+        },
+        {
+         "label": "(ii)",
+         "md": "method overriding"
+        },
+        {
+         "label": "(iii)",
+         "md": "Dynamic Method dispatch"
+        },
+        {
+         "label": "(iv)",
+         "md": "Garbage Collection"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between default constructor and parameterized constructor with suitable examples in Java. Is it possible to define a constructor in an abstract class and explain the reason."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain command-line arguments in Java with an example. How can they be accessed in a Java program, and what is their significance? Write a Java program that accepts number as command-line arguments, calculate the factorial of that number, and displays the result. If the user does not provide argument, display an error message."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the key differences between mutable and immutable strings in Java, providing appropriate examples to illustrate their behavior. Additionally, compare the equals() method when used with objects of the String class and StringBuffer class by demonstrating their functionality through Java code. Furthermore, provide a detailed comparison between the equals() method and the equality operator (==), highlighting their differences in how they compare objects in Java, along with relevant examples to clarify their usage."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of a Jagged Array in Java. How does it differ from a regular two-dimensional array? Write a Java program to create and display a jagged array with different column sizes in each row."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of multilevel inheritance in Java. How does Java handle the order of constructor execution in a multilevel inheritance hierarchy? Provide an example to illustrate your explanation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain wrapper classes in Java, their importance, and the commonly used methods of wrapper classes. Also, define autoboxing and unboxing, providing an example of how they work in Java."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Java allows multiple inheritance using interfaces but not with classes. Analyze and justify this design choice by discussing potential problems that arise from multiple inheritance in classes. Provide an example to support your explanation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Java application using packages and interfaces to calculate the area and perimeter of different shapes. Create a package named shapes that contains an interface Shape with two methods: double area(), and double perimeter(). Inside the shapes package, implement three classes—Circle, Rectangle, and Triangle—that provide concrete definitions for these methods. Additionally, create another package named mainpackage containing a MainClass that accepts user input, creates objects of the shape classes, and displays their area and perimeter. Ensure proper package declarations, modularity, and adherence to interface-based abstraction principles."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "dbcfc9ff39fe86fc56eaa3422108f075ded6d604f2bf706ffb7dd0caa5584923"
+ }
+}

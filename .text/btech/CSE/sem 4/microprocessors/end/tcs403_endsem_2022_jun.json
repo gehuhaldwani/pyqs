@@ -1,0 +1,366 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/microprocessors/end/tcs403_endsem_2022_jun.pdf",
+  "sha256": "096cde50c8bdbc8da7aec00865e637e2d949c17318c61c6a1f99a481d3f5a4c5",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-403",
+  "subject": "Microprocessors",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, June/July, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the following registers of 8085 microprocessor :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Program counter"
+        },
+        {
+         "label": "(ii)",
+         "md": "Stack pointer"
+        },
+        {
+         "label": "(iii)",
+         "md": "Accumulator"
+        },
+        {
+         "label": "(iv)",
+         "md": "Instruction register"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the function of the following pins of 8085 :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "ALE"
+        },
+        {
+         "label": "(ii)",
+         "md": "TRAP"
+        },
+        {
+         "label": "(iii)",
+         "md": "IO/M"
+        },
+        {
+         "label": "(iv)",
+         "md": "READY"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Interface a 4 KB RAM with 8085 such that the starting address is 8000H. What will be the last address of this RAM ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between direct and register indirect addressing mode of 8085 ? Write instructions to save the contents of accumulator at memory address 2500 H using :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Direct addressing mode"
+        },
+        {
+         "label": "(ii)",
+         "md": "Register indirect addressing mode"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by the machine cycle and T-state ? Draw a neat timing diagram for instruction MVI A, 45H."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an 8085 assembly language program to add two 16 bit numbers stored at memory locations 3000H and 3002H."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and discuss the internal architecture of 8086 microprocessor."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the concept of memory segmentation in 8086. How it generates the 20 bit physical address ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss various addressing modes of 8086 with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the modes of 8255 PPI. Explain the 8255 control word format for I/O mode."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the internal architecture of 8259 PIC."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between the synchronous and asynchronous serial communication ? Explain the function of the following pins of 8251 USART :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "C/D'"
+        },
+        {
+         "label": "(ii)",
+         "md": "R × D"
+        },
+        {
+         "label": "(iii)",
+         "md": "T × EMPTY"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and discuss the internal architecture of 8254 PIT."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the control word format and various modes of 8254 PIT."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of ADC 0808. Show its interfacing with the microprocessor."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "db7b7c5eeb488ac17b46f45088f673c8e9924056c752553907486d993efda219"
+ }
+}

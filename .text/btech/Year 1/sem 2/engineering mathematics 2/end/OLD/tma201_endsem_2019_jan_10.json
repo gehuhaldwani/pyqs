@@ -1,0 +1,251 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/engineering mathematics 2/end/OLD/tma201_endsem_2019_jan_10.pdf",
+  "sha256": "55d2c8ae1b7f4eeed2fc8b1e75694724b2ae1a0a6394fc896cd5e64d53e5c741",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TMA-201",
+  "subject": "Engineering Mathematics- I",
+  "course": "B.Tech – Ist year",
+  "semester": null,
+  "title": "End Semester Examination, 2019",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2019,
+  "month": "jan",
+  "day": 10,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice. All questions are compulsory",
+  "Each question carries four parts a,b,c and d. Attempt either parts a and b or attempt parts c and d of each question",
+  "Each part carries ten marks .Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $\\frac{d^2y}{dx^2} + 4\\frac{dy}{dx} + 2y = x \\text{Sin} 3x$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Variation of parameters method to solve $\\frac{d^2y}{dx^2} + y = \\text{Sec}(x)$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A body executes dumped forced vibrations given by the equation $\\frac{d^2x}{dt^2} + 2k\\frac{dx}{dt} + b^2x = e^{-kt}\\text{Sin}\\omega t$"
+      },
+      {
+       "type": "text",
+       "md": "Solve the difference equation for both the case when $\\omega^2 = b^2 - k^2$ and $\\omega^2 \\neq b^2 - k^2$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find Laplace transformation of the function $f(t) = \\begin{cases} t & 1 < t < 2 \\\\ t^2 & 2 < t < 3 \\end{cases}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Laplace transform of $f(t) = \\frac{1}{t^2} - \\frac{\\text{Cos}t}{t^2}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the Differential equation by using Laplace transformation"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^2y}{dx^2} + 2\\frac{dy}{dx} + 2y = 5\\text{Sin}\\,t, \\quad y(0) = y'(0) = 0."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier series for the function $f(x) = x, -\\pi < x < \\pi$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier series of the function $f(x) = \\text{Cos}(x), -\\pi < x < \\pi$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier series Cosine series of the function $f(x) = \\begin{cases} 1, & 0 < x < \\pi/2 \\\\ 0, & \\pi/2 < x < \\pi \\end{cases}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the Orthogonality of Bessel's function."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove Rodrigue's formula"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove generating function of Legendre's polynomial."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve PDE by using separation of variable method $\\frac{\\partial u}{\\partial x} - 2\\frac{\\partial u}{\\partial t} - u = 0$, where $u(x,0) = 6e^{-3x}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve PDE by using separation of variable method $u_{xx} = u_y + 2$, where $u(0,y) = 0$ and $\\frac{\\partial}{\\partial x}u(0,y) = 1 + e^{-30y}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Solution of 1D wave equation by using separation of variable method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "778501634e672d773eb0ae158cdb87343a5d7262bee9df1d90fa88fbfd297897"
+ }
+}

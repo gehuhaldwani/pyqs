@@ -1,0 +1,428 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/compiler design/end/tcs601_endsem_2026_may_15.pdf",
+  "sha256": "614afeb8276dc09f1f2d7a4170748e7d1c229b4c52d61ed13f86741f21bf12e0",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-601",
+  "subject": "Compiler Design",
+  "course": "B Tech CSE",
+  "semester": 6,
+  "title": "End Term (Even) Semester Regular/Back Examination May 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "may",
+  "day": 15,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the phases of compilers? Categorize them into front end and back end of the compiler, Discuss the action taken by every phase of the compiler on the following string:"
+      },
+      {
+       "type": "math",
+       "tex": "A + B - D * E / F"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the need for input buffering in lexical analysis. Consider a source program stored in a file Design a simulation (in pseudocode) of the input buffer handling using the two-buffer scheme. Clearly explain how buffer switching and token formation are handled."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Lex specification to recognize and tokenize the following tokens in a programming language:"
+      },
+      {
+       "type": "text",
+       "md": "Keywords: if, else, while, for"
+      },
+      {
+       "type": "text",
+       "md": "Identifiers: alphanumeric strings starting with a letter"
+      },
+      {
+       "type": "text",
+       "md": "Integers: decimal numbers"
+      },
+      {
+       "type": "text",
+       "md": "Operators: $+, -, *, /, =, ==, !=$"
+      },
+      {
+       "type": "text",
+       "md": "Symbols: (, ), {, }, [, ]"
+      },
+      {
+       "type": "text",
+       "md": "Write the Lex code to recognize these tokens and print the token type and value."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with example how precedence and associativity help in resolving ambiguity in arithmetic expressions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct LL (1) Parsing table for given grammar:"
+      },
+      {
+       "type": "text",
+       "md": "$S \\rightarrow T * P$"
+      },
+      {
+       "type": "text",
+       "md": "$T \\rightarrow U / T * U$"
+      },
+      {
+       "type": "text",
+       "md": "$P \\rightarrow Q + P / Q$"
+      },
+      {
+       "type": "text",
+       "md": "$Q \\rightarrow \\text{id}$"
+      },
+      {
+       "type": "text",
+       "md": "$U \\rightarrow \\text{id}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define canonical collections of LR(0) items and LR(1) items. Consider the given grammar productions:"
+      },
+      {
+       "type": "text",
+       "md": "$E \\rightarrow E + T | T$"
+      },
+      {
+       "type": "text",
+       "md": "$T \\rightarrow T * F | F$"
+      },
+      {
+       "type": "text",
+       "md": "$F \\rightarrow (E) | \\text{id}$"
+      },
+      {
+       "type": "text",
+       "md": "Verify whether the given grammar is LR(0) and LR(1) or not by constructing canonical collection of LR(0) items."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by syntax-directed definition? Explain synthesized and inherited attributes in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following Syntax-Directed Translation schemes."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Grammar production",
+        "Semantic rules"
+       ],
+       "rows": [
+        [
+         "$L \\rightarrow S$",
+         "`{ printf( \"A\" ); }`"
+        ],
+        [
+         "$S \\rightarrow aSb$",
+         "`{ printf( \"B\" ); }`"
+        ],
+        [
+         "$S \\rightarrow bSa$",
+         "`{ printf( \"C\" ); }`"
+        ],
+        [
+         "$S \\rightarrow ab$",
+         "`{ printf( \"D\" ); }`"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "If we carried out the above SDT on the given input string “ababab” then what will be the final output printed by it? Illustrate your explanation by using both top-down and bottom-up approach."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the application of SDT to convert infix expression to prefix expression."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following three-address code:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "1. a = b + c\n2. d = a - e\n3. if d > 0 goto 7\n4. e = d * 2\n5. goto 8\n6. a = b - c\n7. d = a + e\n8. print d"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Identify leaders"
+        },
+        {
+         "label": "(ii)",
+         "md": "Form basic blocks"
+        },
+        {
+         "label": "(iii)",
+         "md": "Draw the flow graph"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following switch statements:"
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "switch(i + j)\n{\n  case 1: a = b + c\n  default: p = q + r\n  case 2: x = v + w\n}"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "switch(ch)\n{\n  case 1: c = a + b;\n          break;\n  case 2: c = a - b;\n          break;\n}"
+      },
+      {
+       "type": "text",
+       "md": "Write the **three-address code** for the above switch cases."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the importance of **evaluation order of expressions** in minimizing register usage."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "How are error handling and recovery mechanisms implemented in different phases of a compiler?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by peephole optimization? What are its characteristics? Optimize the following code:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "p = 0\ni = 1\ndo\n{\n  p = p + A[i] * B[i]\n  i = i + 1\n}\nwhile (i <= 20)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how loop detection helps in code optimization techniques such as:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Loop invariant code motion"
+        },
+        {
+         "label": "ii.",
+         "md": "Strength reduction"
+        },
+        {
+         "label": "iii.",
+         "md": "Loop unrolling"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "0a8a9949b421013ed56786b27cd38145da46d7e2b27de716aa4ee53a503c65ac"
+ }
+}

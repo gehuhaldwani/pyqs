@@ -1,0 +1,424 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/machine learning/end/tcs834_endsem_2022_may.pdf",
+  "sha256": "e6d10e70dd7324b5984a36fce764a1a2d8e96481731fe763be72662028e43318",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-834",
+  "subject": "Machine Learning",
+  "course": "B. TECH (CSE)",
+  "semester": 8,
+  "title": "END SEMESTER EXAMINATION, May, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of Learning Systems in detail. How the usage of Machine Learning methodology helps in the development of various learning systems ? Explain with the help of an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "\"machine Learning is an integral part of Artificial Intelligence.\" Comment on the above statement. Explain various applications of Machine Learning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "\"Outlier needs to be handled very carefully in the implementation of Machine Learning approach.\" Justify the above statement. Explain how outlier can affect the performance of any machine learning model."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With respect to splitting of data explain Information Gain and Entropy by giving the formula to calculate them. Using Entropy find out the attribute according to which the data can be divided in the below example :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Day",
+        "Company_perf",
+        "exchange_rate",
+        "gold_price",
+        "Action"
+       ],
+       "rows": [
+        [
+         "1",
+         "High",
+         "Increase",
+         "Stable",
+         "Sale"
+        ],
+        [
+         "2",
+         "Medium",
+         "Increase",
+         "Unstable",
+         "Purchase"
+        ],
+        [
+         "3",
+         "High",
+         "Increase",
+         "Unstable",
+         "Purchase"
+        ],
+        [
+         "4",
+         "Medium",
+         "Decrease",
+         "Stable",
+         "Purchase"
+        ],
+        [
+         "5",
+         "Low",
+         "Decrease",
+         "Unstable",
+         "Purchase"
+        ],
+        [
+         "6",
+         "Medium",
+         "Increase",
+         "Stable",
+         "Sale"
+        ],
+        [
+         "7",
+         "High",
+         "Decrease",
+         "Stable",
+         "Purchase"
+        ],
+        [
+         "8",
+         "Medium",
+         "Increase",
+         "Stable",
+         "Sale"
+        ],
+        [
+         "9",
+         "High",
+         "Increase",
+         "Stable",
+         "Sale"
+        ],
+        [
+         "10",
+         "Medium",
+         "Decrease",
+         "Unstable",
+         "Purchase"
+        ],
+        [
+         "11",
+         "High",
+         "Decrease",
+         "Stable",
+         "Purchase"
+        ],
+        [
+         "12",
+         "Medium",
+         "Increase",
+         "Stable",
+         "Sale"
+        ],
+        [
+         "13",
+         "Medium",
+         "Decrease",
+         "Unstable",
+         "Purchase"
+        ],
+        [
+         "14",
+         "Low",
+         "Increase",
+         "Stable",
+         "Purchase"
+        ],
+        [
+         "15",
+         "Low",
+         "Increase",
+         "Stable",
+         "Purchase"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "\"In Supervised Machine Learning Approach Regression plays an important role.\" Justify the above statement. Explain the difference between Linear Regression and Logistic Regression."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the term Decision Tree in Machine Learning. How is it different from Random Forest ? Explain the challenges that occur in the implementation of Decision Trees. Also give the solution to overcome these changes."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Perceptron ? Explain all components of Perceptron in detail with the help of an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Naive Bayes"
+        },
+        {
+         "label": "(ii)",
+         "md": "Backpropagation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of K-Nearest Neighbor in Machine Learning. Also give the algorithm of K-Nearest Neighbor."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the use of Demographic Parity in Machine Learning ? Explain Impossibility theorem in detail with the help of an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "\"In Unsupervised Machine Learning, Clustering techniques and algorithm are used to enhance the performance of machine learning model.\" Comment. Explain the concept of clustering and types of Clustering techniques in Machine Learning by giving examples of each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "\"For enhancing the performance of any Machine Learning model features or attributes plays an important role.\" Justify the statement. Explain the difference between Feature Selection and Feature Scaling."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of Reinforcement Machine Learning. How Markov Decision Process can be implemented using Reinforcement Machine Learning ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by CNN ? Explain all the layers of CNN architecture."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by the term Deep Learning ? Explain various types of deep learning algorithms in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "f2df8c8bc4139df81a8f5042c9e6d2dbf12d5d2711205eb46f1bae936242fce6"
+ }
+}

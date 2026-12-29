@@ -1,0 +1,257 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/java programming/mid/tcs408_midsem_2024_apr_1.pdf",
+  "sha256": "b8c7d9a3f261e260743822555cbe32c1da5dff6312aaf551b271c43e4df3a731",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-408",
+  "subject": "Programming in Java",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "apr",
+  "day": 1,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various ways of importing any package with the help of codes. Also discuss public static void main(String args []) in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Java is considered as high performance, architecture neutral and platform independent language. Justify it. Also discuss the component in detail that make java platform independent."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to sort characters of a given string s, sort it in decreasing order based on the frequency of the characters. The frequency of character is the number of times it appears in the string. Return the sorted string. If there are multiple answers, return any of them."
+      },
+      {
+       "type": "text",
+       "md": "Example 1 :"
+      },
+      {
+       "type": "text",
+       "md": "Input : s = “tree”"
+      },
+      {
+       "type": "text",
+       "md": "Output : “eert’ ?"
+      },
+      {
+       "type": "text",
+       "md": "Explanation : ‘e’ appears twice while ‘r’ and ‘t’ both appear once. So ‘e’ must appear before both ‘r’ and ‘t’. Therefore “eetr” is also a valid answer."
+      },
+      {
+       "type": "text",
+       "md": "Example 2 :"
+      },
+      {
+       "type": "text",
+       "md": "Input : s = “cccaaa”"
+      },
+      {
+       "type": "text",
+       "md": "Output : “aaaccc”"
+      },
+      {
+       "type": "text",
+       "md": "Explanation : Both ‘c’ and ‘a’ appear three times, so both “cccaaa” an “aaaccc” are valid answers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the importance of String literals with the help of examples. Also, compare StringBuffer and StringBuilder. Which of the tw “StringBuilder” or “StringBuffer” is faster and why ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A banking system has many customers. The details of customers are characterized by account number, customer’s name, balance amount in the account, and type of account. The various functionalities are like : a method to initialize the characteristics with some default values; a method to deposit an amount into the customer’s account; a method that helps to withdraw money from the account; a method to check the balance; and method to display the name, account number, and current available balance. Write Java code to demonstrate the above problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss run time polymorphism with the help of program. How “on interface multiple method” form of polymorphism can be achieved ? Explain."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain super, this, final and finalize() with the help of codes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define packages in Java. Write a program to create a package package1 having class MyClass1 and interface MyInterface1. The MyClass1 has method int divide (int, int) to divide two numbers and another method int sum (int, int) to add two numbers. Reuse the methods of MyClass1 in another class MyClass2 that is placed in some another package package2. Note that, package2 is not the sub package of package1."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "An election is contested by 5 candidates. The candidates are numbered 1 to 5 and voting is done by marking the candidate number on the ballot paper. Write a program to read the ballots and count the votes cast for candidate using an array count. In case a number read is outside the range 1 to 5, the ballot should be considered as ‘NOTA’ and the program should also count the number of NOTA ballots."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the access scope of public, protected, default and private access specifiers with suitable examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "e25fc064ada0f03e8777ea557304d2b8da424f386ad970bf9d3420a93c414c83"
+ }
+}

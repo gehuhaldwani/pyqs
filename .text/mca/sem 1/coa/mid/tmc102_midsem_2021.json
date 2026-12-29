@@ -1,0 +1,331 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/coa/mid/tmc102_midsem_2021.pdf",
+  "sha256": "2f5a3e3a1328883957f1a9d3ec2e46528e7169a38d902f84e50721a930dbb74c",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-102",
+  "subject": "Computer Organization and Architecture",
+  "course": "M. C. A.",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, 2021-22",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2021,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1 : 30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain weighted and non-weighted code with example."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Covert the following numbers as indicated :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(\\text{BC64})_{16} = (\\ )_{10} = (\\ )_2$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(111011)_2 = (\\ )_5$"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a logic diagram that implements the following function :"
+      },
+      {
+       "type": "math",
+       "tex": "F(A, B, C, D) = \\Sigma\\ (0, 1, 2, 3, 4, 8, 9, 10, 11, 12)"
+      }
+     ]
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw suitable diagram of Half and Full adder."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between Combinational circuit and Sequential circuit."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is race around condition ? Explain in brief."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A certain memory has capacity of $8\\text{K} \\times 16$. How many bits are there in each word ? How many words are being stored ?"
+      }
+     ]
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between truth table, excitation table and state table."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design $16 : 1$ multiplexer using $4 : 1$ multiplexer."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Ecoder and Decoder."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the given Boolean function using K-map and implement the simplified function using gates :"
+      },
+      {
+       "type": "math",
+       "tex": "F(A, B, C, D) = \\Sigma m\\ (0, 1, 2, 9, 11, 15) + d\\ (8, 10, 14)."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a synchronous MOD 5 UP counter using D FFs."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the working of universal shift register."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the BUS arbitration with a suitable diagram."
+      }
+     ]
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain BUS with all its types (with the help of a diagram)."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show the multiplication process using Booth's algorithm when the following numbers are multiplied :"
+      },
+      {
+       "type": "text",
+       "md": "$(-12)*(-5)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain instruction cycle with the help of a neat flowchart."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "d7547674edc9bc1c9a6a72dda62dda62f1f31eb1c0b86ad74573c5f64cad1e7f"
+ }
+}

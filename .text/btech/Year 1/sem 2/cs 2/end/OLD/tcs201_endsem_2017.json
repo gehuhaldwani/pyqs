@@ -1,0 +1,519 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/cs 2/end/OLD/tcs201_endsem_2017.pdf",
+  "sha256": "2f73b3f53e78c2c11e95ae94b777baa77730cb870acf86c26b733f8b9c7d8156",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TCS-201",
+  "subject": "Fundamentals of Computer and Programming in 'c' Language",
+  "course": "B. Tech. (All Branches)",
+  "semester": 2,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mention against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to check that inputted string is palindrome or not. (without using string library function)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "rewind( )"
+        },
+        {
+         "label": "(ii)",
+         "md": "feof( )"
+        },
+        {
+         "label": "(iii)",
+         "md": "fread( )"
+        },
+        {
+         "label": "(iv)",
+         "md": "fprintf( )"
+        },
+        {
+         "label": "(v)",
+         "md": "ftell( )"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to accept name, age and basic salary of 5 employee and calculate the total salary of the employees as :"
+      },
+      {
+       "type": "text",
+       "md": "Total Salary = Basic + TA + DA, where TA is 15% of Basic Salary, DA is 5% of Basic Salary."
+      },
+      {
+       "type": "text",
+       "md": "Display the information of the employees in the ascending order of their total salary."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "bit fields"
+        },
+        {
+         "label": "(ii)",
+         "md": "enumeration"
+        },
+        {
+         "label": "(iii)",
+         "md": "qualifier"
+        },
+        {
+         "label": "(iv)",
+         "md": "symbolic constant"
+        },
+        {
+         "label": "(v)",
+         "md": "typedef"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to read records (Record contains marks, name, rollno) from a file and calculate grade of each student and display it :"
+      },
+      {
+       "type": "text",
+       "md": "Grade-A if marks > = 75"
+      },
+      {
+       "type": "text",
+       "md": "Grade-B if marks > = 60"
+      },
+      {
+       "type": "text",
+       "md": "Grade-C if marks > = 50"
+      },
+      {
+       "type": "text",
+       "md": "FAIL if marks > = 0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to enter $n$ elements in an array. Input a number $num$ and check that number $num$ exists in the array or not."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program which passes a 1D array into a function and function should reverse the array elements by changing the location of the elements."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function that searches for a character in the string and returns the number of occurrences of that character."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is dereferencing of pointer variable ? Explain how these expression will work assuming that p is a integer pointer and holding address 300 :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "`x = * p++`"
+        },
+        {
+         "label": "(ii)",
+         "md": "`p = p + 2`"
+        },
+        {
+         "label": "(iii)",
+         "md": "`x = * (p + 2)`"
+        },
+        {
+         "label": "(iv)",
+         "md": "`x = ++* p`"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to show difference between call by value and call by reference."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Compiler time initialization in 1D array",
+         "marks": 2
+        },
+        {
+         "label": "(ii)",
+         "md": "Array Disadvantages",
+         "marks": 3
+        },
+        {
+         "label": "(iii)",
+         "md": "Use of Pointer",
+         "marks": 2
+        },
+        {
+         "label": "(iv)",
+         "md": "Union",
+         "marks": 3
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find output for the following code :"
+      },
+      {
+       "type": "text",
+       "md": "(Consider the following code for a 16-bit compiler, Ignore the punctuation error, if any and header files) :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "2"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "void main( )\n{\nint x = 40;\n{\nint x = 20;\nprintf (\"%d\", x);\n}\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "3"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "void main( )\n{\nint fun (int);\nint i = fun (10);\nprintf (\"% d\",--1);\n}\nint fun (int i)\n{\nreturn (i ++);\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(iii)",
+         "md": "2"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "void main( )\n{\nint a [3] [4] = {1, 12, 3, 4, 4, 13, 2, 1, 0, 18, 9, 0}\nprintf (\"%u%u\", a + 1, * (a + 2) + 3);\n}\n{assume that array begins at 35682}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(iv)",
+         "md": "3"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "void main( )\n{\nint x, a = 3e 1, b = 2e 2;\nx = a + b;\nprintf (\"% d\", x);\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between String and character ? Explain different string library function in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to create a file named as “A.txt”. Input some text from user. And now count the number of alphabets in each line and store the count of each line in another file called “Count.txt”."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find output for the following code :"
+      },
+      {
+       "type": "text",
+       "md": "(Consider the following code for a 16 bit compiler, Ignore the punctuation error, if any and header files) :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "2"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int main( )\n{\nchar str[ ] =\n{'H','E','L','P','\\0','\\n','M','E','\\0','\\0'};\nprintf (\"%s\\n\", str);\nprintf (\"% d % d/n\", str);\nprintf (\"% d % d\\ n\", strlen (str), sizeof (str));\nreturn 0;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "4"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int sum (int);\nint main( )\n{\nprintf (\"% d\", sum (146));\nprintf (\"% d\", sum (681));\n}\nint sum (int n)\n{\n    static int s;\n    while (r ! = 0)\n{\n    s = s + n %10;\n    n = n/10;\n}\n    return sum;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(iii)",
+         "md": "2"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "in main( )\n{\nenum value = {val 1 = 0, val 2, val 3, val 4, val 5} var;\nprintf (\"% d\", sizeof (var));\nreturn 0;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(iv)",
+         "md": "2"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int main( )\n{\nstruct emp\n{\nchar n [20];\nint age\n};\nstruct emp e1 = {\"Dravid\", 23};\nstruct map e 2 = e 1;\nif (e 1 == e2)\nprintf(\"The structure variable are equal\");\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "87154d17c8b1dec4c696ca98fdf719d6b3e10c4feaaa8c529cfa042bfb42090c"
+ }
+}

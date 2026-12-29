@@ -1,0 +1,323 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/discrete mathematics/mid/tbc205_midsem_2022.pdf",
+  "sha256": "0282047d472469f70752b3ba63cbb630c07b18e99d40f2bb41d09fa34659a637",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-205/TBI-204",
+  "subject": "Discrete Mathematical Structures and Graph Theory",
+  "course": "B. C. A.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, 2021-22",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with examples :"
+      },
+      {
+       "type": "text",
+       "md": "Diagonal matrix, Signular matrix, Scalar matrix, Column matrix, Skew symmetric matrix"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If :"
+      },
+      {
+       "type": "math",
+       "tex": "A=\\begin{bmatrix}-1&2&3\\\\5&7&9\\\\-2&1&1\\end{bmatrix}"
+      },
+      {
+       "type": "text",
+       "md": "and"
+      },
+      {
+       "type": "math",
+       "tex": "B=\\begin{bmatrix}-4&1&-2\\\\1&2&0\\\\1&3&1\\end{bmatrix}"
+      },
+      {
+       "type": "text",
+       "md": "then show that :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(A+B)^T=A^T+B^T$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(A-B)^T=A^T-B^T$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the system of linear equations by matrix method :"
+      },
+      {
+       "type": "math",
+       "tex": "x-y+z=4"
+      },
+      {
+       "type": "math",
+       "tex": "2x+y-3z=0"
+      },
+      {
+       "type": "math",
+       "tex": "x+y+z=0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the inverse of the matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "A=\\begin{bmatrix}2&1&3\\\\4&-1&0\\\\-7&2&1\\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the eigen values and eigen vectors of the matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "A=\\begin{bmatrix}-2&2&-3\\\\2&1&-6\\\\-1&-2&0\\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the characteristic equation of the matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "A=\\begin{bmatrix}2&-1&1\\\\-1&2&-1\\\\1&-1&2\\end{bmatrix}"
+      },
+      {
+       "type": "text",
+       "md": "and verify that it is satisfied by $A$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "State and prove De-Morgan’s law."
+        },
+        {
+         "label": "(ii)",
+         "md": "Define Boolean algebra with properties."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following Boolean expressions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(A+B)(A\\bar B\\bar C+A\\bar BC+AB\\bar C+ABC)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\overline{(A\\bar B+\\bar AB)}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Karnaugh map method for 2 and 3 variables."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "SOP and POS forms with example"
+        },
+        {
+         "label": "(ii)",
+         "md": "Logic gates"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "c1914b6c25ce1ab05498e285c418aef689daac7e1748ffb1e1ec7f76164d7776"
+ }
+}

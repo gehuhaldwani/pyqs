@@ -1,0 +1,194 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/artificial intelligence/end/tcs706_endsem_2024_dec.pdf",
+  "sha256": "07706a53fda4a1b22c7c2c6fdaeec55c1e15cc303bf0b96db37ed890503ac445",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-706",
+  "subject": "Artificial Intelligence",
+  "course": "B Tech CSE",
+  "semester": 7,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "You are tasked with developing a heuristic algorithm for a simple game scenario where a player must reach the target score of 50 by selecting numbers from the set $\\{1, 3, 5, 7\\}$. The algorithm prioritizes larger numbers first. Simulate the algorithm’s decision-making process to solve for the target score of 50."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "AI often aims to simulate human-like intelligent behavior. Critically evaluate the challenges and limitations of replicating sophisticated tasks such as natural language understanding and visual perception. Provide examples to support your analysis."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Define Artificial Intelligence (AI). Explain in detail how AI is applied to problem-solving in games, natural language processing, automated reasoning, and visual perception. Provide examples to illustrate your answer."
+    }
+   ],
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain context-free grammar and transformational grammar. Construct a detailed parse tree for the sentence: \"The cat sat on the mat.\" Specify the grammar rules used."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the transition net below, simulate the parsing process for the input sentence: \"John runs quickly.\""
+      },
+      {
+       "type": "text",
+       "md": "Transition Net:"
+      },
+      {
+       "type": "text",
+       "md": "$S \\to NP\\ VP$"
+      },
+      {
+       "type": "text",
+       "md": "$NP \\to \\{\\text{John, Mary}\\}\\quad VP \\to V\\ Adv$"
+      },
+      {
+       "type": "text",
+       "md": "$V \\to \\{\\text{runs, walks}\\}$"
+      },
+      {
+       "type": "text",
+       "md": "$Adv \\to \\{\\text{quickly, slowly}\\}$"
+      },
+      {
+       "type": "text",
+       "md": "Show each transition step and the resulting structure."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the concept of transformational grammar and its role in natural language processing. How does it differ from context-free grammar in handling complex sentence structures? Provide examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the role of first-order predicate calculus in knowledge representation. Write expressions to represent the following facts and query their relationship:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "\"All birds can fly.\""
+        },
+        {
+         "label": "-",
+         "md": "\"Penguins are birds but cannot fly.\""
+        },
+        {
+         "label": "-",
+         "md": "\"Tweety is a penguin.\" Query: Can Tweety fly?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "no marker for page 2",
+   "Q3: asks for any 2 but only 1 found",
+   "question marks add up to 30, paper says 100",
+   "page 2 has a paper heading of its own, so this PDF may hold more than one paper",
+   "Q1: parts are not in order: b, c"
+  ],
+  "digest": "04fe729d5b51a294c4768a4c684f69a47842de186b21a79ec5e692f4f7e16281"
+ }
+}

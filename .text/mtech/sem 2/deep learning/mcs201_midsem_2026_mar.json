@@ -1,0 +1,282 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mtech/sem 2/deep learning/mcs201_midsem_2026_mar.pdf",
+  "sha256": "691b64a548db9b3e9ad48713ecf0b4f814fdaf433c184a4e88d42d078d29f3c2",
+  "pages": 1
+ },
+ "paper": {
+  "code": "MCS-201",
+  "subject": "Deep Learning",
+  "course": "MTech (CSE)",
+  "semester": 2,
+  "title": "Term Evaluation Theory(Even) Semester Regular Examination February 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 Hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Perceptron? Explain the historical context and development of biologically inspired computing. Describe the basic structure of a Perceptron with a neat diagram and explain how it mimics biological neurons."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain different activation functions used in deep learning. Write their mathematical equations and draw their graphs."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the architecture of Convolutional Neural Networks (CNN). Explain the role of Convolution Layer, Pooling Layer, and Fully Connected Layer with suitable diagrams."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Transfer Learning? Explain the concepts of freezing input layers and fine-tuning output layers. Discuss the advantages of using transfer learning in deep learning applications with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Backpropagation algorithm in Multi-layer Perceptron. Consider a simple neural network with one hidden layer having 2 neurons. Given:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Input: $x = [1, 2]$"
+        },
+        {
+         "label": "ii.",
+         "md": "Weights (input to hidden): $W_1 = [[0.5, 0.3], [0.4, 0.6]]$"
+        },
+        {
+         "label": "iii.",
+         "md": "Weights (hidden to output): $W_2 = [0.7, 0.5]$"
+        },
+        {
+         "label": "iv.",
+         "md": "Bias values: $b_1 = [0.1, 0.2], b_2 = 0.3$"
+        },
+        {
+         "label": "v.",
+         "md": "Target output: $y = 1$"
+        },
+        {
+         "label": "vi.",
+         "md": "Activation function: Sigmoid"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Perform:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Forward propagation to calculate output"
+        },
+        {
+         "label": "ii.",
+         "md": "Calculate the loss using Mean Squared Error"
+        },
+        {
+         "label": "iii.",
+         "md": "Explain backward propagation steps (no need to calculate complete gradients)."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss various regularization techniques used in deep learning and Data Augmentation. Explain how Data Augmentation techniques help prevent overfitting with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Stochastic Gradient Descent (SGD) optimization algorithm. Compare it with Batch Gradient Descent and Mini-batch Gradient Descent."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the Bias-Variance tradeoff in deep learning? Explain with mathematical formulation how total error is decomposed into bias, variance, and irreducible error. Discuss techniques to reduce high bias and high variance in neural network models."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the evolution of CNN architectures in the ImageNet challenge. Compare the following architectures, LeNet, AlexNet, VGG-16, Google Net, ResNet-50 in detail including their architectural innovations, Trade-offs between depth, parameters, and computational efficiency and how they addressed the vanishing gradient problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the problems of vanishing and exploding gradients and how proper weight initialization helps to overcome them in deep neural networks."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "eb29c9150744dc14640e0ee45ea24f454b8a10bd0515e062dfb88aa8941fbb38"
+ }
+}

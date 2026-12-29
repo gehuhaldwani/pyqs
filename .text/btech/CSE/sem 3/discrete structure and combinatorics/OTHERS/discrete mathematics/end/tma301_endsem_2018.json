@@ -1,0 +1,385 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/OTHERS/discrete mathematics/end/tma301_endsem_2018.pdf",
+  "sha256": "2e19180011f47bc0b8102445b5b5fd9c4fb280e272ca306a162d07066b540da1",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMA-301",
+  "subject": "Discrete Mathematics",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following with example :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Tautologies"
+        },
+        {
+         "label": "(ii)",
+         "md": "Disjunction"
+        },
+        {
+         "label": "(iii)",
+         "md": "Contradiction"
+        },
+        {
+         "label": "(iv)",
+         "md": "Validity"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $p, q$ and $r$ are any three statements, then construct the truth table :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(p \\rightarrow q) \\wedge (q \\rightarrow r) \\leftrightarrow (p \\leftrightarrow r)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(p \\Rightarrow (q \\wedge r)) \\equiv \\Rightarrow \\neg(p \\vee q)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$p \\wedge (q \\vee r) \\equiv (p \\wedge q) \\vee (p \\wedge r)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$p \\vee (q \\wedge r) \\equiv (p \\vee q) \\wedge (p \\vee r)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "In a class of 42 students, each play at least one of the three games : Cricket, Hockey and Football. It is found that 14 play Cricket, 20 play Hockey and 24 play Football, 3 play both Cricket and Football, 2 play both Hockey and Football and none play all the three games. Find the number of students who play Cricket but not Hockey."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Principle of Mathematical induction prove that $3^{2n+2} - 8n - 9$ is divisible by 8."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If ${}^nP_r = 3,024$ and ${}^nC_r = 126$, find the value of $n$ and $r$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let A be the set of non-zero integer and let R be the relation on $A \\times A$ defined by $(a, b) R (c, d) \\Leftrightarrow a + d = b + c$. Show that R is an equivalence relation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Hasse diagrams"
+        },
+        {
+         "label": "(ii)",
+         "md": "Partial order relation"
+        },
+        {
+         "label": "(iii)",
+         "md": "Composition of function"
+        },
+        {
+         "label": "(iv)",
+         "md": "Into function"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $f : \\mathbb{R}^+ \\rightarrow \\mathbb{R}^+$ and $g : \\mathbb{R}^+ \\rightarrow \\mathbb{R}^+$ be function defined by $f(x) = \\sqrt{x}$ and $g(x) = 3x + 1$ for all $x \\in \\mathbb{R}^+$, find $f \\circ g$ and $g \\circ f$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the recurrence relation $a_n - 7a_{n-2} + 6a_{n-3} = 0$ with initial conditions $a_0 = 8, a_1 = 6, a_2 = 22$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the recurrence relation $a_n - 2a_{n-1} - 3a_{n-2} = 0, \\ n \\ge 2$ by the generating function method with initial conditions, $a_0 = 3, a_1 = 1$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the particular solution of the recurrence relation :"
+      },
+      {
+       "type": "math",
+       "tex": "a_{n+2} - 4a_{n+1} + 4a_n = 2^n."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the set $Q_+$ of positive rational number forms an abelian group with respect to the operation $*$ defined as"
+      },
+      {
+       "type": "math",
+       "tex": "a * b = \\frac{ab}{2}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Group"
+        },
+        {
+         "label": "(ii)",
+         "md": "Cosets"
+        },
+        {
+         "label": "(iii)",
+         "md": "Ring"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let L be a complemented distribution lattice. Then prove that De Morgan's laws :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(a \\vee b)' = a' \\wedge b'$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(a \\wedge b)' = a' \\vee b'$ hold in L for all $a, b \\in L$, where $a'$ denote the complement of $a$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "5afad0b941c9148cff2c85a19eb55cbb7090c6ce7c83112c4e78f0a5bdc12bc6"
+ }
+}

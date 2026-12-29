@@ -1,0 +1,287 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/c/mid/tmc101_midsem_2022.pdf",
+  "sha256": "0e7e2169b3f24aded82f62229946d3553ad424d8697dbf5849b03961fa4bcccd",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-101",
+  "subject": "Programming Methodology Using ‘C’",
+  "course": "MCA",
+  "semester": 1,
+  "title": "Mid Semester Examination 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions.",
+  "Each question carries 10 Marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm and draw flowchart to find the factorial of a number."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define token in C language. Differentiate between keywords and identifiers by giving suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write in brief about various data types available in C. Write their format specifiers, range and memory requirements."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Justify the need of type conversion in C. Discuss Implicit and Explicit type conversion with the help of suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the need of Storage classes in C language. Explain the types of Storage classes with the help of suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the value of X if a=10, b=5, c=15."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "a. X=a>b &&b<c\nb. X=a>b || b<c\nc. X=a==b || a<c\nd. X =a&&b\ne. X=!5 ||b"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by operators in C? Discuss the different types available in C language."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the output of the following code"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int x=10, y=12;\nprintf(\"%d\",x&y);\nprintf(\"%d\",x|y);\nprintf(\"%d\",x^y);\nprintf(\"%d\",x<<2);\nprintf(\"%d\",y>>2);"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the role of Precedence and Associativity of operators in C Languageby taking suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the output of the following :-"
+      },
+      {
+       "type": "text",
+       "md": "a."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{\nint b=052;\nprintf(\"%d\",b);\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "b."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{\nint a,b;\na=10,20,30,40,50;\nb=(10,20,30,40,50);\nprintf(\"%d\",a);\nprintf(\"%d\",b);\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "c."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "void main()\n{ int k;\nk=1;\nk--;\nk--;\nprintf(\"%d\",k);\nk=printf(\"GEHU\");\nprintf(\"%d\",k);\nk--;\n}"
+      },
+      {
+       "type": "text",
+       "md": "d."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{\nint k=1,s=2;\nint t;\nt=k++ + s;\nprintf(\"%d%d%d\",t,k,s);\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "e."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{\nint b=0,k=0;\nk= b++ + ++b + b++;\nprintf(\"%d%d\",k,b);\nreturn 0;\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "f33f52d8d7c50cec77ae2a75dedce6038e1621e622b1e198c6ef4e20fe19ea78"
+ }
+}

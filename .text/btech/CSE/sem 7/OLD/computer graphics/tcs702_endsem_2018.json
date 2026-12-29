@@ -1,0 +1,334 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/OLD/computer graphics/tcs702_endsem_2018.pdf",
+  "sha256": "4e3264b9b2fc16c53a95bbb4c6b41f5432abe99d2cb00e1bb713ff30844fdf82",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-702",
+  "subject": "Computer Graphics (e-Ddn)",
+  "course": "B. TECH. (CSE)",
+  "semester": 7,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are some of the applications of Computer Graphics ? Explain the working of a flat panel displays with a neat diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Distinguish among the following terminologies and explain each of them in detail :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Raster Scan display and Random Scan display"
+        },
+        {
+         "label": "(ii)",
+         "md": "OpenGl and Webgl"
+        },
+        {
+         "label": "(iii)",
+         "md": "Virtual Reality and Augmented Reality"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss basic syntax of OPEN GL program. List various libraries and header files used in OPEN GL."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a homogeneous coordinate system ? Using homogeneous coordinate system how we can represent two-dimensional Translation, Rotation and Scaling matrices ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that transformation matrix, for a reflection about the line $y = x$, is equivalent to a reflection relative to the $x$-axis followed by a counter clockwise rotation of $90^{\\circ}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive a rotation matrix for two dimension rotation of a point about origin. What are the new vertices of a triangle with original vertices $(20, 0)$, $(60, 0)$, $(40, 100)$ rotated $90^{\\circ}$ clockwise about the origin ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with diagram the two-dimensional viewing transformation pipeline. Mention different spaces which are included in the pipeline."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate Cohen-Sutherland Line Clipping algorithm. Show its working on a line $p(7, 9)$ to $q(11, 4)$ when the clipping rectangle is defined by diagonal points $A(4, 4)$, $B(10, 8)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Curve Clipping"
+        },
+        {
+         "label": "(ii)",
+         "md": "Text Clipping"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Sutherland-Hodgman algorithm to clip the given polygon."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        617,
+        199,
+        866,
+        762
+       ],
+       "alt": "triangle with vertices V1, V2, V3 overlapping a clipping rectangle",
+       "image": "tcs702_endsem_2018-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Bezier curve ? Explain with example the steps involved in designing a cubic Bezier curve with given control points."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Fractals in noise and texture generation in games."
+        },
+        {
+         "label": "(ii)",
+         "md": "Quadratic surfaces for generating graphical surfaces."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is visible surface detection and back face detection ? Explain in brief the Depth buffer algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss ambient light and diffuse reflection model in detail. How is phong shading implemented using shader programs leveraging the power of a gpu ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is ray casting algorithm ? Explain in detail how ray casting algorithm generates realistic graphics. Explain why rasterization is preferred over ray casting."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "b70f96b8b70226560c52f282eb951276ebf9bbc9e5e1b1ecae78abf331095704"
+ }
+}

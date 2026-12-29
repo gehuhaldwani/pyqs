@@ -1,0 +1,396 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/OTHERS/calculus and linear algebra/tma102_midsem_2018.pdf",
+  "sha256": "6a1a242969443bb7813d2c068fc09e94db4d9a3b19ed82a8381d45e1a5c98d23",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMA-102",
+  "subject": "Calculus and Linear Algebra",
+  "course": "B. TECH. (CS)",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, 2018",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Maximum rank of matrix is not equal to maximum no. of rows of Matrix. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Every square matrix never satisfies its own characteristic equation. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The sum rank and nullity is equal to number of columns of matrix. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The rank of matrix A and its transpose is equal. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Nilpotent matrix with example."
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "State True/False/One-line answer :"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define rank of matrix."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give any *three* applications of matrix in Computer Science."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define null matrix and show the matrix of $O_{5 \\times 3}$."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Idempotent Matrix."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using row elementary operation, find the inverse of the matrix A, where"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 3 & -3 & 4 \\\\ 2 & -3 & 4 \\\\ 0 & -1 & 1 \\end{bmatrix}."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Skew-Hermitian matrix with example."
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *five* parts :"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the set $S = \\{(1, 0, 0), (1, 1, 0), (1, 1, 1), (0, 1, 0)\\}$ is not a basis."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the given system by using Gauss’s-Jordan method :"
+      },
+      {
+       "type": "math",
+       "tex": "x_1 + 2x_2 + x_3 = 3"
+      },
+      {
+       "type": "math",
+       "tex": "2x_1 + 3x_2 + 3x_3 = 10"
+      },
+      {
+       "type": "math",
+       "tex": "3x_1 - x_2 + 2x_3 = 13"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Examine whether the system of vectors $\\alpha_1 = (1, 0, 3)$; $\\alpha_2 = (1, 0, 1)$ and $\\alpha_3 = (0, 1, 0)$ are linearly independent or not."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Reduce the matrix A to canonical form and hence find the rank, where"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 1 & 2 & 1 & 0 \\\\ -2 & 4 & 3 & 0 \\\\ 1 & 0 & 2 & -8 \\end{bmatrix}."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Verify the Cayley-Hamilton theorem for the matrix"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 2 & -1 & 1 \\\\ -1 & 2 & -1 \\\\ 1 & -1 & 2 \\end{bmatrix}."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find a basis for the column space of the matrix"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 1 & 0 & -1 & 2 \\\\ 2 & 1 & 2 & 3 \\\\ -1 & 0 & 1 & -2 \\end{bmatrix}."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using row elementary operation, find the inverse of the matrix A, where"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 0 & 2 & 1 & 3 \\\\ 1 & 1 & -1 & -2 \\\\ 1 & 2 & 0 & 1 \\\\ -1 & 1 & 2 & 6 \\end{bmatrix}."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Reduce the matrix A to echelon form and hence find the rank, where"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 1 & 2 & 1 & 2 \\\\ 1 & 3 & 2 & 2 \\\\ 2 & 4 & 3 & 4 \\\\ 3 & 7 & 4 & 6 \\end{bmatrix}."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the consistency and solution of the following system of equations :"
+      },
+      {
+       "type": "math",
+       "tex": "2x + 3y + 4z = 1"
+      },
+      {
+       "type": "math",
+       "tex": "x + 5y - 7z = 5"
+      },
+      {
+       "type": "math",
+       "tex": "3x + 11y + 13z = 5"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "79f95bc586d637249dbb3fbe7b49f2c44a39b17f39a4ca65266ebadb01a5b94f"
+ }
+}

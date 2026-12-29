@@ -1,0 +1,383 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/microprocessors/end/tcs403_endsem_2024_jun_22.pdf",
+  "sha256": "3325dcca7733b97bb93cf5c5f632aeed2b2562fadea3c496f5b8281ccd2ed607",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-403",
+  "subject": "Microprocessors",
+  "course": "B.Tech. CSE",
+  "semester": 4,
+  "title": "End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": 22,
+  "set": null,
+  "time": "3 Hour’s",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory.",
+  "Answer any two sub questions among a,b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the function of following pins of 8085 microprocessor: (i) ALE (ii) HOLD (iii)INTR (iv) READY (v) CLK OUT"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an assembly language program for 8085 microprocessor to arrange series of five 8 bit numbers in an ascending order."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "MVI A, 7FH\nMVI B,01H\nADD B\nHLT"
+      },
+      {
+       "type": "text",
+       "md": "After the execution of above program write the status of each flag in 8085 microprocessor."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Explain the function of ALU and Instruction & decoder in 8085 microprocessor"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following instructions of 8085 microprocessors with suitable examples"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "LHLD (ii) SHLD (iii) DAD (iv) DAA"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an assembly language program for 8085 microprocessor to find out square of an 8 bit number stored at memory location 3001H. Store result at next contiguous memory locations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Describe the following logical instructions in 8085 microprocessor with suitable examples"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "ORA, XRA and XRI"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Let A=45H"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "ANI F0H"
+      },
+      {
+       "type": "text",
+       "md": "After the execution of ANI F0H, Write the condition of following flags of 8085: Sign flag, Zero flag and Parity flag."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the block diagram of 8255 PPI and also determine the control word for 8255 in I/O mode with following set of conditions: Port C (lower)= output; Port B= Output; Port B in mode 1; Port C(upper) = Input ; Port A = Input ; Port A in mode 1;"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the block diagram of 8259 PIC. What are functional features of programmable interrupt controller 8259?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Draw the circuit of R-2R ladder type 8 bit DAC and find the expression for output current."
+        },
+        {
+         "label": "(ii)",
+         "md": "For the given figure below determine the $I_{OUT}$ and $V_{OUT}$ when digital input ,$D =$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$0000\\ 0001$."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        45,
+        193,
+        330,
+        880
+       ],
+       "alt": "DAC circuit with interface and operational amplifier",
+       "image": "tcs403_endsem_2024_jun_22-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain any five addressing modes of 8086 microprocessor with suitable examples?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain register organization of 8086 microprocessor. Also explain format of flag register of 8086?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an 8086 ALP to find smallest number from a block of data of length sixteen. Where starting offset address is 0500H in segment 2000H. Store the result in 0600H"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the architecture of 8051 microcontroller and explain its functional blocks."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain interrupt status and priority structure of 8051 microcontroller?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How many modes of operation are in programmable interval timer 8253? Explain the any four mode of operation of 8253."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "197fd2d052943614aeacd552460ff3af624ed4c69ab694ae91d4d0763ae21c92"
+ }
+}

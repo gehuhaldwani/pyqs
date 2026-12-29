@@ -1,0 +1,252 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/introduction to ml/mid/tbc603_midsem_2024_mar.pdf",
+  "sha256": "44b1fcbdfd0e2a3b21c376fa1ba9f0e0f2d5b82a36d5facff0fdc5c7a833e20c",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBC-603",
+  "subject": "Fundamentals of Machine Learning",
+  "course": "B. C. A.",
+  "semester": 6,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the steps involved in the machine learning workflow with an explanation of the types of Machine Learning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the purpose of the enumerate() function in Python and provide an example of its usage."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a dataset containing the following values : 10, 15, 18, 22, 25, 30, 35, 40 :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Normalize the dataset using min-max normalization, where the normalized values will be scaled between 0 and 1."
+        },
+        {
+         "label": "(ii)",
+         "md": "Suppose we have a new data point with a value of 28. Normalize this data point using the same min-max normalization technique."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the standard deviation for the following set of values :"
+      },
+      {
+       "type": "text",
+       "md": "[87, 88, 86, 85, 89, 82, 87, 88]"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the applications of the machine learning approaches in context of supervised learning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset representing the scores of 10 students in a quiz :"
+      },
+      {
+       "type": "text",
+       "md": "15, 18, 20, 22, 18, 20, 15, 17, 18, 22"
+      },
+      {
+       "type": "text",
+       "md": "Calculate the mean and mode for this dataset."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between a list and a tuple in Python ? Provide examples to illustrate."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of sets in Python. Provide an example to demonstrate the use of set operations."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the role of dictionaries in Python and provide an example of how dictionaries can be used to store and retrieve data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between len() and count() functions in Python with suitable examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "56a0b96aaf6bfdf014561dc952c37ae92dbe83105a890d5451e88c73909d29eb"
+ }
+}

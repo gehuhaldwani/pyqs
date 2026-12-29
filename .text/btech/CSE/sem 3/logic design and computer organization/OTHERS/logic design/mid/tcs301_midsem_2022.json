@@ -1,0 +1,431 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/OTHERS/logic design/mid/tcs301_midsem_2022.pdf",
+  "sha256": "85854bafb37437749a0adc1e31085db3e786531703e4d8db6441b81d58b3ae6e",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-301",
+  "subject": "Logic Design",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the $(r-1)$'s of $(6652312)_7$. (___)",
+         "marks": 2
+        },
+        {
+         "label": "(ii)",
+         "md": "What is binary equivalent of $(0.125)_{10}$ ? (___)",
+         "marks": 2
+        },
+        {
+         "label": "(iii)",
+         "md": "Find the $(111111101)_2 = (\\_\\_\\_)_{10}$",
+         "marks": 2
+        },
+        {
+         "label": "(iv)",
+         "md": "$(11011.110)_2 = (\\_\\_\\_)_8$",
+         "marks": 2
+        },
+        {
+         "label": "(v)",
+         "md": "Find the r's complement of $(544663)_7$. (___)",
+         "marks": 2
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Represent the decimal number 2545 in (I) BCD, (II) Excess-3 code.",
+         "marks": 3
+        },
+        {
+         "label": "(ii)",
+         "md": "Express the Boolean function $F(A, B, C) = A + BC$ using sum of minterm.",
+         "marks": 3
+        },
+        {
+         "label": "(iii)",
+         "md": "Simplify the Boolean function using k-map :",
+         "marks": 4
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "f(a,b,c,d,e) = \\sum(0,1,2,3,5,6,10) + \\sum_d(8,12)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The Hamming code 1111110 is received as even parity. Correct error if any. 3"
+        },
+        {
+         "label": "(ii)",
+         "md": "Given $\\sqrt{(222)_r} = (13)_r$, find the value of radix $r$. 3"
+        },
+        {
+         "label": "(iii)",
+         "md": "Perform the following arithmetic operation using 1's complement : 4"
+        },
+        {
+         "label": "(I)",
+         "md": "Add $(11)_{10}$ and $(12)_{10}$"
+        },
+        {
+         "label": "(II)",
+         "md": "Add $(-39)_{10}$ and $(49)_{10}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Design a 3-bit combinational circuit which produces logic 1 output when more than input is greater than 011.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "With the use of K-map, find the simplest SOP form of the function $F = f.g.$, where $f(a, b, c, d) = abc' + ac'd'$ and $g(a, b, c, d) = (a + b + c' + d)(b' + c' + d)$.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Given the two numbers $X = 84$ and $Y = 67$, perform the subtraction : 5"
+        },
+        {
+         "label": "(I)",
+         "md": "$X - Y$"
+        },
+        {
+         "label": "(II)",
+         "md": "$Y - X$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "using 2's complements."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Simplify the Boolean function an implement using NOR gate only : 5"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "f(a,b,c,d) = \\sum(1,3,10,14,15) + \\sum_d(0,2)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write the Boolean equation for function T1 and draw the logic diagram of the circuit containing minimum gates whose outputs are defined by the following truth table :",
+         "marks": 5
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "A",
+        "B",
+        "C",
+        "T1"
+       ],
+       "rows": [
+        [
+         "0",
+         "0",
+         "0",
+         "1"
+        ],
+        [
+         "0",
+         "0",
+         "1",
+         "1"
+        ],
+        [
+         "0",
+         "1",
+         "0",
+         "0"
+        ],
+        [
+         "0",
+         "1",
+         "1",
+         "1"
+        ],
+        [
+         "1",
+         "1",
+         "0",
+         "0"
+        ],
+        [
+         "1",
+         "1",
+         "1",
+         "1"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "$Y = \\Sigma m (3, 5, 7, 8, 10, 11, 13)$ minimize the expression using Quine Mc-Cluskey method.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design four-bit magnitude comparator and draw its logic gate implementation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following functions using Boolean algebra :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$F = B \\cdot (A + B)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$F = \\overline{A} + \\overline{B} + A \\cdot B$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$F = [AB'(C + BD) + A'B']C$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following function using SOP and POS forms :"
+      },
+      {
+       "type": "math",
+       "tex": "F(A, B, C, D, E) = \\Sigma m(0, 5, 6, 8, 9, 10, 11, 16, 20, 24, 25, 26, 27)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement the following Boolean function using $4 \\times 1$ multiplexer and external logic gates :"
+      },
+      {
+       "type": "math",
+       "tex": "F(A, B, C, D) = \\Sigma(1, 3, 4, 11, 12, 13, 14, 15)"
+      },
+      {
+       "type": "math",
+       "tex": "F(A, B, C, D) = \\Sigma(1, 2, 5, 7, 8, 11, 12, 13, 15)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "4761ee292fe4cc5d73d47854d67302bc8151cb9045e4080dcd4ea888a5a384ee"
+ }
+}

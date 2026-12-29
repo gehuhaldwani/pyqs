@@ -1,0 +1,377 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/dbms/end/tmc204_endsem_2022_jul.pdf",
+  "sha256": "3bb18f619c4c729c5d842b34fd57fbfa15e279619295744d9dd8e1ca7334b4fa",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TMC-204(DBMS)",
+  "subject": "Database Management System",
+  "course": "M. C. A.",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, July/Aug., 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jul",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List and Explain various Advantages of DBMS over flat files. Also explain roles and responsibilities of various types of DBMS users."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a detailed note on various types of data Models. Why is Relational Model Better ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using a diagram explain how various components work together to run a Database Server."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw an ER Diagram for a typical Banking System. Assume Branches, Customer, Accounts, Transactions etc., Convert This ERD into Tables. Show Sample Table Values."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is relational Algebra ? List its various operations."
+      },
+      {
+       "type": "text",
+       "md": "Assume Following Tables and Write relational algebraic queries for given questions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(1)",
+         "md": "EMP(EMPCODE,NAME,SALARY) (TABLE 1)"
+        },
+        {
+         "label": "(2)",
+         "md": "PROJECT(PCODE,EMPCODE, LANGUAGE) (TABLE 2)"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Write Relational Algebraic Queries for following (NOT SQL QUERIES, ONLY ALGEBRAIC)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Display Name of All Employees."
+        },
+        {
+         "label": "(ii)",
+         "md": "Show details of all \"JAVA\" language projects."
+        },
+        {
+         "label": "(iii)",
+         "md": "Show Codes of those employees who are having salary > 50000."
+        },
+        {
+         "label": "(iv)",
+         "md": "Show Codes of Employees who are not working in any project."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Importance of CODD's rules in the development of RDBMS and SQL."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Sub Queries in SQL using proper examples. How Sub-queries and Joins Differ ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Referential Integrity Constraint ? Explain various ways to apply this in a table. Write proper SQL Examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write SQL queries for the given requirements based on following tables :"
+      },
+      {
+       "type": "text",
+       "md": "Party(Pcode,PName,Email) (Assume all table values)"
+      },
+      {
+       "type": "text",
+       "md": "Hotel(HID,HName,Type,Address) (Assume all table values)"
+      },
+      {
+       "type": "text",
+       "md": "Allocation(PCode,HID) (Assume all table values)"
+      },
+      {
+       "type": "text",
+       "md": "Write SQL queries for following requirement :"
+      },
+      {
+       "type": "text",
+       "md": "Creation of above tables along with constraints (Pkey, Fkey etc)."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Show List of all 5-Star Hotels."
+        },
+        {
+         "label": "(ii)",
+         "md": "Show total numbers of hotels allocated to each Party Code."
+        },
+        {
+         "label": "(iii)",
+         "md": "Full Details of all Parties along with the details of their allocated hotels."
+        },
+        {
+         "label": "(iv)",
+         "md": "Show names of those hotels which have not been allocated to any party."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the various types of anomalies that can occur in a table ? Show using examples. How we can avoid them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the role of Functional dependency in Relational table design ? Also Explain Inference Axioms."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Normal Forms ? Explain 3rd Normal Form using a proper example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the various types of failures that can occur during transaction Execution ? How database can handle them ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain 2-Phase Locking Protocol using examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define DBMS transaction and Explain its various properties and stages."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "74231f716cd1f4c94d35020467f71b38d8693cc2c3a6f77cff9bdbdacb27b85d"
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/c/mid/tbc102_tbd102_midsem_2023_oct.pdf",
+  "sha256": "e122f4140d0c97bf03e3f33d79e7a76f97e8628baea70ae27da2aead3fc86dba",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TBC-102/TBD-102",
+  "subject": "Foundations of Computer Programming",
+  "course": "B. C. A./B. C. A. (DS & AI)",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain basic structure of a C program."
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a C program to read room temperature T from user and print the room temperature in Fahrenheit."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write a note on relational operators in C."
+        },
+        {
+         "label": "(ii)",
+         "md": "What will be the output of the following C code ?"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main(void)\n{\n    int i = 10 > 9 > 7 < 8;\n    printf(“%d”, i);\n    return 0;\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is branching statement in C ? Explain various types of if-else statement with syntax and example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider three distinct numbers num1, num2, num3. Write a C program to take input from user and print largest number of three numbers using ternary operator."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the difference between break and continue statement in C ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What is the output of the following code ?"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main()\n{\n    printf(“before continue”);\n    continue;\n    printf(“after continue\\n”);\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the output of following codes ?"
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main()\n{\n    int i = 0;\n    int x = i++, y = ++i;\n    printf(“%d % d\\n”, x, y);\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nvoid main()\n{\n    int x = 4, y, z;\n    y = --x;\n    z = x--;\n    printf(“%d%d%d”, x, y, z);\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain different types of type casting in C."
+        },
+        {
+         "label": "(ii)",
+         "md": "What will be the output of following code ?"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main()\n{\n    int a = 15, b = 2;\n    char x = ‘a’;\n    double div;\n    div = (double)a/b;\n    x = x + 3;\n    printf(“ %c\\n”, x);\n    printf(“ %f”, div);\n    return 0;\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the difference between while and do---while loop in C ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a C program to reverse a number."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to check if a year is leap year or not."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "#define"
+        },
+        {
+         "label": "(ii)",
+         "md": "#include"
+        },
+        {
+         "label": "(iii)",
+         "md": "Goto"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "94923f91e334acbc27714cc772730e24e24a978f253180e82cb751d7b847c614"
+ }
+}

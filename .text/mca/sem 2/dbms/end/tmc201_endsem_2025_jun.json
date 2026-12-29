@@ -1,0 +1,416 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/dbms/end/tmc201_endsem_2025_jun.pdf",
+  "sha256": "a03ce5adb515f9c67a407319a4732aaef10fe36743a781b324817b4708a64603",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-201",
+  "subject": "Advance Database Management System",
+  "course": "MCA",
+  "semester": 2,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Explain the different characteristics of database."
+        },
+        {
+         "label": "ii.",
+         "md": "Write down the responsibilities of database administrator and database designer."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If you are a database analyst in an organization, as a stake holder of the organization to train the customers on database environment, list the functionalities and different modules in database."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop an Entity-relationship model for a banking system using the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Customer entity with attributes customer_name, social_security_number,street and city where social_security_number is the key attribute."
+        },
+        {
+         "label": "-",
+         "md": "Account entity with attributes acc_no and balance where acc_no is the key attribute."
+        },
+        {
+         "label": "-",
+         "md": "Depositor relationship between customer and account entities which itself has an attribute access date."
+        },
+        {
+         "label": "-",
+         "md": "A loan entity with loan_no and loan_amt as attributes which is related to the customer entity through a relationship called borrower."
+        },
+        {
+         "label": "-",
+         "md": "A weak entity called payment with attributes payment_number, pamount and pdate. This entity is related to loan enity through a relationship."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "For the above scenario, draw an E-R diagram by providing suitable mapping cardinalities. Convert this ER diagram into tables. Also Explain generalization using extended ER diagram in the above scenario."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different steps briefly that are involved in processing a high-level query."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the algorithm to find the minimal cover for a sets of FD's."
+      },
+      {
+       "type": "text",
+       "md": "Consider R={A,B,C,D,E,F} .FD's {A->C,AC->D,E->AD,E->H} Find the irreducible cover for this set of FD's(minimal cover)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Employee (empno,Fname, Minit, Lname, Bdate, Address, Sex, Salary)"
+      },
+      {
+       "type": "text",
+       "md": "Department (Dname, Dnumber, Mgrno)"
+      },
+      {
+       "type": "text",
+       "md": "Project( Pname, Pnumber, Plocation, Dnum)"
+      },
+      {
+       "type": "text",
+       "md": "Write a SQL query :"
+      },
+      {
+       "type": "text",
+       "md": "For every project located in 'Stafford', retrieve the project number, the controlling department number and the department manager's last name, address and birthdate."
+      },
+      {
+       "type": "text",
+       "md": "Draw the initial query tree and optimize the query tree using heuristic approach."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "During execution, a transaction passes through the several states, until it finally commits or aborts. List all possible sequence of states through which a transaction may pass. Explain the ACID properties of a transaction"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "By refereeing the following Database schema."
+      },
+      {
+       "type": "text",
+       "md": "Employee(Fname, Minit, Lname, SSN, Bdate, Address, Sex, Salary, Sup_SSN,Dno)"
+      },
+      {
+       "type": "text",
+       "md": "Department(Dname, Dnumber, Mgr_SSN, Mgr_Start_date)"
+      },
+      {
+       "type": "text",
+       "md": "Dept_Locations( Dnumber, Dlocation)"
+      },
+      {
+       "type": "text",
+       "md": "Project( Pname, Pnumber, Plocation, Dnum)"
+      },
+      {
+       "type": "text",
+       "md": "Works_On( Essn, Pno, Hours)"
+      },
+      {
+       "type": "text",
+       "md": "Dependent (Essn, Dependent_Name, Sex, Bdate, Relationship)"
+      },
+      {
+       "type": "text",
+       "md": "Write the SQL Queries for the following"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": ". Retrieve the name and address of all employees who work for the 'Research' department."
+        },
+        {
+         "label": "(ii)",
+         "md": ". Make a list of all project numbers for projects that involve an employee whose last name is 'Smith', either as a worker or as a manager of the department that controls the project."
+        },
+        {
+         "label": "(iii)",
+         "md": ". List the names of managers who have at least one dependent."
+        },
+        {
+         "label": "(iv)",
+         "md": ". Find the sum of the salaries of all employees, the maximum salary, the minimum salary, and the average salary."
+        },
+        {
+         "label": "(v)",
+         "md": ". For each project, count how many employees works on it."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with example:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Decode function"
+        },
+        {
+         "label": "ii.",
+         "md": "Operators used for multi-row return subquery"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "iii.Views"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "iv.",
+         "md": "Cursor in PL/SQL"
+        },
+        {
+         "label": "v.",
+         "md": "Create a cursor to display the information of employees getting salary more than 15000."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the need for using locks in concurrent execution of transactions. Draw the compatibility matrix for locks and explain it briefly."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the log-based recovery mechanism to keep the database in consistent state"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define serializability. Give an example to show the serializability of transactions. How will you check whether a given schedule is serializable?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the architecture of distributed database. How distributed database differ from centralized database."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define data replication in distributed database? Explain the different schemes used for implementing data replication."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different types of distributed databases?."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "f8cd5d05b81cda393c95ca09b31f76659f53e7cea5500ec15da679af68ccbfa1"
+ }
+}

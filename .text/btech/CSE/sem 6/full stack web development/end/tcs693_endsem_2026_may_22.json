@@ -1,0 +1,303 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/full stack web development/end/tcs693_endsem_2026_may_22.pdf",
+  "sha256": "f690b20fa32b2ad08b0c5a851c3d5ed426195560029a4aa4a108a0b78d01d57c",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-693",
+  "subject": "Full Stack Web Development",
+  "course": "B.Tech Core/AI-ML/AI-DS/CS",
+  "semester": 6,
+  "title": "End Term (Even) Semester Regular/Back Examination May 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "may",
+  "day": 22,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain in brief what is meant by the term Semantic Elements in HTML. Why are they important, and how do they contribute to the structure and accessibility of a webpage?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe how CSS frameworks (like Bootstrap) help in web development. Explain the importance of responsive design and how CSS supports it."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the CSS box model in detail. Also, explain pseudo-classes and pseudo-elements in CSS, demonstrating the usage of :hover, :nth-child(), ::before, and ::after."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define DTD (Document Type definition). What is a PCDATA and CDATA section in XML? With the help of XML, create a database of employees and validate it with the help of DTD."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between client-side and server-side form validation? Write a JavaScript program that validates a form with fields for Name, Email, Phone Number, and Password, displaying error messages for invalid inputs using regular expression."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are JavaScript events? Explain different types of events such as click, mouseover, keypress, and focus. Write a program that Change Color Randomly on Mouse Hover over a rectangular region."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain difference between GET and a POST method in form handling. Also explain different methods of date object. Display the current date and check whether today is a weekend or weekday."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how jQuery simplifies DOM manipulation and event handling. Write a jQuery script to create a simple slideshow that automatically cycles through images stored in an array."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of backend data loading and also, write a program to retrieve JSON data using AJAX."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an HTML form to accept the following student details: Student ID, Student Name, Course, Year, and Email. Write a PHP program to connect to a MySQL database and insert the submitted data into an existing table named students. Display an appropriate success message if the record is inserted successfully; otherwise, display an error message."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of cookies and session in web development. Write a PHP script to Set a cookie named “user_pref” with an expiry time of 1 day. Also retrieve and display the stored preference."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is file handling in PHP? Explain different file modes (read, write, append). Describe how data can be read from an existing file and displayed dynamically on a webpage."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the MEAN Stack. Explain each of its components—MongoDB, Express.js, Angular, and Node.js in detail. Describe how CRUD operations are performed in a MEAN Stack application."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define React.js and explain its core principles. Describe component-based architecture and Virtual DOM in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Content Management System (CMS)? Describe the key features of a CMS, such as content creation, editing, publishing, and user management."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Terra did not: p1: Estap shed by an Ast of the:"
+  ],
+  "digest": "a4883e199ed470c86610d514d55b1727a2aa5ecea64c71b1a43e4929e96f2252"
+ }
+}

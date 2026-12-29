@@ -1,0 +1,235 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 6/digital signal processing/tec602_midsem_2025_mar.pdf",
+  "sha256": "0c107b5d648d953758e78435d89643f5a912b1f999bfc59865e18617672365c5",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-602",
+  "subject": "Digital Signal Processing",
+  "course": "B.Tech.",
+  "semester": 6,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Explain the basic elements of Digital Signal Processing Systems. What are their advantages and disadvantages?"
+        },
+        {
+         "label": "ii)",
+         "md": "Determine the suitable measures of the following sequence;"
+        },
+        {
+         "label": "i)",
+         "md": "$x(n)=\\cos(\\pi n/4)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute and sketch energy density spectrum of signal $x(n) = a^n u(n)$, $-1 < a < 1$ using DTFT."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and proof the \"Sampling Theorem\"."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the Fourier series spectra of the following signals."
+      },
+      {
+       "type": "text",
+       "md": "I. $x(n) = \\cos \\pi n/3$"
+      },
+      {
+       "type": "text",
+       "md": "II. $x(n) = \\{1, 1, 0, 0\\}, N = 4$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the Radix-2, DIFFFT (Decimation- in - Frequency FFT) algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use the 'DFT as Linear Transformation Technique' to compute 4- point DFT of the sequence"
+      },
+      {
+       "type": "text",
+       "md": "$x(n) = \\{\\underset{\\uparrow}{0}, 1, 2, 3\\}$"
+      },
+      {
+       "type": "text",
+       "md": "Compare the computational complexity of DFT and FFT algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Proof that the multiplication of two DFTs is equivalent to circular convolution."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute the Inverse DFT for the following using FFT algorithm:"
+      },
+      {
+       "type": "text",
+       "md": "$X(k) = \\{\\underset{\\uparrow}{20}, -5.828-j2.414, 0, -0.172-j0.414, 0, -0.172+j0.414, 0, -5.828+j2.414\\}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "An input sequence $x(n) = \\{2, 1, 0, 1, 2\\}$ is applied to DSP system having impulse sequence $h(n) = \\{5, 3, 2, 1\\}$. Determine the output sequence produced by (a) linear convolution (b) verify the same through circular convolution."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Proof the efficient computation of the DFT of 2N-Point real sequences."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "de21a761fda32b7193fe8ef7e815e11d7b0dcd751b8142496c64cf8d56a683f4"
+ }
+}

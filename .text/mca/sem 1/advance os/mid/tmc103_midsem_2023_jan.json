@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/advance os/mid/tmc103_midsem_2023_jan.pdf",
+  "sha256": "bf85d7a0ab7716f7c3b5b631de8cd14e20872b59ea49755558ed763c408fec5f",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMC-103",
+  "subject": "Operating System",
+  "course": "M. C. A.",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define OS. Explain the different types of OS with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Kernel. Explain the various types of Kernels with example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the various states of a process."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between of the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Multiprogramming vs. Multitasking OS"
+        },
+        {
+         "label": "(ii)",
+         "md": "System call vs. Functions"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the PCB. Also explain the PCB in memory."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between of the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Process vs. Threads"
+        },
+        {
+         "label": "(ii)",
+         "md": "Open-source vs. Commercial OS"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain different types of schedulers and various queues."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate Average waiting time, Average TAT, throughput, CPU utilization for the following :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival Time",
+        "CPU Burst Time (in millisec.)"
+       ],
+       "rows": [
+        [
+         "$P_0$",
+         "3",
+         "2"
+        ],
+        [
+         "$P_1$",
+         "2",
+         "4"
+        ],
+        [
+         "$P_2$",
+         "0",
+         "6"
+        ],
+        [
+         "$P_3$",
+         "1",
+         "4"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "using FCFS scheduling Algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the various services of OS."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate Average waiting time, Average TAT, throughput, CPU utilization for non-preemptive SJF scheduling for the following :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "$P_1$",
+         "6"
+        ],
+        [
+         "$P_2$",
+         "8"
+        ],
+        [
+         "$P_3$",
+         "7"
+        ],
+        [
+         "$P_4$",
+         "3"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "13c610b8aa6c0bc0fb45c4d5cfc61d6ad9a2043c4ff3ef984b0a3571b74ed966"
+ }
+}

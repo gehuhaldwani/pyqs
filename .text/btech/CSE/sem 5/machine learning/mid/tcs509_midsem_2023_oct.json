@@ -1,0 +1,644 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/machine learning/mid/tcs509_midsem_2023_oct.pdf",
+  "sha256": "b3df8b51c666686d00aa93445f356de5e0b6b2a47dc3c3e4bee0aae47c879473",
+  "pages": 8
+ },
+ "paper": {
+  "code": "TCS-509",
+  "subject": "Machine Learning",
+  "course": "B. TECH. (CSE)",
+  "semester": 5,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Supervised, Unsupervised and Reinforcement Machine Learning ? Explain the real time scenarios with examples where all these types of Machine Learning can be implemented."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute Mean, Median, Mode, Range, Average Deviation, Absolute Deviation, Squared Deviation, Standard Deviation, Total Sum of Squares for the following dataset :"
+      },
+      {
+       "type": "math",
+       "tex": "\\{18, 22, 33, 11, 9, 4\\}."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct the regression tree using the following dataset with 10 instances and 3 attributes :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sl. No.",
+        "Assessment",
+        "Assignment",
+        "Project",
+        "Result (%)"
+       ],
+       "rows": [
+        [
+         "1",
+         "Good",
+         "Yes",
+         "Yes",
+         "95"
+        ],
+        [
+         "2",
+         "Average",
+         "Yes",
+         "No",
+         "70"
+        ],
+        [
+         "3",
+         "Good",
+         "No",
+         "Yes",
+         "75"
+        ],
+        [
+         "4",
+         "Poor",
+         "No",
+         "No",
+         "45"
+        ],
+        [
+         "5",
+         "Good",
+         "Yes",
+         "Yes",
+         "98"
+        ],
+        [
+         "6",
+         "Average",
+         "No",
+         "Yes",
+         "80"
+        ],
+        [
+         "7",
+         "Good",
+         "No",
+         "No",
+         "75"
+        ],
+        [
+         "8",
+         "Poor",
+         "Yes",
+         "Yes",
+         "65"
+        ],
+        [
+         "9",
+         "Average",
+         "No",
+         "No",
+         "58"
+        ],
+        [
+         "10",
+         "Good",
+         "Yes",
+         "Yes",
+         "89"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following data set of experience and salary of five employees. Compute the $y$-intersect and slope of the best-fitting line for Linea Regression :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Experience",
+        "Salary"
+       ],
+       "rows": [
+        [
+         "10",
+         "21"
+        ],
+        [
+         "14",
+         "33"
+        ],
+        [
+         "12",
+         "27"
+        ],
+        [
+         "10",
+         "22"
+        ],
+        [
+         "8",
+         "23"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How can we identify outliers in a dataset using SVM ? Explain the following figures :"
+      },
+      {
+       "type": "text",
+       "md": "Figure A : Define the best fit in line Figure A, and justify the reason."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        682,
+        254,
+        932,
+        805
+       ],
+       "alt": "scatter plot with candidate lines",
+       "image": "tcs509_midsem_2023_oct-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "Figure B : Define, why we cannot choose Line A and Line B as the best fit line in figure B."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        165,
+        220,
+        380,
+        746
+       ],
+       "alt": "scatter plot with candidate lines",
+       "image": "tcs509_midsem_2023_oct-fig2.webp"
+      },
+      {
+       "type": "text",
+       "md": "Figure C : Define the best fit line in Figure C, and justify the reason."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        436,
+        218,
+        624,
+        712
+       ],
+       "alt": "scatter plot with candidate lines",
+       "image": "tcs509_midsem_2023_oct-fig3.webp"
+      },
+      {
+       "type": "text",
+       "md": "Figure D : Draw and define the best fit line in Figure D, and justify the reason."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        674,
+        199,
+        944,
+        706
+       ],
+       "alt": "scatter plot",
+       "image": "tcs509_midsem_2023_oct-fig4.webp"
+      },
+      {
+       "type": "text",
+       "md": "Figure E : Draw and define the best fit line in Figure E, and justify the reason."
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        155,
+        237,
+        384,
+        718
+       ],
+       "alt": "scatter plot",
+       "image": "tcs509_midsem_2023_oct-fig5.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset with 10 data instances and having 2 attributes :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sl. No.",
+        "GPA",
+        "No. of projects done",
+        "Award"
+       ],
+       "rows": [
+        [
+         "1",
+         "9.5",
+         "5",
+         "Yes"
+        ],
+        [
+         "2",
+         "8",
+         "4",
+         "Yes"
+        ],
+        [
+         "3",
+         "7.2",
+         "1",
+         "No"
+        ],
+        [
+         "4",
+         "6.5",
+         "5",
+         "Yes"
+        ],
+        [
+         "5",
+         "9.5",
+         "4",
+         "Yes"
+        ],
+        [
+         "6",
+         "3.2",
+         "1",
+         "No"
+        ],
+        [
+         "7",
+         "6.6",
+         "1",
+         "No"
+        ],
+        [
+         "8",
+         "5.4",
+         "1",
+         "No"
+        ],
+        [
+         "9",
+         "8.9",
+         "3",
+         "Yes"
+        ],
+        [
+         "10",
+         "7.2",
+         "4",
+         "Yes"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Given the test instance (GPA = 7.8, no. of projects done = 4) and K = 3. Apply KNN to model the problem for predicting the award."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the given data frame :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "(i) data = {\n(ii) ‘Name’:[‘Alice’, ‘Bob’, ‘Charlie’, ‘David’, ‘Emily’],\n(iii) ‘Age’ : [25, 30, None, 28, 24],\n(iv) ‘Gender’ : [‘Female’, ‘Male’, ‘Male’, ‘Male’, ‘Female’],\n(v) ‘Math_Score’ : [85, 92, 78, 88, 760],\n(vi) ‘Science_Score’ : [90, None, 85, 92, 88],\n(vii) ‘Passed_Exam’ : [‘Yes’, ‘Yes’, ‘No’, ‘Yes’, ‘No’]\n(viii) }"
+      },
+      {
+       "type": "text",
+       "md": "Using pandas perform the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(1)",
+         "md": "Create a DataFrame"
+        },
+        {
+         "label": "(2)",
+         "md": "Handle missing values"
+        },
+        {
+         "label": "(3)",
+         "md": "Drop rows with missing values in other columns"
+        },
+        {
+         "label": "(4)",
+         "md": "Encoding categorical variables"
+        },
+        {
+         "label": "(5)",
+         "md": "Display the preprocessed data"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the dataset. Train it using Random forest model. Given the test sequence (Good, No, Yes, Poor), predict the result of the student :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sl. No.",
+        "Assessment",
+        "Assignment",
+        "Project",
+        "Seminar",
+        "Result"
+       ],
+       "rows": [
+        [
+         "1",
+         "Good",
+         "Yes",
+         "Yes",
+         "Good",
+         "Pass"
+        ],
+        [
+         "2",
+         "Average",
+         "Yes",
+         "No",
+         "Poor",
+         "Fail"
+        ],
+        [
+         "3",
+         "Good",
+         "No",
+         "Yes",
+         "Good",
+         "Pass"
+        ],
+        [
+         "4",
+         "Average",
+         "No",
+         "No",
+         "Poor",
+         "Fail"
+        ],
+        [
+         "5",
+         "Average",
+         "No",
+         "Yes",
+         "Good",
+         "Pass"
+        ],
+        [
+         "6",
+         "Good",
+         "No",
+         "No",
+         "Poor",
+         "Pass"
+        ],
+        [
+         "7",
+         "Average",
+         "Yes",
+         "Yes",
+         "Good",
+         "Fail"
+        ],
+        [
+         "8",
+         "Good",
+         "Yes",
+         "Yes",
+         "Poor",
+         "Pass"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 7,
+   "parts": [
+    {
+     "no": "a",
+     "page": 7,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider XNOR Boolean function that has 4 patterns (00, 01, 10, 11) in 2-dimensional space. Construct RBFNN that classifies the input pattern :"
+      },
+      {
+       "type": "math",
+       "tex": "00 \\to 1"
+      },
+      {
+       "type": "math",
+       "tex": "01 \\to 0"
+      },
+      {
+       "type": "math",
+       "tex": "10 \\to 0"
+      },
+      {
+       "type": "math",
+       "tex": "11 \\to 1"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 8,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Information gain and Gini Index with help of mathematical equations and examples."
+        },
+        {
+         "label": "(ii)",
+         "md": "Concept of K-fold cross validation and LOOCV with the figure."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "ab748fb178d03d698d1ba04a928991b74a4a9e0ea2c6ce1a4063b14ad7793ff8"
+ }
+}

@@ -1,0 +1,327 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/operating system/mid/tbc203_midsem_2022.pdf",
+  "sha256": "d314f7d1c95facb1e29a08155f11416d65843918da226f2af961f0153d138f96",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-203/TBI-205",
+  "subject": "Operating System",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, 2021-22",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the term operating system. Also explain its layered architecture with a diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Multiprogramming, Time sharing and Parallel processing operating system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following scenario of processes in a system :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival Time",
+        "Execution Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "5"
+        ],
+        [
+         "P2",
+         "1",
+         "3"
+        ],
+        [
+         "P3",
+         "2",
+         "4"
+        ],
+        [
+         "P4",
+         "4",
+         "1"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Draw a Gantt chart for the execution of the processes, showing their start time and end time using preemptive SJF CPU scheduling algorithm. Calculate turnaround time, normalized turnaround time and waiting time for each process and average turnaround time, average normalized turnaround and average waiting time for the system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the term schedulers in operating system. Explain its various types."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly explain process control block with a diagram. Explain system call and library function in operating system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the process of context switching with a neat diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on any two of the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Dispatcher"
+        },
+        {
+         "label": "(ii)",
+         "md": "Thread"
+        },
+        {
+         "label": "(iii)",
+         "md": "Process concept"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss various CPU scheduling criteria."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following scenario of processes in a system :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival Time",
+        "Execution Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "4"
+        ],
+        [
+         "P2",
+         "1",
+         "3"
+        ],
+        [
+         "P3",
+         "2",
+         "1"
+        ],
+        [
+         "P4",
+         "3",
+         "2"
+        ],
+        [
+         "P5",
+         "4",
+         "5"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Draw a Gantt chart for the execution of the processes, showing their start time and end time using FCFS algorithm. Calculate turnaround time and waiting time for each process and average turnaround time and average waiting time for the system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the term scheduling. Explain the various types of process scheduling."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "7e0ba27ed862a9aa3d147beb19b9a005a8dbce34d2dc1e9f22c2859dbafa02bb"
+ }
+}

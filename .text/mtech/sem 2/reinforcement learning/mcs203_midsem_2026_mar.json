@@ -1,0 +1,417 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mtech/sem 2/reinforcement learning/mcs203_midsem_2026_mar.pdf",
+  "sha256": "f790949b9a11001be9540fecf5d409347a3c3028f401fe24ef871bd1d52311b8",
+  "pages": 2
+ },
+ "paper": {
+  "code": "MCS-203",
+  "subject": "Reinforcement Learning",
+  "course": "M. Tech. (CSE)",
+  "semester": 2,
+  "title": "Term Evaluation Theory (Even) Semester Regular Examination February 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5-hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider Markov decision process with two states: $S = \\{s_1,s_2\\}$ and two actions: $A = \\{a_1,a_2\\}$. The transition probabilities and rewards are given below:"
+      },
+      {
+       "type": "text",
+       "md": "From state $s_1$:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Action",
+        "Next state",
+        "Probability",
+        "Reward"
+       ],
+       "rows": [
+        [
+         "$a_1$",
+         "$s_1$",
+         "0.5",
+         "5"
+        ],
+        [
+         "",
+         "$s_2$",
+         "0.5",
+         "10"
+        ],
+        [
+         "$a_2$",
+         "$s_1$",
+         "0.7",
+         "3"
+        ],
+        [
+         "",
+         "$s_2$",
+         "0.3",
+         "8"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "From state $s_2$:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Action",
+        "Next state",
+        "Probability",
+        "Reward"
+       ],
+       "rows": [
+        [
+         "$a_1$",
+         "$s_2$",
+         "1.0",
+         "4"
+        ],
+        [
+         "$a_2$",
+         "$s_1$",
+         "0.4",
+         "6"
+        ],
+        [
+         "",
+         "$s_2$",
+         "0.6",
+         "2"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "And discount factor $\\gamma = 0.9$."
+      },
+      {
+       "type": "text",
+       "md": "Compute the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Write the Bellman optimality equations."
+        },
+        {
+         "label": "ii.",
+         "md": "Compute the optimal value function $V^*(s_1)$ and $V^*(s_2)$."
+        },
+        {
+         "label": "iii.",
+         "md": "Determine the optimal policy."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Markov Decision Process (MDP)? Describe its components, Bellman equations, and applications."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A system can be in three states $S = \\{A,B,C\\}$. The state transition probability matrix is given as:"
+      },
+      {
+       "type": "math",
+       "tex": "P = \\begin{bmatrix}0.6&0.3&0.1\\\\0.2&0.5&0.3\\\\0.4&0.1&0.5\\end{bmatrix}"
+      },
+      {
+       "type": "text",
+       "md": "Where $P_{ij} = P(X_{t+1}=j|X_t=i)$."
+      },
+      {
+       "type": "text",
+       "md": "Answer the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Verify whether the process satisfies the Markov property."
+        },
+        {
+         "label": "ii.",
+         "md": "Find the probability that the system is in state C after two steps, given that it starts in state A."
+        },
+        {
+         "label": "iii.",
+         "md": "Find $P(X_2=B|X_0=A)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare Supervised Learning, Unsupervised Learning, and Reinforcement Learning. Why is Reinforcement Learning considered fundamentally different from Supervised and Unsupervised Learning?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "An agent follows a fixed policy $\\pi$ in an episodic environment. The following three episodes are generated. The discount factor is: $\\gamma = 1$. Each episode ends in a terminal state."
+      },
+      {
+       "type": "text",
+       "md": "Episodes and Rewards:"
+      },
+      {
+       "type": "text",
+       "md": "Episode 1:"
+      },
+      {
+       "type": "text",
+       "md": "$A \\rightarrow B \\rightarrow C \\rightarrow \\text{Terminal}$"
+      },
+      {
+       "type": "text",
+       "md": "Rewards: 2, 3, 5"
+      },
+      {
+       "type": "text",
+       "md": "Episode 2:"
+      },
+      {
+       "type": "text",
+       "md": "$A \\rightarrow C \\rightarrow \\text{Terminal}$"
+      },
+      {
+       "type": "text",
+       "md": "Rewards: 4, 6"
+      },
+      {
+       "type": "text",
+       "md": "Episode 3:"
+      },
+      {
+       "type": "text",
+       "md": "$B \\rightarrow C \\rightarrow \\text{Terminal}$"
+      },
+      {
+       "type": "text",
+       "md": "Rewards: 1, 5."
+      },
+      {
+       "type": "text",
+       "md": "Then compute the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Using First-Visit Monte Carlo Prediction, estimate: $V(A), V(B), V(C)$."
+        },
+        {
+         "label": "ii.",
+         "md": "Show all calculations clearly."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Bellman Equations for Prediction in Reinforcement Learning."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the comparative analysis between first-visit and every-visit Monte Carlo prediction in reinforcement learning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain dynamic programming for solving reinforcement learning problems with a suitable example and what are the advantages and limitations of dynamic programming."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain on-policy and off-policy learning in reinforcement learning with a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform a comparative analysis between dynamic programming and Monte Carlo methods in reinforcement learning."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q5: parts are not in order: a, c"
+  ],
+  "digest": "72eba526d321f1f4e6d434896214a4617f1429f2fc3177d95b4ed788efd7e68a"
+ }
+}

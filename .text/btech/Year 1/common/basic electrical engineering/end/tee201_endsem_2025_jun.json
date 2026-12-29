@@ -1,0 +1,403 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electrical engineering/end/tee201_endsem_2025_jun.pdf",
+  "sha256": "273578adc08274a7cfdb0ffb33828a91c6cbd1e6b575c7f9a473044a9a2f7678",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TEE-201",
+  "subject": "Basic Electrical Engineering",
+  "course": "B.Tech",
+  "semester": 2,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Mesh and loop"
+        },
+        {
+         "label": "(ii)",
+         "md": "Node and junction"
+        },
+        {
+         "label": "(iii)",
+         "md": "RMS and average value"
+        },
+        {
+         "label": "(iv)",
+         "md": "Form Factor and peak factor"
+        },
+        {
+         "label": "(v)",
+         "md": "Real Power and Apparent Power"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find out current in $5\\Omega$ resistor with the help of Norton's Theorem in the circuit shown in Fig 1."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        544,
+        277,
+        713,
+        769
+       ],
+       "alt": "electric circuit with a voltage source, a current source and four resistors labeled Fig. 1",
+       "image": "tee201_endsem_2025_jun-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine current through 15-ohm resistance by nodal analysis shown in Fig. 2."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        752,
+        231,
+        944,
+        766
+       ],
+       "alt": "electric circuit with two voltage sources, a current source and four resistors labeled Fig. 2",
+       "image": "tee201_endsem_2025_jun-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a.",
+         "md": "Consider the loop in Fig. 3 which forms part of an electric circuit. Find $i_4$. Given $v_1 = 6\\text{V}$, $i_2 = 2\\text{A}$, $i_3 = 4\\text{A}$"
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        231,
+        253,
+        462,
+        731
+       ],
+       "alt": "electric circuit loop with voltage sources, resistors and current labels labeled Fig. 3",
+       "image": "tee201_endsem_2025_jun-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A resistor and capacitor are connected in series across an ac generator. The emf of the generator is given by"
+      },
+      {
+       "type": "math",
+       "tex": "v(t)=V_0\\cos\\omega t,"
+      },
+      {
+       "type": "text",
+       "md": "where $V_0=230\\text{V}$, $f=50\\text{Hz}$, $R=200\\Omega$ and $C=4.0\\mu\\text{F}$."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a.",
+         "md": "What is the impedance of the circuit?"
+        },
+        {
+         "label": "b.",
+         "md": "What is the amplitude of the current through the resistor?"
+        },
+        {
+         "label": "c.",
+         "md": "Write an expression for the current through the resistor."
+        },
+        {
+         "label": "d.",
+         "md": "Write expressions representing the voltages across the resistor and across the capacitor."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find out equivalent resistance between AB terminals in Fig. 4."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        664,
+        350,
+        947,
+        651
+       ],
+       "alt": "resistor network between terminals A and B labeled Fig. 4",
+       "image": "tee201_endsem_2025_jun-fig4.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the average value, RMS value, form factor and peak factor of half wave rectified alternating current output."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "A choke coil having a resistance of 25 ohm and inductance of $0.08\\text{H}$ is connected in series with a condenser of $200\\ \\mu\\text{F}$. The whole circuit has been connected to 230 Volt, 50 HZ supply. Calculate:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Impedance of the choke coil"
+        },
+        {
+         "label": "(ii)",
+         "md": "Impedance of the condenser"
+        },
+        {
+         "label": "(iii)",
+         "md": "Current"
+        },
+        {
+         "label": "(iv)",
+         "md": "Power factor of the coil"
+        },
+        {
+         "label": "(v)",
+         "md": "Apparent and reactive power of circuit."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the expression for average power in series RC ciruit."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different types of electrical wiring systems used in domestic installations. Compare conduit wiring with casing and capping in terms of safety, cost, and installation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the construction, operation, and advantages of Miniature Circuit Breaker (MCB) and Moulded Case Circuit Breaker (MCCB). In what scenarios would you prefer MCCB over MCB?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various types of wires and cables used for internal wiring. How do you select the appropriate cable for a given electrical load?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between AC and DC machines with respect to construction, working principle, and applications. Give at least three points each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast primary cells, secondary cells, and fuel cells. Discuss their advantages and limitations in practical use."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe in detail the construction and working of a Lead Acid Cell. Also, discuss the chemical reactions occurring during charging and discharging."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "2873a3a0091f1620fc01a5a22c493e34786b008a4d637dba0c778cad05d171a5"
+ }
+}

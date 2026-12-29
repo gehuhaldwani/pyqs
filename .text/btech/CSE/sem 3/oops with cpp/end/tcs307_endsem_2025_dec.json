@@ -1,0 +1,382 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/oops with cpp/end/tcs307_endsem_2025_dec.pdf",
+  "sha256": "26fd26fe414a90345a333ef108731d97002ef70c47f9076ac90de821b9a1325f",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-307",
+  "subject": "OOP with C++",
+  "course": "B.Tech.",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a C++ program to create a class called Test with following members:"
+      },
+      {
+       "type": "text",
+       "md": "Data Members:"
+      },
+      {
+       "type": "text",
+       "md": "string str"
+      },
+      {
+       "type": "text",
+       "md": "Member Function:"
+      },
+      {
+       "type": "text",
+       "md": "Void inputVal(string) : This member function will store value into str."
+      },
+      {
+       "type": "text",
+       "md": "void showVal() : This member function will print value of str"
+      },
+      {
+       "type": "text",
+       "md": "void checkVal() :This member function will check whether first and second last character of str string is equal or not."
+      },
+      {
+       "type": "text",
+       "md": "In main function create object of class Test and perform the above task."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast Procedural, Structured, and Object-Oriented Programming paradigms. Highlight core features, typical use cases, and program design differences with suitable C++ examples where applicable"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a C++ program to input an array of n integers and:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Find the maximum element"
+        },
+        {
+         "label": "-",
+         "md": "Find the minimum element"
+        },
+        {
+         "label": "-",
+         "md": "Display the difference between maximum and minimum element."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With respect to C++ justify the statement \"Friendship is granted not taken\" in your own words with proper examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between deep copy and shallow copy with the help of proper C++ code? Implement a C++ program to return an object using this pointer only."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement by creating a class called Distance that has two integer data members: feet and inches."
+      },
+      {
+       "type": "text",
+       "md": "Implement the following in the class:"
+      },
+      {
+       "type": "text",
+       "md": "A member function to read the values of feet and inches from the user."
+      },
+      {
+       "type": "text",
+       "md": "A member function to add two Distance objects and return the resulting distance."
+      },
+      {
+       "type": "text",
+       "md": "A member function to display the distance in the format: \"X feet Y inches\""
+      },
+      {
+       "type": "text",
+       "md": "Ensure that if inches exceed 12, it is automatically converted into feet appropriately."
+      },
+      {
+       "type": "text",
+       "md": "Design a C++ program to create two Distance objects, add them, and display the result."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Diamond Problem in inheritance with the help of proper C++ code. What is the proper solution to Diamond Problem? Explain with proper C++ Program"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a C++ program to Overload stream extraction >> and stream insertion << operator."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of C++ program, implement Post increment operator overloading of unary ++ using friend function only"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss ambiguity in multiple inheritance? How is it resolved? Explain with the help of a C++ program how to resolve diamond problem in inheritance?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume a file source .txt contains some string \" hello C++ program\"."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Read the contents of this file and display it on the console"
+        },
+        {
+         "label": "ii.",
+         "md": "Write your own content to the same file source.txt, such that the old data that is present in the file should persists (no over writing)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Imagine a tollbooth with a class called TollBooth. The two data items are of type unsigned int and double to hold the total number of cars and total amount of money collected. A constructor initializes both of these data members to 0. A member function called payingCar( )increments the car total and adds 50 to the cash total. Another function called nonPayCar( ) increments the car total but adds nothing to the cash total. Finally a member function called display( ) shows the two totals. Include a program to test this class. This program should allow the user to push one key to count a paying car and another to count a non paying car. Pushing the ESCAPE key should cause the program to print out the total number of cars and total cash and then exit"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the necessity of creating an abstract class in C++? Design a C++ code to justify how virtual function or pure virtual function preserves the property of method overriding in c++."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Exception in C++? How it is handled in C++.Implement a C++ program that demonstrates the concept of custom exception."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate the class hierarchy of C++ stream classes with a well-labeled diagram that shows the relationship among different stream classes. Briefly explain the role of each of these classes in handling console and file input/output operations."
+      },
+      {
+       "type": "text",
+       "md": "Emphasize the need of STL in modern software development, particularly in reducing development time and avoiding low-level memory management issues with proper justification."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "00db92dc5725435d7f13e19c313c02166b742e3afe464ffb1d141ad11453f878"
+ }
+}

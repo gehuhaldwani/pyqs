@@ -1,0 +1,271 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 4/management information system/mid/tbc403_midsem_2024_mar.pdf",
+  "sha256": "9eb5d0e21c978ea138c5138a2690ceeb7e4f72349e85e521c7ba5e5d51fae217",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-403/TBI-405",
+  "subject": "Software Project Management and Information System",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of software project planning and its importance in the software development lifecycle. Also discuss the categorization of software projects based on their size, complexity, and nature."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the demerits of using LOC. Given a software module with 500 lines of code (LOC). If the productivity rate is 20 LOC per person-hour, how many person-hours are required to develop this module ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss decomposition techniques used in software project estimation, including software sizing, LOC-based estimation, and function point-based estimation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the function points for a software project with the following :"
+      },
+      {
+       "type": "text",
+       "md": "External Inputs : 4"
+      },
+      {
+       "type": "text",
+       "md": "External Outputs : 5"
+      },
+      {
+       "type": "text",
+       "md": "External Inquiries : 3"
+      },
+      {
+       "type": "text",
+       "md": "Internal Logical Files : 6"
+      },
+      {
+       "type": "text",
+       "md": "External Interface Files : 2"
+      },
+      {
+       "type": "text",
+       "md": "Use the function point complexity weights and complexity adjustment factor as average for each type of function."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the differences between COCOMO-I and COCOMO-II models for software project estimation. Provide examples of situations where each model is more suitable."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A project size of 200 KLOC is to be developed. The software development team has average experience on similar type of projects. The project schedule is not very tight. Calculate the effort, development time, average staff size and productivity of the project."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast Gantt charts and PERT charts as tools for project scheduling."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the following estimates for a software task :"
+      },
+      {
+       "type": "text",
+       "md": "Optimistic time : 10 days"
+      },
+      {
+       "type": "text",
+       "md": "Most likely time : 15 days"
+      },
+      {
+       "type": "text",
+       "md": "Pessimistic time : 20 days"
+      },
+      {
+       "type": "text",
+       "md": "Calculate and solve this time for completing this task using the PERT."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Software Configuration Management (SCM) and explain its importance in software development. Discuss the role of configuration control tools in managing software configuration effectively."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of configuration baselines and their role in managing software configurations."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "61657964782a71a789d58f3bd8423bf348f1e996a4c7bbb65be64f3db7786c5e"
+ }
+}

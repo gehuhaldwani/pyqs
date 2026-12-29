@@ -1,0 +1,359 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/cs 2/mid/tcs201_midsem_2023_apr_19.pdf",
+  "sha256": "fb571b1f37d9a6cf96edcdfb2acb519cf1ae643e563522fa298316e80ba8733c",
+  "pages": 8
+ },
+ "paper": {
+  "code": "TCS-201",
+  "subject": "Programming for Problem Solving",
+  "course": "B. TECH.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": 19,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain the concept of a char arrays and illustrate with an example showing the significance of null character with an example."
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a C program to toggle the case of characters in a string i.e. if the character is in uppercase convert it into lowercase and vice-versa. Print the converted string to the screen."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart and write a c program to read a string from the keyboard and store all vowels and consonants in it into two different character arrays. Print the content of both the arrays to the console. Program should be able to process any type of characters entered by the user."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart and design a user defined function (UDF) that returns 1 if the string passed to it is a palindrome and 0 otherwise. Implement a C program to read the string in the main program and print appropriate message based on the value returned by the function."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the string manipulation functions strcpy, strcat, strcmp and strchr with their protoype declaration including the number of arguments with their datatypes and return type of the functions. Illustrate each of the functions with a snippet of C code."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Demonstrate the pointer declaration in C with an appropriate example. Show the difference between referencing an address and de-referencing a pointer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate the meaning of the following terms with an example for each."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Wild pointer"
+        },
+        {
+         "label": "(ii)",
+         "md": "Null pointer"
+        },
+        {
+         "label": "(iii)",
+         "md": "Dangling pointer"
+        },
+        {
+         "label": "(iv)",
+         "md": "Void pointer"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart and design a UDF in C that takes two numbers and returns the modulus and the product to the calling program. Implement a C program using a pointer to return the values from the function. Print the final values of modulus and product to the console."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Design a UDF to compare two strings using a pointer and return 1 if they are equal otherwise return 0.Write a C program to accept two strings in the main program and print appropriate message on the value returned by the function to the console."
+        },
+        {
+         "label": "(ii)",
+         "md": "List and explain the four dynamic memory management functions in C along with their prototypes. Justify the significance of dynamic memory allocation over static memory allocation. What is memory leak problem in C and suggest a mechanism to overcome it ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Declare a structure in C to store the details of a student such as Name, Date of Birth, Course, Semester No and his percentage marks. Write the C declaration using typedef and tagged type structures."
+        },
+        {
+         "label": "(ii)",
+         "md": "A certain manufacturing unit has an inventory store that has certain $N$ types of items with the following details, Item Name, Unit price per piece (in ₹) and quantity (in Nos). Write a C program using a structure and display the total cost of the inventory in rupees."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Sample Input :"
+      },
+      {
+       "type": "text",
+       "md": "Enter the No, of item (N) : 3"
+      },
+      {
+       "type": "text",
+       "md": "Item Name : Fasteners"
+      },
+      {
+       "type": "text",
+       "md": "Unit Price (₹) : 100"
+      },
+      {
+       "type": "text",
+       "md": "Quantity (in Nos) : 300"
+      },
+      {
+       "type": "text",
+       "md": "Item Name : Screw Jacks"
+      },
+      {
+       "type": "text",
+       "md": "Unit Price (₹) : 1,000"
+      },
+      {
+       "type": "text",
+       "md": "Quantity (in Nos) : 100"
+      },
+      {
+       "type": "text",
+       "md": "Item Name : Thin Iron Sheets"
+      },
+      {
+       "type": "text",
+       "md": "Unit Price (₹) : 5,000"
+      },
+      {
+       "type": "text",
+       "md": "Quantity (in Nos) : 200"
+      },
+      {
+       "type": "text",
+       "md": "Output :"
+      },
+      {
+       "type": "text",
+       "md": "Total cost of the inventory (₹) : 11,30,000"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "printedMarks": "2 × 5 =10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output of the following program code :"
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nint main()\n{\n    char str[] =”graphic”;\n    printf(”%c”, str [5]);\n    printf(”\\n%s”,str+2);\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main()\n{\nchar s[] = “Program\\0ming is fun”;\nint i=0;\nwhile(s[i] !=’\\0’)\n{\n    putchar(s [i]);\n    i ++;\n}\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "# include <stdio.h>\nint main ()\n{\nint*ptr[] = {11, 22, 23, 44};\nint i;\nfor (i=4;i>1;i--)\n{\n    print (“%d\\t”, ptr [4-i]);\n}\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iv)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nchar* fun 1 (void)\n{\nchar *str=” west”;\nreturn (str+2);\n}\nchar* fun 2(void)\n{\nchar *str=”Wiring”;\nreturn (str+2);\n}\nint main()\n{\n    printf(\"%s%s\", fun 1 (), fun 2());\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(v)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\n#include <stdio.h>\nchar* SS(char str[])\n{\n    char *tstr=str + strleri(str)-4;\n    return (tstr);\n}\nint main()"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "{\n    char str {“Litchees & Mangoes”};\n    printf(\"%s\",SS(str);\n    return 0;\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 8,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between structure and union in C. Develop a program in C to read the details of $N$ employees of a company, details such as empcode, name, depart name and salary. Use appropriate data types to store the details. Display all the details of $N$ employees by sorting the salary in descending order (highest to lowest) to the console in proper format."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "3af2b89a63015a24b52006393a6a6d484f89051f1ebdd04da0a46f4eaaa46312"
+ }
+}

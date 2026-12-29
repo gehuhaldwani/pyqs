@@ -1,0 +1,270 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/mathematical foundation of computer science/mid/tbc103_midsem_2024_oct.pdf",
+  "sha256": "4015a771ffe7c3a2352c4fc8b093013d71d928951ce1d8bd8752b4341436379c",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TBD 103 / TBC 103",
+  "subject": "Mathematical Foundation of Computer Science",
+  "course": "BCA AI&DS / BCA",
+  "semester": 1,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Finite set, Proper subset, Universal set and Equal set with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that"
+      },
+      {
+       "type": "math",
+       "tex": "A-B=A\\cap B'"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Proof the both distributive laws of algebra on the basis of set theory."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that"
+      },
+      {
+       "type": "math",
+       "tex": "A-(B\\cap C)=(A-B)\\cup(A-C)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If $A=\\{4,5,7,8,10\\}$, $B=\\{4,5,9\\}$ and $C=\\{1,4,6,9\\}$, then verify that"
+      },
+      {
+       "type": "math",
+       "tex": "A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Asymmetric relation, Antisymmetric relation and Transitive relation, with suitable examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $A=\\{2,3,5\\}$ and $B=\\{6,8,10\\}$ and define a binary relation $R$ from $A$ to $B$ as $R=\\{(a,b):a\\in A,b\\in B$ and $a$ divides $b\\}$. Write each $R$ and $R^{-1}$ as a set of ordered pairs. Then find the domain and range for each $R$ and $R^{-1}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $R$ be a relation in the set of integers $Z$ defined by"
+      },
+      {
+       "type": "math",
+       "tex": "R=\\{(x,y):x\\in Z,y\\in Z,(x-y)\\text{ is divisible by }6\\}"
+      },
+      {
+       "type": "text",
+       "md": "Then prove that $R$ is an equivalence relation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If the function $f:R\\to R$ defined by"
+      },
+      {
+       "type": "math",
+       "tex": "f(x)=\\begin{cases}3x-4,&\\text{where }x>0\\\\-3x+2,&\\text{where }x\\leq 0\\end{cases}"
+      },
+      {
+       "type": "text",
+       "md": "Determine"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$f(0), f(2/3)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$f^{-1}(0), f^{-1}(-7)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $f$ and $g$ ne functions from the positive integers to the positive integers defined by $f(n)=n^2$, $g(n)=2^n$. Find $fof$, $gog$, $fog$, $gof$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "7c957e26a1850535ef7d90102eceb5ebfd45bc1f6e9278747a804f153ecbc5ff"
+ }
+}

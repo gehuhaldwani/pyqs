@@ -1,0 +1,595 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/fundamentals of ai and ml/end/tcs364_endsem_2024_dec_31.pdf",
+  "sha256": "330b0e61e721626cdbfb372be68be799e19f8e58e2a7b5c2ae56a6c883a750df",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-364",
+  "subject": "Fundamentals of AI & ML",
+  "course": "B. Tech",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": 31,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty). Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How would you define \"intelligent\" in the context of an Intelligent Agent, describe its key characteristics, and analyze whether reflex actions, such as flinching from a hot stove, can be considered rational or intelligent?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List two advantages and two disadvantages of using each of the following as a general-purpose AI knowledge representation scheme: (a)Natural Language (b)Standard Computer Science Databases (c)Frames (d)Semantic Networks (e)First Order Logic (f)If-Then Rule Based Systems"
+      },
+      {
+       "type": "text",
+       "md": "We previously saw that the Honda ASIMO is an impressive humanoid robot. What were the major knowledge representation issues that the developers needed to overcome to achieve their abilities?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Identify **two applications** of AI in the field of healthcare and elaborate your thought on the following points:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a.",
+         "md": "What does the application do?"
+        },
+        {
+         "label": "b.",
+         "md": "State what aspects of it make it an intelligent system."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A small dataset contains the following points, where each point belongs to one of two classes (A or B):"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Point (x, y)",
+        "Class"
+       ],
+       "rows": [
+        [
+         "(2, 3)",
+         "A"
+        ],
+        [
+         "(1, 1)",
+         "A"
+        ],
+        [
+         "(4, 4)",
+         "B"
+        ],
+        [
+         "(5, 2)",
+         "B"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "A new point $P(3,2)$ needs to be classified using the k-Nearest Neighbors (k-NN) algorithm with k=3. Determine the class of $P(3,2)$ based on majority voting, assume ties are resolved arbitrarily if needed. Explain one advantage and one limitation of the k-NN algorithm for this example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare uninformed search strategies with informed search strategies in solving AI problems. Provide examples of problems where informed search significantly outperforms uninformed search."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is 'Overfitting' and 'Underfitting' in Machine learning? Why it happens? How one can avoid these issues while performing machine learning?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Russell & Norvig (2003) they list several definitions of AI from other textbooks and attempt to organize them along the two dimensions \"human vs ideal\" and thought vs. action\" to give four categories:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "*Systems that think like humans*",
+         "*Systems that think rationally*"
+        ],
+        [
+         "*Systems that act like humans*",
+         "*Systems that act rationally*"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "How do you think Supervised systems fit in with the above classifications? What level of achievement is required of a supervised system before you would accept it as an example of AI?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate your understandings on the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "The definition of an \"agent\" given in the lectures is quite broad. Can everything be described as an agent? What is an example of a non-agent? What about clocks – in what sense are they agents? Does the distinction between agents and non-agents really make any sense? (5)"
+        },
+        {
+         "label": "-",
+         "md": "Pick an Artificial Intelligence system that has appeared in the news or on TV recently and work out PAGE (i.e. Percepts, Actions, Goals, Environment) descriptions for it. How do these relate to their PEAS (i.e. Performance, Environment, Actuators, and Sensors) descriptions?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "You are given a dataset with the following characteristics:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "The dataset contains 20,000 samples with 15 features."
+        },
+        {
+         "label": "2.",
+         "md": "Some features are continuous, while others are categorical."
+        },
+        {
+         "label": "3.",
+         "md": "The dataset is imbalanced, with 85% of the samples belonging to one class and 15% to the other."
+        },
+        {
+         "label": "4.",
+         "md": "The decision boundary is expected to be nonlinear."
+        },
+        {
+         "label": "-",
+         "md": "Compare Logistic Regression, K-Nearest Neighbours (KNN), and Support Vector Machines (SVM) as potential classification techniques for this dataset."
+        },
+        {
+         "label": "-",
+         "md": "Recommend the most appropriate classification technique for this dataset. Justify your choice with proper reasoning, considering the strengths and limitations of the selected model in this scenario."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "You are tasked with designing a simple machine learning pipeline for a classification problem where the objective is to predict whether a customer will buy a product (1 = \"Yes\", 0 = \"No\") based on the following features:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Age",
+        "Income (in \\$1000)",
+        "Gender (0 = Female, 1 = Male)",
+        "Marital Status (0 = Single, 1 = Married)"
+       ],
+       "rows": [
+        [
+         "25",
+         "40",
+         "0",
+         "0"
+        ],
+        [
+         "30",
+         "50",
+         "1",
+         "1"
+        ],
+        [
+         "35",
+         "60",
+         "0",
+         "1"
+        ],
+        [
+         "40",
+         "70",
+         "1",
+         "0"
+        ],
+        [
+         "45",
+         "80",
+         "1",
+         "1"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "**Data Preprocessing:**"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "How will you handle any missing values, if present."
+        },
+        {
+         "label": "-",
+         "md": "Convert categorical features (Gender and Marital Status) into numeric format using encoding techniques."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "**Model Selection and Evaluation:**"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Choose an appropriate classification algorithm (e.g., Logistic Regression, Decision Tree, etc.) for this problem. Explain why you selected the model."
+        },
+        {
+         "label": "-",
+         "md": "How will you Split the data into a training and testing set."
+        },
+        {
+         "label": "-",
+         "md": "Evaluate the model's performance using accuracy, precision, and recall on the test set."
+        },
+        {
+         "label": "-",
+         "md": "Discuss how the performance metrics (accuracy, precision, recall) will help assess the model's usefulness in a real-world scenario."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Accuracy, Precision, Recall, and F1-score and explain how they are calculated. Explain a scenario where **Accuracy** might be misleading and when **F1-score** should be preferred over Accuracy."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a problem-solving framework for a taxi service that needs to optimize routes to pick up and drop off multiple passengers."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Identify the state space, initial state, goal state, and actions."
+        },
+        {
+         "label": "-",
+         "md": "Propose a search strategy to solve the problem efficiently and justify your choice."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A machine learning model was used to classify emails as Spam or Not Spam. The results of the classification are summarized in the following confusion matrix:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Predicted: Spam",
+        "Predicted: Not Spam"
+       ],
+       "rows": [
+        [
+         "Actual: Spam",
+         "80",
+         "20"
+        ],
+        [
+         "Actual: Not Spam",
+         "10",
+         "90"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Using the above confusion matrix:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Calculate the following metrics:\n○ Accuracy"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "○ Precision for Spam"
+      },
+      {
+       "type": "text",
+       "md": "○ Recall for Spam"
+      },
+      {
+       "type": "text",
+       "md": "○ F1-Score for Spam"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "2.",
+         "md": "Interpret what the values of Precision and Recall indicate about the model's performance."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The field of Artificial Intelligence emerged from several older disciplines. List the three that you think are most important and explain why. List the four sub-fields of AI that you think are most important. For each, give a representative goal or sub-goal or system that has been achieved so far."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following axioms and answer the listed questions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "All hounds howl at night."
+        },
+        {
+         "label": "2.",
+         "md": "Anyone who has any cats will not have any mice."
+        },
+        {
+         "label": "3.",
+         "md": "Light sleepers do not have anything which howls at night."
+        },
+        {
+         "label": "4.",
+         "md": "John has either a cat or a hound."
+        },
+        {
+         "label": "a.",
+         "md": "Convert the given axioms into predicate logic."
+        },
+        {
+         "label": "b.",
+         "md": "Convert them into CNF."
+        },
+        {
+         "label": "c.",
+         "md": "Prove the below statement using Resolution by refutation with resolution tree."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "**\"If John is a light sleeper, then John does not have any mice.\"**"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "9c3d5ffbf32b9251d099076b466658da11537994561cdf4598bbca0d478c0104"
+ }
+}

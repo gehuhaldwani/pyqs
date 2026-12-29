@@ -1,0 +1,219 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer system security/mid/tcs591_midsem_2024_oct_21.pdf",
+  "sha256": "49c18936dce466b728c8ddfef917454b0a86ac19aaa416dbf17a640c39f4e534",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TCS-591",
+  "subject": "Computer System Security",
+  "course": "B.Tech",
+  "semester": 5,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": 21,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Provide a comprehensive definition of fuzzing within the context of computer system security. Differentiate between the following fuzzing techniques:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Black-box fuzzing"
+        },
+        {
+         "label": "ii)",
+         "md": "White-box fuzzing"
+        },
+        {
+         "label": "iii)",
+         "md": "Grey-box fuzzing"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is sandboxing, and how does it help mitigate the risks associated with untrusted code execution? What challenges do developers face in implementing effective sandbox environments?\""
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a buffer overflow attack, and how does it exploit vulnerabilities in software systems? Provide a case study to illustrate the mechanisms and impact of such an attack."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the Dirty COW attack, and how does it occur within software systems? Explain the underlying mechanisms that enable this vulnerability and how it leads to privilege escalation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are cybersecurity vulnerabilities formed in software systems, and what are the different types of vulnerabilities that can be exploited by attackers?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is access control in computer system security? How does the Zero Trust security model influence the design and implementation of access control mechanisms"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the most common types of cyber-attacks targeting computer systems? what training and awareness programs can organizations implement to counteract these threats?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a web security model, and what are the key components that contribute to securing web applications against potential threats and vulnerabilities?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a race condition? Consider a banking application where two transactions are processed simultaneously. Explain how a race condition could result in an incorrect balance and what security measures could be implemented to prevent this."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between static and dynamic analysis tools in software security? Discuss the role of these tools in identifying vulnerabilities and improving software robustness."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "cd8f38232b8b86c0b4883489a1f8687f799632666cc2ac4bfbb69f98abc27be6"
+ }
+}

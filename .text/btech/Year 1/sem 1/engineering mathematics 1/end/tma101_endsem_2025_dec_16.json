@@ -1,0 +1,252 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/engineering mathematics 1/end/tma101_endsem_2025_dec_16.pdf",
+  "sha256": "7713abbb438a944ddb764f44127ff19e04f912fd8f07331d7caa151c0f07fe5e",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-101",
+  "subject": "Engineering Mathematics- I",
+  "course": "B. Tech.",
+  "semester": 1,
+  "title": "End Term Examination, December 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": 16,
+  "set": null,
+  "time": "3 Hour",
+  "marks": 100
+ },
+ "instructions": [
+  "Answer **all the questions** by choosing **any two of the sub questions**.",
+  "Each question contains three parts (a) (b) & (c). Attempt any two parts of choice from each question."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Verify Cayley Hamilton theorem for $A = \\begin{pmatrix} 2 & 1 & 1 \\\\ 0 & 1 & 0 \\\\ 1 & 1 & 2 \\end{pmatrix}$ and hence find $A^{-1}$."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine for what values of $p$ and $q$ the following equations have (i) no solution and (ii) a unique solution; $x + y + z = 6, x + 2y + 3z = 10, x + 2y + pz = q$."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find all eigenvalues and eigenvectors of $\\begin{pmatrix} 2 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}$."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10×2",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u = \\sin^{-1}[\\frac{x+y}{\\sqrt{x}+\\sqrt{y}}]$, prove that $x^2 \\frac{\\partial^2 u}{\\partial x^2} + 2xy \\frac{\\partial^2 u}{\\partial x \\partial y} + y^2 \\frac{\\partial^2 u}{\\partial y^2} = -\\frac{\\sin u \\cos 2u}{4 \\cos^3 u}$."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y = \\sin(m \\sin^{-1} x)$, prove that $(1 - x^2) y_{n+2} - (2n + 1) x y_{n+1} + (m^2 - n^2) y_n = 0$."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Expand $e^{\\sin x}$ by Maclaurin's series upto the terms containing $x^4$."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10×2",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u = \\log(x^3 + y^3 + z^3 - 3xyz)$, show that $\\left(\\frac{\\partial}{\\partial x} + \\frac{\\partial}{\\partial y} + \\frac{\\partial}{\\partial z}\\right)^2 u = -\\frac{9}{(x+y+z)^2}$."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u = xy + yz + zx, v = x^2 + y^2 + z^2$ and $w = x + y + z$, determine whether there is a functional relationship between $u, v, w$ and if so, find it."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the point on the plane $ax + by + cz = p$ at which the function $f = x^2 + y^2 + z^2$ has a minimum value and find this minimum $f$."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10×2",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\int_0^{\\log 2} \\int_0^x \\int_0^{x+y} e^{x+y+z} dx \\, dy \\, dz$."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Beta and Gamma functions, evaluate $\\int_0^\\infty \\frac{dx}{1+x^4}$."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that $B(m, m) = 2^{1-2m} B(m, \\frac{1}{2})$."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10×2",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Green's theorem, evaluate $\\int_c (x^2 y \\, dx + x^2 dy)$, where c is the boundary described counter clockwise of the triangle with vertices $(0,0), (1,0), (1,1)$."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Stoke's theorem to find the value of $\\int_c (y dx + z \\, dy + x \\, dz)$, where c is the curve of intersection of $x^2 + y^2 + z^2 = a^2$ and $x + z = a$."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u = x + y + z, v = x^2 + y^2 + z^2, w = xy + yz + zx$ prove that $grad \\, u, grad \\, v$ and $grad \\, w$ are coplanar vectors."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "8dddf4405e1984683334ff291d49c62e2bc6e322b46a55cbeae58d4bd0efd757"
+ }
+}

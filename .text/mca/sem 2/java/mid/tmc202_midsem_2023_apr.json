@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/java/mid/tmc202_midsem_2023_apr.pdf",
+  "sha256": "724b1a707a3894672193abe1a439b7c2d46f493f38371b52c7d48e7386773051",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-202",
+  "subject": "Object Oriented Analysis using Java Programming",
+  "course": "M. C. A.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Attempt all questions choosing any one of the sub-questions.",
+  "Each sub-questions carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Java Virtual Machine and its components with a neat and clean diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain compile time polymorphism and also explain method overloading. Akshay wants to calculate the area of 3 different shapes–Square, rectangle triangle and circle. Create three different methods having the same name calculate Area(parameters) to calculate the area of these shapes. Take Input from using Scanner class (height,, width, radius)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the use of a constructor. Differentiate between default and parameterized constructors using the java program. Is it possible to define a constructor in an abstract class and explain the reason."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between mutable and immutable strings with examples. Differentiate equals() method for String class objects and StringBuffer objects using java code and also compare equals() and (equal to )==. Operator."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the jagged array. Write a java program to create a jagged array of integer elements. Using the Scanner class, ask a user to enter elements in a jagged array and display the elements of the same array also calculate the sum of even elements present in the jagged array."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain inheritance and its types. Create a class Person with a member variable name. Save it in a file called Person.java. Create a class called Employee that will inherit the Person class. The other data members of the Employee class are annual salary (double), the year the employee started to work, and the national insurance number. Your class should have the necessary constructors and getter/setter methods. Create another class called Test Employee containing a main method to fully test your class definition."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between abstract class and interface. Write a java program to implement multiple inheritance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the package in Java. How can we create user define package ? Differentiate between import and static import with a suitable java program."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various Wrapper classes and also explain boxing, boxing concept."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a class Foundation inside the test package. Inside the class declare 4 integer variables with private, <default>, protected and public access modifier. Import the class and package in another class named as \"Base\". Try to access all four variables."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "7d561bb5b6d445f2ffdb4f6723685a1e58905d7e64d244ea8e7c05efaef10011"
+ }
+}

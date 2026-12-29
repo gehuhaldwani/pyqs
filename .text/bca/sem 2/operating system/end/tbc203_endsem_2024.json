@@ -1,0 +1,432 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/operating system/end/tbc203_endsem_2024.pdf",
+  "sha256": "b062bc4a5c04485cd784a946ab5db1fb0ef361accf28ffae91225e3a4b14a404",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-203",
+  "subject": "Introduction to Operating system",
+  "course": "BCA",
+  "semester": 2,
+  "title": "End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory.",
+  "Answer any two sub questions among a,b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the Simple Operating System Structure. Describe the layered approach."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the functions of an operating system in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is system call? Explain any five system call with their usage."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the five major activities of an operating system with regard to process management? Explain in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the actions taken by a kernel to context-switch between processes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is IPC? Give an example of IPC system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is critical section problem? Explain with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A counting semaphore S is initialized to 10. Then, 6 P operations and 4 V operations are performed on S. What is the final value of S?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What is semaphore? How it solves the problem of process synchronization in multi process environment?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain three requirements that a solution to critical section problem must satisfy."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that the following processes arrive for execution at the times indicated. Each process will run for the amount of time listed. In answering the questions, use no preemptive scheduling, and base all decisions on the information you have at the time the decision must be made"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival Time",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "$P_1$",
+         "0.0",
+         "8"
+        ],
+        [
+         "$P_2$",
+         "0.4",
+         "4"
+        ],
+        [
+         "$P_3$",
+         "1.0",
+         "1"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the average turnaround time for these processes with the FCFS scheduling algorithm?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What is the average turnaround time for these processes with the SJF scheduling algorithm?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between preemptive and non-preemptive scheduling algorithm with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following snapshot of a system:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Allocation: $A$",
+        "Allocation: $B$",
+        "Allocation: $C$",
+        "Allocation: $D$",
+        "Max: $A$",
+        "Max: $B$",
+        "Max: $C$",
+        "Max: $D$",
+        "Available: $A$",
+        "Available: $B$",
+        "Available: $C$",
+        "Available: $D$"
+       ],
+       "rows": [
+        [
+         "$P_0$",
+         "0",
+         "0",
+         "1",
+         "2",
+         "0",
+         "0",
+         "1",
+         "2",
+         "1",
+         "5",
+         "2",
+         "0"
+        ],
+        [
+         "$P_1$",
+         "1",
+         "0",
+         "0",
+         "0",
+         "1",
+         "7",
+         "5",
+         "0",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "$P_2$",
+         "1",
+         "3",
+         "5",
+         "4",
+         "2",
+         "3",
+         "5",
+         "6",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "$P_3$",
+         "0",
+         "6",
+         "3",
+         "2",
+         "0",
+         "6",
+         "5",
+         "2",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "$P_4$",
+         "0",
+         "0",
+         "1",
+         "4",
+         "0",
+         "6",
+         "5",
+         "6",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Answer the following questions using the banker's algorithm:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the content of the matrix Need?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Is the system in a safe state?"
+        },
+        {
+         "label": "(iii)",
+         "md": "If a request from process P1 arrives for (0,4,2,0), can the request be granted immediately?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between internal and external fragmentation with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given six memory partitions of 300 KB, 600 KB, 350 KB, 200 KB, 750 KB, and 125 KB (in order), how would the first-fit, best-fit, and worst-fit algorithms place processes of size 115 KB, 500 KB, 358 KB, 200 KB, and 375 KB (in order)? Rank the algorithms in terms of how efficiently they use memory."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between segmentation and paging. Why are segmentation and paging sometimes combined into one scheme."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "27ac8e852dca0a66fab803f35f2ddb845ee9f66154eb0d2e61916417b4ccfccf"
+ }
+}

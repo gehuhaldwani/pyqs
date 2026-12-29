@@ -1,0 +1,245 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/data structures/mid/tmc201_midsem_2022.pdf",
+  "sha256": "51bb6c7314933ef677e36d20cecebc5943044e7a2c1674a24fb6fc3b9f8dd2e4",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-201",
+  "subject": "Data Structure and file organization using C language",
+  "course": "MCA",
+  "semester": 2,
+  "title": "Mid Semester Examination 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hrs",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Each question carries **two parts a or b**. Attempt either parts **a or b** of each question.",
+  "Total marks assigned to each question are ten."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a singly linked list with a pointer P at first node. Write a C function to input a number and search it in the linked list if number is found, update the linked list by deleting that node otherwise print number not found."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a single linked list; first node of the linked list is pointed by a pointer PTR. Write a C function to delete duplicate nodes in the linked list."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a queue implemented with single linked list. Pointer front is pointing to first node of the queue. Write a C function to print queue in reverse order i.e. rear to front (Do not use array)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a double linked list, first node of the list is pointed by pointer S, write a C function to insert a node before the last node of the list."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        651,
+        243,
+        755,
+        853
+       ],
+       "alt": "diagram of a doubly linked list with nodes containing values 5, 6, 7, 8, 9",
+       "image": "tmc201_midsem_2022-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following circular linked list, first node of the linked list is pointed by a pointer P. Write a C function to count nodes having odd information in the linked list."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        193,
+        236,
+        262,
+        855
+       ],
+       "alt": "diagram of a circular linked list with nodes containing values 10, 15, 20, 30, 35",
+       "image": "tmc201_midsem_2022-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "A",
+     "page": 2,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a singly linked list. First node is pointed by pointer P. Write a C function to delete last node of the linked list."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        324,
+        241,
+        418,
+        860
+       ],
+       "alt": "diagram of a singly linked list with nodes containing values 5, 10, 15, 20, 25",
+       "image": "tmc201_midsem_2022-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a binary search tree, root node of the tree is pointed by a pointer RT, write a C function to find and print the node having smallest information."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a binary search tree, root node of the tree is pointed by a pointer RT, write a C function to count total leaf nodes in the binary search tree."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a single linked list and a key. First of the first linked list is pointed by a pointer P. Write a C function to print the node having information greater than key value in the linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "printedMarks": "10",
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by a dynamic array? Write a 'C' function to create a dynamic array to store N elements and then remove duplicate elements in the array."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "eefdb13f5654d778dd9b2a96546b78df70e57c2a812ca5729d18bcc7c572b646"
+ }
+}

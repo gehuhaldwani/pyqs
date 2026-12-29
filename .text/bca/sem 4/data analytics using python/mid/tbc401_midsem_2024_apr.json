@@ -1,0 +1,285 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 4/data analytics using python/mid/tbc401_midsem_2024_apr.pdf",
+  "sha256": "7eb22d7107ba0ceedf15343b1ee29b687b98a97d7c2f71c292fefcf4565224b9",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBC-401/TBI-401",
+  "subject": "Data Analytics using Python",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any *one* of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the term data science and the role of data scientist and data analyst."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is data analytics ? Discuss data analytics life cycle with a diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by data and information ? Distinguish between structured and unstructured data with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is conventional system and what are the challenges of conventional system ? How they can be resolved ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is sampling ? Discuss various sampling techniques. In an organization you want to find out whether employees are satisfied in work from home then what type of sampling technique you will use and why ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the data analysis process in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find linear regression equation for the following two sets of data :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$y$"
+       ],
+       "rows": [
+        [
+         "2",
+         "3"
+        ],
+        [
+         "4",
+         "7"
+        ],
+        [
+         "6",
+         "5"
+        ],
+        [
+         "8",
+         "10"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Bayesian Modelling ? Explain Bayes theorem with an example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are mutable and immutable data types in python ? Write a python program to create a list of marks of student and then calculate the total marks scored."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the different types of prediction error. Calculate the RMSE on the basis of the following data :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Predicted",
+        "Actual"
+       ],
+       "rows": [
+        [
+         "14",
+         "12"
+        ],
+        [
+         "15",
+         "15"
+        ],
+        [
+         "15",
+         "15"
+        ],
+        [
+         "19",
+         "16"
+        ],
+        [
+         "20",
+         "25"
+        ],
+        [
+         "20",
+         "20"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "f346ab7bfd35ebdc050a01d500f62dfaa60088b6f5c47b6c927b2464a079dad8"
+ }
+}

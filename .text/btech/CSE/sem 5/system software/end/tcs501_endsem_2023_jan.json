@@ -1,0 +1,389 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/system software/end/tcs501_endsem_2023_jan.pdf",
+  "sha256": "52fac097529e0974b94468c09bd7ca5afc79ce152a2846dbea3e705b17e1b2ea",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-501",
+  "subject": "System Software",
+  "course": "B. TECH. (ME)",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast the SIC machine architecture and SIC/XE machine architecture with one example of each method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that ALPHA is an array of 200 words. Write the sequence of instructions for SIC/XE to set all 200 elements of the array to 0. Use immediate addressing and register to register instruction to make the process as efficient as possible ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following :"
+      },
+      {
+       "type": "text",
+       "md": "$(B) = 006000$"
+      },
+      {
+       "type": "text",
+       "md": "$(PC) = 003000$"
+      },
+      {
+       "type": "text",
+       "md": "$(X) = 000090$ (these are given in Hexadecimal)"
+      },
+      {
+       "type": "text",
+       "md": "Consider the following address and their memory content :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "ADDRESS",
+        "MEMORY CONTENT"
+       ],
+       "rows": [
+        [
+         "3030",
+         "003600"
+        ],
+        [
+         ".",
+         "."
+        ],
+        [
+         ".",
+         "."
+        ],
+        [
+         "3600",
+         "103000"
+        ],
+        [
+         ".",
+         "."
+        ],
+        [
+         ".",
+         "."
+        ],
+        [
+         "6390",
+         "00C303"
+        ],
+        [
+         ".",
+         "."
+        ],
+        [
+         ".",
+         "."
+        ],
+        [
+         "C303",
+         "003030"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Find out displacement/address, Target Address and the value loaded into accumulator for 032600,03 C300, 022030,010030,0310C303."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply the pass 1 and pass 2 assembler algorithm to assemble the following SIC source program :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "SUM    START  4000\nFIRST  LDX    ZERO\n       LDA    ZERO\nLOOP   ADD    TABLE,X\n       TIX    COUNT\n       JLT    LOOP\n       STA    TOTAL\n       RSUB\nTABLE  RESW   2000\nCOUNT  RESW   1\nZERO   WORD   0\nTOTAL  RESW   1\n       END    FIRST"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss problem associated with one pass assembler. Write the methods to overcome of this problem. Explain all the process with necessary steps ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write and implement all the machine independent assembler’s methods with necessary steps and figure ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define relative loader. How relative loader method used in relocation and program linking. Explain all the methods with example ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the text editor with user interface. What is editor structure that makes this more efficient ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How various Loading option are used by loader for designing purpose ? Discuss various methods associated with this with example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm for two pass macro processor in which all macro definitions are processed in the first pass, and all macro invocations are expanded in second pass. You do not need to allow for macro definitions or invocations within macros."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How nested macro invocations are used in macro processor. Write all the necessary steps to design and calculate recursive macro expansion."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define machine independent macro processor methods with the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Concatenation of macro parameters"
+        },
+        {
+         "label": "(ii)",
+         "md": "Generation of unique labels"
+        },
+        {
+         "label": "(iii)",
+         "md": "Conditional Macro Expansion"
+        },
+        {
+         "label": "(iv)",
+         "md": "Keyword Parameters"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Lex with their syntax. Write a Lex Program to count the total number words."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss symbol table used in Lex. How parser communicate with Lex ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss shift reduce parser with example. Define ambiguity using YACC."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "76104242279b9d2d706f10280866bf66680048d39f06040260ea498b4f7cc474"
+ }
+}

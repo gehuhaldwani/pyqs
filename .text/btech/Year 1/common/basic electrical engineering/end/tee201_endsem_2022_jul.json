@@ -1,0 +1,335 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electrical engineering/end/tee201_endsem_2022_jul.pdf",
+  "sha256": "a69833c586020cc10a813fa14d88dd3a6bb40d5c457d4012a642c11d37276eda",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TEE-201",
+  "subject": "Basic Electrical Engineering",
+  "course": "B. TECH.",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, July/August, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jul",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Thevenin and Norton theorem with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate current across 5 ohm using Norton theorem :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        176,
+        262,
+        414,
+        824
+       ],
+       "alt": "circuit with a voltage source and five resistors",
+       "image": "tee201_endsem_2022_jul-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate current across 1 ohm using superposition theorem :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        466,
+        63,
+        711,
+        919
+       ],
+       "alt": "circuit with a current source, a voltage source and three resistors",
+       "image": "tee201_endsem_2022_jul-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the relation between line and phase quantities for three phase AC circuits for star and delta connection."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the significance of power factor. Also discuss any one technique for its improvement."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the phasor diagram of a series RLC circuit energized by a sinusoidal voltage showing the relative position of the current, voltage and applied voltage for the following cases :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "when $X_L > X_C$"
+        },
+        {
+         "label": "(ii)",
+         "md": "when $X_L < X_C$"
+        },
+        {
+         "label": "(iii)",
+         "md": "when $X_L = X_C$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the equivalent circuit of a transformer on load."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is auto-transformer ? Discuss its working, application, advantages and disadvantages."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of transformer (i) at no load condition (ii) at full load condition along with proper circuit diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between MCB and MCCB."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe components of LT switchgear in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Batteries, type and characteristics of batteries, also differentiate between primary and secondary batteries."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A 4 pole DC generator has 51 slots and each slot contains 20 conductors. The machine has a useful flux of 0.007 Wb and its speed is 1500 RPM. Find the induced EMF if the machine is (i) Lap connected (ii) Wave connected."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain working of three phase induction motor and also given necessary condition to generate rotating magnetic field."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain working principle of DC motor along with its EMF equation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "e3d689d8ffd7ffe33029dcbb65d81d4dff9030fb4838aae160d9bb5cf0f4ded9"
+ }
+}

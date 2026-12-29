@@ -1,0 +1,288 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/design and analysis of algorithms/end/OLD/tcs404_endsem_back_2019_jan_15.pdf",
+  "sha256": "6ae66a7035e727c9ba3e87df0ed6529039743306f64bbf7a73e72d0ae33b7b42",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-404/TIT-404",
+  "subject": "Design and Analysis of Algorithms",
+  "course": "B. Tech. (CS/IT)",
+  "semester": 4,
+  "title": "End Semester back Examination, 2018-19",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2019,
+  "month": "jan",
+  "day": 15,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2*10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain all asymptotic Notations with help of example"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the time complexities of the following function:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "for(i=1;i<n;i++)\n    {for(j=n;j>1;j--)\n        {t=a;\n         a=b;\n         b=t;\n        }\n    }"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $T(n) = 3T(n/3) + n$ using **Recursive tree Method** assume $T(1) = 1$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2*10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply **Merge Sort** on following sequence to **sort** in non-decreasing order:"
+      },
+      {
+       "type": "text",
+       "md": "9   7   4   6   8   2   3   5"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Fractional knapsack problem with help of example using greedy method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write down algorithm for insertion sort and derive run time complexities."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2*10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Subset-Sum Problem with the help of example. How it is solved using Backtracking."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the working of **Branch and Bound** technique. How **Traveling Salesperson Problem** is solved using this technique with the help of example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain 0-1 knapsack problem with example using dynamic programming."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2*10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "**Design** the **Floyd-Warshall's Algorithm** for finding All-Pair Shortest Path. Explain with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design the algorithm for **BFS** and explain with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write down Prim's Algorithm. Explain with the help of example"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2*10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain P, NP, NPC and NP-hard class of problem with suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is approximation Algorithms? Explain Vertex cover problem in this reference."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is reducibility? Explain with one example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "d7cebb698c79b11e806322bb8cda422a93314017138f272c844fa56f9c0e8dc7"
+ }
+}

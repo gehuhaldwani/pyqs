@@ -1,0 +1,483 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bcom h/sem 1/business mathematics/bch106_endsem_2025_dec.pdf",
+  "sha256": "439178b5a3481fe2b5af99b9843726fae73c5d9d917100c0e89f907c923385ee",
+  "pages": 2
+ },
+ "paper": {
+  "code": "BCH-106",
+  "subject": "Business Mathematics",
+  "course": "B. Com (H)",
+  "semester": 1,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $A=\\begin{bmatrix}2&0&1\\\\2&1&3\\\\1&-1&0\\end{bmatrix}$, then find $A^2-5A+6I$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following equations."
+      },
+      {
+       "type": "math",
+       "tex": "2x-y+3z=9,\\;x+y+z=6,\\;x-y+z=2."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define with the help of examples."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Matrix,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Row and column matrix,"
+        },
+        {
+         "label": "(iii)",
+         "md": "Diagonal matrix,"
+        },
+        {
+         "label": "(iv)",
+         "md": "Skew-symmetric matrix,"
+        },
+        {
+         "label": "(v)",
+         "md": "Upper and lower triangular matrix."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the domain and range of a function:"
+      },
+      {
+       "type": "math",
+       "tex": "f(x)=\\begin{cases}x+2&x<0\\\\x^2&0\\leq x\\leq 2\\\\\\frac{1}{x-1}&x>2\\end{cases}"
+      },
+      {
+       "type": "text",
+       "md": "Also find $f(0)$, $f(1)$, $f(3)$, $f(5)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine $\\frac{dy}{dx}$ for each of the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$y=(x^4-4x^3+9)\\tan x$,"
+        },
+        {
+         "label": "(ii)",
+         "md": "$y=\\log\\sin x$,"
+        },
+        {
+         "label": "(iii)",
+         "md": "$y=\\log\\log x$,"
+        },
+        {
+         "label": "(iv)",
+         "md": "$y=\\frac{e^x}{x}$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y=x\\tan x$, prove that $x\\sin^2x\\frac{dy}{dx}=x^2+y\\sin^2x$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find $\\frac{\\partial z}{\\partial x}$ and $\\frac{\\partial z}{\\partial y}$ for each of the following functions,"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$z=x^3+3x^2y-y^3$,"
+        },
+        {
+         "label": "(ii)",
+         "md": "$z=\\log(x^2+y^2)$,"
+        },
+        {
+         "label": "(iii)",
+         "md": "$z=3x^2y^2+y^2$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Examine for maximum and minimum values of the function $f(x,y)=xy(a-x-y)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u=x^2+y^2+z^2$, prove that $x\\frac{\\partial u}{\\partial x}+y\\frac{\\partial u}{\\partial y}+z\\frac{\\partial u}{\\partial z}=2u$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A company has three factories ($F_1, F_2, F_3$) and four warehouses ($W_1, W_2, W_3, W_4$). The cost of transporting one unit (in ₹) and the availability/demand are given below:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Factory/Warehouse",
+        "$W_1$",
+        "$W_2$",
+        "$W_3$",
+        "$W_4$",
+        "Supply"
+       ],
+       "rows": [
+        [
+         "$F_1$",
+         "4",
+         "8",
+         "8",
+         "6",
+         "100"
+        ],
+        [
+         "$F_2$",
+         "6",
+         "4",
+         "3",
+         "5",
+         "125"
+        ],
+        [
+         "$F_3$",
+         "5",
+         "7",
+         "6",
+         "8",
+         "75"
+        ],
+        [
+         "Demand",
+         "80",
+         "90",
+         "100",
+         "30",
+         ""
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Then solve the above transportation problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use the graphical method to solve the following Linear Programming Problem."
+      },
+      {
+       "type": "text",
+       "md": "Minimize $Z=3x_1+2x_2$"
+      },
+      {
+       "type": "text",
+       "md": "Subject to constraints"
+      },
+      {
+       "type": "math",
+       "tex": "5x_1+x_2\\geq 10"
+      },
+      {
+       "type": "math",
+       "tex": "x_1+x_2\\geq 6"
+      },
+      {
+       "type": "math",
+       "tex": "x_1+4x_2\\geq 12"
+      },
+      {
+       "type": "text",
+       "md": "and $x_1,x_2\\geq 0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following Assignment problem."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Members",
+        "JOBS: $J_1$",
+        "JOBS: $J_2$",
+        "JOBS: $J_3$",
+        "JOBS: $J_4$"
+       ],
+       "rows": [
+        [
+         "1",
+         "12",
+         "30",
+         "21",
+         "15"
+        ],
+        [
+         "2",
+         "18",
+         "33",
+         "9",
+         "31"
+        ],
+        [
+         "3",
+         "44",
+         "25",
+         "24",
+         "21"
+        ],
+        [
+         "4",
+         "23",
+         "30",
+         "18",
+         "14"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the following with a mathematical formula;"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Simple interest and compound interest,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Rate of interest nominal."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the compound interest (CI) on Rs. 12,600 for 2 years at 10% per annum compounded annually."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If the principal amount is Rs. 5000 and the rate of interest is 7% compounded half-yearly. Find Interest for 6 months."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Amount after 6 months."
+        },
+        {
+         "label": "(ii)",
+         "md": "Interest for the next 6 months."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "4da044caeb02a6cb898394bf9c8861de0df2f9bc476064eb6ede05371d16b980"
+ }
+}

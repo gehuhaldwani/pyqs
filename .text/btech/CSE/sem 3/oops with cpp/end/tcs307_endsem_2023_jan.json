@@ -1,0 +1,334 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/oops with cpp/end/tcs307_endsem_2023_jan.pdf",
+  "sha256": "1ecc82e13147c1763c83ed4bf9be506ed861e51ff86036404bb995e689d5de42",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TCS-307",
+  "subject": "Object Oriented Programming with C++",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A college has a large number of students. You must keep their roll numbers in a suitable data structure. The roll numbers are all positive integers. Create a function that separates even and odd roll numbers. This function places all even roll numbers first, followed by all odd roll numbers."
+      },
+      {
+       "type": "text",
+       "md": "Example :"
+      },
+      {
+       "type": "text",
+       "md": "Students strength = 10"
+      },
+      {
+       "type": "text",
+       "md": "Input = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}"
+      },
+      {
+       "type": "text",
+       "md": "Output = {2, 4, 6, 8, 10, 1, 3, 5, 7, 9}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the importance of namespaces with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define strings. Write a program that will take ten strings and sort them in dictionary order."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a class ‘Student’ with three data members which are name, age and address. The constructor of the class assigns default values to name as"
+      },
+      {
+       "type": "text",
+       "md": "“unknown”, age as ‘0’ and address as “not available”. It has two functions with the same name ‘setInfo’. First function has two parameters for name and age and assigns the same whereas the second function takes has three parameters which are assigned to name, age and address respectively. Print the name, age and address of 10 students. Create appropriate destructor as well."
+      },
+      {
+       "type": "text",
+       "md": "Hint-Use array of objects"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C+ program to overload binary operator * for multiplying two objects using friend function."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is ‘this’ pointer ? Explain with an example."
+        },
+        {
+         "label": "(ii)",
+         "md": "What are dynamic objects ? How can you create them ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Inheritance ? What are the different types of inheritance ? Explain all kinds of inheritance with a proper example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C++ program to design a base class Person (address, phone_no). Derive a class Employee (eno, ename) from Person. Derive a class Manager (designation, department name, basic-salary) from Employee. Write a program to :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Accept all details of ‘n’ managers."
+        },
+        {
+         "label": "(ii)",
+         "md": "Display manager having highest salary."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Diamond problem ? What is the solution for this problem ? Explain your solution with the proper coding example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Polymorphism hierarchy in Object Oriented Programming ? Explain all the types of Polymorphism with suitable examples. Also explain how Ad-hoc Polymorphism works in Polymorphism with suitable code."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain what is Virtual Base Class and the use of Virtual Base Class in Polymorphism with suitable code. What type of problems may occur if we never use Virtual Base Class in our program ? Along with that explain the need of choosing to use virtual destructor instead of the normal destructors in polymorphism."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between compile time and run time binding with proper code and example. Assume a base class “Base containing information of an employee like employee name, employee id and contact number. There is a child class “Child” containing further information of the employee like employee address, department. “Child” class is extending “Base” class and the derived class is also overriding one of the get (String, int, int) method in child class make sure this redefinition will always be called irrespective of the reference pointer of the child class object."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is STL ? Explain what is list, vector and map and explain 3 different functions in each of them. Create a vector, accept 5 numbers from user, insert them one by one into the vector, remove last element from the vector and then print the elements of the vector in reverse order."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an exception and what’s the need of exception handling ? Also explain how exception handling is better compared to if-else statements ? Write a program to demonstrate re-throwing of an exception."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain fstream, ifstream, ofstream classes w.r.t file handling, and also explain any three different modes of opening a file. Write a program to read a file, count the number of words in it, create a new file and write the total words counted in it."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "c9e17e4739943dd3de1c85830b2833ecba01d1b68c76e6591049e2b73ef5216a"
+ }
+}

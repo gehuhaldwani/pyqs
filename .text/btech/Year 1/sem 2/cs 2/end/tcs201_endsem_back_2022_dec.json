@@ -1,0 +1,555 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/cs 2/end/tcs201_endsem_back_2022_dec.pdf",
+  "sha256": "8015b699f41b192e04b6e31d851dae13c1c45302ee0161d01efe40ef36a3f75a",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-201",
+  "subject": "Programming for Problem Solving",
+  "course": "B.Tech",
+  "semester": 2,
+  "title": "Even End Sem Back Paper Examination December 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2022,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All Questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each questions are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2*10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Design a C program to accept N real numbers from the user, compute the average and then store the numbers those are above the average in another array called **aboveAvg** and below average in the array belowAvg. Display the average and content of both the arrays. Write the corresponding algorithm for the same."
+        },
+        {
+         "label": "ii.",
+         "md": "Describe multi-dimensional arrays with an illustration. List the advantages of Arrays in real world applications."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Define an Array. Explain & illustrate the significance of **Row Major Order** method of storage of array elements."
+        },
+        {
+         "label": "ii.",
+         "md": "Implement a C program by accepting an integer through the command line arguments and compute its factorial. Display the computed factorial to the output screen."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to check that inputted string is palindrome or not. (without using string library function)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2*10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Explain the storage of strings in C by emphasizing on the significance of **null character**. Describe the working of **strncmp** and **strncpy** functions with an example."
+        },
+        {
+         "label": "ii.",
+         "md": "Accept a sentence from the user and capitalize the first letter of each of the words of the sentence. Assume the words are separated uniformly by a single space. Implement using a C program. Draw a flowchart for the same."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "\"Usage of dynamic memory allocation by a programmer leads to more efficient usage of memory than a static memory allocation\". Justify the statement with an illustration."
+        },
+        {
+         "label": "ii.",
+         "md": "Design a non-recursive C function that will test whether a pattern string is the prefix of a text string or not. Accept the text string and the pattern string in the calling program and display an appropriate message to the output screen if the pattern is present or not present."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Example:"
+      },
+      {
+       "type": "text",
+       "md": "\"ABC\" is a prefix of \"ABC Company\", but \"AABC\" is not."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to accept name, age and basic salary of 5 employee and calculate the total salary of the employee as-"
+      },
+      {
+       "type": "text",
+       "md": "Total sal =Basic +TA+DA where TA is 15% of Basic Salary, DA is 5% of Basic Salary. Display the information of the employees in the ascending order of their total sal."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2*10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "2.5 x 4 = 10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following terms with an example for each:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "dangling pointer"
+        },
+        {
+         "label": "ii.",
+         "md": "null pointer"
+        },
+        {
+         "label": "iii.",
+         "md": "wild pointer"
+        },
+        {
+         "label": "iv.",
+         "md": "segmentation fault"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "\"Pointers can be used alternatively to the access the arrays\". Justify & demonstrate using a C program."
+        },
+        {
+         "label": "ii.",
+         "md": "Implement a C program to accept numbers using pointers. Design a function Sort that sorts and returns the sorted numbers in descending order using pointers. Display the sorted numbers in the main program."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is dereferencing of pointer variable? Explain how these expression will work assuming that p is a integer pointer and holding address 300-"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "x=*p++"
+        },
+        {
+         "label": "2.",
+         "md": "p=p+2"
+        },
+        {
+         "label": "3.",
+         "md": "x=*(p+2)"
+        },
+        {
+         "label": "4.",
+         "md": "x=++*p"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2*10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Illustrate different ways of declaring a structure. A certain grocery store would like to store ten different categories of items with their quantities and prices. Write a structure declaration for the same in C."
+        },
+        {
+         "label": "ii.",
+         "md": "Design a program in C that numbers each of the lines in a file. Accept N lines from the user and write to a file \"numbered.txt\" by pre-fixing a line number followed by a space to each of sentences of the file."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "For example:"
+      },
+      {
+       "type": "text",
+       "md": "1 First Sentence........"
+      },
+      {
+       "type": "text",
+       "md": "2 Second Sentence .........."
+      },
+      {
+       "type": "text",
+       "md": "3 Third Sentence,................. & so on till"
+      },
+      {
+       "type": "text",
+       "md": ":"
+      },
+      {
+       "type": "text",
+       "md": "N Nth Sentence."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Elaborate on working of files using **fscanf** and **fprintf** functions. Explain with a snippet of C code."
+        },
+        {
+         "label": "ii.",
+         "md": "A Nursery plantation house would like to automate to maintain different saplings breeds based on their name, number of saplings and the price per sapling. Write a C program using appropriate data types to store the details of N saplings. Display the total cost of maintaining the Nursery to the output screen"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Sample Input:"
+      },
+      {
+       "type": "text",
+       "md": "For N=2"
+      },
+      {
+       "type": "text",
+       "md": "Enter the name of the sapling: **Red Rose**"
+      },
+      {
+       "type": "text",
+       "md": "Enter the quantity: 200"
+      },
+      {
+       "type": "text",
+       "md": "Enter the price per sapling: 50"
+      },
+      {
+       "type": "text",
+       "md": "Enter the name of the sapling: **Hibiscus**"
+      },
+      {
+       "type": "text",
+       "md": "Enter the quantity: 100"
+      },
+      {
+       "type": "text",
+       "md": "Enter the price per sapling: 35"
+      },
+      {
+       "type": "text",
+       "md": "Total Cost of maintaining the Nursery (Rs): 13500"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to read records from a file and calculate grade of each student and display it."
+      },
+      {
+       "type": "text",
+       "md": "Grade - A if marks>=75"
+      },
+      {
+       "type": "text",
+       "md": "Grade - B if marks>=60"
+      },
+      {
+       "type": "text",
+       "md": "Grade - C if marks>=50"
+      },
+      {
+       "type": "text",
+       "md": "FAIL if marks>=0"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2*10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Describe the working of **range** function with a sample code illustrating the same. 3M"
+        },
+        {
+         "label": "ii.",
+         "md": "Write a Python code to accept a list of integers from the user and then display the same by sorting it in descending order. 4M"
+        },
+        {
+         "label": "iii.",
+         "md": "List the differences between list and a tuple. 3M"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Dictionary in Python is more flexible data structure that allows storing a pair of items. Support the statement with an example."
+        },
+        {
+         "label": "ii.",
+         "md": "Design a program in Python to accept & store the name of items with their respective quantities to a dictionary. Then eliminate duplicate items from the dictionary and display it to the console. Write the corresponding algorithm for the same."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find Output for the following code-"
+      },
+      {
+       "type": "text",
+       "md": "(Consider the following code for a 16 bit compiler. Ignore the punctuation error, if any and header files)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "[2]"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int main()\n{\n  char str[]={'H','E','L','P','\\0','\\n','M','E','\\0','\\0'};\n  printf(\"%s\\n\",str);\n  printf(\"%d %d\\n\",strlen(str),sizeof(str));\n  return 0;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "ii)",
+         "md": "[4]"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int sum(int);\nint main()\n{\n  printf(\"%d\", sum(146));\n  printf(\"%d\", sum(681));\n  return 0;\n}\nint sum(int n)\n{\n  static int s;\n  while(n!=0)\n  {\n    s=s+n%10;\n    n=n/10;\n  }\n  return sum;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "iii)",
+         "md": "[2]"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int main()\n{\n  enum value={val1=0,val2,val3,val4,val5}var;\n  printf(\"%d\",sizeof(var));\n  return 0;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "iv)",
+         "md": "[2]"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int main()\n{\n  struct emp\n  {\n    char n[20];\n    int age;\n  };\n  struct emp e1={\"Dravid\",23};\n  struct emp e2=e1;\n  if(e1==e2)\n  printf(\"The structure variable are equal \");\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "b4af99eebd0758c186532f5216ab2fa5359cb922639369ec1659c57e4d0bdea9"
+ }
+}

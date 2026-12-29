@@ -1,0 +1,387 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/introduction to ml/end/tbc522_tbd501_endsem_2026_dec_3.pdf",
+  "sha256": "5da24764d40d837612f78d910ed0bc33d9bbbbfd62d646044096bce26bf19cc8",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC 522/ TBD 501",
+  "subject": "Introduction to Machine Learning",
+  "course": "BCA /BCA (AI&DS)",
+  "semester": 5,
+  "title": "End Term (Odd Semester) Regular/Back Examination November 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "dec",
+  "day": 3,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define mean, median, mode, variance, and standard deviation. List the three main types of machine learning with one real-world example of each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between structured and unstructured data, with two examples of each. Explain why data is split into training, validation, and testing sets."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A classifier produces $TP = 50$, $FP = 10$, $FN = 15$, $TN = 125$. Construct the confusion matrix and compute accuracy, precision, recall, and F1-score."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define regression and classification. List two bagging methods and two boosting methods."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Classify the point $(3,4)$ using the KNN algorithm and the following data."
+      },
+      {
+       "type": "table",
+       "head": [
+        "x1",
+        "Y1",
+        "Class"
+       ],
+       "rows": [
+        [
+         "2",
+         "4",
+         "C1"
+        ],
+        [
+         "3",
+         "5",
+         "C1"
+        ],
+        [
+         "4",
+         "4",
+         "C2"
+        ],
+        [
+         "6",
+         "5",
+         "C2"
+        ],
+        [
+         "6",
+         "7",
+         "C2"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A node contains 10 samples (6 Yes, 4 No). The data can be split on one of two attributes:"
+      },
+      {
+       "type": "text",
+       "md": "Attribute A: Left = (4 Yes, 0 No), Right = (2 Yes, 4 No)"
+      },
+      {
+       "type": "text",
+       "md": "Attribute B: Left = (3 Yes, 2 No), Right = (3 Yes, 2 No)"
+      },
+      {
+       "type": "text",
+       "md": "Compute the Gini gain for each attribute and analyze which split the decision tree should choose, and why."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply one iteration of K-Means clustering for the points:"
+      },
+      {
+       "type": "text",
+       "md": "$(2,10), (2,5), (8,4), (5,8), (7,5), (6,4)$"
+      },
+      {
+       "type": "text",
+       "md": "Initial centroids: $C_1 = (2,10)$ and $C_2 = (5,8)$Assign clusters using Euclidean distance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how a dendrogram is constructed and analyzed and also discuss its role in representing and interpreting the results of hierarchical clustering."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply the Apriori algorithm with a minimum support of 50% to the transactions below. Find all frequent item sets, then compute the confidence and lift of the rules $\\{Tea, Sugar\\} \\rightarrow \\{Milk\\}$ and $\\{Biscuit\\} \\rightarrow \\{Milk\\}$. Interpret the lift values."
+      },
+      {
+       "type": "table",
+       "head": [
+        "TID",
+        "Items"
+       ],
+       "rows": [
+        [
+         "T1",
+         "Tea, Sugar, Milk"
+        ],
+        [
+         "T2",
+         "Tea, Sugar"
+        ],
+        [
+         "T3",
+         "Tea, Milk, Biscuit"
+        ],
+        [
+         "T4",
+         "Tea, Sugar, Milk"
+        ],
+        [
+         "T5",
+         "Sugar, Milk, Biscuit"
+        ],
+        [
+         "T6",
+         "Tea, Sugar, Milk, Biscuit"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain k-Fold Cross-Validation and Leave-One-Out Cross-Validation with diagrams."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define hyperparameter, regularization, overfitting, and underfitting."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "5-fold cross-validation gives accuracies of 0.82, 0.85, 0.80, 0.88 and 0.85. Compute the mean, variance and the sample standard deviation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List ML applications in healthcare, finance, agriculture, and education. Define algorithmic bias and explainability."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define agent, environment, state, action, reward, and policy. List the components of a Markov Decision Process."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate whether reinforcement learning or supervised learning is more appropriate for each of the following: robot navigation, spam detection, game playing, and dynamic pricing."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "73ddc6ae9b179773e69eee022f7db4d7a214ed33e8d5a7b8d210ce112f94c304"
+ }
+}

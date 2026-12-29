@@ -1,0 +1,299 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/advanced machine learning/tcs682_endsem_2025_jun.pdf",
+  "sha256": "a36cdbab552203c91963b23d7be6f2011b0952f04160ee6034ebc078d6d0b636",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TCS-682",
+  "subject": "Advanced Machine learning",
+  "course": "B.Tech. CSE",
+  "semester": 6,
+  "title": "End Term (EVEN) Semester Examination June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": null,
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Critically analyze the trade-offs between bias and variance in high-dimensional data. How does regularization affect model complexity in this context?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a dataset with mixed types (categorical and continuous), design a machine learning pipeline that includes preprocessing, model evaluation, and hyperparameter tuning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the implications of model interpretability in high-stakes ML applications. Propose methods to improve interpretability without sacrificing performance."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the backpropagation algorithm for a multi-layer neural network using sigmoid activations. What are the numerical issues involved?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain vanishing and exploding gradient problems in RNNs and evaluate how architectures like LSTM and GRU address them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design and explain a hybrid model that combines CNN and RNN for processing visual sequences (e.g., video captioning or gesture recognition)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare the performance and architectural choices of object detection models: YOLOv5 vs. Faster R-CNN. Provide mathematical intuition for performance differences."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an end-to-end image captioning system using CNN + RNN + Attention mechanism. Explain the role of each component and possible failure points."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "GANs are known to suffer from mode collapse. Explain this problem with examples, and critically evaluate methods like Wasserstein GAN that attempt to mitigate it."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How does fine-tuning differ from feature extraction in transfer learning? Discuss scenarios where one is preferred over the other."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a pre-trained DenseNet model, describe the steps to adapt it for a binary medical image classification task with a limited dataset."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a deep learning model using PyTorch for text classification using Doc2Vec embeddings. Justify your design choices at each step."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that Q-learning converges under certain conditions. What are the assumptions required, and what happens if they are violated?."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare Policy Gradient methods with Value-based methods in terms of stability, convergence, and sample efficiency."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the architecture and working of Deep Q-Network (DQN) and its improvements over traditional methods."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "a470615b44898cf6abc788bbca0f2a96b2a4b7f032c6e43e56925a226d59ebd3"
+ }
+}

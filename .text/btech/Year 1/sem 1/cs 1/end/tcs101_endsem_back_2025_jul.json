@@ -1,0 +1,520 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/end/tcs101_endsem_back_2025_jul.pdf",
+  "sha256": "bb1f65ab086927bf086d3a422cb673e69ff0ac709220403cbdf721181ee75026",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamentals of computers and introduction to programming",
+  "course": "B.Tech.",
+  "semester": 1,
+  "title": "Back End (Odd) Semester Examination July 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2025,
+  "month": "jul",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the characteristics of general-purpose computers? Imagine you need to purchase a general-purpose computer for a small business that involves light computing tasks. What specifications would you prioritize to ensure cost-effectiveness and functionality? Provide suitable reasons for your choices."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a computer network and explain its key components, which help facilitate communication and data transfer. Additionally, explain the characteristics and applications of networks based on local, metropolitan, and wide-area coverage, providing examples for each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an algorithm and draw a flowchart to calculate sum of following series:"
+      },
+      {
+       "type": "text",
+       "md": "$1-2^2/2!+3^3/3!-4^4/4!+......n^n/n!$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Operator precedence and Operator Associativity"
+        },
+        {
+         "label": "2.",
+         "md": "Performance comparison between pre and post increment/decrement operators"
+        },
+        {
+         "label": "3.",
+         "md": "Compiler and Interpreter"
+        },
+        {
+         "label": "4.",
+         "md": "C tokens and identifiers"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2",
+      "CO3",
+      "CO4",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the Output of given code snippet:"
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    int a = 3, b = 7, c = 5;\n    printf(\"%d %d %d\",\n        (a > b) ? (a > c ? a : c) : (b > c ? b : c),\n        (a < b) ? (a < c ? a : c) : (b < c ? b : c),\n        (a == b) ? (b == c ? a : b) : (c == a ? c : a));\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    int i, j;\n    for (i = 0; i < 3; i++) {\n        for (j = 0; j < 3; j++) {\n            if (i == j) {\n                break;\n            }\n            printf(\"%d%d \", i, j);\n        }\n    }\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main()\n{\n    unsigned int x = 8;\n    int result = x << 2;\n    printf(\"%d \", result);\n    result = x >> 1;\n    printf(\"%d\", result);\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iv)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nvoid func() {\n    static int x;\n    printf(\"%d \", x);\n    x++;\n}\n\nint main() {\n    func();\n    func();\n    func();\n    return 0;\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare a compiler and an interpreter, outlining the stages involved in each process. Describe the roles of source code and object code in the program development lifecycle. Also, contrast syntax errors and logical errors, providing examples of each and examining their effects on program execution."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Differentiate between entry-controlled loops and exit-controlled loops. Illustrate with examples when each type of loop is most appropriate for use in programming"
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a C program to draw following pattern"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "    *\n   ***\n  *****\n *******\n*********"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Illustrate the concept of short-circuit evaluation in C, describing how it works with the logical operators && and ||. Give suitable example also.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a C program to print the binary equivalent of a decimal number entered by the user",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart and write a C program to generate the water bill charges by the municipal authority as follows:"
+      },
+      {
+       "type": "text",
+       "md": "Base price of water consumption per month is charged at 35 paisa per liter."
+      },
+      {
+       "type": "text",
+       "md": "There will be surcharge on consumption of water as per below rules:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Water consumption up to 400 liters has no surcharge."
+        },
+        {
+         "label": "ii)",
+         "md": "Water consumption greater than 400 liters up to 800 liters has a surcharge of 10 paisa per liter."
+        },
+        {
+         "label": "iii)",
+         "md": "Water consumption greater than 800 liters has a surcharge of 18 paisa per liter."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "An additional amount of 5 % GST is added to final bill."
+      },
+      {
+       "type": "text",
+       "md": "**Example:**"
+      },
+      {
+       "type": "text",
+       "md": "Input: Water consumption = 1000 liters"
+      },
+      {
+       "type": "text",
+       "md": "Per Liter Cost: 35 paisa"
+      },
+      {
+       "type": "text",
+       "md": "Base Charge = 1000 liters × 35 paisa = 35000 paisa (Rs. 350)"
+      },
+      {
+       "type": "text",
+       "md": "For Surcharge:"
+      },
+      {
+       "type": "text",
+       "md": "For 0–400 liters: No surcharge."
+      },
+      {
+       "type": "text",
+       "md": "For 401–800 liters: (800 - 400) liters × 10 paisa = 4000 paisa (Rs. 40)"
+      },
+      {
+       "type": "text",
+       "md": "For 801–1000 liters: (1000 - 800) liters × 18 paisa = 3600 paisa (Rs. 36)"
+      },
+      {
+       "type": "text",
+       "md": "Total Surcharge = 4000 + 3600 = 7600 paisa (Rs. 76)"
+      },
+      {
+       "type": "text",
+       "md": "Total Bill (Before GST) = Base Charge + Surcharge = 35000 + 7600 = 42600 paisa (Rs. 426)"
+      },
+      {
+       "type": "text",
+       "md": "GST (5%) = 42600 × 5% = 2130 paisa (Rs. 21.30)"
+      },
+      {
+       "type": "text",
+       "md": "Final Bill = Total Bill + GST = 42600 + 2130 = 44730 paisa (Rs. 447.30)"
+      },
+      {
+       "type": "text",
+       "md": "Output: Final Bill = Rs. 447.30"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of a single-dimensional array in C, and demonstrate with an example how to declare, initialize, and access elements within the array. What is the significance of **segmentation faults and bound checking** when working with arrays in C? Does C provide automatic bound checking mechanism?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a menu-driven C program to perform sorting, searching (with user input for the number to be searched), and reversing of an array using separate functions for each operation, with repeated menu options until the user chooses to exit."
+      },
+      {
+       "type": "text",
+       "md": "**Sample Menu:**"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Sort the Array"
+        },
+        {
+         "label": "2.",
+         "md": "Search an Element"
+        },
+        {
+         "label": "3.",
+         "md": "Reverse the Array"
+        },
+        {
+         "label": "4.",
+         "md": "Exit"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Enter your choice:"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a flowchart and write a C program to find the second smallest and second largest elements in a given one-dimensional array. Ensure that your program handles cases where there are fewer than two elements in the array."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Call by Value and Call by Reference"
+        },
+        {
+         "label": "2.",
+         "md": "Actual arguments and Formal Arguments"
+        },
+        {
+         "label": "3.",
+         "md": "Function Prototype declaration and Function definition"
+        },
+        {
+         "label": "4.",
+         "md": "Static and External Storage class"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the memory layout of a C program, detailing where variables of different types (local, global, static, dynamic) are stored, and include a neat and clean diagram to represent the different memory areas."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to determine whether the inputted number is a Armstrong number or not using recursion."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "7e2680c01ee11ad4e4eeb3eda36bf8ca04f84bb0f22a670788cc0132eeb0b783"
+ }
+}

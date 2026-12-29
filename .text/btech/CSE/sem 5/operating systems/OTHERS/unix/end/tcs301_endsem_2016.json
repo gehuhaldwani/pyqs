@@ -1,0 +1,314 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/operating systems/OTHERS/unix/end/tcs301_endsem_2016.pdf",
+  "sha256": "32885c67fccf8f342866871f5cf42dd7572d0a0193a25df57c2e53bcdea1af7b",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-301",
+  "subject": "UNIX and Shell Programming",
+  "course": "(B.Tech CSE)",
+  "semester": 3,
+  "title": "End Semester Examination, 2016-2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2016,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are **twenty**."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Distinguish between Shell and Kernel? Give and Explain UNIX architecture with the help of suitable neat and clean diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe \"HOME variable and Parent-Child relationship\". Also explain absolute and relative pathnames using appropriate examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are system calls? Explain Virtual machine with suitable diagram. Also give some advantages of virtual machine."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Compressing? What is Archiving? Explain the term \"Compressing and archiving together\". Use appropriate commands and examples in support of your answer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "How can you assign the permissions to any file or directory? Explain both relative and absolute way of assigning permissions. Also show how can you set the user mask and change the ownership of a file."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Vi-editor? Explain various modes of Vi-editor. Also mention some commands for each mode of Vi-editor."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Shell's Interpretive Cycle? Give its proper steps. Explain these steps on a particular command example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a shell script to check whether a file exist or not. If exists then check whether the file has read, write & execute permissions for the current user of the file?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give the significance, syntax and examples of following commands:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "case conditional",
+         "marks": 3
+        },
+        {
+         "label": "ii.",
+         "md": "set and shift",
+         "marks": 4
+        },
+        {
+         "label": "iii.",
+         "md": "expr",
+         "marks": 3
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Process? What is Process Creation? State different types of processes such as: system Process, Zombie process & orphan process."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "How does sort command work? Explain. Also explain the working of grep (-e and -f) command."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the significance of sed command? Explain its selection criteria & action using suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is root? What is the role of System Administrator? Also state various powers of super-user."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand from the /etc/passwd, /etc/shadow and /etc/fstab files? Explain in brief."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Answer the followings:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Mounting and Unmounting",
+         "marks": 5
+        },
+        {
+         "label": "ii.",
+         "md": "Booting and shutdown",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "5e738c3fe7a8c9c3e640e122c18153d825c62f117da6a7f5ef8570049945fdb9"
+ }
+}

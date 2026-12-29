@@ -1,0 +1,422 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/design and analysis of algorithms/end/OLD/tcs502_endsem_2017.pdf",
+  "sha256": "c449dc98c7751ba73c18276aaf77171570fe558816289828765f4a78a4d66db6",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS/TIT-502",
+  "subject": "Design and Analysis of Algorithm",
+  "course": "B. Tech. (CS & IT)",
+  "semester": 5,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains *five* questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are **twenty**."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by algorithms ? Explain the procedure to derive order of growth of recursive and non-recursive algorithms."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write any in-place and stable algorithm to sort an array in non-increasing order."
+        },
+        {
+         "label": "(ii)",
+         "md": "Analyze the time complexity of the following piece of code :"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "Code( )\n{ i = 1, s = 1\nWhile (s < = n)\n{\nI ++ ;\ns = s + i;\nprintf(\"time complexity\");\n}}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the optimal sequence of multiplying the following array of matrices :"
+      },
+      {
+       "type": "math",
+       "tex": "\\mathrm{A} = (4 * 5 * 8 * 2 * 3)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the algorithm of Merge sort and analyze its order of growth."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Sort the following array with heap sort (show all steps) :"
+      },
+      {
+       "type": "text",
+       "md": "8, 9, 3, 5, 4, 1, 7, 10, 15, 13, 18, 11"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the algorithm of quick sort. Write its recurrence relation equation of all cases."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following assignment problem using branch and bound technique :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Job 1",
+        "Job 2",
+        "Job 3",
+        "Job 4"
+       ],
+       "rows": [
+        [
+         "A",
+         "9",
+         "2",
+         "7",
+         "8"
+        ],
+        [
+         "B",
+         "6",
+         "4",
+         "3",
+         "7"
+        ],
+        [
+         "C",
+         "5",
+         "8",
+         "1",
+         "8"
+        ],
+        [
+         "D",
+         "7",
+         "6",
+         "9",
+         "4"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Solve the following subset-sum problem using backtracking :\nSet $\\mathrm{S} = \\{1, 4, 6, 8, 9, 10\\}$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Sum $\\mathrm{X} = 19$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Solve the following 0—1 knapsack problem using dynamic programming :\nCapacity $\\mathrm{M} = 12$"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Item",
+        "Value",
+        "Weight"
+       ],
+       "rows": [
+        [
+         "1",
+         "14",
+         "2"
+        ],
+        [
+         "2",
+         "33",
+         "3"
+        ],
+        [
+         "3",
+         "20",
+         "2"
+        ],
+        [
+         "4",
+         "18",
+         "3"
+        ],
+        [
+         "5",
+         "12",
+         "4"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the algorithm of counting sort and apply on the following array :"
+      },
+      {
+       "type": "text",
+       "md": "0, 1, 0, 2, 2, 0, 4, 0, 3, 3, 0, 4, 0, 5, 0, 1"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by the term graph ? Name the representation techniques of graph. Write the algorithm of BFS and DFS."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the correctness of Bellman-Ford algorithm of negative weighted cycle graph."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Floyd-Warshall algorithm on the following graph :"
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        390,
+        271,
+        693,
+        757
+       ],
+       "alt": "weighted graph with 5 vertices",
+       "image": "tcs502_endsem_2017-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss on the terms P, NP, NP-hard and NP-complete class in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the tractable and intractable problems with respect to polynomial and non-deterministic polynomial problems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the vertex cover and set covering problem for the following graph :"
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        148,
+        225,
+        441,
+        816
+       ],
+       "alt": "undirected graph with vertices labeled a through g",
+       "image": "tcs502_endsem_2017-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "d6a177cb923400f6d41110ad4004f6a8f8df2a2a3d5ac2228af4d84f740b51e8"
+ }
+}

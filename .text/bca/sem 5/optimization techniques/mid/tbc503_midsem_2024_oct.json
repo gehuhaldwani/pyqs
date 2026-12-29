@@ -1,0 +1,435 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/optimization techniques/mid/tbc503_midsem_2024_oct.pdf",
+  "sha256": "8f5a1d44b739cac55da9b771d63d6c50c5da716a398a7e46792f4b93fb6b41ab",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-503",
+  "subject": "Optimization Techniques",
+  "course": "BCA",
+  "semester": null,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by optimization techniques. Describe various features of operation research."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss limitations and advantages of operation research."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss two real life problems that can be solved using optimizationtechniques explaining their mathematical modelling."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the mathematical formulation of transportation problem."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Use the graphical method to solve the following LP problem."
+      },
+      {
+       "type": "math",
+       "tex": "\\text{Maximize } Z = 4x_1 + 3x_2"
+      },
+      {
+       "type": "text",
+       "md": "Subject to the constraints"
+      },
+      {
+       "type": "math",
+       "tex": "x_1 + x_2 \\le 10"
+      },
+      {
+       "type": "math",
+       "tex": "3x_1 + 4x_2 \\ge 24"
+      },
+      {
+       "type": "math",
+       "tex": "x_2 \\le 5"
+      },
+      {
+       "type": "math",
+       "tex": "x_1, x_2 \\ge 0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use the graphical method to solve the following LP problem."
+      },
+      {
+       "type": "math",
+       "tex": "\\text{Minimize } Z = 2x_1 - x_2"
+      },
+      {
+       "type": "text",
+       "md": "Subject to the constraints"
+      },
+      {
+       "type": "math",
+       "tex": "x_1 - x_2 \\ge 0"
+      },
+      {
+       "type": "math",
+       "tex": "x_1 \\ge 3"
+      },
+      {
+       "type": "math",
+       "tex": "x_2 \\ge 5"
+      },
+      {
+       "type": "math",
+       "tex": "x_1, x_2 \\ge 0"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following LPP using simplex method:"
+      },
+      {
+       "type": "math",
+       "tex": "\\text{Maximize } Z = 3x_1 + 2x_2"
+      },
+      {
+       "type": "text",
+       "md": "Subject to the constraints"
+      },
+      {
+       "type": "math",
+       "tex": "x_1 + x_2 \\le 4"
+      },
+      {
+       "type": "math",
+       "tex": "x_1 - x_2 \\le 2"
+      },
+      {
+       "type": "math",
+       "tex": "x_1, x_2 \\ge 0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A travelling salesman has to visit 5 cities. He wishes to start from a particular city, visit each city once and then return to his starting point. The travelling cost of each city from a particular city is given below in the matrix. Find the route for the salesman that minimizes the total cost."
+      },
+      {
+       "type": "table",
+       "head": [
+        "City",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+       ],
+       "rows": [
+        [
+         "A",
+         "$\\infty$",
+         "2",
+         "5",
+         "7",
+         "1"
+        ],
+        [
+         "B",
+         "6",
+         "$\\infty$",
+         "3",
+         "8",
+         "2"
+        ],
+        [
+         "C",
+         "8",
+         "7",
+         "$\\infty$",
+         "4",
+         "7"
+        ],
+        [
+         "D",
+         "12",
+         "4",
+         "6",
+         "$\\infty$",
+         "5"
+        ],
+        [
+         "E",
+         "1",
+         "3",
+         "2",
+         "8",
+         "$\\infty$"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find initial basic feasible solution of the following transportation problem using Vogel's approximation method."
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "",
+        "Warehouse: W1",
+        "Warehouse: W2",
+        "Warehouse: W3",
+        "Warehouse: Supply"
+       ],
+       "rows": [
+        [
+         "Plant",
+         "F1",
+         "25",
+         "17",
+         "25",
+         "300"
+        ],
+        [
+         "Plant",
+         "F2",
+         "15",
+         "10",
+         "18",
+         "500"
+        ],
+        [
+         "Demand",
+         "",
+         "300",
+         "300",
+         "500",
+         ""
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following assignment problem. Cost of assigning different jobs to different machines are given below:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "",
+        "Machines: M1",
+        "Machines: M2",
+        "Machines: M3",
+        "Machines: M4"
+       ],
+       "rows": [
+        [
+         "Jobs",
+         "A",
+         "8",
+         "26",
+         "17",
+         "11"
+        ],
+        [
+         "Jobs",
+         "B",
+         "13",
+         "28",
+         "4",
+         "26"
+        ],
+        [
+         "Jobs",
+         "C",
+         "38",
+         "19",
+         "18",
+         "15"
+        ],
+        [
+         "Jobs",
+         "D",
+         "19",
+         "26",
+         "24",
+         "10"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "b3a5dc86b3a487d87925e9bc1e5d25d6033daf2cd678bfadec0e283a79d1c18d"
+ }
+}

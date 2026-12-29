@@ -1,0 +1,334 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/operating system/mid/tbc204_midsem_2023_apr.pdf",
+  "sha256": "f767218fe59bf6bb256b6bb51a5dfda9391d9d7e4956265a155a74458720f7f4",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-204/TBI-204",
+  "subject": "Operating System",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an Operating System ? Explain in detail the different services provided by the Operating System."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following scenario of processes in a system :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival Time",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "6",
+         "6"
+        ],
+        [
+         "P2",
+         "2",
+         "2"
+        ],
+        [
+         "P3",
+         "8",
+         "8"
+        ],
+        [
+         "P4",
+         "3",
+         "3"
+        ],
+        [
+         "P5",
+         "4",
+         "4"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Draw a Gantt chart for the execution of the processes, showing their start time and end time using FCFS algorithm. Calculate turnaround time, and waiting time for each process, and average turnaround time, and average waiting time for the system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the main advantage of the layered approach to system design ? What are the disadvantages of the layered approach ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following scenario of processes in a system with processes P1, P2, P3, P4 with arrival and execution time as follows :"
+      },
+      {
+       "type": "math",
+       "tex": "(0, 8), (2, 5), (3, 12), (3, 10)."
+      },
+      {
+       "type": "text",
+       "md": "Draw a Gantt chart for the execution of the processes, showing their start time and end time using Preemptive SJF algorithm. Calculate turnaround time, normalized turnaround time, and waiting time for each process, and average turnaround time, average normalized turnaround and average waiting time for the system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the essential properties of the following types of Operating System :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Parallel"
+        },
+        {
+         "label": "(ii)",
+         "md": "Multiprogramming"
+        },
+        {
+         "label": "(iii)",
+         "md": "Time Sharing"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the actions taken by kernel to context-switch between processes."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Batch Operating system"
+        },
+        {
+         "label": "(ii)",
+         "md": "System calls"
+        },
+        {
+         "label": "(iii)",
+         "md": "Real time system"
+        },
+        {
+         "label": "(iv)",
+         "md": "Network Operating system"
+        },
+        {
+         "label": "(v)",
+         "md": "System Boot"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by a process ? Explain the different states a process can be with a neat diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Why is it important for the scheduler to distinguish I/O bound programs from CPU bound programs ? Briefly explain the various scheduling criteria for CPU scheduling."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Round Robin Scheduling algorithm in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "672731e7dcf628d62a11cd9fa2899651633df7cb8e7351cd1ac765d9f3b537cc"
+ }
+}

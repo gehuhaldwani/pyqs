@@ -1,0 +1,335 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/image processing and computer vision/mid/tcs691_midsem_2023_apr.pdf",
+  "sha256": "3266e77fd47178ba2eaeeec49edb1855eb9435b0f111cafa6a2457ca5cb70123",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-691",
+  "subject": "Image Processing and Computer Vision",
+  "course": "B. TECH. (CSE)",
+  "semester": 6,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Pixel ? Give detailed description of benefit and relationship of pixel in image processing. Explain the relationship of pixel with CCD array."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the fundamental steps in Digital Image Processing and the components of the Digital Image Processing system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a grey scale image on paper whose physical dimension in $2.5 \\text{ inch} \\times 2.5 \\text{ inch}$, scanned at the rate of 150 dpi. Then calculate (i) How many bits are required to represent the image, (ii) How much time is required to transmit the image if the modem is 28 kbps, (iii) Estimate these two values if it were a binary image."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short note on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Low Level Vision, Mid Level Vision and High Level Vision"
+        },
+        {
+         "label": "(ii)",
+         "md": "Some libraries in python used in image processing."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply histogram stretching transformation on $8 \\times 8$, eight grey level grey image, the grey-level distribution of which is given as :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Grey Level ($r_k$)",
+        "No. of pixel ($n_k$)"
+       ],
+       "rows": [
+        [
+         "0",
+         "0"
+        ],
+        [
+         "1",
+         "1"
+        ],
+        [
+         "2",
+         "5"
+        ],
+        [
+         "3",
+         "20"
+        ],
+        [
+         "4",
+         "19"
+        ],
+        [
+         "5",
+         "14"
+        ],
+        [
+         "6",
+         "5"
+        ],
+        [
+         "7",
+         "0"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Edge Detection ? Explain its importance in Image Processing."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that the continuous intensity value in an image have the PDF Function :"
+      },
+      {
+       "type": "math",
+       "tex": "p_r(r) = \\begin{cases} \\frac{2r}{(L-1)^2}, & \\text{for } 0 \\le r \\le L-1 \\\\ 0, & \\text{otherwise} \\end{cases}"
+      },
+      {
+       "type": "text",
+       "md": "Then calculate $p_s(s)$ for the above given function."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the $p_s(s)$ for the given continuous valued image using image histogram equalization process."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform histogram equalization for the following image :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "1",
+         "2",
+         "3",
+         "4"
+        ],
+        [
+         "5",
+         "5",
+         "6",
+         "6"
+        ],
+        [
+         "6",
+         "7",
+         "6",
+         "6"
+        ],
+        [
+         "6",
+         "7",
+         "2",
+         "3"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain the model of Image degradation or restoration."
+        },
+        {
+         "label": "(ii)",
+         "md": "Why is image enhancement process so important for any automated decision-making system. List out the mathematical function for available linear image transformation method."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q4b: mentions a figure but none was marked"
+  ],
+  "digest": "921c1163d7f36d2866397c36ebd4135cbb049d7b5318ce203c2eb17fe5231d26"
+ }
+}

@@ -1,0 +1,366 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/end/tcs402_endsem_2024_jun_20.pdf",
+  "sha256": "60828370ab02848deb2d361cbd2d79c91fbfd12e8979b57d94a4e4f6a77fb06d",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-402",
+  "subject": "Finite Automata and Formal Languages",
+  "course": "B.Tech",
+  "semester": 4,
+  "title": "End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": 20,
+  "set": null,
+  "time": "3 Hour’s",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10 X 2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the given DFA shown below."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        328,
+        124,
+        440,
+        507
+       ],
+       "alt": "state diagram of a DFA",
+       "image": "tcs402_endsem_2024_jun_20-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following NFA with epsilon moves to DFA:"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        455,
+        351,
+        556,
+        699
+       ],
+       "alt": "state diagram of an NFA with epsilon moves",
+       "image": "tcs402_endsem_2024_jun_20-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct DFA equivalent to the NFA $\\{\\{\\text{P,Q,R,S}\\},\\{0,1\\},\\pounds,\\text{P},\\{\\text{P,Q}\\}\\}$, where the transition function given by the following table:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "States",
+        "0",
+        "1"
+       ],
+       "rows": [
+        [
+         "P",
+         "Q,S",
+         "Q"
+        ],
+        [
+         "Q",
+         "R",
+         "Q,S"
+        ],
+        [
+         "R",
+         "S",
+         "S"
+        ],
+        [
+         "S",
+         "Q",
+         "P"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10 X 2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the following language $L = \\{a^n b^n : n>=0\\}$ is not a regular language."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a Moore or Mealy machine that generates output ‘YES’ when accepts a set of strings from $(0+1)^*$ terminating in last two same symbols."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove Arden’s theorem. Also write Regular Expression for the given DFA."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        768,
+        326,
+        926,
+        709
+       ],
+       "alt": "state diagram of a DFA",
+       "image": "tcs402_endsem_2024_jun_20-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10 X 2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following grammar to Chomsky Normal Form (CNF) and in Greibach normal form (GNF)"
+      },
+      {
+       "type": "text",
+       "md": "$S \\rightarrow aSa|bSb|a|b|aa|bb$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Check whether the grammar is ambiguous or not."
+      },
+      {
+       "type": "text",
+       "md": "$R \\rightarrow R+R/RR/R^*/a/b/c.$"
+      },
+      {
+       "type": "text",
+       "md": "Obtain the string $w=a+b^*c$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct 2stack PDA for the language $L = \\{a^n b^n c^n d^n, n>=1\\}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10 X 2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly explain the instantaneous Description of PDA. Convert the grammar $S\\text{->} aAA$, $A\\text{->}a|aS|bS$ to a PDA that accepts the same language by empty stack."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the production shown below –"
+      },
+      {
+       "type": "text",
+       "md": "$S \\rightarrow aSbS | bSaS | \\varepsilon$"
+      },
+      {
+       "type": "text",
+       "md": "Convert the give ambiguous grammar into unambiguous grammar"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain in detail about the Turing Church’s Thesis and Recursively Enumerable Languages."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10 X 2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct Turing Machine for the language $L = \\{a^n b^n c^n, n>=1\\}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on following."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Turing Machine as Computer of Integer Functions"
+        },
+        {
+         "label": "-",
+         "md": "Universal Turing Machine"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain in detail about ...."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Halting Problem and Post-Correspondence problem."
+        },
+        {
+         "label": "-",
+         "md": "Recursive and recursively enumerable languages in detail"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "52754d4ad6f1c3fb8ff5a56726aa4565f20127cb84a1404a0dca2ab2e6924154"
+ }
+}

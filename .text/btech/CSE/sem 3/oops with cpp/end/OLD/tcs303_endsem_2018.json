@@ -1,0 +1,583 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/oops with cpp/end/OLD/tcs303_endsem_2018.pdf",
+  "sha256": "ea91474e4899864ae0af08f47f1a9d7124be50ef2f6f64fc0ced13aa0b9449c9",
+  "pages": 10
+ },
+ "paper": {
+  "code": "TCS/TIT-303",
+  "subject": "OOPs USING C++",
+  "course": "B. TECH.",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Each question has three Parts (a), (b) and (c). Attempt any two Parts of each question.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What will be output of the following code ? Give reason to justify your answer."
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<iostream>\nusing namespace std;\n#define x 5+2 int main ()\n{\n    int i;\n    i = x*x*x;\n    cout <<i;\n    return 0;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "What will be output of the following code ? Give reason to justify your answer."
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main ()\n{\n    int a = 8;\n    cout <<(a>>3);\n    return 0;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(iii)",
+         "md": "What will be output of the following code ? Give reason to justify your answer."
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main ()\n{\n    char * p;\n    cout << size of (*p);\n    cout <<size of (p);\n    return 0;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(iv)",
+         "md": "What will be output of the following code ? Give reason to justify your answer."
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "class Test\n{\n    static int a;\n};\nint main ()\n{\n    Test t1;\n    cout <<sizeof (t1);\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(v)",
+         "md": "What will be output of the following code ? Give reason to Justify your answer."
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main ()\n{\n    int a [5] = {10, 20, 30, 40, 50};\n    cout <<a [3];\n    cout <<3 [a];\n    return 0;\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write any five new operators introduced in C++ with their meanings.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain \"using namespace std\" with suitable example.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "How does OOP overcome the shortcomings of traditional programming approaches ?",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Difference between Static memory allocation and Dynamic memory allocation with example.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What will the order of the constructor invocation of the following code :",
+         "marks": 2
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "class date\n{\n};\nclass time\n{\n};\nclass train\n{\ndate ddate;\ntime dtime;\n};\nvoid main ()\n{\ndata d1;\ntime t1;\ntrain tr1;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "How are the following two statement different ?",
+         "marks": 2
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "Date D2 = D1;\nD2 = D1;"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(iii)",
+         "md": "Reusability of classess is one of the major properties of OOPs. How is it implemented in C++ ?",
+         "marks": 2
+        },
+        {
+         "label": "(iv)",
+         "md": "What is the significance of access specifier in a class ?",
+         "marks": 2
+        },
+        {
+         "label": "(v)",
+         "md": "Why can't we pass an object by value to a copy constructor ?",
+         "marks": 2
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Imagine a tollbooth at a bridge. Cars passing by the booth are expected to pay a ₹ 50 toll. Mostly they do, but sometimes a car goes by without paying. The tollbooth keeps track of the number of cars that have gone by, and of the total amount of money collected."
+      },
+      {
+       "type": "text",
+       "md": "Model this tollbooth with a class called TollBooth. The two data items are a type unsigned int to hold the total number of cars, and a type double to hold the total amount of money collected. A constructor initializes both of these to 0. A member function called paying Car () increments the car total and adds 50 to the cash total. Another function, called nopayCar (), increments the car total but adds nothing to the cash total. Finally, a member function called display() which displays the total number of cars and total money collected. Use static data member/static member function if required."
+      },
+      {
+       "type": "text",
+       "md": "Create a menu drive program for the above scenario."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Paying Car"
+        },
+        {
+         "label": "(ii)",
+         "md": "Non Paying Car"
+        },
+        {
+         "label": "(iii)",
+         "md": "Display"
+        },
+        {
+         "label": "(iv)",
+         "md": "Exit"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Constructor and Destructor. Also write a program to overload constructor."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 6,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Discuss all the three cases of friend function.",
+         "marks": 5
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Case 1 : When friend function is friend of two classes."
+      },
+      {
+       "type": "text",
+       "md": "Case 2 : When friend function is member of one class and friend of another class."
+      },
+      {
+       "type": "text",
+       "md": "Case 3 : Friend class"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Write a program to swap the private data members of two different classes.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a class Location with data members Longitude and Latitude."
+      },
+      {
+       "type": "text",
+       "md": "Write a C++ program to overload the following operators using member functions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": ">>operator : to input the data members"
+        },
+        {
+         "label": "(ii)",
+         "md": "<< operator : to display the data members"
+        },
+        {
+         "label": "(iii)",
+         "md": "++ operator : to increment the location"
+        },
+        {
+         "label": "(iv)",
+         "md": "-- operator : to decrement the location"
+        },
+        {
+         "label": "(v)",
+         "md": "- operator : to find the difference between two locations."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the rules to overload operators through member function and through friend function ? Also list the operator which we cannot overload through member function and through friend function ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 7,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 7,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the Diamond problem and give possible solution with program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 8,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define pure virtual functions. Create a base class called Shape. Use this class to store two double type values that could be used to compute the area of figure. Derive two specific classes called Triangle and Rectangle from the base class Shape. Add to the base class, a member function get_data () to initialize base class data members and another member function display_area () to compute and display and compute the area of figures. Make display_area () as a virtual function and redefined this function in the derived classes to suit their requirements."
+      },
+      {
+       "type": "text",
+       "md": "Using these three classes, design a program that will accept dimensions of a triangle or a rectangle interactively, and display the area."
+      },
+      {
+       "type": "text",
+       "md": "Remember the two values given as input will be treated as lengths of two sides in the case of rectangles, and as base and height in the case of triangles, and used as follows :"
+      },
+      {
+       "type": "text",
+       "md": "Area of rectangle $= x*y$"
+      },
+      {
+       "type": "text",
+       "md": "Area of triangle $= 1/2*x*y$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 9,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the importance of using inline function ? Explain with example.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain the importance of this pointer with programming example.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 9,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 9,
+     "body": [
+      {
+       "type": "text",
+       "md": "Attempt any five questions :"
+      },
+      {
+       "type": "text",
+       "md": "State what will happen in the following situations :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "An exception is thrown outside of try block;"
+        },
+        {
+         "label": "(ii)",
+         "md": "No catch handler matches the type of exception thrown."
+        },
+        {
+         "label": "(iii)",
+         "md": "Several handlers match the type of exception thrown."
+        },
+        {
+         "label": "(iv)",
+         "md": "A catch handler throws an exception."
+        },
+        {
+         "label": "(v)",
+         "md": "A function throws an exception of type not specified in the specification list."
+        },
+        {
+         "label": "(vi)",
+         "md": "catch (....) is the first cluster of catch handler."
+        },
+        {
+         "label": "(vii)",
+         "md": "Placing throw () in a function header line."
+        },
+        {
+         "label": "(viii)",
+         "md": "An exception rethrown within a catch block."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 10,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assuming that a text file named FIRST.TXT contains some text written into it, write a function named vowelwords(), that reads the file FIRST. TXT and creates a new file named SECOND. TXT, to contain only those words from the file FIRST.TXT which start with a lowercase vowel (i. e., with 'a', 'e', 'i'. 'o', 'u')."
+      },
+      {
+       "type": "text",
+       "md": "For example, if the file FIRST.TXT contains"
+      },
+      {
+       "type": "text",
+       "md": "Carry umbrella and overcoat when it rains"
+      },
+      {
+       "type": "text",
+       "md": "Then the file SECOND.TXT shall contain"
+      },
+      {
+       "type": "text",
+       "md": "umbreall and overcoat it."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 10,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is STL ? How is it different from the C++ standard library ? Why is it gaining importance among the programmers ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "4d90f26069d05e36510a7800204d5351ff3074405a8ed234275e443d8c02f67c"
+ }
+}

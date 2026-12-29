@@ -1,0 +1,834 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/cbnst/end/OLD/tcs401_endsem_2014.pdf",
+  "sha256": "efbd4733de3632f326b17ade6ac5773125aa6a0b87389dc853d8909e6abc4c02",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TCS-401",
+  "subject": "Computer Based Numerical and Statistical Techniques",
+  "course": "B. Tech. (CS)",
+  "semester": 4,
+  "title": "End Semester EXAMINATION, 2014",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2014,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours ]",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains two Sections : Section A (Part I and II) and Section B.",
+  "Answer all questions in Section A (Part I) briefly in not more than 50 words. Each question carries 2 marks.",
+  "Answer any four questions from Section A (Part II). Each question carries 6 marks.",
+  "Answer any four questions from Section B. Each question carries 14 marks."
+ ],
+ "sections": [
+  {
+   "label": "A (Part—I)",
+   "title": null,
+   "printedMarks": "2 each",
+   "body": [],
+   "heading": "Section A: Part—I"
+  },
+  {
+   "label": "A (Part—II)",
+   "title": null,
+   "printedMarks": "6 each",
+   "body": [],
+   "heading": "Section A: Part—II"
+  },
+  {
+   "label": "B",
+   "title": null,
+   "printedMarks": "14 (7+7) each",
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any four questions."
+    }
+   ],
+   "attempt": 4
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A (Part—I)",
+   "parts": [
+    {
+     "no": "i",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $\\frac{dy}{dx}=-y$, $y(0)=1$, then by Euler’s method find the value of $y(0.2)$ taking $h=0.1$."
+      }
+     ],
+     "marks": 2
+    },
+    {
+     "no": "ii",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If 0·333 is the approximate value of $1/3$, find the absolute and relative errors."
+      }
+     ],
+     "marks": 2
+    },
+    {
+     "no": "iii",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "The number of intervals required in Simpson’s $1/3$ rule and Simpson’s $3/8$ rule is a multiple of ............ and ............... respectively."
+      }
+     ],
+     "marks": 2
+    },
+    {
+     "no": "iv",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the rate of convergence of Regula-Falsi method ?"
+      }
+     ],
+     "marks": 2
+    },
+    {
+     "no": "v",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the Newton’s forward difference formula for interpolation."
+      }
+     ],
+     "marks": 2
+    },
+    {
+     "no": "vi",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define linear and non-linear regression."
+      }
+     ],
+     "marks": 2
+    },
+    {
+     "no": "vii",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If the regression coefficients are 0·8 and 0·2, what would be the value of coefficient of correlations ?"
+      }
+     ],
+     "marks": 2
+    },
+    {
+     "no": "viii",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Simpson’s $3/8$ rule of Integration."
+      }
+     ],
+     "marks": 2
+    },
+    {
+     "no": "ix",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "State intermediate value property."
+      }
+     ],
+     "marks": 2
+    },
+    {
+     "no": "x",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the averaging operator $\\mu$."
+      }
+     ],
+     "marks": 2
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt all questions briefly in not more than 50 words :"
+    }
+   ],
+   "marks": 20
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "section": "A (Part—II)",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the approximate root of the equation $x\\log_{10}x=1.2$ using Bisection method upto four approximations."
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the value of $\\log_e 2$ by finding $\\int_0^1 \\frac{2x}{1+x^2}\\,dx$ using Simpson’ $1/3$ rule, by dividing the interval into four equal parts."
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve by Gauss elimination method :"
+      },
+      {
+       "type": "math",
+       "tex": "2x+4y+z=3"
+      },
+      {
+       "type": "math",
+       "tex": "3x+2y-2z=-2"
+      },
+      {
+       "type": "math",
+       "tex": "x-y+z=6"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the missing term of the given data :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$y$"
+       ],
+       "rows": [
+        [
+         "1",
+         "7"
+        ],
+        [
+         "2",
+         "*"
+        ],
+        [
+         "3",
+         "13"
+        ],
+        [
+         "4",
+         "31"
+        ],
+        [
+         "5",
+         "37"
+        ]
+       ]
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "e",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the method of least squares, fit a straight line to the following data :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$y$"
+       ],
+       "rows": [
+        [
+         "1",
+         "14"
+        ],
+        [
+         "2",
+         "27"
+        ],
+        [
+         "3",
+         "40"
+        ],
+        [
+         "4",
+         "55"
+        ],
+        [
+         "5",
+         "68"
+        ]
+       ]
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "f",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the solution of $\\frac{dy}{dx}=xy+y^2$, $y(0)=1$, at $x=0.1$ and $x=0.2$ by using Runge-Kutta fourth order method."
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Write short notes on any four of the following :"
+    }
+   ],
+   "attempt": 4,
+   "marks": 24
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Gauss forward formula to obtain $f(x)$ at $x=3.75$ from the table below :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$y$"
+       ],
+       "rows": [
+        [
+         "2·5",
+         "24·145"
+        ],
+        [
+         "3",
+         "22·043"
+        ],
+        [
+         "3·5",
+         "20·225"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "| 4 | 18·644 |"
+      },
+      {
+       "type": "text",
+       "md": "| 4·5 | 17·262 |"
+      },
+      {
+       "type": "text",
+       "md": "| 5 | 16·047 |"
+      }
+     ],
+     "marks": 7
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $r_{12}=.75$, $r_{12}=.65$, $r_{23}=.55$, $\\sigma_1=9$, $\\sigma_2=7$, $\\sigma_3=4$. Determine the regression equation of $X_2$ on $X_1$ and $X_3$."
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "body": [],
+   "marks": 14
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the solution of the equation at $x=0.1$ using Picard’s method, correct to three decimal place :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{dy}{dx}=1+xy,\\quad y(0)=1"
+      }
+     ],
+     "marks": 7
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the least square fit of the form $y=a=bx^2$ of the following data :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$y$"
+       ],
+       "rows": [
+        [
+         "−1",
+         "2"
+        ],
+        [
+         "0",
+         "5"
+        ],
+        [
+         "1",
+         "3"
+        ],
+        [
+         "2",
+         "0"
+        ]
+       ]
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "body": [],
+   "marks": 14
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given that :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$y$"
+       ],
+       "rows": [
+        [
+         "1·0",
+         "0·841"
+        ],
+        [
+         "1·1",
+         "0·891"
+        ],
+        [
+         "1·2",
+         "0·932"
+        ],
+        [
+         "1·3",
+         "0·963"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Find $\\frac{dy}{dx}$ at $x=1.0$."
+      }
+     ],
+     "marks": 7
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the five yearly moving average of acres under tea in India from the following data :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Year",
+        "Area (in acres)"
+       ],
+       "rows": [
+        [
+         "1925",
+         "672"
+        ],
+        [
+         "1926",
+         "679"
+        ],
+        [
+         "1927",
+         "690"
+        ],
+        [
+         "1928",
+         "702"
+        ],
+        [
+         "1929",
+         "712"
+        ],
+        [
+         "1930",
+         "802"
+        ],
+        [
+         "1931",
+         "807"
+        ],
+        [
+         "1932",
+         "809"
+        ]
+       ]
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "body": [],
+   "marks": 14
+  },
+  {
+   "no": "6",
+   "page": 5,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the number of terms of the exponential series such that their sum gives the value of $e^x$ correct to 6 decimal places at $x=1$."
+      }
+     ],
+     "marks": 7
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Lagrange’s formula find $f(x)$ corresponding to $x=10$ :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X",
+        "Y"
+       ],
+       "rows": [
+        [
+         "5",
+         "12"
+        ],
+        [
+         "6",
+         "13"
+        ],
+        [
+         "9",
+         "14"
+        ],
+        [
+         "11",
+         "16"
+        ]
+       ]
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "body": [],
+   "marks": 14
+  },
+  {
+   "no": "7",
+   "page": 5,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "From the ahead series of annual data, find the trend line of semi-averages. Also estimate the value for 2009 :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Years",
+        "Actual Value"
+       ],
+       "rows": [
+        [
+         "2000",
+         "170"
+        ],
+        [
+         "2001",
+         "231"
+        ],
+        [
+         "2002",
+         "261"
+        ],
+        [
+         "2003",
+         "267"
+        ],
+        [
+         "2004",
+         "278"
+        ],
+        [
+         "2005",
+         "302"
+        ],
+        [
+         "2006",
+         "299"
+        ],
+        [
+         "2007",
+         "298"
+        ],
+        [
+         "2008",
+         "240"
+        ]
+       ]
+      }
+     ],
+     "marks": 7
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the $\\bar X$ and R chart from the following data. Is the process under control ?"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample No.",
+        "$\\bar X$",
+        "R"
+       ],
+       "rows": [
+        [
+         "1",
+         "11·0",
+         "4"
+        ],
+        [
+         "2",
+         "10·4",
+         "5"
+        ],
+        [
+         "3",
+         "10·8",
+         "9"
+        ],
+        [
+         "4",
+         "11·2",
+         "4"
+        ],
+        [
+         "5",
+         "11·8",
+         "4"
+        ],
+        [
+         "6",
+         "11·6",
+         "7"
+        ],
+        [
+         "7",
+         "9·6",
+         "7"
+        ],
+        [
+         "8",
+         "9·6",
+         "8"
+        ],
+        [
+         "9",
+         "10·0",
+         "8"
+        ]
+       ]
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "body": [],
+   "marks": 14
+  },
+  {
+   "no": "8",
+   "page": 6,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the given system by Gauss-Seidal iteration method :"
+      },
+      {
+       "type": "math",
+       "tex": "20x+y-2z=17;\\quad 3x+20y-z=18;"
+      },
+      {
+       "type": "math",
+       "tex": "2x-3y+20z=25"
+      }
+     ],
+     "marks": 7
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the regression line of $y$ on $x$ for the following data :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$y$"
+       ],
+       "rows": [
+        [
+         "1",
+         "1"
+        ],
+        [
+         "3",
+         "2"
+        ],
+        [
+         "4",
+         "4"
+        ],
+        [
+         "6",
+         "4"
+        ],
+        [
+         "8",
+         "5"
+        ],
+        [
+         "9",
+         "7"
+        ],
+        [
+         "11",
+         "8"
+        ],
+        [
+         "14",
+         "9"
+        ]
+       ]
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "body": [],
+   "marks": 14
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "da7001d10c635ceebc999a7ff8bf8c6a06911d94493066af4e04742807f7d8c2"
+ }
+}

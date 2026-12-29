@@ -1,0 +1,463 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/OTHERS/computer organization/end/tcs404_endsem_2022_jun.pdf",
+  "sha256": "4df05dfdf9a7da6006759b64c388d2b8e18fae138aa55280e30f3daa1f655d8a",
+  "pages": 8
+ },
+ "paper": {
+  "code": "TCS-404",
+  "subject": "Computer Organization",
+  "course": "B. TECH. (CS)",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, June/July, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Moore’s law. Differentiate between computer architecture and computer organization."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider if P is 16-bit signed integer. The 2’s complement representation of P is $(F87B)_{16}$. Find the 2’s complement representation of $8 × P$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Restoring Division Algorithm ? Draw its flowchart. Find 45 divided by 6 using Restoring Division algorithm for unsigned numbers, where dividend will be of 6 bits."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a sequence of instructions that will compute the value of $y=x^2+2x+3$ for a given $x$ using :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "three-address instructions"
+        },
+        {
+         "label": "(ii)",
+         "md": "two-address instructions"
+        },
+        {
+         "label": "(iii)",
+         "md": "one-address instructions"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss control unit, its components and functionality with the help of a diagram. Differentiate between hardwired and micro-programmed control unit."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following information for a basic computer :"
+      },
+      {
+       "type": "text",
+       "md": "The content of the Program counter is 4AE. The content of Accumulator is 6EA3. The content of memory at address 4AE is 942E. The content of memory at address 42E is 09AC. The content of memory at address 9AC is 06B0. (All numbers are in hexadecimal). Opcode bits = 001 means the Addition operation. The format of instruction (16 bit) assumed in question is :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Mode bit",
+        "Opcode",
+        "Address part"
+       ],
+       "rows": [
+        [
+         "(1 bit)",
+         "(3 bits)",
+         "(12 bits)"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "What will be the final content inside the Accumulator after the instruction is fetched and executed next (solution steps are required) ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain the working of DMA with its block diagram. Also explain the concept of cycle stealing mode and burst mode."
+        },
+        {
+         "label": "(ii)",
+         "md": "A hard disk with a transfer rate of 10 Mbytes / second is constantly transferring data to memory using DMA. The processor runs at 600 MHz, and takes 300 and 900 clock cycles to initiate and complete DMA transfer respectively. If the size of the transfer is 20 Kbytes, what is the percentage of processor time consumed for the transfer operation ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain what Interrupt is with its classifications. Also explain the interrupt cycle with the help of a suitable diagram."
+        },
+        {
+         "label": "(ii)",
+         "md": "Assume, 1 GHz CPU is doing Input Output operations as per programmed I/O. CPU wants to read 50 bytes from the I/O device. So the CPU writes the Read command to the I/O interface register in 1000 cycles. The I/O operation between I/O interface and device is done in 2000 cycles. Assume one complete I/O operation takes 1 CPU clock cycle time. Calculate the percentage of CPU Overhead, percentage of CPU utilization, Latency of I/O Operation and throughput."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is priority interrupt ? Discuss the approach to handle priority interrupt. Explain Daisy chain method with the help of a diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a 4 set associative cache (initially empty) with total 16 cache blocks. The main memory consists of 256 blocks and the request for memory blocks is in the following order :"
+      },
+      {
+       "type": "text",
+       "md": "0, 255, 1, 4, 3, 8, 133, 159, 216, 129, 63, 8, 48, 32, 73, 92, 155."
+      },
+      {
+       "type": "text",
+       "md": "Show the missing contents of the cache, miss ratio and hit ratio for each of the below policies :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "LRU replacement policy."
+        },
+        {
+         "label": "(ii)",
+         "md": "FIFO replacement policy."
+        },
+        {
+         "label": "(iii)",
+         "md": "MRU replacement policy."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show the memory hierarchy with the help of a diagram showing speed, cost, and size variation. What do you understand by the term locality of reference ? Explain in detail spatial and temporal locality of reference with the help of a diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A cache memory with a capacity of 16 kB is built using a block size 8 words. The word length is 64 bits. The size of physical address space is 4 GB :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the number of tag bits, line no. bits and block field bits using direct mapping."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the number of tag bits, set no. bits and block field bits using set associative mapping."
+        },
+        {
+         "label": "(iii)",
+         "md": "Find the number of tag bits and block field bits using associative mapping."
+        },
+        {
+         "label": "(iv)",
+         "md": "To which cache block will main memory address $(0DB63)_{16}$ will map."
+        },
+        {
+         "label": "(v)",
+         "md": "To which set no will main memory address $(14A231B2)_{16}$ will map."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 7,
+   "parts": [
+    {
+     "no": "a",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss parallel processing. Explain in brief the classification of computers based on Flynn’s Taxonomy with diagram for each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain pipelining with example. Also discuss types of pipeline. An instruction pipeline consists of 4 stages : Fetch (F), Decode operand field (D), Execute (E), and Result-Write (W). The five instructions in a certain instruction sequence need these stages for the different number of clock cycles as shown by the table below :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Instruction",
+        "F",
+        "D",
+        "E",
+        "W"
+       ],
+       "rows": [
+        [
+         "1",
+         "1",
+         "2",
+         "1",
+         "1"
+        ],
+        [
+         "2",
+         "1",
+         "2",
+         "2",
+         "1"
+        ],
+        [
+         "3",
+         "2",
+         "1",
+         "3",
+         "2"
+        ],
+        [
+         "4",
+         "1",
+         "3",
+         "2",
+         "1"
+        ],
+        [
+         "5",
+         "1",
+         "2",
+         "1",
+         "2"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Find the number of clock cycles needed to perform the 5 instructions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 8,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Tightly coupled and Loosely coupled multiprocessor system."
+        },
+        {
+         "label": "(ii)",
+         "md": "RISC and CISC architecture."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "cb35fcf137e200290f3f2c08070533ff790b9ac23cf7850972068afec0418e88"
+ }
+}

@@ -1,0 +1,398 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/compiler design/end/tcs601_endsem_back_2025_oct_9.pdf",
+  "sha256": "a2bbd7224c423409641bee397c0fddcefbfaaecf4b38b3e5bc239f718aabab63",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-601",
+  "subject": "Compiler Design",
+  "course": "B. Tech., CSE",
+  "semester": 6,
+  "title": "Placement and Year Back Examination Oct.-2025",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2025,
+  "month": "oct",
+  "day": 9,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory",
+  "Answer any two sub questions among a, b and c in each main question.",
+  "Total marks in each main question are twenty",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between compiler, interpreter, and assembler with an example. Also discuss about the various types of tokens available in compiler design with suitable explanation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why most parsers do not allow a grammar to be left recursive, non-deterministic, or ambiguous due to fundamental limitations in parsing techniques? Justify your answer. Consider the given grammar productions:"
+      },
+      {
+       "type": "math",
+       "tex": "E\\to E+E/E-E/E*E/id"
+      },
+      {
+       "type": "text",
+       "md": "For the given string “id+id-id*id”, verify whether the above grammar is ambiguous or not."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Provide a clear illustration with appropriate C code showing how the lexical analysis phase generates tokens and how syntax analysis uses these tokens to create a parse tree. Additionally, consider the below C program and design a lex code that counts the total number of left parentheses, right parentheses, left curly braces, and right curly braces."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{ int x=2,y=10,z;\nz=x*y;\nprintf(“%d”,z); return 0; }"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by operator grammar? Consider the following grammar productions:"
+      },
+      {
+       "type": "math",
+       "tex": "S\\to S+S"
+      },
+      {
+       "type": "math",
+       "tex": "S\\to S*S"
+      },
+      {
+       "type": "math",
+       "tex": "S\\to id"
+      },
+      {
+       "type": "text",
+       "md": "Using the operator relation table, create a parse tree for the input string $3+4+5*6$, where the precedence order is defined as “id > * > + > $” and both + and * are left associative."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by a CFG? Using Leftmost Derivation (LMD) and Rightmost Derivation (RMD), generate the string \"aaabbb\" using the given grammar productions."
+      },
+      {
+       "type": "math",
+       "tex": "A\\to aAb/ab/\\varepsilon"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define canonical collections of LR(0) items. Consider the given grammar productions:"
+      },
+      {
+       "type": "math",
+       "tex": "E\\to E+T|T"
+      },
+      {
+       "type": "math",
+       "tex": "T\\to T*F|F"
+      },
+      {
+       "type": "math",
+       "tex": "F\\to (E)|id"
+      },
+      {
+       "type": "text",
+       "md": "Verify whether the given grammar is LR(0) or not by constructing canonical collection of LR(0) items."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following Syntax-Directed Translation schemes."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Productions",
+        "Semantic rules"
+       ],
+       "rows": [
+        [
+         "$E\\to E+T$",
+         "{ printf(“+”); }"
+        ],
+        [
+         "$E\\to T$",
+         "{ }"
+        ],
+        [
+         "$T\\to T*F$",
+         "{ printf(“*”); }"
+        ],
+        [
+         "$T\\to F$",
+         "{ }"
+        ],
+        [
+         "$F\\to id$",
+         "{ printf(“number.lexvalue”); }"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Using the above SDT, convert the given infix expression $3+2+3*5$ into postfix expression using both top-down and bottom-up approach."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Provide a clear example to illustrate type checking during the compilation of a program. Also, demonstrate how the analysis phase of the compiler creates a symbol table and how the synthesis phase utilizes this symbol table. Justify your explanation with proper example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the various applications of SDT? Also differentiate between L-attributed and S-attributed SDT using a suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by back patching? Consider the given high level code fragment based on switch-case statement:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "switch(i+j)\n{\ncase 1:\n  { A=(X+Y*Z) + (L+M*K)\n  break; }\ncase 2:\n  { Z=(X+Y+K) + (A+B*C)\n  break; }\ndefault:\n  { x=(y+z+a+b)\n  break; }\n}"
+      },
+      {
+       "type": "text",
+       "md": "For the above code, generate 3-address code by using back patching technique."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short note on the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Loop jamming"
+        },
+        {
+         "label": "ii.",
+         "md": "Peephole optimization"
+        },
+        {
+         "label": "iii.",
+         "md": "Frequency reduction"
+        },
+        {
+         "label": "iv.",
+         "md": "Constant Propagation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate common sub-expression. Consider the given high-level expression:"
+      },
+      {
+       "type": "math",
+       "tex": "X=(A+B*C)+(A+B+D)-(Y+Z*C)"
+      },
+      {
+       "type": "text",
+       "md": "Covert the given expression into 3-address code and also eliminate the common sub-expression if any."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following 3-address instructions:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "1. START\n2. T1 = a + b\n3. T2 = t1 * c\n4. if (T2 > f) goto 6\n5. e = T1 + f\n6. goto 7\n7. L1: e = T2 + f\n8. L2: g = e * 2\n9. EXIT/END"
+      },
+      {
+       "type": "text",
+       "md": "Using the above instructions, construct program flow graph using control flow analysis and verify whether there is any loop present or not? Justify your answer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Is it possible to build a compiler for new machine without having an intermediate code? Briefly explain various types of intermediate codes available in compiler with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the supports needed from the operating system during program runtime. Also, differentiate between heap allocation and stack allocation with appropriate examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "b287102d049f83575a28cebd78483c1b4d5de2bc06399abb0ea013bc592cfc1b"
+ }
+}

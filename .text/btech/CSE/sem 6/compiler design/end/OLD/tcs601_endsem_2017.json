@@ -1,0 +1,473 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/compiler design/end/OLD/tcs601_endsem_2017.pdf",
+  "sha256": "292d90709d65a053af9072e9486e0c070a610455c2dd08c75f3cf377ef3d3237",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-601/TIT-601",
+  "subject": "Compiler Design",
+  "course": "B. Tech. (CS/IT)",
+  "semester": 6,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains *five* questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mention against it.",
+  "Total marks assigned to each question are **twenty**."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Compiler ? Write down the various phases of a compiler with the help of a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "For each of the languages given below. Design a finite automata and regular expressions to recognize them. In all cases the alphabet is $\\{0, 1\\}$."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$L_1 = \\{ w | w \\text{ does not contain the substring } 110 \\}$."
+        },
+        {
+         "label": "(ii)",
+         "md": "$L_2 = \\{ w | w \\text{ contains and even number of 0's and exactly two 1's}\\}$."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Also, what is the role of Lexical analyzer ? Discuss."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Depict diagrammatically how a language is processed ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What is a symbol table ? Explain briefly."
+        },
+        {
+         "label": "(iii)",
+         "md": "Differentiate tokens, patterns, lexeme with example."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain the left recursion and show how it is eliminated. Describe the algorithm used for eliminating the left recursion."
+        },
+        {
+         "label": "(ii)",
+         "md": "Eliminate the left recursion from the grammar :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "S \\to aB|aC|Sd|Se"
+      },
+      {
+       "type": "math",
+       "tex": "B \\to bBc|f"
+      },
+      {
+       "type": "math",
+       "tex": "C \\to g"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following grammar :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to L = R"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to R"
+      },
+      {
+       "type": "math",
+       "tex": "L \\to *R"
+      },
+      {
+       "type": "math",
+       "tex": "L \\to id"
+      },
+      {
+       "type": "math",
+       "tex": "R \\to L"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Is the grammar in LR (0) ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Is the grammar in SLR (1) ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the following grammar is LL(1). Also define FIRST and FOLLOW procedure :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to AaAb|BbBa"
+      },
+      {
+       "type": "math",
+       "tex": "A \\to \\epsilon"
+      },
+      {
+       "type": "math",
+       "tex": "B \\to \\epsilon"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the context free grammar given below :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to EN"
+      },
+      {
+       "type": "math",
+       "tex": "E \\to E_1 + T | E_1 - T | T"
+      },
+      {
+       "type": "math",
+       "tex": "T \\to T_1 * F | T_1 / F | F"
+      },
+      {
+       "type": "math",
+       "tex": "F \\to (E) | \\text{digit}"
+      },
+      {
+       "type": "math",
+       "tex": "N \\to ;"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Obtain the SDD for the above grammar."
+        },
+        {
+         "label": "(ii)",
+         "md": "Construct the parse tree, syntax tree and annotated parse tree for the input string $6 * 7 + 8$;"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the run-time storage scheme for C language. Give the structure of activation records and explain with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with examples :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Synthesized attributes"
+        },
+        {
+         "label": "(ii)",
+         "md": "Inherited attribute"
+        },
+        {
+         "label": "(iii)",
+         "md": "S-attributed definitions"
+        },
+        {
+         "label": "(iv)",
+         "md": "L-attributed definitions"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Discuss the issues in the design of a code generator."
+        },
+        {
+         "label": "(ii)",
+         "md": "Write short notes on the following :"
+        },
+        {
+         "label": "(a)",
+         "md": "The target machine"
+        },
+        {
+         "label": "(b)",
+         "md": "Run-time storage management"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Obtain the directed acyclic graph for the expression $a + a*(b - c) + (b - c)*d$. Also give the sequence of steps for constructing the same."
+        },
+        {
+         "label": "(ii)",
+         "md": "Translate the arithmetic expression $a + -(b + c)$ into quadruples, triples and indirect triples."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the three address code and construct the basic blocks for the following program segment :"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "Sum = 0;\nFor (i = 0, i <= 10; i++)\nSum = sum + a[i]"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is peephole optimization ? Discuss in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following code optimization with example :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Finding local common subexpression"
+        },
+        {
+         "label": "(ii)",
+         "md": "Dead code elimination"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program which attempt to extract only comments from a C program and display the same on standard output."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "82812a180b66c22c320173b62745ae7ecc734bf162527b38c109b1448fd86e64"
+ }
+}

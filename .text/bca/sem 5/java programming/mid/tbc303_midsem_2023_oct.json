@@ -1,0 +1,257 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/java programming/mid/tbc303_midsem_2023_oct.pdf",
+  "sha256": "4b58f563aa5cb4ac7073440fa44b924507a4dc41cd20e46264ecfd0142df6c54",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-303/TBI-303",
+  "subject": "Java Programming",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Identifiers. Also explain the rules for identifiers in java."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the advantage of Inheritance. Also explain the constructor calling in multilevel inheritance."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Command Line Arguments in Java, including how they are used. Write a Java program to input 3 digit number through command prompt and check whether the number is Armstrong or not."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the use of Wrapper classes in Java. Also explain autoboxing and unboxing in Java."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between compile time polymorphism and run time polymorphism. Compute the area of circle, triangle and rectangle shapes. Write a java program to overload the area() method to compute the area of shapes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how we can declare and create arrays in Java. Ask a user to enter ten Integers using the Scanner class and Compute Sum and Average of Array Elements."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a class Department having following fields name, departmentid, define parameterized constructor in Department class. Add a new method showDepartment()- to display department name. Create a child class Employee of Department class having empname, empid, no. of years and salary. Add following methods Employee class."
+      },
+      {
+       "type": "text",
+       "md": "getData(String empname, int empid, double salary)"
+      },
+      {
+       "type": "text",
+       "md": "showEmpData()- Will display details of employee"
+      },
+      {
+       "type": "text",
+       "md": "updateSalary() method will update employee salary according to number of year according to following conditions"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "if number of years $>= 2$ and $<5$ update salary by $5\\%$"
+        },
+        {
+         "label": "(ii)",
+         "md": "if number of years $>= 5$ and $<8$ update salary by $8\\%$"
+        },
+        {
+         "label": "(iii)",
+         "md": "if number of years $>= 8$ and $<14$ update salary by $15\\%$"
+        },
+        {
+         "label": "(iv)",
+         "md": "else update salary by $2\\%$ of Account class."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between abstract class and interface. Is it possible to declare method with both abstract and final keyword."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain package in java. Is it possible to create user define packages in Java ? If yes then explain how we can create user define package and also explain the execution commands (compile and run) for package programs from command prompt. Also, explain static import in Java."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain default exception. Also explain the exception handling in Java. Create a user define exception “TooMinAmount” and “TooMaxAmount”. Now Ask a user to enter imount using Scanner class and throw the user define exception if amount is less than ₹ 500 or if amount is greater than ₹ 10,000."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "ff84a8d99c6d2ae66c91bbc534200c79912d379b051d782fac3b5e15a30ec749"
+ }
+}

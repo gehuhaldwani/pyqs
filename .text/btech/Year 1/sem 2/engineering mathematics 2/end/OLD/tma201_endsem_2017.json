@@ -1,0 +1,337 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/engineering mathematics 2/end/OLD/tma201_endsem_2017.pdf",
+  "sha256": "0f8276f6f8e03d472d6cdb00188ac575f85e94fba18b225de7ff7f69e823a8e3",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMA-201",
+  "subject": "Engineering Mathematics-II",
+  "course": "B. Tech.",
+  "semester": 2,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains *five* questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mention against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^2y}{dx^2} + 2h\\frac{dy}{dx} + \\left(h^2 + p^2\\right)y = ke^{-hx}\\cos px"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^2y}{dx^2} + 2\\frac{dy}{dx} + 2y = e^{-x}\\sec^3 x"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{\\partial^2 z}{\\partial x^2} - 4\\frac{\\partial^2 z}{\\partial x\\partial y} + \\frac{\\partial^2 z}{\\partial y^2} = e^{2x+y}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Laplace Transform of $t\\cos^3 2t$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Laplace transform, solve the differential equation :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^2y}{dx^2} - 3\\frac{dy}{dx} + 2y = 4e^{2x},"
+      },
+      {
+       "type": "text",
+       "md": "where $y(0) = -3, y'(0) = 5$, at $x = 0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the convolution theorem find inverse Laplace transform $\\frac{1}{s^2\\left(s^2 - a^2\\right)}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\left(1 - 2xz + z^2\\right)^{\\frac{-1}{2}} = \\sum_{n=0}^{\\infty} z^n \\mathrm{P}_n(x),"
+      },
+      {
+       "type": "text",
+       "md": "where $\\mathrm{P}_n(x)$ are Legendre's Polynomials of degree $n$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d}{dx}\\left[x\\mathrm{J}_n(x)\\mathrm{J}_{n+1}(x)\\right] = x\\left[\\mathrm{J}_n^2(x) - \\mathrm{J}_{n+1}^2(x)\\right]"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_{-1}^{1} \\mathrm{P}_m(x)\\mathrm{P}_n(x)dx = \\begin{cases} 0 & \\text{if } m \\neq n \\\\ \\frac{2}{2n+1} & \\text{if } m = n \\end{cases}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier series to represent $f(x) = \\frac{\\left(3x^2 - 6x\\pi + 2\\pi^2\\right)}{12}$, when $0 \\leq x \\leq 2\\pi$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find a Fourier series to represent :"
+      },
+      {
+       "type": "text",
+       "md": "$f(x) = |\\sin x|$, for $-\\pi < x < \\pi$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find a Fourier series to represent :"
+      },
+      {
+       "type": "text",
+       "md": "$f(x) = \\cos(sx)$, for $-\\pi < x < \\pi$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "2x\\frac{\\partial z}{\\partial x} - 3y\\frac{\\partial z}{\\partial y} = 0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "16\\frac{\\partial^2 u}{\\partial x^2} = \\frac{\\partial^2 u}{\\partial t^2}, \\text{ if } u(x,0) = x^2(5-x)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{\\partial u}{\\partial t} = 4\\frac{\\partial^2 u}{\\partial x^2}, \\text{ if } u(x,0) = 4x - \\frac{1}{2}x^2"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Helium did not: p1: (All Branches)"
+  ],
+  "digest": "fd7d7424d11ac9bbecc189b5e47f46905bc31f86891ef87d1cc2765bb2b20d60"
+ }
+}

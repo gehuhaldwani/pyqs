@@ -1,0 +1,389 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/machine learning/end/tcs509_endsem_back_2025_jul_17.pdf",
+  "sha256": "94f734129e57c2ad8ab4a39d9f3fbbf8b5ba25a7a914b792f0bfa450522f9281",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-509/ TCS-504",
+  "subject": "Machine Learning",
+  "course": "B.Tech (C.S.E.)",
+  "semester": 5,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2025,
+  "month": "jul",
+  "day": 17,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute, Mean, Median, Mode, Range, Average Deviation, Absolute Deviation, Squared Deviation, Standard Deviation, Total Sum of Squares for the following dataset."
+      },
+      {
+       "type": "text",
+       "md": "$\\{18, 22, 33, 11, 9, 4\\}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Supervised, Unsupervised and Reinforcement Machine Learning? Explain the real time scenarios with examples where all these types of Machine Learning can be implemented."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give detailed explanation of the following (Give syntax and example of each)-"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "List"
+        },
+        {
+         "label": "-",
+         "md": "Tuple"
+        },
+        {
+         "label": "-",
+         "md": "Dictionary"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the term Decision Tree in Machine Learning. How it is different from Random Forest. Explain the challenges that occur in the implementation of Decision Trees, and also give the solution to overcome these challenges."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "assume s is a collection containing 14 examples, $[9+, 5-]$. of these 14 examples, suppose 6 of the positive and 2 of the negative examples have Wind = Weak, and the remainder have Wind = strong. What will be the information gain on attribute wind?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following data set of experience and salary of five employees. Compute the y-intersect and slope of the best-fitting line for Linear Regression."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Experience",
+        "Salary"
+       ],
+       "rows": [
+        [
+         "10",
+         "21"
+        ],
+        [
+         "14",
+         "33"
+        ],
+        [
+         "12",
+         "27"
+        ],
+        [
+         "10",
+         "22"
+        ],
+        [
+         "8",
+         "23"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a simple two-dimensional dataset with the following data points:"
+      },
+      {
+       "type": "text",
+       "md": "Data Points:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "$(2, 3)$"
+        },
+        {
+         "label": "2.",
+         "md": "$(2, 5)$"
+        },
+        {
+         "label": "3.",
+         "md": "$(3, 4)$"
+        },
+        {
+         "label": "4.",
+         "md": "$(4, 2)$"
+        },
+        {
+         "label": "5.",
+         "md": "$(5, 3)$"
+        },
+        {
+         "label": "6.",
+         "md": "$(5, 5)$"
+        },
+        {
+         "label": "7.",
+         "md": "$(6, 4)$"
+        },
+        {
+         "label": "8.",
+         "md": "$(6, 6)$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Where $\\varepsilon$ (epsilon) $= 1.5$ and MinPoints $= 3$"
+      },
+      {
+       "type": "text",
+       "md": "Using DBSCAN form clusters and identify Core, Noise, border and outlier (if available)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand with the term outliers. How it will affect the output. Suggest Some solutions for solving the problem of outliers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain RELU, Sigmoid and Softmax activation functions with help of their working suitability and equations."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "List the difference between an autoencoder and PCA in terms of dimensionality reduction?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the Models given below-"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1)",
+         "md": "YOLO"
+        },
+        {
+         "label": "2)",
+         "md": "ALEXNET"
+        },
+        {
+         "label": "3)",
+         "md": "VGG-16 and VGG-19"
+        },
+        {
+         "label": "4)",
+         "md": "MOBILE NET."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain deep learning and how is it different from traditional machine learning? What are the advantages of deep neural networks over shallow ones?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "How can reinforcement learning be used to improve the control of autonomous vehicles, like self-driving cars or drones?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What trade-offs exist between bias and variance in model design? How do you identify and correct high bias vs high variance?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the role of the agent and the environment in reinforcement learning? How do they interact at each time step?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "be0196890889db2a489ce750bb7517a2f428ca6faaa2319b85d4be874a73d288"
+ }
+}

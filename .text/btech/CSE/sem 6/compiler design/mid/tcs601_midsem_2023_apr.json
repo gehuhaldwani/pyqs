@@ -1,0 +1,331 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/compiler design/mid/tcs601_midsem_2023_apr.pdf",
+  "sha256": "a64600c9be4c5cd647e850642a7bf0cb044246af40781d57b87db908fda27a33",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-601",
+  "subject": "Compiler Design",
+  "course": "B. TECH. (CSE)",
+  "semester": 6,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is compiler ? Describe how various phases could be combined as a pass in a compiler."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following grammar :"
+      },
+      {
+       "type": "text",
+       "md": "$S \\rightarrow ABC$, $A \\rightarrow Aa \\mid d$, $B \\rightarrow Bb \\mid e$, $C \\rightarrow Ce \\mid f$"
+      },
+      {
+       "type": "text",
+       "md": "Eliminate left recursion from the above grammar."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Token, Pattern, Lexemes and recognize tokens for given code :"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int MAX (int a, int b) {\nIf (a < b)\nReturn a;\nelse\nreturn b;"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Lexical Analyzer"
+        },
+        {
+         "label": "(ii)",
+         "md": "Left Factoring"
+        },
+        {
+         "label": "(iii)",
+         "md": "Lex compiler"
+        },
+        {
+         "label": "(iv)",
+         "md": "Symbol Table"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the NFA recognizing the language described by the following regular expression : $(a + b)^* a (a + b)$. Then convert it into a equivalent DFA."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Test whether the grammar is LL(1) or not and construct a predictive parsing table for it :"
+      },
+      {
+       "type": "text",
+       "md": "$S - AaAb \\mid BaBa$, $A \\rightarrow e$, $B \\rightarrow e$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design SLR(1) the following grammar :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\rightarrow aAb \\mid bB"
+      },
+      {
+       "type": "math",
+       "tex": "A \\rightarrow Aa \\mid \\varepsilon"
+      },
+      {
+       "type": "math",
+       "tex": "B \\rightarrow Bb \\mid \\varepsilon"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following grammar :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\rightarrow aAd \\mid bBd \\mid aBc \\mid bAc"
+      },
+      {
+       "type": "math",
+       "tex": "A \\rightarrow e"
+      },
+      {
+       "type": "math",
+       "tex": "B \\rightarrow e"
+      },
+      {
+       "type": "text",
+       "md": "Construct LALR."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct SLR parsing table for given grammar and implement parsing table for given string :"
+      },
+      {
+       "type": "text",
+       "md": "“id * id + id”"
+      },
+      {
+       "type": "math",
+       "tex": "E \\rightarrow E+T \\mid T"
+      },
+      {
+       "type": "math",
+       "tex": "T \\rightarrow T*F \\mid F"
+      },
+      {
+       "type": "math",
+       "tex": "F \\rightarrow (E) \\mid \\text{id}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate First and FOLLOW of given grammar. Design predictive parsing table :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\rightarrow A)"
+      },
+      {
+       "type": "math",
+       "tex": "A \\rightarrow A, P) \\, (P, P"
+      },
+      {
+       "type": "math",
+       "tex": "P \\rightarrow \\{\\text{num, num}\\}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "ca49e2ec5d12535d01520b251e28ed15798c36f4963df86f55fdad0f656ce3b4"
+ }
+}

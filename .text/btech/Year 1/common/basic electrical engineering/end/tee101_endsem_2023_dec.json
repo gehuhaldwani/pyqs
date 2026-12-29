@@ -1,0 +1,384 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electrical engineering/end/tee101_endsem_2023_dec.pdf",
+  "sha256": "2b199dd9db7fcb270389f65a2392bb4fcdb9818fd363e77b24b4a67219c1bf15",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TEE-101",
+  "subject": "Basic Electrical Engineering",
+  "course": "B. TECH.",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find current $i$ in the circuit using Mesh Analysis :"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        711,
+        96,
+        928,
+        904
+       ],
+       "alt": "circuit with voltage sources and resistors",
+       "image": "tee101_endsem_2023_dec-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For the network shown in fig., find the Norton equivalent current source and equivalent parallel resistance across terminal $a$ and $b$ :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        219,
+        194,
+        398,
+        854
+       ],
+       "alt": "circuit with current sources and resistors",
+       "image": "tee101_endsem_2023_dec-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For the network shown in fig., find the node voltages using nodal analysis :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        458,
+        219,
+        678,
+        856
+       ],
+       "alt": "circuit with current source and resistors",
+       "image": "tee101_endsem_2023_dec-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Superposition principle to the circuit and find the current $i$ due to the 4 V source acting along is :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        775,
+        144,
+        955,
+        830
+       ],
+       "alt": "circuit with current and voltage sources and resistors",
+       "image": "tee101_endsem_2023_dec-fig4.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For the network, determine the value of $R$ for maximum power to $R$, and calculate the maximum power delivered :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        200,
+        237,
+        363,
+        811
+       ],
+       "alt": "circuit with voltage source and resistors",
+       "image": "tee101_endsem_2023_dec-fig5.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the r. m. s. and d. c. voltage for full wave sinusoidal waveform. Also calculate form factor and peak factor."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In a particular R-L series circuit a voltage of 10 V at 50 Hz produces a current of 700 mA while the same voltage at 75 Hz produces 5000 mA. Find the values of $R$ and $L$ in the circuit."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A series RLC circuit having a resistance of $50\\Omega$, an inductance of 500 mH and a capacitance of 400 μF, is energized from a 50 Hz, 230 V, AC supply. Find :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "resonant frequency of the circuit"
+        },
+        {
+         "label": "(ii)",
+         "md": "peak current drawn by the circuit at 50 Hz"
+        },
+        {
+         "label": "(iii)",
+         "md": "peak current drawn by the circuit at resonant frequency"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain real power, reactive power and apparent power in detail along with power triangle."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe earthing and its importance in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of MCB with suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Staircase wiring"
+        },
+        {
+         "label": "(ii)",
+         "md": "Double pole double throwswitch"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain working of DC motor along with its e. m. f. equation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain construction and working of Lead Acid Cell with suitable diagram in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "An 8-pole lap-connected armature has 40 slots with 12 conductors per slot generates a voltage of 500 V. Determine the speed at which it is running if the flux per pole is 50 mWb."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "1481db97c73e67eca9acb092a513591d07453d811613cad22552b0cbcd6d2c70"
+ }
+}

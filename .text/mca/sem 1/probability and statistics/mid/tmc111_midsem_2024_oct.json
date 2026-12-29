@@ -1,0 +1,314 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/probability and statistics/mid/tmc111_midsem_2024_oct.pdf",
+  "sha256": "d1ddcf6786ba8c89d6e24c83552f8e4c0444a90da8fd15527240d17ae0d2dbd7",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-111",
+  "subject": "Probability and Statistics",
+  "course": "MCA",
+  "semester": 1,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is statistics? Discuss its scope, application and limitations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the need and usefulness of diagrammatic representation of statistical data. What are the different types of diagrams you know?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the missing frequency from the following distribution, it being given that the median of distribution is 24."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Age in years",
+        "0-10",
+        "10-20",
+        "20-30",
+        "30-40",
+        "40-50"
+       ],
+       "rows": [
+        [
+         "No. of persons",
+         "5",
+         "25",
+         "$f_1$",
+         "18",
+         "7"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a small unit of a factory where there are 5 employees: a supervisor and four labourers. The workers earn a salary of Rs. 5,000 per month each while the supervisor gets Rs. 15,000 per month. Calculate the mean, median and mode of the salaries."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "It is observed that 50% of mails are spam. There is a software that filters spam mail before reaching the inbox. It accuracy for detecting a spam mail is 99% and chances of tagging a non-spam mail as spam mail is 5%. If a certain mail is tagged as spam find the probability that it is not a spam mail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A bag I contains 4 white and 6 black balls while another Bag II contains 4 white and 3 black balls. One ball is drawn at random from one of the bags, and it is found to be black. Find the probability that it was drawn from Bag I."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the binomial distribution of getting a six in three tosses of an unbiased dice."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable $X$ has the following probability function values"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ],
+       "rows": [
+        [
+         "$P(x=X)$",
+         "0",
+         "$b$",
+         "$2b$",
+         "$2b$",
+         "$3b$",
+         "$b^2$",
+         "$2b^2$",
+         "$7b^2+b$"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the value of $b$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Determine the distribution function of random variable $X$"
+        },
+        {
+         "label": "(iii)",
+         "md": "Evaluate $P(X<6), P(X\\geq 6), P(0<X<5)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Experience shows that a box of 400 component of a company has 1% of defective items. Find the probability that such a box has"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "No defective items"
+        },
+        {
+         "label": "(ii)",
+         "md": "One component is defective"
+        },
+        {
+         "label": "(iii)",
+         "md": "At most 3 components are defective, given that $e^{-4}=0.0183$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "There are four fused bulbs with a lot of 10 good bulbs. If three bulbs are drawn at random with replacement, find the probability of distribution of the number of fused bulbs drawn."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "deb70b10983091a6903a6acd1762ab9bed11e565094a65247455ba05130fbb88"
+ }
+}

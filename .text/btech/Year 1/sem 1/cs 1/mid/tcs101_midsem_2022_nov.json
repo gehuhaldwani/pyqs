@@ -1,0 +1,259 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/mid/tcs101_midsem_2022_nov.pdf",
+  "sha256": "2a920e0d4666a5c3e23e61e97d9162871aa8ff0eb90d92b0b5936d222f51c5a2",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamentals of Computers and Introduction to Programming",
+  "course": "B. TECH. (CSE)",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Nov.,2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Machine Language, Assembly Language and High-Level Language with suitable examples. Discuss the terms : Instruction, Command, Process, Task and Program in a computer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "How algorithm and flowcharts can assist in problem solving phase ? Explain advantages of using Algorithm and flowcharts."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A recording studio generates a data of 72 TB of data in 8 hours per day. Calculate the rate of recording the data and express in GB/sec ? (Assume 1 kB = 1000 bytes for calculation)."
+        },
+        {
+         "label": "(ii)",
+         "md": "What is type casting in C ? Illustrate the differences with an example for explicit and implicit type casting."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an algorithm and draw a flowchart to accept the number of days from the user and displays it as number of year, month Assume number of days in a year as 365 and 30 days in a month respectively."
+      },
+      {
+       "type": "text",
+       "md": "Assume user inputs 1735, then Output must be Year = 4, Month = 9, Day = 5."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "List the functions of Operating System. Explain the role of Computer Network in our daily lives ? Categorize different types of computer networks with their significance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Bogilal likes to buy N cartons of mangoes from a fruit seller. If the fruit seller had Q kg of mangoes and each carton can hold 50 kg of mangoes. Cost per kg is ₹ 60. Then find the total amount paid by Bogilal in Rupees to the fruit seller and also the cost of inventory (balance mangoes worth left) with the fruit seller. Draw a flowchart for the same."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Depict the cycle of a C program with a neat diagram. List the differences between compiler and interpreter."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Static Ram vs. Dynamic Ram"
+        },
+        {
+         "label": "(ii)",
+         "md": "Fourth Generation vs. Fifth Generation of Computers"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "List the characteristics of a good algorithm. Write an algorithm to find and display whether the year accepted from the user is a leap year or not. Ensure a constraint : year > = 1900 and less than < = 9999."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output of following code :"
+      },
+      {
+       "type": "text",
+       "md": "1."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main ()\n{\nint a = 1;\nint b = 1;\nint c = a || b;\nint d = a & & b;\nprintf(“a = %d, b = %d, c = %d, d = %d”,\na++, b, c, --d);\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "2."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main ()\n{\n    int x1, x2;\n    x1 = 5 > 8 ? 10 : 1;\n    x2 = x1 != 2 ? 20 : 30;\n    printf (“Value of x: %d”, x2);\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "3."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main ()\n{\nint a = 0, b = 0, x;\nx = 0 && (a || b);\nprintf(“%d%d %d\\n”, a, b, x);\nx = 0 || (a = ++ b);\nprintf (“%d %d %d d\\n”, a, b, x);\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "4."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main ()\n{\nunsigned char cl = ‘A’, R;\nR = cl + 5;\n    printf(“%c= =>%d\\n”, R, R);\nreturn 0;\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "51c8e3164e8049d9d8e325724df0b590ea4d1e64834c919f0408abd65550ce14"
+ }
+}

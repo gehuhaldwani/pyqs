@@ -1,0 +1,427 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/operating systems/end/tcs502_endsem_2025_nov_28.pdf",
+  "sha256": "6df4ba335f18bd929c3b9b5e7548a1fe6828cc2a2fecbb5d17229983a671f4a5",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-502",
+  "subject": "Operating System",
+  "course": "B.Tech CSE, AI/ML, AI/DS, CYBER, INTEGRATED IX",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": 28,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Enumerate and explain the functional categories of operating systems, highlighting their key features and examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describes the use of system calls in operating system? Explain the life cycle of a system call from user mode to kernel mode."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss how the long-term and short-term schedulers operate differently in managing CPU and process scheduling."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a process? How is it different from a program? And also explain the different process states in an Operating System."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Demonstrate the working of Peterson's algorithm for two processes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that the following processes arrive for execution at the times indicated. Each process will run the listed amount of time."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Arrival Time",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "8"
+        ],
+        [
+         "P2",
+         "1",
+         "5"
+        ],
+        [
+         "P3",
+         "2",
+         "10"
+        ],
+        [
+         "P4",
+         "3",
+         "4"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Give the average turnaround time for these processes with the FCFS scheduling algorithm? Draw the Gantt chart depicting process execution."
+        },
+        {
+         "label": "ii)",
+         "md": "Repeat part (i) for SRTF scheduling algorithm."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the conditions that lead to deadlock in an operating system. How can a resource allocation graph be used to detect or represent it? Provide a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss starvation in scheduling. Which algorithm is most likely to cause it and why?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following page-reference String:"
+      },
+      {
+       "type": "text",
+       "md": "1, 3, 0, 3, 5, 6, 3, 4, 5, 6, 2, 1, 2, 4, 3, 6, 3, 5, 7, 2"
+      },
+      {
+       "type": "text",
+       "md": "Assume that there are four frames and initially all the frames are empty."
+      },
+      {
+       "type": "text",
+       "md": "Calculate the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The number of page faults using FIFO, LRU, and Optimal page replacement algorithms."
+        },
+        {
+         "label": "(ii)",
+         "md": "The hit ratio for each algorithm."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how interrupt handling improves CPU utilization. Why is context switching considered an overhead? Explain with OS design perspective."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe what thrashing means in the context of virtual memory. Discuss any two operating system scenarios that could result in thrashing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that a disk drive has 200 cylinders, numbered 0 to 199. The drive currently Services a request at cylinder 53, and the previous request was at cylinder 37. The queue of pending request in FIFO order is:"
+      },
+      {
+       "type": "text",
+       "md": "98, 183, 41, 122, 14, 124, 65, 67"
+      },
+      {
+       "type": "text",
+       "md": "Starting from the current position, what is the total distance (in cylinders) that the disk arm moves to satisfy all pending requests? For each of the following algorithms:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "FCFS"
+        },
+        {
+         "label": "ii)",
+         "md": "SSFT"
+        },
+        {
+         "label": "iii)",
+         "md": "SCAN"
+        },
+        {
+         "label": "iv)",
+         "md": "LOOK"
+        },
+        {
+         "label": "v)",
+         "md": "C-SCAN"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A process of size 16 KB must be loaded into memory blocks of size 10 KB, 16 KB, 18 KB, and 20 KB. Which allocation (First Fit, Best Fit, Worst Fit) gives the best result and why?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A file is stored using linked allocation. If the 5th block is corrupted, explain what happens to rest of the file during sequential access."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Hard Real-Time and Soft Real-Time Systems"
+        },
+        {
+         "label": "ii)",
+         "md": "Paging and segmentation"
+        },
+        {
+         "label": "iii)",
+         "md": "Spooling and Buffering"
+        },
+        {
+         "label": "iv)",
+         "md": "Blocking and Non-blocking System Calls"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "a0a47c68eaf324c3b4ff6f19340d77f479acefc3a25c898cca3aa5c503aeee91"
+ }
+}

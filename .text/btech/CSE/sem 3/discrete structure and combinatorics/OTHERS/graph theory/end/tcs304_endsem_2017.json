@@ -1,0 +1,516 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/OTHERS/graph theory/end/tcs304_endsem_2017.pdf",
+  "sha256": "e95f10dfc4406c905384013d9434aff289bbc6170104ba92a2651be29c77ab70",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TCS-304/TIT-304",
+  "subject": "Graph Theory",
+  "course": "B. Tech. (CS/IT)",
+  "semester": 3,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "2½ each",
+     "body": [
+      {
+       "type": "text",
+       "md": "State whether the statements given below are True/False and give proper explanation against your choice :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Objective of TSP (Travelling Salesman Problem) is to find out the shortest Hamiltonian cycle in a graph."
+        },
+        {
+         "label": "(ii)",
+         "md": "When we say complement of a graph, it is always for simple graph only."
+        },
+        {
+         "label": "(iii)",
+         "md": "All trails are path."
+        },
+        {
+         "label": "(iv)",
+         "md": "An edge '$e$' is bridge then its obvious that—there exists a cycle which holds '$e$' on it."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Semi-Euler, Euler and Hamiltonian graph. For the graph given below mention whether it is—Semi-Euler graph, Euler graph and Hamiltonian graph or not. Give reason behind your answer."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        464,
+        280,
+        708,
+        790
+       ],
+       "alt": "undirected graph with six labeled vertices",
+       "image": "tcs304_endsem_2017-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Prove that \"summation of degree of all vertices in a graph is twice of the size of the graph\".",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "How many \"Hamiltonian-cycle\" possible for complete graph of order 5 ?",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is Spanning Tree ? Mention some important characteristics of Spanning Trees.",
+         "marks": 4
+        },
+        {
+         "label": "(ii)",
+         "md": "Calculate number of spanning trees possible for—Complete graph — $\\text{K}_7$, Cyclic graph — $\\text{C}_9$ and the graph given below.",
+         "marks": 6
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        359,
+        236,
+        575,
+        840
+       ],
+       "alt": "undirected graph with five labeled vertices",
+       "image": "tcs304_endsem_2017-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the shortest path from node 'S' to node 'E' in the graph given below (using Dijkstra's algorithm)."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        658,
+        192,
+        911,
+        852
+       ],
+       "alt": "directed weighted graph with seven labeled nodes",
+       "image": "tcs304_endsem_2017-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A complete Binary Tree is having 62 nodes. Then calculate the height of that tree.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Discuss Kruskal's algorithm to find minimal spanning tree formed from a weighted graph with an example.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "When a graph will be called as a \"planar\" graph ? Generate the below mentioned equations (to decide planarity of a graph) with the conditions and give one example of each (here $e$-size and $n$-order of graph) :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$e <= 3n - 6$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$e <= 2n - 4$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the concept of network flow. Consider the network given below and solve it to show that—(here 'S' is source and 'T' is destination)."
+      },
+      {
+       "type": "text",
+       "md": "Maximal flow = minimal cut."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        692,
+        112,
+        931,
+        904
+       ],
+       "alt": "directed flow network with six labeled nodes and edge capacities",
+       "image": "tcs304_endsem_2017-fig4.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Prove that \"For any non-trivial connected graph there will be at least 2 non-cut vertices\".",
+         "marks": 4
+        },
+        {
+         "label": "(ii)",
+         "md": "Find out cut-vertices, bridges and blocks in the graph given below :",
+         "marks": 6
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        239,
+        112,
+        433,
+        877
+       ],
+       "alt": "undirected graph with ten labeled vertices",
+       "image": "tcs304_endsem_2017-fig5.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Define isomorphism between two graphs. Verify the following graphs are isomorphic to each other :",
+         "marks": 5
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        578,
+        241,
+        762,
+        853
+       ],
+       "alt": "pair of undirected graphs",
+       "image": "tcs304_endsem_2017-fig6.webp"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Prove that maximum size of a disconnected graph of order '$n$' and component '$k$' could be :",
+         "marks": 5
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "(n - k) * (n - k + 1)/2"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Define cut-set vector and circuit vector of a graph. Find the set of all cut set-vectors and the set of all circuit vectors of the following graph :"
+      },
+      {
+       "type": "figure",
+       "page": 6,
+       "box": [
+        209,
+        287,
+        352,
+        722
+       ],
+       "alt": "undirected graph with four vertices and parallel curved edges",
+       "image": "tcs304_endsem_2017-fig7.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "For a connected graph $G = (V, E)$ and $|V| = n$, define incidence matrix $A(G)$, circuit matrix $B(G)$ and cut-set matrix $C(G)$. Derive the ranks for matrix A, B and C for graph G."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the sum of degree of all the vertices in any wheel graph of order '$n$' ($\\text{W}_n$) ?",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "A graph is of order = 20 and its minimum vertex cover number is 8. Then what is the size of maximal independent set possible in that graph ?",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Define matching. Give an example to explain \"Every maximal matching is not perfect matching\"."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find out number of perfect matching for complete graph of order 8. (5)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write down chromatic numbers for the following graphs :",
+         "marks": 5
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Wheel graph—$\\text{W}_n$, Complete graph—$\\text{K}_n$, Star graph, Cyclic graph—$\\text{C}_n$, Bi-partite graph."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Show that a graph or order '$n$' is a tree if and only if its :",
+         "marks": 5
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Chromatic polynomial $= x * (x - 1)^{n-1}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "642e1d611667b15f1e47adad058f97528c8ef657ac650feabdc0733a4cd78860"
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/compiler design/end/OLD/tcs601_endsem_2018.pdf",
+  "sha256": "24d0628aac8638c7cb2b062f778c38c9c09ffcc9761a7cd53efce9830169997b",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-601/TIT-601",
+  "subject": "Compiler Design",
+  "course": "B. TECH. (CSE/IT)",
+  "semester": 6,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "4 + 3 + 3 = 10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is input buffering method ? What is the reason for using two buffers in buffer pair method ? What is advantages of sentinel method over buffer pair in reference of time complexity ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "1 + 2 + 1 + 2 + 1 + 2 + 1 = 10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Show the output after all seven phase of compilation for the following C-code and construct target assembly code :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "a = p/q – (r + t) * u/2"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "4 + 6 = 10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by cross-compiler ? A Fortran compiler is given it provides the object code for Sun machine run on Sun machines. Another Fortran compiler that provides object code for Sparc machine written in Fortran language. Construct the cross-compiler for Fortran that run on Sparc machines."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "2 + 4 + 4 = 10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is operator precedence grammar ? Write down rules for Operator precedence parsing and explain with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "7 + 3 = 10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Design CLR parsing table for the following grammar, then parse string (id) + id :"
+      },
+      {
+       "type": "text",
+       "md": "$\\text{E} \\text{ - > } \\text{E} + \\text{T} \\mid \\text{T} \\quad \\text{T} \\text{ - > } (\\text{E}) \\mid \\text{id}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "3 + 4 + 3 = 10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Eliminate left recursion/left factoring (if required) from grammar and then construct unambiguous-predictive parser table :"
+      },
+      {
+       "type": "text",
+       "md": "$\\text{A} \\text{ - > } (\\text{B}) \\mid \\text{a} \\quad \\text{B} \\text{ - > } \\text{B}, \\text{A} \\mid \\text{A}$"
+      },
+      {
+       "type": "text",
+       "md": "and then parse the string ((a, a), a, (a))."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "2 + 4 + 4 = 10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Syntax Directed Definition (SDD). Explain rules of S-attributed and L-attributed SDD with the help of example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "4 + 6 = 10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Give the semantic rules for the following Grammar and then construct a-notated parse tree for input string $\\text{id}_1 + (\\text{id}_2 + \\text{id}_3) * \\text{id}_4 : (\\text{id}_1 = 2, \\text{id}_2 = 4, \\text{id}_3 = 6 \\text{ and } \\text{id}_4 = 5)$."
+      },
+      {
+       "type": "text",
+       "md": "$\\text{E} \\text{ - - > } \\text{E} + \\text{T} \\mid \\text{T}$"
+      },
+      {
+       "type": "text",
+       "md": "$\\text{T} \\text{ - - > } \\text{T} * \\text{F} \\mid \\text{F} \\quad \\text{F} \\text{ - - > } (\\text{E}) \\text{ id}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain run time memory allocation for any C-program. 5"
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain Activation Record and Activation Tree. (3 + 2 = 5)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(I)",
+         "md": "Write down semantic rules for Assignment statements. 5"
+        },
+        {
+         "label": "(II)",
+         "md": "Give the semantic rules for following grammar : (3 + 2 = 5)"
+        },
+        {
+         "label": "(i)",
+         "md": "$\\text{S} \\text{ - > } \\text{if (B) then } S_1 \\text{ else } S_2$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\text{S} \\text{ - > } \\text{while (B) then } S_1$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "3 + 3 + 4 = 10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following with help of example :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Triples"
+        },
+        {
+         "label": "(ii)",
+         "md": "Quadruples"
+        },
+        {
+         "label": "(iii)",
+         "md": "DAG"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Translate the following line of code into three address code, then construct Basic Block and Flow Graph :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "while (n > 0)\n    {if (i > j || j == 5 && j < k)\n        p++;\n    else\n        r++;\n    n --;}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "4 + 6 = 10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is peephole optimization ? Discuss the different situations with example where peephole optimizations take place."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain register allocation and assignment strategy.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Design Lex-Yacc Code addition and multiplication of integer constant (digits) using the following grammar :\n$\\text{E} \\text{ - - > } \\text{E} + \\text{E} \\mid \\text{E} * \\text{E} \\mid (\\text{E}) \\mid \\text{digits}$ where $\\text{digits} = [0 - 9]+$.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Translate the following line of code into intermediate code.",
+         "marks": 4
+        },
+        {
+         "label": "(ii)",
+         "md": "Construct basic block and flow graph",
+         "marks": 3
+        },
+        {
+         "label": "(iii)",
+         "md": "Find dominators of each block :",
+         "marks": 3
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "m = 10;\nwhile (m != 0)\n    {if (a > 0);\n        p++;\n    else\n        q++;\n    m --;\n    }"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "1792a48aa9ee3b18dc50f6aec6b12a62636f195f6dac8208bb8b880f50512ed2"
+ }
+}

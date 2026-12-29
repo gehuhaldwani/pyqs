@@ -1,0 +1,575 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/dbms/end/tbc302_tbd302_tbi302_endsem_2025_dec.pdf",
+  "sha256": "3cca28824479eb30932a9bff4100b498643de83f674c15bd460780ab9674a158",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBC 302/TBD 302/ TBI 302",
+  "subject": "Introduction to Database Management System",
+  "course": "BCA /BCA AI &DS/B.Sc IT",
+  "semester": null,
+  "title": "End Term (Odd) Semester Examination NOV 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3-hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question are 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Define the ANSI SPARC three-level architecture of the database system."
+        },
+        {
+         "label": "ii.",
+         "md": "What is the difference between logical data independence and physical data independence? Which one is harder to achieve? Why?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following terms:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Schema and Instances"
+        },
+        {
+         "label": "2.",
+         "md": "Domain Integrity Constraint"
+        },
+        {
+         "label": "3.",
+         "md": "Generalization"
+        },
+        {
+         "label": "4.",
+         "md": "Aggregation"
+        },
+        {
+         "label": "5.",
+         "md": "Entity Integrity Constraint"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The database must store book, author, publisher and warehouse information."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "For every book you must capture the title, isbn, year and price information. The isbn value is unique for a book."
+        },
+        {
+         "label": "-",
+         "md": "For every author you must store an id, name, address and the URL of their homepage. Each author can write many books, and each book can have many authors, for example."
+        },
+        {
+         "label": "-",
+         "md": "For every publisher you must store an id, name, address, phone number and an URL of their website."
+        },
+        {
+         "label": "-",
+         "md": "Books are stored at several warehouses, each of which has a code, address and phone number. A book has only one publisher."
+        },
+        {
+         "label": "-",
+         "md": "The warehouse stocks many different books. A book may be stocked at multiple warehouses. The database records the number of copies of a book stocked at various warehouses."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Design an ER diagram for such a bookstore. Your ER diagram must show entities, attributes and the relationships between entities. [Document any assumptions that you make]. Map the ER diagram into corresponding tables."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Discuss the role of database administrator"
+        },
+        {
+         "label": "ii.",
+         "md": "Perform Union, Intersection and Set Difference Operation on the following relations R1and R2 :"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "R1"
+      },
+      {
+       "type": "table",
+       "head": [
+        "A",
+        "B"
+       ],
+       "rows": [
+        [
+         "A1",
+         "B1"
+        ],
+        [
+         "A2",
+         "B2"
+        ],
+        [
+         "A3",
+         "B3"
+        ],
+        [
+         "A4",
+         "B4"
+        ],
+        [
+         "A5",
+         "B5"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "R2"
+      },
+      {
+       "type": "table",
+       "head": [
+        "A",
+        "B"
+       ],
+       "rows": [
+        [
+         "A1",
+         "B1"
+        ],
+        [
+         "A2",
+         "B2"
+        ],
+        [
+         "A3",
+         "B3"
+        ],
+        [
+         "A4",
+         "B4"
+        ],
+        [
+         "A5",
+         "B5"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Integrity Constraints in relational database? Explain the importance of Referential Integrity Constraint. Give example to illustrate the concept."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of keys in database. Define super key, candidate key, primary key, alternate key and foreign key by taking appropriate example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Answer the following:"
+        },
+        {
+         "label": "i.",
+         "md": "Is it mandatory for a foreign key to be the primary key in another table?"
+        },
+        {
+         "label": "ii.",
+         "md": "Can foreign key have null values in child relation?"
+        },
+        {
+         "label": "iii.",
+         "md": "Can foreign keys have duplicate values?"
+        },
+        {
+         "label": "iv.",
+         "md": "Can there exist more than one foreign key in a relation?"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "v.Can you delete the record from the parent table if the record exists in child table."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "2.",
+         "md": "Explain why Parent key Not Found error occur during the enforcement of foreign keys and how the error will be fixed explain it with proper example."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with example:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Alter command"
+        },
+        {
+         "label": "ii.",
+         "md": "How to add not null constraint"
+        },
+        {
+         "label": "iii.",
+         "md": "Drop and truncate"
+        },
+        {
+         "label": "iv.",
+         "md": "Rename"
+        },
+        {
+         "label": "v.",
+         "md": "Having clause"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following to answer the queries given below:"
+      },
+      {
+       "type": "text",
+       "md": "Lives(Pname,Street,City)"
+      },
+      {
+       "type": "text",
+       "md": "located_in (Cname, city)"
+      },
+      {
+       "type": "text",
+       "md": "Manager(Pname,Mgrname)"
+      },
+      {
+       "type": "text",
+       "md": "Write the SQL queries for the following"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Find the names of all persons who live in the cityBangalore."
+        },
+        {
+         "label": "ii)",
+         "md": "Retrieve the names of all person of “Infosys” whose salary is between Rs .50000"
+        },
+        {
+         "label": "iii)",
+         "md": "Find the names of all persons who lives and work in the same city"
+        },
+        {
+         "label": "iv)",
+         "md": "List the names of the people who work for “Tech M” along with the cities they live in."
+        },
+        {
+         "label": "v)",
+         "md": "Find the average salary of “Infosys” persons"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "a.Explain insertion, deletion and modification anomalies. Why are they considered bad? Illustrate with example."
+        },
+        {
+         "label": "ii.",
+         "md": "With a suitable example explain four Informal Design Guidelines for Relation Schemas"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute the minimal cover of the following set F of functional dependencies for relation schema $R(A,B,C,D,E)$"
+      },
+      {
+       "type": "text",
+       "md": "$F=\\{A\\to BC, CD\\to E, B\\to D, E\\to A\\}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Multivalued Dependency"
+        },
+        {
+         "label": "ii.",
+         "md": "Join Dependency"
+        },
+        {
+         "label": "iii.",
+         "md": "BCNF"
+        },
+        {
+         "label": "iv.",
+         "md": "Dependency preservation"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "V.Lossless join"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the ACID properties of transaction. During its life cycle a transaction pass through various states, using the diagram explain all the states."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Why concurrency execution of transaction is required? Explain conflict Serializability. Define when the schedules are said to be conflict seriaziable."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define database recovery. Explain the techniques that are used for database recovery."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "1954b1b759f0b8f98955c12edbda65ea22508c885001c3fcd309153b1bcb93e7"
+ }
+}

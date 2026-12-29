@@ -1,0 +1,467 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/compiler design/end/tcs601_endsem_2024_jun.pdf",
+  "sha256": "6671c63a499c2b90a599143ab5beeae43267e37f54cabc68dfa590185a13af0a",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-601",
+  "subject": "Compiler Design",
+  "course": "B. Tech.",
+  "semester": 6,
+  "title": "End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hour's",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory.",
+  "Answer any two sub questions among a,b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate the structure of a compiler. Also Explain in detail the process of compilation for the statement: `a=b+c*70`."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following with suitable example."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Bootstrapping  ii. CFG  iii. Token with their types  iv. Single pass and Multi-pass compiler."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "With suitable example explain the problems arises by left recursive and non-deterministic grammar. Remove the left recursion (if any) from the following grammar productions:"
+      },
+      {
+       "type": "text",
+       "md": "i."
+      },
+      {
+       "type": "math",
+       "tex": "S \\to Aa/b"
+      },
+      {
+       "type": "math",
+       "tex": "A \\to Sd/c"
+      },
+      {
+       "type": "math",
+       "tex": "B \\to cd/e"
+      },
+      {
+       "type": "text",
+       "md": "ii."
+      },
+      {
+       "type": "math",
+       "tex": "S \\to Sda/ca/b"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to Sab/Scd/a/b/c"
+      },
+      {
+       "type": "math",
+       "tex": "A \\to Aa/Acd/d/a"
+      },
+      {
+       "type": "text",
+       "md": "iii."
+      },
+      {
+       "type": "math",
+       "tex": "E \\to E - T/T"
+      },
+      {
+       "type": "math",
+       "tex": "T \\to T * F/F"
+      },
+      {
+       "type": "math",
+       "tex": "F \\to (E)/a/b/c/id"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the steps to be followed in order to create LL(1) parsing table? To verify whether the given grammar is LL(1) or not?"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to (L)/a"
+      },
+      {
+       "type": "math",
+       "tex": "L \\to L,S/S"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain operator precedence parser. Consider the following grammar:"
+      },
+      {
+       "type": "math",
+       "tex": "E \\to E + E"
+      },
+      {
+       "type": "math",
+       "tex": "E \\to E * E"
+      },
+      {
+       "type": "math",
+       "tex": "E \\to id"
+      },
+      {
+       "type": "text",
+       "md": "By using operator relation table create the parse tree for the input string \"2+3*4\" where precedence order is defined as \"id > \\* > + > \\$\" and +, * both are having left associative."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following grammar:"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to Aa/bAc/dc/bda"
+      },
+      {
+       "type": "math",
+       "tex": "A \\to d"
+      },
+      {
+       "type": "text",
+       "md": "Construct the canonical collections of LR(1) items and to verify whether the given grammar is CLR(1) or not?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "List out the applications of SDT. Consider the following SDT schemes for a simple desk calculator."
+      },
+      {
+       "type": "table",
+       "head": [
+        "PRODUCTION",
+        "SEMANTIC RULES"
+       ],
+       "rows": [
+        [
+         "$L \\to E$",
+         "$\\{ L.\\text{val}= E.\\text{val}; \\}$"
+        ],
+        [
+         "$E \\to E + T$",
+         "$\\{ E.\\text{val}= E.\\text{val} + T.\\text{val}; \\}$"
+        ],
+        [
+         "$E \\to T$",
+         "$\\{ E.\\text{val}= T.\\text{val}; \\}$"
+        ],
+        [
+         "$T \\to T * F$",
+         "$\\{ T.\\text{val}= T.\\text{val} * F.\\text{val}; \\}$"
+        ],
+        [
+         "$T \\to F$",
+         "$\\{ T.\\text{val}= F.\\text{val}; \\}$"
+        ],
+        [
+         "$F \\to (E)$",
+         "$\\{ F.\\text{val}= E.\\text{val}; \\}$"
+        ],
+        [
+         "$F \\to \\text{digit}$",
+         "$\\{ F.\\text{val}= \\text{digit.lexval}; \\}$"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "By using the above SDT, construct the parse tree for the arithmetic expression \"3*4*5+6\" and also compute its L.val."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by error handler? Illustrate the various types of errors detected by the error handler at the lexical and syntax analysis phase of compiler. Also illustrate some error handling techniques with an appropriate example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly explain the various types of storage allocation strategies with suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by back patching? Generate the three address code for the following switch-case statement using back patching:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "switch(i+j)\n{\n  case (1): if(a<b)\n            { L=M+N*P }\n            else { X=A+B*C }\n            break;\n  case (2): X=A+B*C\n            break;\n  default: X=(a+b)*(c+d)\n           break;\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "List out some benefits of having an intermediate code generated in compiler design. For the given high level expression write quadruple and triples."
+      },
+      {
+       "type": "math",
+       "tex": "a = -(x+y-z)+(b+c*d)*(x+y+g-h)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by code optimization? Consider the given code snippet in a high-level programming language. According to you, what are the best suitable code optimization techniques you can apply to optimize the given code? Give the explanation for your answer."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main() {\n  int a = 10;\n  int b = 5;\n  int X;\n  int Z;\n  for(i=1;i<=100;i++)\n  {\n    X= a*b+i;\n  }\n  printf(\"The output is: %d\\n\", X);\n  return 0;\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "10 X2 = 20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an activation record? Draw diagram of general activation record and explain the purpose of different fields of an activation record."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following source program."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "fact(n)\n{\nint f=1;\nfor(i=2; i≤n; i++)\nf=f*i;\nreturn f;\n}"
+      },
+      {
+       "type": "text",
+       "md": "For the above high level instructions, construct the program flow graph using control flow analysis and find out the number of basic blocks and number of leaders."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is common sub-expression elimination? Explain it with suitable example. Construct the DAG for the following three address statements."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1)",
+         "md": "T1= 4*i"
+        },
+        {
+         "label": "2)",
+         "md": "T2= a[T1]"
+        },
+        {
+         "label": "3)",
+         "md": "T3= 4*i"
+        },
+        {
+         "label": "4)",
+         "md": "T4= b[T3]"
+        },
+        {
+         "label": "5)",
+         "md": "T5= T2*T4"
+        },
+        {
+         "label": "6)",
+         "md": "T6= prod + T5"
+        },
+        {
+         "label": "8)",
+         "md": "T7= i + 10"
+        },
+        {
+         "label": "9)",
+         "md": "X= T7+B"
+        },
+        {
+         "label": "10)",
+         "md": "Y=X"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "91027879d2b3c617b7f5d1c6e596ba2f251318a7f97025d2f675bcbae3f74568"
+ }
+}

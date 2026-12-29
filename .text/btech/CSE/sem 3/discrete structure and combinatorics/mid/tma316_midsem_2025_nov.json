@@ -1,0 +1,303 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/mid/tma316_midsem_2025_nov.pdf",
+  "sha256": "7813127b69c646219f6e1842cfa3cc6b41157bf24d14b252821758bace7c0785",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TMA-316",
+  "subject": "Discrete Structures and Combinatrics",
+  "course": "Bachelor of Technology",
+  "semester": 3,
+  "title": "Term Evaluation (Odd) Semester Examination - November 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "1.5 Hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the relation $R=\\{(a,b): \\text{a divides b } (a|b), a,b\\in N\\}$ is a lattice."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the transitive closure of the relation $R=\\{(1,3) (3,2) (2,4) (3,1) (4,1)\\}$ defined on the set $A=\\{1,2,3,4\\}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an equivalence relation. Prove that the relation"
+      },
+      {
+       "type": "math",
+       "tex": "R=\\{(x,y):(x-y)\\text{ is divisible by }5, x,y\\in Z\\}"
+      },
+      {
+       "type": "text",
+       "md": "is an equivalence relation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $f(x)=2+\\mathrm{Sin}\\,x^2$ and $g(x)=e^x$. Find $fof$, $gog$, $fog$ and $fog$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a Hasse diagram for the relation a divides b $(a|b)$ on the set $A=(1,2,3,4,6,12,18,36)$."
+      },
+      {
+       "type": "text",
+       "md": "Also find the element(s) which is/are (a) Greatest (b) Maximal (c) Minimal (d) Least."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "An unbiased coin is tossed 4 times. Find the probability of obtaining"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(1)",
+         "md": "Exactly 4 heads"
+        },
+        {
+         "label": "(2)",
+         "md": "less than 3 heads"
+        },
+        {
+         "label": "(3)",
+         "md": "more than 1 heads"
+        },
+        {
+         "label": "(4)",
+         "md": "at least 2 heads."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$X$",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ],
+       "rows": [
+        [
+         "$P(x=X)$",
+         "$k$",
+         "$3k$",
+         "$5k$",
+         "$7k$",
+         "$9k$",
+         "$12k$",
+         "$15k$",
+         "$8k$"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Find the value of $k$. Hence find the Expected Mean (expectation) and Variance of $X$. Also find $P(X<3)$ and $P(2<X<6)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "There are 3 bags A, B and C. A contains 4 white and 5 red balls, b contains 2 white and 3 red balls, and C contains 3 white and 5 red balls. A bag is chosen at random and a ball is selected. The ball turns to be red. Find the probability that the ball is selected from bag A."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Daily income of workers follows Normal distribution with Mean = Rs.1000 and Standard Deviation = Rs.100. Find the probability of the income"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Less than Rs.1100"
+        },
+        {
+         "label": "(ii)",
+         "md": "More than Rs.1100"
+        },
+        {
+         "label": "(iii)",
+         "md": "Less than Rs.790."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Given $P(Z=1)=0.3413$, $P(Z=2.1)=0.4821$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A factory produces lightbulbs, and the average rate of defective bulbs is 2 per batch of 1000. What is the probability that exactly 1 defective bulb is found in a randomly selected batch of 1000?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "9c7fc439b07c36b4ea745873aae9faeae7f00daedf0ebe8c0ecbff365f55fbde"
+ }
+}

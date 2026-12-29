@@ -1,0 +1,350 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/operating systems/mid/tcs502_midsem_2023_oct.pdf",
+  "sha256": "e731a2c38ce0353d546ff7071f5439bd7d292033a9773fbf186b94f9a70d8824",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TCS-502",
+  "subject": "Operating Systems",
+  "course": "B. TECH. (CSE)",
+  "semester": 5,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is operating system structure ? Draw and explain OS layered and modular architecture and its services."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the User mode and Kernel mode with the help of a diagram. Which of the following instructions should be privileged or non-privileged ? (Also give a one-sentence explanation for why.)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Set value of timer"
+        },
+        {
+         "label": "(ii)",
+         "md": "Read The clock"
+        },
+        {
+         "label": "(iii)",
+         "md": "Clear memory"
+        },
+        {
+         "label": "(iv)",
+         "md": "Turn off interrupts"
+        },
+        {
+         "label": "(v)",
+         "md": "Switch from user to monitor mode"
+        },
+        {
+         "label": "(vi)",
+         "md": "Issue a trap instruction"
+        },
+        {
+         "label": "(vii)",
+         "md": "Modify entries in device-status table"
+        },
+        {
+         "label": "(viii)",
+         "md": "Switch from user to kernel mode"
+        },
+        {
+         "label": "(ix)",
+         "md": "Access I/O devices"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are system calls ? Explain different types of system calls. What is the output of following code ? Explain with the help of a tree :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\n#include <unistd.h>\nint main()\n{\nif (fork()) {\n  if (!fork()) {\n    fork();\n    printf(\"1\");\n  }\n    else {\n      printf(\"2\");\n    }\n}\nelse {\n  printf(\"3\");\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various sections inside a process layout with the help of a diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider 3 processes (P0, P1, P2) , arrival time of all process is zero with total execution time of 15, 20 and 25 units, respectively. Each process spends the first $1/5$th part of execution time doing I/O, the next $3/5$th part of execution time doing computation and the last $1/5$th part of execution time doing I/O again. The operating system uses a shortest remaining time first scheduling algorithm and schedules a new process either when the running process gets blocked on I/O or when the running process finishes its compute burst. Assume that all I/O operations can be overlapped as much as possible. Draw Gantt chart for this and calculate average turn-around time, average waiting time, response time for each process and the total time does the CPU remain idle."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following set of processes, with the length of the CPU-burst time given in milliseconds :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "CPU Burst Time",
+        "Priority"
+       ],
+       "rows": [
+        [
+         "P1",
+         "10",
+         "3"
+        ],
+        [
+         "P2",
+         "1",
+         "1"
+        ],
+        [
+         "P3",
+         "2",
+         "3"
+        ],
+        [
+         "P4",
+         "1",
+         "4"
+        ],
+        [
+         "P5",
+         "5",
+         "2"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "The processes are assumed to have arrived in the order P1, P2, P3, P4, P5, all at time 0."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Draw four Gantt charts illustrating the execution of these processes using FCFS, SJF, a non-preemptive priority (a smaller priority number implies a higher priority), and RR (quantum = 1) scheduling."
+        },
+        {
+         "label": "(ii)",
+         "md": "What is the turnaround time of each process for each of the scheduling algorithms in part (i) ?"
+        },
+        {
+         "label": "(iii)",
+         "md": "What is the waiting time of each process for each of the scheduling algorithms in part (i) ?"
+        },
+        {
+         "label": "(iv)",
+         "md": "Which of the schedules in part (i) results in the minimal average waiting time (over all processes) ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a personal computer having a single processor environment. Then explain the phases of process transition from process creation to process termination state in detail for all possible cases."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let us consider the two processes P1 and P2 for accessing critical section as given below. The initial values of shared"
+      },
+      {
+       "type": "text",
+       "md": "Boolean variables B1 and B2 are randomly assigned :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Method used by P1",
+        "Method used by P2"
+       ],
+       "rows": [
+        [
+         "while (B1 == B2);",
+         "while (B1 != B2);"
+        ],
+        [
+         "Critical section",
+         "Critical section"
+        ],
+        [
+         "B1 = B2;",
+         "B1 = not (B2);"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Analyze the above method and discuss the mutual exclusive, progress and bounded wait properties of the method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "A shared variable COUNT, initialized to zero, is operated on by four parallel processes P1, P2, P3 and P4 as follows. Each of the processes P1 and P2 reads COUNT from memory, increments by one, stores it to memory, and then terminates. Each of the processes P3 and P4 reads COUNT from memory, decrements by two, stores it to memory, and then terminates. Each process before reading COUNT invokes the P operation (i.e., wait) on a counting semaphore S and invokes the V operation (i.e., signal) on the semaphore S after storing COUNT to memory. Semaphore S is initialized to two. Processes can run in many ways and complete the execution. You have to discuss the case in which COUNT attains max value and also write the maximum value of COUNT."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the importance of Schedulers in operating system. What are different types of schedulers ? Differentiate among LTS, MTS and STS."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "a6a55d5be716d52fe4114a0bfa73bd3c59c737596d923e0a7541b8becaee623d"
+ }
+}

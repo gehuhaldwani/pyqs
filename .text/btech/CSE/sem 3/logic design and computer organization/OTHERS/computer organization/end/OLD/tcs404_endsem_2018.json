@@ -1,0 +1,558 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/OTHERS/computer organization/end/OLD/tcs404_endsem_2018.pdf",
+  "sha256": "b5f223c232fcf7cfde0bdcad2aae4bee7fc3d1a904840fc568e089c9bdf90df7",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TCS-404/TIT-404",
+  "subject": "Computer Organization",
+  "course": "B. TECH. (CS/IT)",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Interprocessor Arbitration"
+        },
+        {
+         "label": "(ii)",
+         "md": "Difference between multiprocessors and multicomputers."
+        },
+        {
+         "label": "(iii)",
+         "md": "RAID"
+        },
+        {
+         "label": "(iv)",
+         "md": "Instruction pipeline"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Multiply two numbers $-7$ and $+8$ using Booth’s algorithm, using 5 bits."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Convert the following pairs of numbers to 5-bit signed 2’s complement binary numbers and add them. State whether an overflow occurs in each case :"
+        },
+        {
+         "label": "(I)",
+         "md": "$-14$ and $11$"
+        },
+        {
+         "label": "(II)",
+         "md": "$-10$ and $-12$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Mention the functions of the processor registers :"
+        },
+        {
+         "label": "(I)",
+         "md": "PC"
+        },
+        {
+         "label": "(II)",
+         "md": "MAR"
+        },
+        {
+         "label": "(III)",
+         "md": "MDR"
+        },
+        {
+         "label": "(IV)",
+         "md": "IR"
+        },
+        {
+         "label": "(V)",
+         "md": "Control Unit"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain the sequence of events the happen during a fetch operation."
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain the features of RISC processor."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between hardwired and microprogrammed control unit with the help of diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Given the following binary number in 32bit (single precision) IEEE-754 format :\n$00111110011011010000000000000000$. What is the decimal value of closest to this floating-point number ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "A float type variable X is represented using the single-precision 32-bit floating point format IEEE-754 standard and assign the decimal value of $-14.25$. What is the representation of X in hexadecimal notation ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Show how the operation $C = A + B$ can be implemented in a single accumulator computer by :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Three-address instruction"
+        },
+        {
+         "label": "(ii)",
+         "md": "Two-address instruction"
+        },
+        {
+         "label": "(iii)",
+         "md": "One-address instruction"
+        },
+        {
+         "label": "(iv)",
+         "md": "Zero-address instruction"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The following transfer statements specify a memory. Explain a memory operation in each case :"
+        },
+        {
+         "label": "(I)",
+         "md": "$M[AR] \\leftarrow R3$"
+        },
+        {
+         "label": "(II)",
+         "md": "$R2 \\leftarrow M[AR]$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Define the following :"
+        },
+        {
+         "label": "(I)",
+         "md": "Cache coherency"
+        },
+        {
+         "label": "(II)",
+         "md": "Microinstruction"
+        },
+        {
+         "label": "(III)",
+         "md": "Micro-operations"
+        },
+        {
+         "label": "(IV)",
+         "md": "Control memory"
+        },
+        {
+         "label": "(V)",
+         "md": "RISC"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "An 8-bit register contains the binary value $10011100$. What is the register value after an arithmetic shift right ? Starting from the initial number $10011100$, determine the register value after an arithmetic shift left, and state whether there is an overflow."
+        },
+        {
+         "label": "(ii)",
+         "md": "Starting from an initial value of $R = 11011101$, determine the sequence of binary values in R after a logical shift-left, followed by a circular shift-right, followed by a logical shift-right and a circular shift-left."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is direct memory access (DMA) ? Why are the read and write control lines in a DMA controller bi-directional ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Why does DMA have priority over the CPU when both request a memory transfer ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is input-output interface ? Draw and explain block diagram of input-output interface."
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain different types of instruction formats."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a 16-bit processor in which the following appears in main memory, starting at location 200 :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Address",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "200",
+         "Load to AC",
+         "Mode"
+        ],
+        [
+         "201",
+         "500",
+         "500"
+        ],
+        [
+         "202",
+         "Next to instruction",
+         "Next to instruction"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "The first part of the first word indicates that this instruction loads a value into an accumulator. The mode field specifies an addressing mode or source register R1 which has a value 400. There is a base register that contains the value 100. The value 500 n location 201, may be the part of address calculation. Assume that location 399 contains the value 999, location 400 contains the value 1000 and so on."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What will be the effective address and operand to be loaded by using Register Indirect Mode ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What will be the effective address using indirect addressing mode ?"
+        },
+        {
+         "label": "(iii)",
+         "md": "What will be the effective address using immediate addressing mode ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What do you mean by shared memory multiprocessors ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What is priority Interrupt ? Explain daisy chaining priority with the help of suitable diagram."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a 4-stage pipeline processor. The number of cycles needed by the four instructions I1, I2, I3, I4 in stages S1, S2, S3, S4 is shown below :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+       ],
+       "rows": [
+        [
+         "I1",
+         "2",
+         "1",
+         "1",
+         "1"
+        ],
+        [
+         "I2",
+         "1",
+         "3",
+         "2",
+         "2"
+        ],
+        [
+         "I3",
+         "2",
+         "1",
+         "1",
+         "3"
+        ],
+        [
+         "I4",
+         "1",
+         "2",
+         "2",
+         "2"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "For $(i = 1$ to $2)$ {I1, I2, I3, I4}"
+      },
+      {
+       "type": "text",
+       "md": "What is the number of cycles needed to execute the following loop ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain vector processing. What is the difference between vector and array processing ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What is asynchronous data transfer ? Explain in detail."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "a65ff8703d5507339d29cc94023ab54f3db2887b8a5eb984d1408c1d46cb98d4"
+ }
+}

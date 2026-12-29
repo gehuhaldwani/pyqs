@@ -1,0 +1,500 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/mid/tcs308_midsem_2026_sep_29.pdf",
+  "sha256": "bd8de1e1166d07987028ae43a9c80b7b8474fb85b3fb43098eaab1e7230618a7",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-308",
+  "subject": "Logic Design & Computer Organization",
+  "course": "B.TECH CSE",
+  "semester": null,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": 29,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ’s. Attempt any 5. Each question carries 1 mark."
+    }
+   ],
+   "attempt": 5
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A 6-variable K-map contains"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "64 cells"
+      },
+      {
+       "label": "b)",
+       "md": "8 cells"
+      },
+      {
+       "label": "c)",
+       "md": "16 cells"
+      },
+      {
+       "label": "d)",
+       "md": "32 cells"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A full adder has"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "1 input and 2 outputs"
+      },
+      {
+       "label": "b)",
+       "md": "2 inputs and 2 outputs"
+      },
+      {
+       "label": "c)",
+       "md": "3 inputs and 1 output"
+      },
+      {
+       "label": "d)",
+       "md": "3 inputs and 2 outputs"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A multiplexer having 8 input lines requires:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "2 select lines"
+      },
+      {
+       "label": "b)",
+       "md": "3 select lines"
+      },
+      {
+       "label": "c)",
+       "md": "4 select lines"
+      },
+      {
+       "label": "d)",
+       "md": "8 select lines"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A 4-to-16 decoder has"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "4 inputs and 8 outputs"
+      },
+      {
+       "label": "b)",
+       "md": "8 inputs and 4 outputs"
+      },
+      {
+       "label": "c)",
+       "md": "4 inputs and 16 outputs"
+      },
+      {
+       "label": "d)",
+       "md": "16 inputs and 4 outputs"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A combinational logic circuit differs from a sequential logic circuit because its output depends upon:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "Present input only"
+      },
+      {
+       "label": "b)",
+       "md": "Previous state only"
+      },
+      {
+       "label": "c)",
+       "md": "Present input and previous state"
+      },
+      {
+       "label": "d)",
+       "md": "Clock frequency only"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "6",
+   "page": 1,
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which flip-flop eliminates the invalid state of the SR flip-flop??"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "D flip-flop"
+      },
+      {
+       "label": "b)",
+       "md": "JK flip-flop"
+      },
+      {
+       "label": "c)",
+       "md": "T flip-flop"
+      },
+      {
+       "label": "d)",
+       "md": "Master-Slave D flip-flop"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "7",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which type of register allows data to be shifted in and out serially?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "Parallel-In Parallel-Out (PIPO)"
+      },
+      {
+       "label": "b)",
+       "md": "Parallel-In Serial-Out (PISO)"
+      },
+      {
+       "label": "c)",
+       "md": "Serial-In Serial-Out (SISO)"
+      },
+      {
+       "label": "d)",
+       "md": "Both b) and c)"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "8",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "In a JK flip-flop, when $J = 0$ and $K = 1$, the output"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "Remains unchanged"
+      },
+      {
+       "label": "b)",
+       "md": "Is reset to 0"
+      },
+      {
+       "label": "c)",
+       "md": "Is set to 1"
+      },
+      {
+       "label": "d)",
+       "md": "Toggles"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Minimize the following Boolean function using a 5-variable K-map"
+    },
+    {
+     "type": "math",
+     "tex": "F(A,B,C,D,E) = \\Sigma m (0,1,4,5,8,9,12,13,16,17,20,21,24,25,28,29)"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Implement the full subtractor using Multiplexer."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Design a Binary to BCD code converter circuit."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the 2-to-4 line decoder circuit with enable input. Construct a 4-to16 line decoder with five 2-to-4 line decoders with enable."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the difference between latches and flip flops. Discuss the various triggering mechanism in a flip-flop."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Convert D flip flop to T flip flop."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Draw and explain the circuit of 4-bit Serial-In Parallel-Out (SIPO) shift register."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Draw and explain the circuit of universal shift register."
+    }
+   ],
+   "marks": 5
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "01136600f8a949cef71fbda45b234fe4a90105738b86451796875511567042ca"
+ }
+}

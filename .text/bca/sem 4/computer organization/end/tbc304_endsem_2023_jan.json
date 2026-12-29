@@ -1,0 +1,394 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 4/computer organization/end/tbc304_endsem_2023_jan.pdf",
+  "sha256": "1ab0d7525f8b012b5fe292d2701539ad6b569cdcfff8062b2a653ec87623682c",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-304/TBI-302",
+  "subject": "Computer Organization and Architecture",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The 8-bit register AR, BR, CR and DR initially have the values :"
+      },
+      {
+       "type": "text",
+       "md": "$AR=11110010, BR=11111111, CR=10111001, DR=11101010$"
+      },
+      {
+       "type": "text",
+       "md": "Determine the 8-bit values in each register after the execution of following sequence of microoperations :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$AR\\leftarrow AR+BR$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$CR\\leftarrow CR\\lor DR$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$BR\\leftarrow BR+1$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$DR\\leftarrow AR\\land DR$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design and explain Shift microoperations with the help of its hardware implementation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A digital computer constructed with multiplexers has common bus system for 8 registers of 16 bits each :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the size of multiplexers ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "How many multiplexers are there in the bus ?"
+        },
+        {
+         "label": "(iii)",
+         "md": "How many selection inputs are there in each multiplexer ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is assembly language ? Write assembly language program to subtract two 8 bits numbers stored in any memory locations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Micro-instruction Format ? Write micro-program for FETCH routine."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is control unit ? Explain two methods of implementing control unit."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the program to evaluate the arithmetic statement :"
+      },
+      {
+       "type": "text",
+       "md": "$X=(A+B)\\times(C+D)$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Using a general register computer with three address instruction."
+        },
+        {
+         "label": "(ii)",
+         "md": "Using a general register computer with two address instruction."
+        },
+        {
+         "label": "(iii)",
+         "md": "Using a Accumulator type computer with one address instruction."
+        },
+        {
+         "label": "(iv)",
+         "md": "Using a Stack Organized computer with zero address instruction."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss General register organization. Find the control word of microoperation $R_1\\leftarrow R_2-R_3$ ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The time delay for four segments in the pipeline are as follows :"
+      },
+      {
+       "type": "text",
+       "md": "$t_1=50$ ns $t_2=30$ ns, $t_3=95$ ns and $t_4=45$ ns, the non-pipelined system takes 50 ns to process a task."
+      },
+      {
+       "type": "text",
+       "md": "Determine the speedup ratio of the pipeline for 100 tasks."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is asynchronous data transfer ? What are different types of asynchronous data transfer ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe Direct Memory Access (DMA) ? How DMA is used to transfer data from peripheral devices ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain different Modes of Data transfer."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Memory Hierarchy on the basis of speed, size and cost parameters."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "RAM"
+        },
+        {
+         "label": "(ii)",
+         "md": "ROM"
+        },
+        {
+         "label": "(iii)",
+         "md": "Auxiliary memory"
+        },
+        {
+         "label": "(iv)",
+         "md": "Virtual memory"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on cache memory performance considerations. Explain what are the various methods to write into cache ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "ed77cbe012f64fc95b4f0da5f514ce88be77b0d28826e933fd2b99c71d9d2ce3"
+ }
+}

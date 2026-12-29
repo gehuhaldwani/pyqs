@@ -1,0 +1,321 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/mid/tcs101_midsem_2025_nov.pdf",
+  "sha256": "393f90506ebf34d36eb09e85666ebc1f0be4fb7e0ed0f8da88b2d8f26c948e82",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamentals of Computers & Introduction to Programming",
+  "course": "B.Tech",
+  "semester": 1,
+  "title": "MID TERM ODD SEMESTER EXAMINATION-2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions.",
+  "Each question carries 10 marks",
+  "There is no internal choice in Que. 5."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the memory hierarchy in a computer system. Why do we need both RAM and ROM? Illustrate with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between application software and system software with examples. Define an Operating System (OS) and explain its main functions, including how it manages hardware, memory, and processes."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Data Types"
+        },
+        {
+         "label": "2.",
+         "md": "Identifiers"
+        },
+        {
+         "label": "3.",
+         "md": "Constant"
+        },
+        {
+         "label": "4.",
+         "md": "Precedence"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an algorithm? How is it different from a flowchart? Write and algorithm and draw a flowchart to input a character and find whether it is number, alphabet or special symbol."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to input 2 integer numbers and print double of larger number and triple of smaller number."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to input an integer number and print its table in reverse order."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Input a number: 3",
+         "Table in reverse order: 30 27 24 21 18 15 12 9 6 3"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2",
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a ‘C’ code to input two different time in given format (Hour Minute Second) and add them as follow:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Input time1(Hr Min Sec): 11 59 59<br>Input time2(Hr Min Sec): 3 1 1",
+         "Final time after adding(Hr Min Sec):<br>15 1 0"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a ‘C’ code to print following pattern (only 4 rows):"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "A\nC  E\nG  I  K\nM  O  Q  S"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output:"
+      },
+      {
+       "type": "text",
+       "md": "1."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main()\n{\n    int a = 7, b = 2;\n    float c = a / b;\n    printf(\"%.2f\\n\", c);\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "2."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main()\n{\n    int a = (1, 2, 3, 4, 5);\n    printf(\"%d\\n\", a);\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "3."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main()\n{\n    unsigned int a = 5, b = 9;\n    printf(\"%u\\n\", (a & b) | (a ^ b));\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "4."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main()\n{\n    int x = 4, y, z;\n    y = --x;\n    z = x--;\n    printf(\"%d %d %d\", x, y, z++);\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "5."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main()\n{\n    int a;\n    char c = '9';\n    a = c - 9;\n    printf(\"%d  %c\",a, a);\n    return 0;\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "question marks add up to 60, paper says 50",
+   "Q5: has 1 parts, every other question has 2"
+  ],
+  "digest": "0d44789d5c67ac0d79b6ac3efc27b243b54c6400ad1a50bc363b26260c04fe03"
+ }
+}

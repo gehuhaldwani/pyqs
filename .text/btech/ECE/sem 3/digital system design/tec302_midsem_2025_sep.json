@@ -1,0 +1,273 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 3/digital system design/tec302_midsem_2025_sep.pdf",
+  "sha256": "1c1f4b0dc5c7ac620ef0fd6f6eaaaf27d1bdfac71aaf3e49d28b7f6be1c51078",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TEC-302",
+  "subject": "Digital System Design",
+  "course": "B.Tech (ECE)",
+  "semester": null,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Convert the decimal number 756 into binary, octal, and hexadecimal."
+        },
+        {
+         "label": "ii.",
+         "md": "Convert the binary number $(1101101.101)_2$ into decimal, octal, and hexadecimal"
+        },
+        {
+         "label": "iii.",
+         "md": "Convert the hexadecimal number $(3AF.C)_{16}$ into binary ,decimal and octal."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Encode the decimal number 5924 using BCD, Excess-3, and Gray code."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform $(-45)+(-38)$ using 2’s complement method using 8 bits."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is error detection? Explain the need for error detection and correction with example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Boolean algebra theorems, simplify:"
+      },
+      {
+       "type": "text",
+       "md": "$F(A,B,C,D) = A B' C + A B C' + A C' D + B C$. Give the minimal SOP and an equivalent gate realization."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the expression using Boolean theorems:"
+      },
+      {
+       "type": "text",
+       "md": "$F = (A+B)(A’+C)(B+C)$. Provide both minimal SOP and minimal POS forms and indicate any applied theorems."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": ". Derive the dual and complement of the expression: $F = A + BC$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using a 5-variable K-map, minimize"
+      },
+      {
+       "type": "text",
+       "md": "$F(A,B,C,D,E) = \\Sigma m (0,1,2,5,7,8,9,10,14,18,20,21,23,25,31)$."
+      },
+      {
+       "type": "text",
+       "md": "Give the minimal SOP."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply the Quine–McCluskey method to minimize"
+      },
+      {
+       "type": "text",
+       "md": "$F(A,B,C,D)=\\Sigma m(0,1,2,5,6,7,8,9,10,14)$."
+      },
+      {
+       "type": "text",
+       "md": "List all prime implicants, identify essential ones, and present the final minimal expression."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Realize the following Boolean expression using only NAND and NOR gates:"
+      },
+      {
+       "type": "text",
+       "md": "$F(A,B,C) = A'+ B’C$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "525e090947420149ed4282060545e21ebc353e956631795488ec7001fd2033e3"
+ }
+}

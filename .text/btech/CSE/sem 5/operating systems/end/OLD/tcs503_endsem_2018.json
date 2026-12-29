@@ -1,0 +1,503 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/operating systems/end/OLD/tcs503_endsem_2018.pdf",
+  "sha256": "dca445c5ea84b7f25a6319345ad9c109cafe0f139695af312a47bb5e55c26c29",
+  "pages": 8
+ },
+ "paper": {
+  "code": "TCS-503/TIT-503",
+  "subject": "Operating System",
+  "course": "B. TECH.",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the output of the following code ?"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\n#include<unistd.h>\nint a= 10;"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "int main ()\n{\n    if (fork()||fork ())\n        fork ();\n    printf (\"%d\",a);\n    return 0;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Consider a uni-processor system executing three tasks T1, T2, T3 and T4, each of which is composed of an infinite sequence of jobs (or instances) which arrive periodically at intervals of 4, 8, 7 and 13 milliseconds, respectively."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "The priority of each task is the inverse of its period and the available tasks are scheduled in order of priority, with the highest priority task scheduled first."
+      },
+      {
+       "type": "text",
+       "md": "Each instance of T1, T2, T3 and T4 requires an execution time (period) of 1, 2, 6 and 4 milliseconds, respectively."
+      },
+      {
+       "type": "text",
+       "md": "Give that all tasks initially arrive at the beginning of the 1st milliseconds and task preemptions are allowed."
+      },
+      {
+       "type": "text",
+       "md": "The first instance of T4 completes its execution at the end of nth milliseconds. What is the value of n ?"
+      },
+      {
+       "type": "text",
+       "md": "Hint : Since priority is inverse of period, T1 is the highest priority task, then T2, then T4 and finally T3."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(iii)",
+         "md": "At a particular time of computation the value of a counting semaphore is 7. Then 20 P operations and 15 V operations were completed on this semaphore. The resulting value of semaphore is .......... ? 3"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by virtual memory ? Why is it needed ? Discuss the hardware support required by OS to implement the virtual memory concept."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the main tasks of an Operating System ? Differentiate about multiprogramming system and time sharing system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Question (a) is mandatory. Attempt any one questions of choice from (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the advantages of process cooperation ? How do we achieve process cooperation in operating system ? Explain with diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "An operating system uses the Banker's algorithm for deadlock avoidance when managing the allocation of three resource types X, Y, and Z to three processes P0, P1, and P2. The table given below presents the current system state. Here, the Allocation matrix shows the current number of resources of each type allocated to each process and the Max matrix shows the maximum number of resources of each type required by each process during its execution."
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Allocation: X",
+        "Allocation: Y",
+        "Allocation: Z",
+        "Max: X",
+        "Max: Y",
+        "Max: Z"
+       ],
+       "rows": [
+        [
+         "P0",
+         "0",
+         "0",
+         "1",
+         "8",
+         "4",
+         "3"
+        ],
+        [
+         "P1",
+         "3",
+         "2",
+         "0",
+         "6",
+         "2",
+         "0"
+        ],
+        [
+         "P2",
+         "2",
+         "1",
+         "1",
+         "3",
+         "3",
+         "3"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "There are 3 units of type X, 2 units of type Y and 2 units of type Z still available. The system is currently in a safe state. Consider the following independent requests for additional resources in the current state :"
+      },
+      {
+       "type": "text",
+       "md": "REQ1 : P0 requests 0 units of X, 0 units of Y and 2 units of Z"
+      },
+      {
+       "type": "text",
+       "md": "REQ2 : P1 requests 2 units of X, 0 units of Y and 0 units of Z"
+      },
+      {
+       "type": "text",
+       "md": "Which request REQ1 alone, REQ1 alone, both are permitted or none of the request is permitted to obtain a safe state ? Please explain why ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "A computer installation has 1000 k of main memory. The jobs arrive and finish in the following sequences :"
+      },
+      {
+       "type": "text",
+       "md": "Job 1 requiring 200 k arrives"
+      },
+      {
+       "type": "text",
+       "md": "Job 2 requiring 350 k arrives"
+      },
+      {
+       "type": "text",
+       "md": "Job 3 requiring 300 k arrives"
+      },
+      {
+       "type": "text",
+       "md": "Job 1 finishes"
+      },
+      {
+       "type": "text",
+       "md": "Job 4 requiring 120 k arrives"
+      },
+      {
+       "type": "text",
+       "md": "Job 5 requiring 150 k arrives"
+      },
+      {
+       "type": "text",
+       "md": "Job 6 requiring 80 k arrives"
+      },
+      {
+       "type": "text",
+       "md": "Draw the memory allocation table using Best Fit and First fit algorithms. Which algorithm performs better for this sequence ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 5,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "A certain moving arm disc-storage has the following a specification :"
+      },
+      {
+       "type": "text",
+       "md": "Number of track per surface $= 4004$"
+      },
+      {
+       "type": "text",
+       "md": "Track the storage capacity $= 130030$ bytes"
+      },
+      {
+       "type": "text",
+       "md": "Disk speed $= 3600$ rpm"
+      },
+      {
+       "type": "text",
+       "md": "Average seek time $= 30$ m secs."
+      },
+      {
+       "type": "text",
+       "md": "Estimate the average latency, the disc storage capacity and the data transfer rate."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following reference page numbers :"
+      },
+      {
+       "type": "text",
+       "md": "1, 2, 3, 4, 2, 1, 5, 6, 2, 1, 2, 3, 7, 6, 3, 2, 1, 2, 3, 6"
+      },
+      {
+       "type": "text",
+       "md": "Find the number of Page Faults for the following page replacement algorithm with four free frames which are empty initially :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "FIFO"
+        },
+        {
+         "label": "(ii)",
+         "md": "Optimal Page replacement"
+        },
+        {
+         "label": "(iii)",
+         "md": "Least Recently Used (LRU)"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Which algorithm gives the minimum number of page faults ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are different CPU scheduling algorithms ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 6,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by directory structure ? Also discuss different types of directory structures."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by fragmentation ? Explain about it ? How to solve the fragmentation problem using paging ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "body": [
+      {
+       "type": "text",
+       "md": "Check if the below system is in deadlock state ? Does it have any safe sequence ? If yes find it."
+      },
+      {
+       "type": "figure",
+       "page": 7,
+       "box": [
+        172,
+        104,
+        473,
+        896
+       ],
+       "alt": "resource allocation graph with processes and resource nodes",
+       "image": "tcs503_endsem_2018-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 7,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 7,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on below :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Thrashing"
+        },
+        {
+         "label": "(ii)",
+         "md": "Bad Blocks"
+        },
+        {
+         "label": "(iii)",
+         "md": "LINUX File Structure"
+        },
+        {
+         "label": "(iv)",
+         "md": "Mutex"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "body": [
+      {
+       "type": "text",
+       "md": "A computer has a cache, a main memory, and a disk used for virtual memory. If a referenced word is in the cache, 20 ns are required to access it. If it is in the main memory, but not in the cache, 60 ns are required to load it into the cache, and then the reference is started again. If the word is not in main memory, 10 ms are required to fetch the word from disk, followed by 60 ns to copy it to the cache, and then the reference is started again. The cache hit ratio is 0.9 and the main memory hit ratio is 0.99, what is the average time in ns to access a word on this system ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 8,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is critical section problem ? What are the requirements that should be satisfy for the solution of critical section problem ? Write Peterson's algorithm for two process solution."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "fb64cd3a5743978913b8b77f5f55517c2d764efe105e51b2d5eef6ba2c8a8999"
+ }
+}

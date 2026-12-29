@@ -1,0 +1,299 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/system design/tcs504_endsem_2026_dec_8.pdf",
+  "sha256": "5041fd91acf9d03674d39491eb6c970a282ef8bf2b20d2fd33f9f98efa85652e",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-504",
+  "subject": "System Design",
+  "course": "B.Tech. CSE",
+  "semester": 5,
+  "title": "End Term (Odd Semester) Regular/Back Examination November 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "dec",
+  "day": 8,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the principles of clean coding. Discuss naming conventions, code smells, modularity and maintainability with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between encapsulation, abstraction, inheritance and composition. Illustrate how these concepts help in designing a maintainable software system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain a UML class diagram and a sequence diagram for a Movie Ticket Booking System. Identify the key classes, relationships and interactions."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Single Responsibility Principle (SRP) and Open-Closed Principle (OCP). Demonstrate how a poorly designed class can be refactored to follow these principles."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design the Low-Level Design of a Parking Lot system. Identify the main classes, their attributes, methods and relationships. Explain the role of suitable design patterns, if any."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Factory Method and Strategy design patterns with class-level structure and suitable use cases. Compare the problems each pattern is intended to solve."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare monolithic and N-tier architectures. Explain vertical and horizontal scaling, and discuss the trade-off between latency and throughput with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain load balancing at Layer 4 and Layer 7. Compare Round Robin, Least Connections and Consistent Hashing algorithms, stating where each is appropriate."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss cache-aside, read-through, write-through, write-back and write-around caching strategies. Explain how LRU and LFU eviction policies work."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare key-value, document, columnar and graph NoSQL databases. Explain one suitable use case for each database type."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of an asynchronous messaging system using Kafka or RabbitMQ. Discuss message queues/topics, backpressure and dead-letter queues."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between authentication and authorization. Explain the working of session-based authentication, JWT, OAuth 2.0 and OpenID Connect, highlighting their key differences and applications."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an end-to-end High-Level Design for a Food Delivery System. Explain the major services, APIs, database choices, caching strategy and interactions among components."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Propose an architecture for a Real-Time Chat Application. Integrate suitable networking protocols, data storage, asynchronous messaging, scalability and security mechanisms."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A payment system must support high availability, secure transactions and reliable processing. Evaluate and propose an integrated architecture using suitable LLD components, databases, messaging, authentication and authorization. Justify your design decisions."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "9771f1d8fc3d212bf362e42186e4e9b77e1e1450cc2b56a76a90fdbbe97afe71"
+ }
+}

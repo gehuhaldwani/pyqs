@@ -1,0 +1,355 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electrical engineering/mid/tee101_midsem_2023_oct.pdf",
+  "sha256": "05eaf3262a1fa436f096e1a42b64817bfaa6fe7a243668f882a2ccb724416221",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TEE-101",
+  "subject": "Basic Electrical Engineering",
+  "course": "B. TECH.",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For the network shown in fig., find the Thevenin equivalent voltage across terminals $a$ and $b$."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        739,
+        197,
+        912,
+        845
+       ],
+       "alt": "circuit with a voltage source, a current source, and two resistors",
+       "image": "tee101_midsem_2023_oct-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find current $i$ using node voltage analysis :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        200,
+        173,
+        377,
+        838
+       ],
+       "alt": "circuit with a voltage source, a current source, and four resistors",
+       "image": "tee101_midsem_2023_oct-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Maximum Power Transfer theorem ? Prove that the efficiency obtained by maximum power transfer circuit is 50%."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the network shown in fig., find the Norton equivalent current source and equivalent parallel resistance across terminals $a$ and $b$."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        718,
+        160,
+        955,
+        876
+       ],
+       "alt": "circuit with two current sources and two resistors",
+       "image": "tee101_midsem_2023_oct-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the Input resistance between P-Q using star-delta transformation."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        205,
+        208,
+        403,
+        815
+       ],
+       "alt": "resistor network between terminals P and Q",
+       "image": "tee101_midsem_2023_oct-fig4.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Potential difference"
+        },
+        {
+         "label": "(ii)",
+         "md": "E.M.F."
+        },
+        {
+         "label": "(iii)",
+         "md": "Active and passive elements"
+        },
+        {
+         "label": "(iv)",
+         "md": "Form factor"
+        },
+        {
+         "label": "(v)",
+         "md": "Peak factor"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the condition of resonance in series RLC circuit. Also prove that the current is maximum, when the circuit is in resonance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine all branch currents using mesh analysis for the given circuit."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        203,
+        175,
+        369,
+        787
+       ],
+       "alt": "two-mesh circuit with two voltage sources and three resistors",
+       "image": "tee101_midsem_2023_oct-fig5.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the current flowing through $20\\Omega$ using superposition theorem :"
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        437,
+        83,
+        631,
+        792
+       ],
+       "alt": "circuit with a voltage source, a current source, and four resistors",
+       "image": "tee101_midsem_2023_oct-fig6.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "The equation of alternating voltage is given by :"
+      },
+      {
+       "type": "math",
+       "tex": "v = 325.22 \\sin 314t."
+      },
+      {
+       "type": "text",
+       "md": "Find :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "RMS value"
+        },
+        {
+         "label": "(ii)",
+         "md": "Frequency"
+        },
+        {
+         "label": "(iii)",
+         "md": "Average value"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "7fa392deb8556ddc30e61048aee06672aae11d25ecb03b94de22d4fba8f5adfa"
+ }
+}

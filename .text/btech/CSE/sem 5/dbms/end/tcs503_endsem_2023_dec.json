@@ -1,0 +1,361 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/dbms/end/tcs503_endsem_2023_dec.pdf",
+  "sha256": "eade4c0cb80e8d0bfedf8fef865aaf57946c0a65c6461cc94f6f9a0ef266daec",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-503",
+  "subject": "Database Management System",
+  "course": "B. TECH. (CSE)",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the DBMS ? Discuss the advantage over the flat file system. What is the use of data dictionary in a database system ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain three layer-architecture with a neat diagram. What is data independence ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Illustrate the role of DBA in DBMS."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the three-schema architecture with suitable diagram. What is the difference between logical data independence and physical data independence ? Which one is to achieve harder ? Why ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is E-R Model ? Explain different types of attribute with example."
+        },
+        {
+         "label": "(ii)",
+         "md": "Design E-R diagram for a university database schema and also convert it into relation schema."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean mapping cardinalities ? Explain total participation and partial participation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Specialization and generalization"
+        },
+        {
+         "label": "(ii)",
+         "md": "Weak entity and strong entity type"
+        },
+        {
+         "label": "(iii)",
+         "md": "DBMS Catalog file and Metadata."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is SQL ? Define its characteristics. Explain the several types of SQL commands (DDL, DML, DCL, and DQL)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following relation schema for the SALES database : CUSTOMER(Cust No, Cust_name, Address), ORDER (Order No. Order_date, Cust No. Qty, Amount), PRODUCT (ProdNo, Price, Order No.) Specify the foreign key constraints to the SALES database. Also insert some tuples in the relations and some examples of deletion of tuples that violate referential integrity constraints. Make any assumption whenever necessary."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the relational algebra ? Write the difference between cross join natural join, left outer join and right outer join with suitable example."
+        },
+        {
+         "label": "(ii)",
+         "md": "What is stored procedure ? When they are beneficial ? Give the syntax and example of creating a procedure and function is SQL."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain functional dependency and its type ? Consider the relation $R (A, B, C, D, E,)$ with following fundamental dependencies $AB\\to C$, $CD\\to E$ and $DE\\to B$. Is AE a candidate key of this relation ? If not which is the candidate key ? Explain."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the use of normalization and explain 1NF, 2NF, 3NF with suitable ? A relation $R (A,C,D,E,H)$ having Two FD F and G as shown :"
+      },
+      {
+       "type": "text",
+       "md": "set $F=\\{A\\to C, AC\\to D, E\\to AD, E\\to H\\}$"
+      },
+      {
+       "type": "text",
+       "md": "set : $G=\\{A\\to CD, E\\to AH\\}$"
+      },
+      {
+       "type": "text",
+       "md": "Are F and G equivalent ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the lossy and lossless decompositions ? Consider the two set FD $F=\\{A\\to C,AC\\to D,E\\to AD,E\\to H\\}$ and $G=\\{A\\to CD, F\\to AH\\}$ check whether or not they are equivalent."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is ACID Property ? During its execution, a transaction passes though several states until it finally or aborts. List all possible sequences of state through which a transaction may pass."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of the locking technique in the concurrency control. What benefits does rigorous two phase locking provides ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain schedule and its type. Given two schedules S1 and S2 which one is conflict serializable schedule ?"
+      },
+      {
+       "type": "text",
+       "md": "$S1:R1(X)\\ R1(Y)\\ R2(X)\\ R2(Y)\\ W2(Y)\\ W1(X)$"
+      },
+      {
+       "type": "text",
+       "md": "$S1:R1(X)\\ R2(X)\\ R2(Y)\\ W2(Y)\\ R2(Y)\\ W1(X)$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "8a228f4fb5d6fc6855c08b0f339cf7bdc94105ef2915d5032f899a9d7aff2c76"
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/mid/tec101_midsem_2021.pdf",
+  "sha256": "2574ac3330f5dc3b540592e183709c0cd42645200a2cc5f8504cbb2acc8a1026",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TEC-101",
+  "subject": "Basic Electronics Engineering",
+  "course": "B. TECH. (All Branches)",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, 2021",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2021,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1 : 30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove the De Morgan's theorem. Also, explain the duality principle of Boolean algebra."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the following number system conversions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(13.5)_{10} = (?)_2$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(76)_{10} = (?)_8$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(101110010)_2 = (?)_8$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(\\text{B}1.3\\text{A})_{16} = (?)_2$"
+        },
+        {
+         "label": "(v)",
+         "md": "$(110111)_2 = (?)_{10}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the canonical SOP and POS forms of Boolean functions using suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the following functions using the K-Map :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$f(A, B, C, D) = \\Sigma m\\ (0, 2, 3, 4, 6, 10, 12, 14)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$f(A, B, C) = \\Sigma m\\ (0, 2, 3, 4, 6, 7)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Realize OR, NOT, AND, XOR, XNOR gates using NAND gates only."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the following in binary :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(32)_{10} - (15)_{10}$ using 1's complement"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(26)_{10} - (18)_{10}$ using 2's complement"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Distinguish among conductors, semiconductors and insulators on the basis of energy band diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between intrinsic and extrinsic semiconductors ? Explain the formation of P and N type semiconductors."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the biasing of a P-N junction diode. Draw and discuss the V-I characteristics of P-N junction diode."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain the mass action law for semiconductors. (CO2)"
+        },
+        {
+         "label": "(ii)",
+         "md": "A semiconductor with intrinsic carrier concentration of $10^{12}/\\text{cm}^3$ is doped with donor atom concentration of $10^{15}/\\text{cm}^3$. Determine the majority and minority carrier concentration. (CO2)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "6ad9de4846d396a13c3155f3605f980ad59de367b449917f08b4fcf39f79f7db"
+ }
+}

@@ -1,0 +1,423 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/OTHERS/computer organization/end/OLD/tcs404_endsem_2017.pdf",
+  "sha256": "fddc80ed01eac86f9b79d89a67b6f9fdb6f86594900487b47b6b38d2b9aed539",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-404/TIT-404",
+  "subject": "Computer Organization",
+  "course": "B. Tech. (CS/IT)",
+  "semester": 4,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mention against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain three address instructions, two address instructions, one address instruction and Zero address instruction formats with an example of each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "An instruction is stored at location 300 with its address field at location 301. The address field has the value = 400. A processor register R1 contains the number 200. Evaluate the effective address if the addressing mode of the instruction is :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "direct"
+        },
+        {
+         "label": "(ii)",
+         "md": "immediate"
+        },
+        {
+         "label": "(iii)",
+         "md": "relative"
+        },
+        {
+         "label": "(iv)",
+         "md": "register indirect and"
+        },
+        {
+         "label": "(v)",
+         "md": "index with R1 as index register."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Answer the following questions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is instruction pipelining ? How does it enhance the performance of computer ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "A micro programmed control unit has a support of 256 instructions each of which on an average takes 16 micro operations. The system has support of 16 flag conditions and 48 control signals. Horizontal micro programming is used in the system. Then what will be the length of the Control-word ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write down the conditions for overflow in 2's complemented addition."
+        },
+        {
+         "label": "(ii)",
+         "md": "What are the ranges of 'n' bit signed number in 1's complement and 2's complement representation ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is \"Hit ratio\" ? Draw a comparative discussion of various memory levels in computer memory hierarchy concept."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give brief notes on below mentioned topics :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Shared memory multiprocessors"
+        },
+        {
+         "label": "(ii)",
+         "md": "Input-Output Interface"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of Micro-programmed control unit in detail with the help of suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Answer the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write short note on — Virtual memory"
+        },
+        {
+         "label": "(ii)",
+         "md": "Write short note on — RISC"
+        },
+        {
+         "label": "(iii)",
+         "md": "Compare — Multiprocessors and Multicomputer"
+        },
+        {
+         "label": "(iv)",
+         "md": "Write short note on — Principle of locality"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "A hard disk is connected to a 2 GHZ processor through a DMA controller which works in burst mode. Assume that the initial set up of a DMA transfer takes 1000 clock cycles for the processor and DMA completion requires 700 clock cycles for the processor. The hard disk has a transfer rate of 4000 KB/sec and the average block size transferred is 16 KB. What fraction of the CPU time is free if the disk is transferring data ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Cache Coherence Problem ? How can this problem be resolved ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "A basic computer is starting to perform instruction ADD 100 I. Given preconditions are (values are hex decimals) :"
+      },
+      {
+       "type": "text",
+       "md": "PC = 190"
+      },
+      {
+       "type": "text",
+       "md": "AC = 3"
+      },
+      {
+       "type": "text",
+       "md": "M[100] = 200"
+      },
+      {
+       "type": "text",
+       "md": "M[190] = 9100"
+      },
+      {
+       "type": "text",
+       "md": "M[200] = FFFE"
+      },
+      {
+       "type": "text",
+       "md": "Instruction Format :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "I (15)",
+        "OP-code (12-14)",
+        "Address (0-11)"
+       ],
+       "rows": []
+      },
+      {
+       "type": "text",
+       "md": "Describe what happens during the instruction cycle. Include all phases from fetch to execute."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Answer the following question :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write IEEE standard floating point format for 32 bit representation and explain with an example."
+        },
+        {
+         "label": "(ii)",
+         "md": "Consider a pipeline with 5 stages. Assume the 1st stage takes 5 units of time, 2nd takes 2 units of time, 3rd takes 3 unit of time, 4th takes I unit of time and 5th takes 4 unit of time. Calculate the speed up factor of pipeline."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by DMA ? Explain in detail the process of DMA transfer. State clearly the meaning of cycle stealing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the corresponding Sign Magnitude, 1's complement and 2's complement values of the given decimal values :(in 8 bit format)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "- 17"
+        },
+        {
+         "label": "(ii)",
+         "md": "+ 9"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss any two Cache-mapping techniques."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "f661a062818a58ff7012d2bad57db23807671b4c938c767eccf9b69ff766aa26"
+ }
+}

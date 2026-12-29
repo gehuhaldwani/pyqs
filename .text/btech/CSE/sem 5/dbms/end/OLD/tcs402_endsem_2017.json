@@ -1,0 +1,324 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/dbms/end/OLD/tcs402_endsem_2017.pdf",
+  "sha256": "956e780041bc2bdd5747abbe3751c06161551d378795798f26c21b82a92b6ec7",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-402/TIT-402",
+  "subject": "Database Management System",
+  "course": "B. Tech. (CS/IT)",
+  "semester": 4,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours ]",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mention against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Codd’s Rules in RDBMS ? Explain them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define 2NF (Second Normal Form). Explain with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an ER Diagram ? Draw an ER Diagram for any University. Make assumptions. Convert it into set of tables."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Join ? Explain different types of joins using SQL examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain various components that makes up a typical DBMS using diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is 4NF (Fourth Normal Form) Explain using example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define DBMS and RDBMS. Explain various advantages of DBMS."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are DML Commands. Explain all using examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a sub-query ? When is it used ? Explain using example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "List and explain various types of SQL Keys using examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write SQL queries for the given requirements based on following tables :"
+      },
+      {
+       "type": "text",
+       "md": "Student(Rollno, Name, City)"
+      },
+      {
+       "type": "text",
+       "md": "(Assume table values)"
+      },
+      {
+       "type": "text",
+       "md": "Course(CCode, CName, Fees)"
+      },
+      {
+       "type": "text",
+       "md": "Register(Roll no, CC ode)"
+      },
+      {
+       "type": "text",
+       "md": "Write SQL queries for following requirement :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Creation of above tables along with constraints."
+        },
+        {
+         "label": "-",
+         "md": "Names of all courses having fees more than 55000/- (Thirty five thousand)."
+        },
+        {
+         "label": "-",
+         "md": "Display Names of students who are from “Delhi”."
+        },
+        {
+         "label": "-",
+         "md": "Course Codes in which no student has taken admission."
+        },
+        {
+         "label": "-",
+         "md": "Details of students along with course details in which they have taken admission."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are DDL Commands ? Explain using examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is database transaction ? Discuss ACID properties and states of a transaction."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is transaction concurrency ? Discuss its related problems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is transaction failure ? Explain various reasons of failure ? How can we handle it ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "781e697e35d67ed7ef516dab0971f0e83a424fd18b92c59cc7f520db15df13ea"
+ }
+}

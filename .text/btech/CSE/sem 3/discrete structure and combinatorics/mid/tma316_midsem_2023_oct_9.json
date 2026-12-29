@@ -1,0 +1,335 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/mid/tma316_midsem_2023_oct_9.pdf",
+  "sha256": "a27700262cdf6f5b2992dcdaf07f9fb45af01a17eeb72aeadbaafa18e187692d",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMA-316",
+  "subject": "Discrete Mathematical Structures and Combinatorics",
+  "course": "B. TECH.",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": 9,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the set $(P(S),\\subseteq)$ for any set $S$ is a lattice. Also show that if $(L,\\leq)$ is a lattice, then $(L,\\geq)$ is also a lattice."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the cardinality of a set of integers, defined as :"
+      },
+      {
+       "type": "math",
+       "tex": "X=\\{n\\mid 1\\leq n\\leq 123,n\\text{ is divisible by 2 or 3}\\}."
+      },
+      {
+       "type": "text",
+       "md": "Also evaluate $|P(P(P(P(P(X)))))|$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A-B=A \\Leftrightarrow A\\cap B=\\phi$,"
+        },
+        {
+         "label": "(ii)",
+         "md": "$A-B=\\phi \\Leftrightarrow A\\subseteq B$,"
+        },
+        {
+         "label": "(iii)",
+         "md": "$A-(A-B)=A\\cap B$,"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(A-C)\\cap(B-C)=(A\\cap B)-C$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with suitable examples :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Reflexive Relation,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Irreflexive Relation,"
+        },
+        {
+         "label": "(iii)",
+         "md": "Antisymmetric Relation,"
+        },
+        {
+         "label": "(iv)",
+         "md": "Asymmetric Relation"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "If the cardinality of a set is $n$, determine :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "least number of elements,"
+        },
+        {
+         "label": "(ii)",
+         "md": "most number of elements, and"
+        },
+        {
+         "label": "(iii)",
+         "md": "possible numbers of relations for each case."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the relation ‘$\\subseteq$’ defined on the power set $P(A)$ of a set $A$ is a partial order relation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $A=\\{1,2,3,4,\\ldots,11\\}$, be the poset whose Hasse diagram is shown in the figure :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        352,
+        224,
+        608,
+        813
+       ],
+       "alt": "Hasse diagram",
+       "image": "tma316_midsem_2023_oct_9-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "Find the LUB and GLB of $B=\\{6,7,10\\}$, if they exist."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A bag contains 8 red and 5 white balls. Three balls are drawn at random. Find the probability that :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "all three balls are white,"
+        },
+        {
+         "label": "(ii)",
+         "md": "all three balls are red,"
+        },
+        {
+         "label": "(iii)",
+         "md": "one ball is red and two balls are white"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Two dices are thrown. Find the probability that the sum of the numbers coming on them is 9, if it is known that the number 5 always occurs on the first dice."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write probability distribution when three coins are tossed."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $m$ things are distributed among ‘$a$’ men and ‘$b$’ women, show that the probability that the number of things received by men is odd, is :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{1}{2}\\frac{\\{(b+a)^m-(b-a)^n\\}}{(b+a)^m}."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "19e7a83ae46093058cd0fd9b041d7a29dcb1db133177ee290d96b37b34db437c"
+ }
+}

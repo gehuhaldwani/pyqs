@@ -1,0 +1,230 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/engineering mathematics 1/mid/OLD/tma101_midsem_2016.pdf",
+  "sha256": "80875106a13c1a11a5f1387833079dfba76fb22f9770f1cd6221a41ee5bd8b17",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMA-101",
+  "subject": "Engineering Mathematics-I",
+  "course": "B. Tech. (All Branches)",
+  "semester": 1,
+  "title": "Mid Semester EXAMINATION, 2016",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2016,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Two Hours",
+  "marks": 60
+ },
+ "instructions": [
+  "This question paper contains three questions with alternative choice.",
+  "All questions are compulsory.",
+  "Each question carries four Parts (a), (b), (c) and (d). Attempt either Parts (a) and (b) or (c) and (d) of each question.",
+  "Each Part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y = a \\cos(\\log x) + b \\sin(\\log x)$, show that :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$x^2 y_2 + xy_1 + y = 0$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$x^2 y_{n+2} + (2n + 1) x y_{n+1} + (n^2 + 1) y_n = 0$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u, v$ are function of $x$ and $y$ defined by $x = u + e^{-v} \\sin u$ and $y = v + e^{-v} \\cos u$, prove that $\\frac{\\partial u}{\\partial y} = \\frac{\\partial v}{\\partial x}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y = x^2 e^x$, show that :"
+      },
+      {
+       "type": "math",
+       "tex": "y_n = \\frac{1}{2} n(n - 1) y_2 - n(n - 2) y_1 + \\frac{1}{2} (n - 2) y"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u(u^2 + 3x) + 3y = 0$, prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{\\partial^2 u}{\\partial x^2} + \\frac{\\partial^2 u}{\\partial y^2} = \\frac{2u(x - 1)}{(u^2 + x^3)}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Expand $\\sin xy$ in powers of $(x - 1)$ and $\\left(y - \\frac{\\pi}{2}\\right)$ up to second degree terms."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Verify Euler's theorem for the functions :"
+      },
+      {
+       "type": "math",
+       "tex": "u = \\log \\frac{x^2 + y^2}{xy}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Test the function $f(x, y) = x^2 + y^2 + \\frac{2}{x} + \\frac{2}{y}$, for maxima or minima."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y_1 = \\frac{x_2 x_3}{x_1}, y_2 = \\frac{x_1 x_3}{x_2}, y_3 = \\frac{x_1 x_2}{x_3}$; then show that $\\frac{\\partial(y_1, y_2, y_3)}{\\partial(x_1, x_2, x_3)} = 4$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the maximum and minimum values of $x^2 + y^2 + 6x + 12$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u, v, w$ are the roots of the equation in $\\lambda$ and $\\frac{x}{a + \\lambda} + \\frac{y}{b + \\lambda} + \\frac{z}{c + \\lambda} = 1$, then find $\\frac{\\partial(u, v, w)}{\\partial(x, y, z)}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u = e^{xyz}$, prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{\\partial^3 u}{\\partial x \\partial y \\partial z} = (1 + 3xyz + x^2 y^2 z^2) e^{xyz}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Leibnitz theorem, prove that the $n$th differential coefficient of $\\frac{x^n}{x + 1}$ is $\\frac{n!}{(x + 1)^{n+1}}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "da446696688e7d73df0d73a5878fa5630ef59e42e85f55927a99b85b45a5913d"
+ }
+}

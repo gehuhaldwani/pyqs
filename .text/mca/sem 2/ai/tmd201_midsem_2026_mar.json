@@ -1,0 +1,285 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/ai/tmd201_midsem_2026_mar.pdf",
+  "sha256": "b972c5864cf98d2c938173d4e45323940e73d9e9fe7aa26e95838cadd1a1175c",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMD-201",
+  "subject": "Artificial Intelligence",
+  "course": "MCA(AI&DS)",
+  "semester": 2,
+  "title": "Term Evaluation Theory (Even) Semester Regular Examination February 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between an Agent program and an Agent function, taking a vacuum cleaning agent as an example. Is the input to an agent program the same as the input to the agent function?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "An online tutoring system adapts lessons based on a student’s performance, providing additional practice on weak topics and advancing faster on strong areas. Explain the type of agent? What are its key features?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "AI-based proctoring system monitors students during online examinations using webcam video, audio, and screen activity to detect suspicious behavior."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Specify the **PEAS** components for the proctoring system."
+        },
+        {
+         "label": "2.",
+         "md": "Determine the environment type."
+        },
+        {
+         "label": "3.",
+         "md": "What **agent type** is most suitable for this application?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Hill climbing algorithm, focusing on the major challenges of the algorithm"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Heuristic and Meta Heuristic algorithms with an example for each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "In the context of a problem-solving agent, explain why goal formulation precedes problem formulation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Genetic algorithm is used to maximize the function given below,"
+      },
+      {
+       "type": "text",
+       "md": "$f(x) = x^2$ ; x is in the range $0 < x < 31$"
+      },
+      {
+       "type": "text",
+       "md": "The binary chromosomes are given as: **01001; 11100; 00100; 11001**"
+      },
+      {
+       "type": "text",
+       "md": "Calculate the fitness function and identify the best chromosome."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the PSO algorithm in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the game with 9 final states as shown above. As a maximizing player, which move would you make, considering that your opponent also plays optimally?"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        206,
+        309,
+        401,
+        773
+       ],
+       "alt": "game tree with MAX root, three MIN nodes, and nine leaf nodes with values",
+       "image": "tmd201_midsem_2026_mar-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Alpha–Beta pruning to the given game tree below and determine the optimal moves and the nodes that are pruned."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        455,
+        406,
+        644,
+        623
+       ],
+       "alt": "game tree with A(Max) root, B(Min) and C(Min) children, and leaf nodes D(3), E(5), F(6), G(9)",
+       "image": "tmd201_midsem_2026_mar-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "93c70402a03a9b4e53583ed7ecbe9715e05b5a7f42de65f83b92325a53c51599"
+ }
+}

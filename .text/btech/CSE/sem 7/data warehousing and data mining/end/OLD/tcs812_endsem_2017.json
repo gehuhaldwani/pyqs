@@ -1,0 +1,677 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/data warehousing and data mining/end/OLD/tcs812_endsem_2017.pdf",
+  "sha256": "0e2216e7ca1d67de34866ddb18a517ff47eb009b49668389d589b53c0b1eeafe",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TCS-812",
+  "subject": "DATA WAREHOUSING AND MINING (Elective)",
+  "course": "B. Tech. (CSE)",
+  "semester": 8,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains *five* questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mention against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Data Cleaning ? In real world data, tuples with missing values for some attributes are common occurrence. Describe the various methods for handling this problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Suppose a group of 12 sales price records has been sorted as follows :\n5, 10, 11, 13, 15, 35, 50, 55, 72, 92, 204, 215"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Partition them into three bins by each of the following methods :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(1)",
+         "md": "Equal-frequency partitioning"
+        },
+        {
+         "label": "(2)",
+         "md": "Equal-width partitioning"
+        },
+        {
+         "label": "(3)",
+         "md": "Clustering"
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a short note on data characterization and data discrimination."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "List some of the major applications of data mining. Are you able to see some disadvantages of dangers of using data mining in business or government."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply the Apriori algorithm for discovering frequent item sets of the following data set :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "T-ID",
+        "Item purchased"
+       ],
+       "rows": [
+        [
+         "101",
+         "Kiwi, Grapes, Star fruit"
+        ],
+        [
+         "102",
+         "Kiwi, Gooseberry"
+        ],
+        [
+         "103",
+         "Gooseberry, Pear"
+        ],
+        [
+         "104",
+         "Kiwi, Grapes, Star fruit"
+        ],
+        [
+         "105",
+         "Lemon, Star fruit"
+        ],
+        [
+         "106",
+         "Lemon"
+        ],
+        [
+         "107",
+         "Lemon, Gooseberry"
+        ],
+        [
+         "108",
+         "Kiwi, Grapes, Mango, Star fruit"
+        ],
+        [
+         "109",
+         "Mango, Pear"
+        ],
+        [
+         "110",
+         "Kiwi, Grapes, Star fruit"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Use 0.3 for the maximum support value. Illustrate each step of the apriori algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following transactional data set :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "T-ID",
+        "Item Id"
+       ],
+       "rows": [
+        [
+         "T100",
+         "I1, I2, I5"
+        ],
+        [
+         "T200",
+         "I2, I4"
+        ],
+        [
+         "T300",
+         "I2, I3"
+        ],
+        [
+         "T400",
+         "I1, I2, I4"
+        ],
+        [
+         "T500",
+         "I1, I3"
+        ],
+        [
+         "T600",
+         "I2, I3"
+        ],
+        [
+         "T700",
+         "I1, I3"
+        ],
+        [
+         "T800",
+         "I1, I2, I3, I5"
+        ],
+        [
+         "T900",
+         "I1, I2, I3"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Construct the FP tree."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the support and confidence for the given rules :\nI1 => I2 and I2 => I3."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Multilevel association rules"
+        },
+        {
+         "label": "(ii)",
+         "md": "Correlation analysis"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Bayes classification theorem ? Classify the Tuple X = (Married = yes, Gender = Male, Employed = No, Credit-Rating = B, Risk Class = A) using naive Bayesian classification for the following data set. The class label attribute, Owns home, has two distinct values {yes, no}."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Married",
+        "Gender",
+        "Employed",
+        "Credit-rating",
+        "Risk Class",
+        "Owns Home"
+       ],
+       "rows": [
+        [
+         "Yes",
+         "Male",
+         "Yes",
+         "A",
+         "B",
+         "Yes"
+        ],
+        [
+         "No",
+         "Female",
+         "Yes",
+         "A",
+         "A",
+         "No"
+        ],
+        [
+         "Yes",
+         "Female",
+         "Yes",
+         "B",
+         "C",
+         "Yes"
+        ],
+        [
+         "No",
+         "Male",
+         "No",
+         "B",
+         "B",
+         "Yes"
+        ],
+        [
+         "Yes",
+         "Female",
+         "Yes",
+         "B",
+         "C",
+         "No"
+        ],
+        [
+         "No",
+         "Female",
+         "Yes",
+         "B",
+         "A",
+         "No"
+        ],
+        [
+         "No",
+         "Male",
+         "No",
+         "B",
+         "B",
+         "No"
+        ],
+        [
+         "No",
+         "Female",
+         "Yes",
+         "A",
+         "A",
+         "Yes"
+        ],
+        [
+         "Yes",
+         "Female",
+         "Yes",
+         "A",
+         "C",
+         "No"
+        ],
+        [
+         "Yes",
+         "Female",
+         "Yes",
+         "A",
+         "C",
+         "Yes"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the following with example :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Entropy"
+        },
+        {
+         "label": "(ii)",
+         "md": "Information Gain"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What are the critical points along an ROC ? Plot the ROC for the following data :"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Tuple #",
+        "Class",
+        "Probability"
+       ],
+       "rows": [
+        [
+         "1",
+         "P",
+         "0.95"
+        ],
+        [
+         "2",
+         "N",
+         "0.85"
+        ],
+        [
+         "3",
+         "P",
+         "0.78"
+        ],
+        [
+         "4",
+         "P",
+         "0.66"
+        ],
+        [
+         "5",
+         "N",
+         "0.60"
+        ],
+        [
+         "6",
+         "P",
+         "0.55"
+        ],
+        [
+         "7",
+         "N",
+         "0.53"
+        ],
+        [
+         "8",
+         "N",
+         "0.52"
+        ],
+        [
+         "9",
+         "N",
+         "0.51"
+        ],
+        [
+         "10",
+         "P",
+         "0.40"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Confusion matrix for classification model."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that the data mining task is to cluster the ahead eight points [with $(x, y)$ representing location] into three clusters :"
+      },
+      {
+       "type": "text",
+       "md": "$A_1(4, 6)$, $A_2(2, 5)$, $A_3(9, 3)$, $A_4(6, 9)$, $A_5(7, 5)$, $A_6(5, 7)$, $A_7(2, 2)$, $A_8(6, 6)$."
+      },
+      {
+       "type": "text",
+       "md": "Suppose initially we assign $A_1, A_2, A_3$ as the seeds of three clusters that we wish to find. Use K-means method to show :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The three cluster centroids after the first iteration."
+        },
+        {
+         "label": "(ii)",
+         "md": "The final thee clusters."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the Clustering ? How is it different that classification ? In what situations clustering can be useful ? List and explain the desired features of cluster analysis."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write shot notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Outlier analysis"
+        },
+        {
+         "label": "(ii)",
+         "md": "Data mining trends"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is data warehouse ? Diagrammatically illustrate and discuss the data warehousing architecture."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Distinguish between Online Transaction Processing (OLTP) and Online Analytical Processing (OLAP)."
+        },
+        {
+         "label": "(ii)",
+         "md": "Star schema for multidimensional data model."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the following OLAP operations :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Roll-up"
+        },
+        {
+         "label": "(ii)",
+         "md": "Drill-Down"
+        },
+        {
+         "label": "(iii)",
+         "md": "Slice and Dice"
+        },
+        {
+         "label": "(iv)",
+         "md": "Pivot"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "da8112c60baf55b48badf4eb5c17c40af2c35cf73dc72381caa87aad8007a849"
+ }
+}

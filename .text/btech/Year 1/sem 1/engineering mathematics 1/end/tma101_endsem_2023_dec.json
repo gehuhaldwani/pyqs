@@ -1,0 +1,342 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/engineering mathematics 1/end/tma101_endsem_2023_dec.pdf",
+  "sha256": "dfebe473314249bf86ae63c7b0ec9629eea9d2861e6cc28cecc38501d33364d7",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMA-101",
+  "subject": "Engineering Mathematics-I",
+  "course": "B. TECH.",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the Cayley-Hamilton theorem and verify it for :"
+      },
+      {
+       "type": "math",
+       "tex": "A=\\begin{bmatrix}2&-1&1\\\\-1&2&-1\\\\1&-1&2\\end{bmatrix}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Check the consistency of the following linear system and solve them completely if consistent :"
+      },
+      {
+       "type": "math",
+       "tex": "x+y+z=6"
+      },
+      {
+       "type": "math",
+       "tex": "x+2y+5z=10"
+      },
+      {
+       "type": "text",
+       "md": "and $2x+3y+2z=8$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the eigen values and eigen vector of matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "A=\\begin{bmatrix}-2&2&-3\\\\2&1&-6\\\\-1&-2&0\\end{bmatrix}."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u=\\log\\left(\\frac{x^4+y^4}{x+y}\\right)$, then find :"
+      },
+      {
+       "type": "math",
+       "tex": "x\\frac{\\partial u}{\\partial x}+y\\frac{\\partial u}{\\partial y}"
+      },
+      {
+       "type": "text",
+       "md": "and $x^2\\frac{\\partial^2u}{\\partial x^2}+2xy\\frac{\\partial^2u}{\\partial x\\partial y}+y^2\\frac{\\partial^2u}{\\partial y^2}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the Leibnitz theorem. If $y=e^{a\\sin^{-1}x}$, prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "(1-x^2)y_{n+2}-(2n+1)xy_{n+1}-(n^2+a^2)y_n=0."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Taylor series expansion of $\\tan^{-1}\\frac{y}{x}$ about $(1,1)$ upto the inclusion of third-degree terms. Hence compute $f(1.1,0.9)$ approximately."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u, v, w$ are the roots of the equation $(\\lambda-x)^3+(\\lambda-y)^3+(\\lambda-z)^3=0$ in $\\lambda$, find $\\frac{\\partial(u,v,w)}{\\partial(x,y,z)}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write your statement about the functional dependency of the functions :"
+      },
+      {
+       "type": "math",
+       "tex": "u=\\frac{x+y}{z}, v=\\frac{y+z}{x}, w=\\frac{y(x+y+z)}{xz}."
+      },
+      {
+       "type": "text",
+       "md": "If dependent find the relation between them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the point upon the plane $ax+by+cz=p$ at which the function $f=x^2+y^2+z^2$ has a maximum value and find this maximum value."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve by changing the order of integration in $\\int_0^1\\int_{x^2}^{2-x}xy\\,dx\\,dy$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the relation between Beta and Gamma functions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the integral $\\iiint x^{l-1}y^{m-1}z^{n-1}dx\\,dy\\,dz$, where $x, y, z$ are all positive but limited to the condition $\\left(\\frac{x}{a}\\right)^p+\\left(\\frac{y}{b}\\right)^q+\\left(\\frac{z}{c}\\right)^r\\leq 1$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "(y^2-z^2+3yz-2x)\\hat i+(3xz+2xy)\\hat j+(3xy-2xz+2z)\\hat k"
+      },
+      {
+       "type": "text",
+       "md": "is both solenoidal and irrotational."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State Green’s theorem for a plane. Using Green’s theorem, find $\\int_C x^2y\\,dx+x^2\\,dy$, where C is the boundary described counter clockwise of the triangle with vertices $(0,0), (1,0), (1,1)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\iint_S\\vec A.\\hat n dS$, where $\\vec A=18z\\hat i-12\\hat j+3y\\hat k$ and S is part of the plane $2x+3y+6z=12$ included in the first octant."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "7a218f33912f0bc702dd5362a023ff428ff9d43e1c9b48bab5db8aaeab6911bf"
+ }
+}

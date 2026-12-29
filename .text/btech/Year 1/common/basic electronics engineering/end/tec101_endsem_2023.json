@@ -1,0 +1,363 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/end/tec101_endsem_2023.pdf",
+  "sha256": "1b0314cf7ef0c832f9841f7eb1c17494f04c07afc2e5b723ea6f47d8c18665ea",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-101",
+  "subject": "Basic Electronics Engineering",
+  "course": "B.Tech.",
+  "semester": 1,
+  "title": "Odd End Semester Examination 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions a, b and c from each main question.",
+  "Total marks for each main question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Subtract $(53)_8 - (27)_8$ by 2's compliment method"
+        },
+        {
+         "label": "(ii)",
+         "md": "Express output $F$ for given circuit in canonical SOP form"
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        333,
+        191,
+        465,
+        606
+       ],
+       "alt": "logic gate circuit with inputs A, B, C and output F",
+       "image": "tec101_endsem_2023-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Reduce the following expression by K-Map $F(A, B, C, D) = \\pi(0,1,2,5,7,8,10) + d(11,13,15)$"
+      },
+      {
+       "type": "text",
+       "md": "Realize the reduced expression by (i) Basic gates (ii) NOR gates only."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "If $(23)_x = (21)_y$ and $(21)_x = (16)_y$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Find the values of $x$ and $y$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "ii)",
+         "md": "Simplify"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "A\\bar{B}\\bar{C} + \\bar{A}\\bar{B}\\bar{C} + \\bar{A}B\\bar{C} + \\bar{A}\\bar{B}C"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the advantages of semiconductors over conductors? With the help of neat diagram explain formation of p type semiconductor by doping."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "In a germanium sample, an acceptor type impurity is added to the extent of 1 atom per $10^8$ Ge atom. The density of Ge atoms is $4.41 \\times 10^{22}/\\text{cm}^3$. Find the electron & hole concentration in the doped semiconductor and calculate the conductivity of germanium as well."
+      },
+      {
+       "type": "text",
+       "md": "Given: $\\mu_n = 3800\\ \\text{cm}^2/\\text{V-sec}$, $\\mu_p = 1800\\ \\text{cm}^2/\\text{V-sec}$, $n_i = 2.5 \\times 10^{13}/\\text{cm}^3$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by built in (or barrier) potential. Explain avalanche breakdown mechanism in p-n junction diode"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A full-wave rectifier uses two diodes, the internal resistance of each diode may be assumed $30\\ \\Omega$. The transformer r.m.s. secondary voltage from center tap to each end of secondary is $50\\text{V}$ and load resistance is $970\\ \\Omega$. Calculate dc value of output current and rectifier efficiency"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the circuit shown in Fig, below find the maximum and minimum values of zener diode current."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        73,
+        312,
+        210,
+        718
+       ],
+       "alt": "zener diode voltage regulator circuit with input voltage source, series resistor, zener diode and load resistor",
+       "image": "tec101_endsem_2023-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the role of capacitor and inductor in a filter circuits? With the help of neat circuit diagram explain working of $\\pi$(CLC) section filter."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the common base configuration circuit and explain its current gain, input and output characteristics"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive relation between dc current gain $\\alpha, \\beta$ and $\\gamma$ of a transistor."
+      },
+      {
+       "type": "text",
+       "md": "In a common base connection, the emitter current is $1\\text{mA}$. The collector current is $40\\ \\mu\\text{A}$, if the emitter circuit is open. Find the total collector current and base current. Given that $\\alpha = 0.99$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw load line, determine Q(operating) Point for the circuitshown. Assume silicon transistor and $\\beta = 100$"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        371,
+        338,
+        607,
+        591
+       ],
+       "alt": "transistor biasing circuit with collector resistor, base resistor, emitter resistor and supply voltage",
+       "image": "tec101_endsem_2023-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define input offset voltage andinput bias current of an OP-AMP (operational amplifier)"
+      },
+      {
+       "type": "text",
+       "md": "List characteristics of an ideal OP-AMP"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find output voltage $V_o$ for the circuit shown in figure below"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        660,
+        105,
+        920,
+        748
+       ],
+       "alt": "two-stage operational amplifier circuit with summing amplifier followed by inverting amplifier",
+       "image": "tec101_endsem_2023-fig4.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw circuit diagram and derive expression for output voltage of difference amplifier using OP-AMP"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "c7fd4772877c72d8599dac83b1918806c2d1521aefc583f0e236d4a294aa43d9"
+ }
+}

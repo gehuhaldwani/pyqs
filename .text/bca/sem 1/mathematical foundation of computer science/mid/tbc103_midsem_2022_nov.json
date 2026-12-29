@@ -1,0 +1,240 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/mathematical foundation of computer science/mid/tbc103_midsem_2022_nov.pdf",
+  "sha256": "97501a4fc6bba5998e21e984e15b9b6d223a209af4e3bcc386e1a1f7c9e0a781",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBC-103",
+  "subject": "Mathematical Foundation of Computer Science",
+  "course": "B. C. A.",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Nov., 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Represent the relation $R = \\{(1, 1), (2, 1), (2, 2), (2, 3), (3, 3)\\}$ defined on set $A = \\{1, 2, 3\\}$ as the matrix form and directed graph."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the relation $R = \\{(a, b) : a, b \\in L \\text{ and } a \\text{ is parallel to } b\\}$ is an equivalence relation, where $L$ is the family of straight lines."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the relation $R = \\{(a, b) : a, b \\in Z \\text{ and } a \\text{ is less than and equal to } b\\}$ is partial ordering relation, where $Z$ is the set of integers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $A = \\{2, 3, 5\\}$ and $B = \\{6, 8, 10\\}$ and define a binary relation $R$ from $A$ to $B$ as $R = \\{(a, b) : a \\in A, b \\in B \\text{ and } a \\text{ divides } b\\}$. Write each $R$ and $R^{-1}$ as a set of ordered pairs. Then find the domain and range for each $R$ and $R^{-1}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $R = \\{(1, 2), (3, 4), (2, 2)\\}$ and $S = \\{(4, 2), (2, 5), (3, 1), (1, 3)\\}$. Find the compositions $R \\circ S$ and $S \\circ R$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the Hasse diagram for the POSET $[\\{1, 2, 3, 4, 6, 12\\}, /]$, where ‘/’ denotes “divide.” Also find the maximal and minimal elements."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the inverse function. Find the inverse of the function $f : R \\to R$ defined by $f(x) = 3x + 2$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with proper examples :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Constant function"
+        },
+        {
+         "label": "(ii)",
+         "md": "Bijective function"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the function $f : R \\to R$ defined by $f(x) = x^2$ is one-to-one but not onto."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $f : R \\to R$ and $g : R \\to R$ be function defined by $f(x) = \\sin x$ and $g(x) = x^2$, find $f \\circ g$ and $g \\circ f$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "c41bbbd0abf7da77ddfadacf9051988347bbc8d0d26464535da01aa34b8af0f0"
+ }
+}

@@ -1,0 +1,363 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/mid/tma316_midsem_2025_sep_26.pdf",
+  "sha256": "926689bb3a7f7cf905c33fa1c192bae636d409fe7231d435f2f5d81867263d33",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-316",
+  "subject": "Discrete Structures and Combinatorics",
+  "course": "Bachelor of Technology",
+  "semester": 3,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": 26,
+  "set": null,
+  "time": "1.5 Hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $S = \\{1, 2, 3\\}$ and $P(S)$ denotes the power set of set $S$. Given $(P(S), \\subseteq)$ is a poset, construct its Hasse diagram. Also find the element(s) which is/are"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Greatest"
+        },
+        {
+         "label": "(ii)",
+         "md": "Maximal"
+        },
+        {
+         "label": "(iii)",
+         "md": "Minimal"
+        },
+        {
+         "label": "(iv)",
+         "md": "Least."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the relation $R = \\{(a, b) \\in A \\times A : a \\mid b\\ (a\\text{ divides }b)\\}$ on the set $A = \\{1, 2, 3, 4, 6, 12\\}$ forms a lattice."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define equivalence relation. Prove that the relation"
+      },
+      {
+       "type": "math",
+       "tex": "R = \\{(x, y) \\in \\mathbb{Z} \\times \\mathbb{Z} : (x - y)\\text{ is divisible by }3\\}"
+      },
+      {
+       "type": "text",
+       "md": "is an equivalence relation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the function $f(x) = ax + b$, where $f : \\mathbb{R} \\to \\mathbb{R}$; $a, b \\in \\mathbb{R}$ and $a \\neq 0$, is an invertible function. Hence find inverse of the function $f$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $R$ and $S$ be the relations defined on set $A = \\{1, 2, 3\\}$ as $R = \\{(1, 1), (1, 3), (2, 1), (2, 2)\\}$ and $S = \\{(1, 2), (2, 3), (3, 1), (3, 3)\\}$."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the composition of relations $S$ and $R$, i.e. $(S \\circ R)$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Give matrix and digraph representation of the relation $S \\circ R$."
+        },
+        {
+         "label": "(iii)",
+         "md": "Find $R \\cup S$, $R \\cap S$ and their cardinality."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "An unbiased coin is tossed 6 times. Find the probability of obtaining:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Exactly 4 heads"
+        },
+        {
+         "label": "(ii)",
+         "md": "Less than 3 heads"
+        },
+        {
+         "label": "(iii)",
+         "md": "More than 4 heads"
+        },
+        {
+         "label": "(iv)",
+         "md": "At least 2 heads."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable $X$ has the following probability distribution:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$X$",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ],
+       "rows": [
+        [
+         "$P(X = x)$",
+         "$k$",
+         "$3k$",
+         "$5k$",
+         "$7k$",
+         "$9k$",
+         "$12k$",
+         "$5k$",
+         "$8k$"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the value of $k$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the expected mean (expectation) and variance of $X$."
+        },
+        {
+         "label": "(iii)",
+         "md": "Find $P(X < 3)$ and $P(2 < X < 6)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose an item is manufactured by 3 machines X, Y and Z. All the 3 machines have equal capacity and operate at the same rate. It is known that percentages of defective items produced by X, Y and Z are 2%, 7% and 12%, respectively. All the items produced by X, Y and Z are put into one bin. From this bin 1 item is drawn at random and found to be defective. What is the probability that this item was produced by Y?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "$X$ is normally distributed with mean 12 and standard deviation 4. Find"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$P(X \\geq 20)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$P(X \\leq 20)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$P(0 \\leq X \\leq 12)$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Given $\\phi(2) = 0.9772$, $\\phi(0) = 0.5$ and $\\phi(3) = 0.9987$, where $\\phi(z) = P(Z \\leq z)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calls arrive at a helpdesk at an average rate of 2 per minute (Poisson distribution with $\\lambda = 2$). Evaluate the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Probability of getting exactly 3 calls in a minute,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Probability of getting at most 2 calls in a minute."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "62059b7d656f5e8c929b18f935a397fbcd23faf234ea0cba2c6b03bb70146825"
+ }
+}

@@ -1,0 +1,338 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/engineering mathematics 2/end/tma201_endsem_2022_jul.pdf",
+  "sha256": "d88da05a73f85a0c72da0bf5627a15b450fe68a98baf1f1567fceb78564d648b",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMA-201",
+  "subject": "Engineering Mathematics-II",
+  "course": "B. TECH.",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, July/Aug., 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jul",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any *two* sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "(2xy + y - \\tan y)dx + (x^2 - x \\tan^2 y + \\sec^2 y) dy = 0."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "(\\text{D}^2 - 4\\text{D} + 4)y = x^2 e^{2x} \\sin 2x."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "x^2 \\frac{d^2 y}{dx^2} - 2x \\frac{dy}{dx} - 4y = x^4."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\text{L}\\left[ t^2 e^{2t} \\sin t \\right]$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the inverse Laplace transform of"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{2s^2 + 5s - 4}{s^3 + s^2 - 2s}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "solve the differential equation using Laplace transform method."
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^2 x}{dt^2} + 9x = \\cos 2t, \\quad x(0) = 1, x\\left(\\frac{\\pi}{2}\\right) = -1"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Expand the function $f(x) = x \\sin x$, as a Fourier series in the interval $-\\pi \\le x \\le \\pi$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier series expansion of the periodic function of period $2\\pi$."
+      },
+      {
+       "type": "math",
+       "tex": "f(x) = e^x, \\quad 0 < x < 2\\pi"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the Fourier series expansion of :"
+      },
+      {
+       "type": "math",
+       "tex": "f(x) \\begin{cases} x, & 0 < x < \\pi \\\\ -x, & -\\pi < x < 0 \\end{cases}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{\\partial^2 z}{\\partial x^2} - 3 \\frac{\\partial^2 z}{\\partial x \\partial y} + 2 \\frac{\\partial^2 z}{\\partial y^2} = e^{2x-y} + e^{x+y} + \\cos(x + 2y)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If a string of length $l$ is initially at rest in equilibrium position and each of it's points is given the velocity $\\left(\\frac{\\partial y}{\\partial x}\\right)_{t=0} = b \\sin^3 \\frac{\\pi x}{l}$ find the displacement $y(x, t)$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the temperature in a bar of length 2 whose ends kept at zero and lateral surface insulated if initial temperature is $\\sin \\frac{\\pi x}{2} + 3 \\sin \\frac{5\\pi x}{2}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_{-1}^{1} \\text{P}_m(x) \\text{P}_n(x) dx = 0, \\text{ if } m \\neq n"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that :"
+      },
+      {
+       "type": "math",
+       "tex": "x.\\text{J}'_n(x) = n.\\text{J}_n(x) - x.\\text{J}_{n+1}(x)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that :"
+      },
+      {
+       "type": "math",
+       "tex": "(2n+1)x \\text{P}_n = (n+1)\\text{P}_{n+1} + n\\text{P}_{n-1}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "bc1557b925da20cf78ac99f2ae9e0b89b886008fea13cc75d1673391f44b404c"
+ }
+}

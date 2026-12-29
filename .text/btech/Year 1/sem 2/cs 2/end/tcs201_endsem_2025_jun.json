@@ -1,0 +1,501 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/cs 2/end/tcs201_endsem_2025_jun.pdf",
+  "sha256": "5856fe7d632d7017af035a69b9f1fdc825727c803175c62ebe63a1cd1c3d5227",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-201",
+  "subject": "Programming for Problem Solving",
+  "course": "B.Tech",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION JUNE – 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "Q1. is having only two parts. Attempt both the parts.",
+  "Answer any two sub questions among a, b & c in each main question.",
+  "Each question carries 20 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "20",
+   "co": [
+    "CO1",
+    "CO2",
+    "CO3",
+    "CO4",
+    "CO5",
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assuming that the given segments of C and python programs does not prompt any compile time and or run time errors, predict the output for them, when the following segments of code are executed on a 32-bit machine."
+      },
+      {
+       "type": "text",
+       "md": "1."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\nvoid main()\n{\n    int i = 15;\n    void *ptr = &i;\n    printf(\"%d\", *ptr);\n}"
+      },
+      {
+       "type": "text",
+       "md": "2."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\nvoid main()\n{\n    int *p, a = 10;\n    p = &a;\n    *p += 1;\n    printf(\"%d %d\", *p, a);\n}"
+      },
+      {
+       "type": "text",
+       "md": "3."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main()\n{\n    struct forest\n    {\n        int trees;\n        int animals;\n    }F1,*F2;\n    F1.trees=1000;\n    F1.animals=20;\n    F2=&F1;\n    printf(\"%d \", F2.animals);\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "4."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nvoid fun(int*);\nint main()\n{\n    int i = 10, *p = &i;\n    fun(p++);\n}\nvoid fun(int *p)\n{\n    printf(\"%d\\n\", *p);\n}"
+      },
+      {
+       "type": "text",
+       "md": "5."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\nchar *func(char *pt)\n{\n    pt+=8;\n    return(pt);\n}\nvoid main()\n{\n    char *x, *y;\n    x = \"LIFE IS BEAUTIFUL\";\n    y = func(x);\n    printf(\"%s\", y);\n}"
+      },
+      {
+       "type": "text",
+       "md": "6."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main()\n{\n    int a[20] = {10, 30, 80, 120}, i;\n    int *p = a;\n    for (i=0; i<4; i++)\n    {\n        *p = *p + 8;\n        p = p + 1;\n        *p = 100;\n        printf(\" %d\", a[i]);\n    }\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "7."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nstruct employee\n{\n    char *empname;\n    int salary;\n};\nint main()\n{\n    struct employee e1, e2;\n    e1.empname = \"Raj Gopal\";\n    e2 = e1;\n    printf(\"%s %s\", e1.empname, e2.empname);\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "8."
+      },
+      {
+       "type": "text",
+       "md": "What is the output of this program in the text file?"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main()\n{\n    FILE *infile;\n    char c;\n    infile = fopen(\"sample.txt\", \"w+\");\n    for (c = 'E'; c <= 'P'; c++)\n    {\n        putc(c, infile);\n    }\n    fclose(infile);\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "9."
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "def display(n):\n    if n % 15 == 0:\n        print(\"fifteen\")\n    elif n % 3 != 0 and n % 5 != 0:\n        print(\"neither\")\n    elif n % 3 == 0:\n        print(\"three\")\n    elif n % 5 == 0:\n        print(\"five\")\ndisplay(40)\ndisplay(47)\ndisplay(23)\ndisplay(66)"
+      },
+      {
+       "type": "text",
+       "md": "10."
+      },
+      {
+       "type": "text",
+       "md": "What will be the last value of x in following python code?"
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "i = 1\nwhile True:\n    if i%64 == 0:\n        break\n    print(i)\n    i = i+i"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to read a string str. Pass this string into a function called count() which counts number of digits in the string."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "20",
+   "co": [
+    "CO1",
+    "CO3",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to input elements in a square matrix and swap principal and secondary diagonal element with each other."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Size of matrix: 3",
+         "Final Matrix:"
+        ],
+        [
+         "Elements of matrix:",
+         "18 12 14 10"
+        ],
+        [
+         "10 12 14 18",
+         "23 67 45 89"
+        ],
+        [
+         "23 45 67 89",
+         "32 78 54 90"
+        ],
+        [
+         "32 54 78 90",
+         "55 43 87 80"
+        ],
+        [
+         "80 43 87 55",
+         ""
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Give the prototype of following methods with suitable syntax and their functionality. Also explain where the following methods are used."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "malloc()"
+        },
+        {
+         "label": "ii)",
+         "md": "calloc()"
+        },
+        {
+         "label": "iii)",
+         "md": "realloc()"
+        },
+        {
+         "label": "iv)",
+         "md": "free()"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a 'C' code to write some text into a file named \"IN_DATA\". Read the file and write the content in another file named \"REV_DATA\" in reverse order by skipping the spaces. Display the content of both the file on the screen."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Content of the file IN_DATA:",
+         "Content of the file REV_DATA:"
+        ],
+        [
+         "I love my city",
+         "yticymevoll"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "20",
+   "co": [
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Define structure? How it is different from array? Which operator we use to access elements of structure? Explain following terms:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "structure and pointer"
+        },
+        {
+         "label": "ii)",
+         "md": "structure and union"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a structure Student with the data members Stud_name(char type), Stud_id(int type), Stud_DateofBirth(int type), Stud_DateofAdmission(int type). (consider the format: year month day for Date of birth and Date of Admission). Develop a 'C' code to read the details of $n$ students taken admission in a university in a particular academic session. Display the details of each student along with their age at the time of admission."
+      },
+      {
+       "type": "text",
+       "md": "Note: 1 month = 30 days, 1 year = 12 months"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "An organization has to maintain the records of specific species present in the different National parks. The record contains the fields like Name_of_NationalPark(char type), Area_of_Park(int type), No_of_Tigers(int type), No_of_Elephants(int type), No_of_Lions(int type), No_of_Rhino(int type) and No_of_Others(int type). They surveyed the detail of $n$ different parks. Write a 'C' code to maintain all the records in a file named \"RECORD\". Further extract data from the file to:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Display detail of all the National Park along with the total number of species."
+        },
+        {
+         "label": "2.",
+         "md": "Display the detail of the National Park having the maximum number of species."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "20",
+   "co": [
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the characteristic of Python. Also describe the fields where Python is considered one of the most desirable programming languages. \"List is mutable and Tuple is immutable\" Justify your answer by stating two similarities and two dissimilarities between them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a Python code to find sum of following given series. Use a user define function fact() to calculate factorial in the given series. The function fact() accept an integer number and returns its factorial."
+      },
+      {
+       "type": "math",
+       "tex": "1! + 3! / 1 + 5! / 2 + 7! / 3 + 9! / 4 \\dots \\text{ Upto } n \\text{ terms}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a Python code which find all the prime numbers between the limit $m$ and $n$, whose sum of digit is odd."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the need of File in 'C'. What do you mean by sequential access and random access. Explain any five function of file handling with their suitable syntax and explanation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a 'C' code to write $n$ integer elements into a file named \"INFILE\". Write factors of each integer number into another file named \"OUTFILE\". Finally print content of both the file."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a 'C' code to write some text into a file named \"IN_DATA\". Read the file and write the content in another file named \"REV_DATA\" in reverse order by skipping the spaces. Display the content of both the file on the screen."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input:",
+        "Sample Output:"
+       ],
+       "rows": [
+        [
+         "Content of the file IN_DATA:",
+         "Content of the file REV_DATA:"
+        ],
+        [
+         "I love my city",
+         "yticymevoll"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [
+   "question numbers are not in order: 1, 2, 3, 5, 4",
+   "Q1: has 2 parts, every other question has 3"
+  ],
+  "digest": "bc344e2a89dedc9158c5639eb60995faa05af203873ab02a1b3cd69727adb846"
+ }
+}

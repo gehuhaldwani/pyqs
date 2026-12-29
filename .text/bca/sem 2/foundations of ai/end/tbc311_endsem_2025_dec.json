@@ -1,0 +1,401 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/foundations of ai/end/tbc311_endsem_2025_dec.pdf",
+  "sha256": "1917efa6dd46476ee96bc23f19ce4b29b192f050a290a31e266f6a2767abce78",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBC-311",
+  "subject": "DSE-2 Foundations of Artificial Intelligence",
+  "course": "BCA",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate the Depth First Search (DFS) algorithm. Apply DFS algorithm on following graph, show all operations to find the goal state:"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        412,
+        250,
+        590,
+        680
+       ],
+       "alt": "tree graph for depth first search with labeled nodes",
+       "image": "tbc311_endsem_2025_dec-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "Find out the time complexity if node 'G' is goal node and node 'A' is start node."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate on the state space representation in AI. What are the key elements of state space representation. State these elements when using 8-puzzle problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the difference between AI, ML and Deep learning on the basis of their application areas in emerging computer science trend."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State and explain best first search algorithm. Apply best first search algorithm on following graph"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        745,
+        254,
+        903,
+        679
+       ],
+       "alt": "weighted graph for best first search with labeled nodes",
+       "image": "tbc311_endsem_2025_dec-fig2.webp"
+      },
+      {
+       "type": "text",
+       "md": "Find out the cost value and path returned by the algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss and draw the architecture of intelligent agent. Explain goal based and learning agent with real life examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Particle Swarm Optimization (PSO) algorithm. Discuss mathematical model for the algorithm. Also, discuss advantages and disadvantage of the algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the Minimax algorithm. Use the Alpha-Beta pruning algorithm to prune the following game tree:"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        327,
+        235,
+        530,
+        756
+       ],
+       "alt": "minimax game tree with Max and Min levels and leaf values",
+       "image": "tbc311_endsem_2025_dec-fig3.webp"
+      },
+      {
+       "type": "text",
+       "md": "Show all final alpha and beta values computed at root, each internal node explored, and at the top of pruned branches."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by heuristic search. How heuristic is useful in artificial intelligence. List down some of the heuristic search algorithms in AI."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate the term Genetic algorithm. Draw flow diagram for the Genetic algorithm. What are the various operators used in Genetic algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State and explain A* algorithm. Consider the following graph:"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        719,
+        209,
+        892,
+        720
+       ],
+       "alt": "weighted graph for A* search with heuristic values",
+       "image": "tbc311_endsem_2025_dec-fig4.webp"
+      },
+      {
+       "type": "text",
+       "md": "Find the most cost-effective path from start state 'A' to final state 'J' using A* algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Bayesian decision theory for decision making. Explain with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differential between the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a)",
+         "md": "Human intelligence and Artificial Intelligence"
+        },
+        {
+         "label": "b)",
+         "md": "Machine Learning and Deep Learning"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different types of knowledge? Explain various Knowledge Representation issues in detail by using associated example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Translate following into predicate logic"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Marcus was a man."
+        },
+        {
+         "label": "ii.",
+         "md": "Marcus was a Pompeian."
+        },
+        {
+         "label": "iii.",
+         "md": "All Pompeians were Romans."
+        },
+        {
+         "label": "iv.",
+         "md": "Caesar was a ruler."
+        },
+        {
+         "label": "v.",
+         "md": "All Romans were either loyal to Caesar or hated him."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Hill Climbing algorithm. What are the disadvantages of Hill Climbing algorithm. Discuss with suitable example. How you can overcome the disadvantages of this algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "023baa792b7368c7ff7ef61c151f0e2634215605c682ba192de680e466983809"
+ }
+}

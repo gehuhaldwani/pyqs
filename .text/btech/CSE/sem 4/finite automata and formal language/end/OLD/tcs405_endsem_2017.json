@@ -1,0 +1,431 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/end/OLD/tcs405_endsem_2017.pdf",
+  "sha256": "ee7f7882672f7778263478e2e3087e3d3d8b991ab1524c0644314be7ef358f57",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-405/TIT-405",
+  "subject": "Theory of Computation",
+  "course": "B. Tech. (CS/IT)",
+  "semester": 4,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mention against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the theories of computability, complexity and automata."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Chowmsky hierarchy with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find equivalent Mealy machine of the following Moore machine :"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "State",
+        "a",
+        "b",
+        "Output"
+       ],
+       "rows": [
+        [
+         "q0",
+         "q1",
+         "q2",
+         "0"
+        ],
+        [
+         "q1",
+         "q0",
+         "q2",
+         "1"
+        ],
+        [
+         "q2",
+         "q2",
+         "q1",
+         "0"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Find equivalent Moore machine of the following Mealy machine :"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "State",
+        "a",
+        "Output",
+        "b",
+        "Output"
+       ],
+       "rows": [
+        [
+         "q0",
+         "q1",
+         "0",
+         "q2",
+         "0"
+        ],
+        [
+         "q1",
+         "q2",
+         "1",
+         "q0",
+         "0"
+        ],
+        [
+         "q2",
+         "q0",
+         "0",
+         "q1",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the equivalent NFA of this $\\epsilon$-NFA."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        624,
+        209,
+        909,
+        812
+       ],
+       "alt": "state diagram of an epsilon-NFA",
+       "image": "tcs405_endsem_2017-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following NFA :"
+      },
+      {
+       "type": "math",
+       "tex": "M = (\\{q1, q2, q3, q4, q5\\}, \\{0, 1\\}, \\{q1\\}, \\{q5\\}, \\delta)"
+      },
+      {
+       "type": "table",
+       "head": [
+        "State",
+        "0",
+        "1"
+       ],
+       "rows": [
+        [
+         "q1",
+         "q1",
+         "q5"
+        ],
+        [
+         "q2",
+         "-",
+         "q3"
+        ],
+        [
+         "q3",
+         "q4",
+         "q3"
+        ],
+        [
+         "q4",
+         "q3, q5",
+         "-"
+        ],
+        [
+         "q5",
+         "-",
+         "q1"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Find its equivalent DFA."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a finite automaton to accept the language $L$ over $\\{a, b\\}$ such that $L = \\{w / n_a(w) < n_b(w) \\text{ where } w \\in (a, b)^*\\}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is context free grammar ? Design a grammar that accepts odd palindrome strings over $\\{0, 1\\}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design the context free grammar for following languages :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "string having equal no. of 0's and 1's"
+        },
+        {
+         "label": "(ii)",
+         "md": "string of 0 and 1 containing 010 as substring"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "State the pumping lemma for context free languages."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following context free grammar in Greibach Normal form :"
+      },
+      {
+       "type": "text",
+       "md": "$S \\rightarrow XX/0$"
+      },
+      {
+       "type": "text",
+       "md": "$X \\rightarrow SS/1$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design the Deterministic PDA for $L = \\{0^i 1^j 2^k 3^l / i = 1, j = k\\}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design DPDA for $L = \\{0^j 1^i / j = 2i\\}$. Derive its equivalent context free grammer."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Turing Machine ? List its variants. Also explain Universal Turing Machine."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe on halting problem of Turing machine and its undecidability."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Turing Machine that recognizes language $L = \\{0^i 1^j 2^k / i = j = k\\}$ over $\\Sigma = \\{0, 1, 2\\}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "7f8c2d0128257050d631a54d71077e7eee4eb8c3e2d0fd3fb76b3b960588cb9f"
+ }
+}

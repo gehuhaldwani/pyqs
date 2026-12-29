@@ -1,0 +1,399 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/end/tec101_endsem_2024_dec_23.pdf",
+  "sha256": "7f4b19e2cc7c2312ec48f589bb0a9fe4c094153b2100b9df5fe32ced4b2dd920",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-101",
+  "subject": "Basic electronics engineering",
+  "course": "B.Tech",
+  "semester": 1,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": 23,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "$(65)_7 = (?)_{10} = (?)_2 = (?)_{16} = (?)_8 = (?)_9$"
+        },
+        {
+         "label": "ii)",
+         "md": "If $(32)_X + (24)_Y = (44)_6$, & $(31)_X + (13)_Y = (41)_5$, find the value of base X and base Y"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Express the output x of given circuit in canonical SOP form."
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        402,
+        301,
+        510,
+        755
+       ],
+       "alt": "logic gate circuit with three inputs and one output",
+       "image": "tec101_endsem_2024_dec_23-fig1.webp"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "ii)",
+         "md": "Simplify using Boolean rules $X \\oplus Y \\oplus \\overline{XY}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the following by K map and realize the minimized expression by"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "NAND gates only"
+        },
+        {
+         "label": "ii)",
+         "md": "NOR gates only"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$F(A, B, C, D) = \\Sigma m(1, 3, 4, 5, 6, 7, 9, 11, 15)$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain mass action law of semiconductors. If $N_D$ and $N_A$ are donor and acceptor impurities and $n_i$ is the intrinsic concentration, establish the relation for minority and majority charge densities in extrinsic semiconductors."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Avalanche breakdown and Zener breakdown mechanism. Also mention the differences among them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "In a Ge pn junction, donor concentration is 1000 times the acceptor concentration. If the acceptor impurity is added at the rate of 1 atom per $10^8$ Ge atoms. Calculate built in potential at room temperature if density of Ge is $4.4 \\times 10^{26}/\\text{cm}^3$ and intrinsic concentration is $2.5 \\times 10^{13}/\\text{cm}^3$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of circuit diagram and suitable waveforms, explain working of a Bridge rectifier. Also derive the expression for rms vale of its load current."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the need of filter in a power supply? With the help of neat circuit diagram and waveforms, explain working of capacitor filter."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A 100V,50Hz ac signal is applied to the primary winding of a 5:1 step down transformer used in a half wave rectifier. If the diode used has a resistance of $100\\Omega$ and load resistance is $1K\\Omega$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Draw circuit for given data"
+        },
+        {
+         "label": "ii)",
+         "md": "Determine rms value of load current"
+        },
+        {
+         "label": "iii)",
+         "md": "Determine Output power delivered to load"
+        },
+        {
+         "label": "iv)",
+         "md": "Determine Rectifier efficiency"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of circuit diagram and suitable graph, explain input and output characteristics of a common base transistor."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive relation between dc current gain $\\alpha$ and $\\beta$ of a transistor."
+      },
+      {
+       "type": "text",
+       "md": "In a common base connection, the emitter current is 10mA. Given that $\\alpha = 0.99$, determine the collector current, base current and $\\beta$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine $I_B, I_C, V_{CE}$ of the transistor circuit shown in Fig."
+      },
+      {
+       "type": "text",
+       "md": "Given $\\beta = 200$ and $V_{BE} = 0.7\\text{V}$"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        291,
+        486,
+        446,
+        836
+       ],
+       "alt": "transistor biasing circuit with two voltage sources and a base resistor",
+       "image": "tec101_endsem_2024_dec_23-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "List characteristics of an ideal OP-AMP"
+        },
+        {
+         "label": "ii)",
+         "md": "Draw circuit diagram of a non-inverting amplifier using OP-AMP and derive expression for its output voltage."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the expression for output voltage $V_O$ for the circuit shown in figure."
+      },
+      {
+       "type": "text",
+       "md": "Determine output voltage if $V_1 = 7\\text{V}, V_2 = 4\\text{V}, R_1 = 5K\\Omega, R_2 = 15K\\Omega$"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        515,
+        413,
+        700,
+        737
+       ],
+       "alt": "op-amp differential amplifier circuit with resistors and two input voltages",
+       "image": "tec101_endsem_2024_dec_23-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the $V_X$ and output voltage $V_O$ for the circuit shown in figure"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        713,
+        360,
+        884,
+        802
+       ],
+       "alt": "two-stage op-amp circuit with resistors and three input voltages",
+       "image": "tec101_endsem_2024_dec_23-fig4.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "034b12d76e12826ef77c26273999326b278cd97fff70fa42bafab2b9225e763c"
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/operating system/mid/tbc203_tbd212_midsem_2026_mar.pdf",
+  "sha256": "31c2f2125c5ca8be6b5dcf069c73dc3fe4a1d6c9a6cf8a450acf7c9a65fe642e",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC 203/ TBD 212",
+  "subject": "Introduction to Operating Systems",
+  "course": "BCA/ BCA (AI & DS)",
+  "semester": 2,
+  "title": "Term Evaluation Theory (Even) Semester Regular Examination February 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of an Operating System and describe its different types with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of CPU scheduling and differentiate the working of FCFS and Round Robin CPU scheduling algorithms."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different operating system structures such as Monolithic, Layered, Microkernel, and Modular structure. Analyze their advantages and limitations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a system which is using the Shortest Job First (SJF) CPU scheduling algorithm to schedule the following set of processes."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "CPU-burst (ms)",
+        "Arrival time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "20",
+         "0"
+        ],
+        [
+         "P2",
+         "25",
+         "15"
+        ],
+        [
+         "P3",
+         "10",
+         "30"
+        ],
+        [
+         "P4",
+         "15",
+         "45"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Prepare a Gantt chart and calculate CPU utilization, Throughput, Average Turnaround Time, and Average Waiting Time."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various services provided by an operating system and discuss how these services help users and application programs."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Real-Time Operating System (RTOS) with its types. Also describe its characteristics and applications."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a system call? Explain the different types of system calls and illustrate how a system call is used to access operating system services."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of a process in an operating system and describe the process state"
+      },
+      {
+       "type": "text",
+       "md": "With suitable diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Microkernel and Monolithic Kernel in tabular form with suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following set of processes, and schedule them using the Multilevel feedback queue CPU scheduling algorithm as used in UNIX SVR3."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "CPU Burst",
+        "Arrival time",
+        "Base Priority"
+       ],
+       "rows": [
+        [
+         "P1",
+         "2",
+         "0",
+         "60"
+        ],
+        [
+         "P2",
+         "1",
+         "1",
+         "60"
+        ],
+        [
+         "P3",
+         "3",
+         "2",
+         "60"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "5215bb2851d49e980849f8f15441b47e3a3697a28d7d55e9bbd501854f04f590"
+ }
+}

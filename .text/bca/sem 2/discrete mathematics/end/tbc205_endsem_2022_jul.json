@@ -1,0 +1,460 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/discrete mathematics/end/tbc205_endsem_2022_jul.pdf",
+  "sha256": "350eb87da7c0e0d4c94189bdc7021acebac749d8237eb5ae6b9ac53444fc5729",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TBC-205/TBI-204",
+  "subject": "Discrete Mathematical Structure and Graph Theory",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, July/August, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jul",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve following system of linear equations :"
+      },
+      {
+       "type": "math",
+       "tex": "x+2y+3z=4"
+      },
+      {
+       "type": "math",
+       "tex": "x+4y+9z=6"
+      },
+      {
+       "type": "math",
+       "tex": "x+y+z=3"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the characteristics equation and Eigen values of the matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "A=\\begin{bmatrix}6&-2&2\\\\-2&3&-1\\\\2&-1&3\\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{vmatrix}1&1&1\\\\\\alpha&\\beta&\\gamma\\\\\\beta\\gamma&\\gamma\\alpha&\\alpha\\beta\\end{vmatrix}=(\\alpha-\\beta)(\\beta-\\gamma)(\\gamma-\\alpha)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the Boolean function :"
+      },
+      {
+       "type": "math",
+       "tex": "f(x,y,z)=(x'+y+z').(x'+y+z)(x+y'+z)"
+      },
+      {
+       "type": "text",
+       "md": "in disjunctive normal form."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Karnaugh map to simplify the following expression :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$X=A'B'CD+A'B'CD'+AB'C'D'+AB'CD'$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$X=A'BC'D'+ABC'D'+A'BCD'+ABCD'$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Complement the following expression by applying De-Morgan’s theorem :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$((A'+C).(B+D'))'$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(A'+B'C)'$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with example :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Regular graph"
+        },
+        {
+         "label": "(ii)",
+         "md": "Bipartite graph"
+        },
+        {
+         "label": "(iii)",
+         "md": "Weighted graph"
+        },
+        {
+         "label": "(iv)",
+         "md": "Isomorphic graph"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write down Konigsberg bridge problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "From the given graph find the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "degree and size of the graph"
+        },
+        {
+         "label": "(ii)",
+         "md": "degree of each vertex"
+        },
+        {
+         "label": "(iii)",
+         "md": "complement of graph"
+        },
+        {
+         "label": "(iv)",
+         "md": "matrix for the graph"
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        126,
+        296,
+        288,
+        725
+       ],
+       "alt": "graph with labelled vertices",
+       "image": "tbc205_endsem_2022_jul-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Weakly and strongly connected graph"
+        },
+        {
+         "label": "(ii)",
+         "md": "Indegree and outdegree for a directed graph"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define planar graph and give the planar representation of the following graph. Find the region and its degree."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        552,
+        367,
+        710,
+        725
+       ],
+       "alt": "graph with labelled vertices",
+       "image": "tbc205_endsem_2022_jul-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define chromatic number and chromatic polynomial and find both these for the graph $K_{3,3}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with example :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Spanning tree"
+        },
+        {
+         "label": "(ii)",
+         "md": "Branch and chord"
+        },
+        {
+         "label": "(iii)",
+         "md": "Rank and nullity"
+        },
+        {
+         "label": "(iv)",
+         "md": "Fundamental circuit"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the minimal spanning tree using Kruskal’s algorithm."
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        278,
+        347,
+        527,
+        758
+       ],
+       "alt": "weighted graph with labelled vertices",
+       "image": "tbc205_endsem_2022_jul-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How many spanning tree are possible for a complete graph with 4 vertices ? Give any eight of them."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "c9489f942b14e39b371091471f486f9439642037a70830f709abb5eb283e199f"
+ }
+}

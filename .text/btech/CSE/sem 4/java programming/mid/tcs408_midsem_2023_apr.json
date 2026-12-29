@@ -1,0 +1,322 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/java programming/mid/tcs408_midsem_2023_apr.pdf",
+  "sha256": "730e94bb1ec2fb9a2e0bf99f79d76c3ae0a9ec50f51cb862457b7b98b8e81aed",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-408",
+  "subject": "Java Programming Language",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the architecture of JVM in detail with the help of a neat and clean diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Java program that allows the user to enter the names of five candidates in a local election and the number of votes received by each candidate."
+      },
+      {
+       "type": "text",
+       "md": "The program should then produce the following output :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Each candidate's name, the number of votes received."
+        },
+        {
+         "label": "(ii)",
+         "md": "The percentage of the total votes received by each candidate and"
+        },
+        {
+         "label": "(iii)",
+         "md": "Shows the winner of the election."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "A sample output is :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Candidate",
+        "Votes Received",
+        "Percentage of Total Votes"
+       ],
+       "rows": [
+        [
+         "Raj",
+         "5000",
+         "25.90"
+        ],
+        [
+         "Priya",
+         "4000",
+         "20.73"
+        ],
+        [
+         "Kamal",
+         "6000",
+         "31.09"
+        ],
+        [
+         "Ravi",
+         "2500",
+         "12.95"
+        ],
+        [
+         "Richa",
+         "1800",
+         "9.32"
+        ],
+        [
+         "Total",
+         "19300",
+         ""
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "The winner of election is Kamal !"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program that counts the total number of objects created. Also use a show( ) instance method to display the result."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss dynamic method dispatch. Also write a code to demonstrate it."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss final and finalize. Write a code to demonstrate the garbage collection of unreferenced objects."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to input a string from user and rewrite it into alphabetical order. For example the word PROGRAM can be rewritten as AGMOPRR."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Java program which contains an abstract class and has a constructor which prints \"This is constructor of abstract class\", an abstract method named 'a method' and a non-abstract method which prints \"This is a normal method of abstract class\". A class 'Subclass' inherits the abstract class and has a method named 'a method' which prints \"This is an abstract method\". Now create an object of 'Subclass' and call the abstract method and the non-abstract method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about the constructor execution hierarchy in inheritance. Consider a case when Class A is the super class of Class B and further B is the super class of Class C. Class A and Class C contain only a default constructor and class B contains only a single parameterized constructor."
+      },
+      {
+       "type": "text",
+       "md": "When an object of Class C would be created in the main method of a public class SampleProgram, explain why the code would throw a compile time error. Fix the code by adding some code to it and explaining the flow."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Interface and how interfaces class in Java ? Explain with a program how interfaces can help in implementing multiple inheriance in Java."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a java class 'Clock' that has the following members described as below :"
+      },
+      {
+       "type": "text",
+       "md": "**Private data members :** hour, min, sec."
+      },
+      {
+       "type": "text",
+       "md": "**Parameterized method accept() :** To accept values for hour, min and sec."
+      },
+      {
+       "type": "text",
+       "md": "**method convert() :** To convert the time entered in hour, min and sec to seconds.."
+      },
+      {
+       "type": "text",
+       "md": "**method showResult() :** To display the result."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "5fc1d2f818c34a7f96125c35bdb09e9573a71698eca7f9a76d52ce97ba64b2a2"
+ }
+}

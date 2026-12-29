@@ -1,0 +1,368 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/application based programming in python/end/tcs320_endsem_2023_jan.pdf",
+  "sha256": "d679e7207a4debe924b6b1e9d9e8c4b9ecb52cd3eb267b58627ceff24d18e9ad",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-320",
+  "subject": "Application Based Programming in Python",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with suitable code and examples, what are different data types in python. Explain at least eight different data types and four functions of each such data types."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain what is slicing of a string stand, explain all possible scenarios with suitable code. Also explain the scenarios when slicing of a string would give errors."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with suitable code and examples, how to create CALCULATOR in python. Make sure that when we run the file it checks or verifies all the functionalities but when the file is imported the verification should not take place, only imported methods should be executed."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about given Data Structures in details with suitable examples. Explain at least four functions of each of Data Structure."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "LIST"
+        },
+        {
+         "label": "(ii)",
+         "md": "SET"
+        },
+        {
+         "label": "(iii)",
+         "md": "TUPLE"
+        },
+        {
+         "label": "(iv)",
+         "md": "DICTIONARY"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with suitable code, how to create Stack and Queues from a list. Explain the pros and cons of using Stack and Queues as a list in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the major differences between list and tuple. Explain the pros and cons of using list and tuple. Explain the best scenarios when list should be used and tuple should be used."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the need of File Handling. Explain all types of modes in which you can open a file. Provide suitable code if required."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the need of Exception Handling. Explain all the components of Exception Handling, at least four. Provide suitable code if required."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write suitable code to handle file not found exception when you try to open a file in “r or “r+” mode. Explain the reason of exception to occur in such a scenario."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write python programs of given tasks :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write a Python program that matches a string that has an a followed by one or more b’s"
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a Python program that matches a string that has an ‘a’ followed by anything, ending in ‘b."
+        },
+        {
+         "label": "(iii)",
+         "md": "Write a Python program to replace whitespaces with an underscore and vice versa."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write python programs of given tasks :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write a Python program to replace all occurrences of space, comma, or dot with a colon."
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a Python program to extract values between quotation marks of a string."
+        },
+        {
+         "label": "(iii)",
+         "md": "Write a Python program that matches a string that has an a followed by two to three ‘b’."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is RegEx in python ? Explain all major methods in re modules with suitable code and examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Inheritance ? What are the different types of Inheritance with suitable code and examples ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about given tasks with suitable code and examples."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Lambda function"
+        },
+        {
+         "label": "(ii)",
+         "md": "Class and Object"
+        },
+        {
+         "label": "(iii)",
+         "md": "Instance Variable"
+        },
+        {
+         "label": "(iv)",
+         "md": "OS and SYS modules"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Polymorphism hierarchy in Object Oriented Programming ? Explain all the types of Polymorphism with suitable examples."
+      },
+      {
+       "type": "text",
+       "md": "Also Explain what is Data Hiding in python with suitable code and examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "2d0c9b0c5ca146a71184ee67f69708cfd7958db304f122cac19aea6b1bdfdaa2"
+ }
+}

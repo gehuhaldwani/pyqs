@@ -1,0 +1,500 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/data mining/mid/tbc502_midsem_2026_sep.pdf",
+  "sha256": "90061b4727c915616ff93d5cd6942a3445c2e302b5d05a693395b1b82efe4d78",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-502",
+  "subject": "Introduction to Data Mining",
+  "course": "BCA",
+  "semester": 5,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ’s. Attempt any 5. Each question carries 1 mark."
+    }
+   ],
+   "attempt": 5
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  }
+ ],
+ "questions": [
+  {
+   "no": "a",
+   "page": 1,
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which data mining functionality is used to group similar data objects without predefined class labels?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "i)",
+       "md": "Classification"
+      },
+      {
+       "label": "ii)",
+       "md": "Clustering"
+      },
+      {
+       "label": "iii)",
+       "md": "Prediction"
+      },
+      {
+       "label": "iv)",
+       "md": "Association analysis"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "b",
+   "page": 1,
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which of the following best describes the primary objective of data mining?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "i)",
+       "md": "Storing large volumes of data"
+      },
+      {
+       "label": "ii)",
+       "md": "Discovering useful patterns and knowledge from data"
+      },
+      {
+       "label": "iii)",
+       "md": "Creating database tables"
+      },
+      {
+       "label": "iv)",
+       "md": "Managing operating systems"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "c",
+   "page": 1,
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which OLAP operation provides a more detailed view by moving from a higher-level concept to a lower-level concept?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "i)",
+       "md": "Roll-up"
+      },
+      {
+       "label": "ii)",
+       "md": "Drill-down"
+      },
+      {
+       "label": "iii)",
+       "md": "Slice"
+      },
+      {
+       "label": "iv)",
+       "md": "Pivot"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "d",
+   "page": 1,
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which of the following is a characteristic of a data warehouse?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "i)",
+       "md": "Subject-oriented"
+      },
+      {
+       "label": "ii)",
+       "md": "Highly volatile"
+      },
+      {
+       "label": "iii)",
+       "md": "Application-oriented only"
+      },
+      {
+       "label": "iv)",
+       "md": "Transaction-oriented"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "e",
+   "page": 1,
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A dataset contains missing Age values. Age is normally distributed and contains no significant outliers. Which method is most reasonable?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "i)",
+       "md": "Replace with mean"
+      },
+      {
+       "label": "ii)",
+       "md": "Replace with maximum"
+      },
+      {
+       "label": "iii)",
+       "md": "Replace with zero"
+      },
+      {
+       "label": "iv)",
+       "md": "Delete the entire database"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "f",
+   "page": 1,
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which normalization technique transforms data so that it generally has a mean of 0 and a standard deviation of 1?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "i)",
+       "md": "Min-max normalization"
+      },
+      {
+       "label": "ii)",
+       "md": "Z-score normalization"
+      },
+      {
+       "label": "iii)",
+       "md": "Decimal scaling"
+      },
+      {
+       "label": "iv)",
+       "md": "Range normalization"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "g",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A bin contains 3, 5, 7, 9, 11. If binning by mean is applied, each value will be replaced by:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "i)",
+       "md": "8"
+      },
+      {
+       "label": "ii)",
+       "md": "6"
+      },
+      {
+       "label": "iii)",
+       "md": "7"
+      },
+      {
+       "label": "iv)",
+       "md": "None of the above"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "h",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Given the dataset: 10, 11, 12, 20, 21, 22, 30, 31, 40, 41, 50"
+    },
+    {
+     "type": "text",
+     "md": "If the data is divided into 5 equal-width bins, what is the approximate bin width?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "i)",
+       "md": "5"
+      },
+      {
+       "label": "ii)",
+       "md": "17"
+      },
+      {
+       "label": "iii)",
+       "md": "20"
+      },
+      {
+       "label": "iv)",
+       "md": "8"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "a",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Define data mining and explain any five major data mining functionalities with suitable examples."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "b",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the three-tier architecture of a data warehouse with a suitable representation. Discuss the role of each tier."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "c",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the star schema, snowflake schema, and fact constellation schema. Highlight the major differences among them with suitable examples"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "d",
+   "page": 2,
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Differentiate between OLAP and OLTP with respect to their purpose, operations, data characteristics, and typical applications."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "a",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Define noisy data and explain any four methods used for handling noisy data."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "b",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the need for data preprocessing. Discuss how missing values and noisy data can be handled using appropriate preprocessing techniques"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "c",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Consider the data set $X = \\{ 8,16,15,32,30,1,4,12,19, 10, 6, 30\\}$. Create 3 bins using equal frequency binning method and smooth the data using mean and boundary method."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "d",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "What is data transformation? Explain different transformation techniques used during data preprocessing, including normalization, with suitable examples."
+    }
+   ],
+   "marks": 5
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "764ade1c0c9087f627ba0491fb7b28ac36fabde1c89cd827e202d81784cada78"
+ }
+}

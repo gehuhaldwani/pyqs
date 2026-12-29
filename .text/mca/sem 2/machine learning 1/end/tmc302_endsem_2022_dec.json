@@ -1,0 +1,520 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/machine learning 1/end/tmc302_endsem_2022_dec.pdf",
+  "sha256": "7ec9cf9f15f516ba591cddaae6f134088045331eb08b9e98680980e489f9aa51",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TMC-302",
+  "subject": "Machine Learning using Python",
+  "course": "MCA",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Dec., 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Machine Learning ? Explain its various approaches. What are the differences between machine learning and traditional programming ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the properties of matrix multiplication. Find out the inverse of the given matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 1 & -1 & 2 \\\\ 4 & 0 & 6 \\\\ 0 & 1 & -1 \\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Outliers. Discuss the IQR method of outlier detection. Find the outliers for the following data set :"
+      },
+      {
+       "type": "text",
+       "md": "3, 10, 14, 22, 19, 29, 70, 49, 36, 32"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a tuple with values Hindi, English, Mathematics, Science, EVS and Drawing. Convert tuple into string and list. Write a program to make a list by extracting first letter of each word from the above given words."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Variable"
+        },
+        {
+         "label": "(ii)",
+         "md": "Vector and Scalar"
+        },
+        {
+         "label": "(iii)",
+         "md": "Average Deviation and Range"
+        },
+        {
+         "label": "(iv)",
+         "md": "Command Line Argument"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List and explain different arithmetic operators supported by Python. Discuss about their precedence and associativity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that the data mining task is to cluster points (with $(x, y)$ representing location) into three clusters were the points are :"
+      },
+      {
+       "type": "text",
+       "md": "$A1(2, 10)$, $A2(2, 5)$, $A3(8, 4)$, $B_1(5, 8)$, $B_2(7, 5)$, $B_3(6, 4)$, $C1(1, 2)$, $C2(4, 9)$."
+      },
+      {
+       "type": "text",
+       "md": "The distance function is Euclidean distance. Suppose initially we assign $A1$, $B1$, and $C1$ as center of each cluster, respectively. Use K-means algorithm to show only :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The three cluster centers after the first round of execution."
+        },
+        {
+         "label": "(ii)",
+         "md": "The final three clusters."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Dimensionality Reduction ? What are the benefits of applying dimensionality reduction ? Explain common techniques of dimensionality reduction in brief."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss hierarchical clustering. Find the clusters single link technique. Use Euclidean distance and draw the dendrogram :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "X",
+        "Y"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0.40",
+         "0.53"
+        ],
+        [
+         "P2",
+         "0.22",
+         "0.38"
+        ],
+        [
+         "P3",
+         "0.35",
+         "0.32"
+        ],
+        [
+         "P4",
+         "0.26",
+         "0.19"
+        ],
+        [
+         "P5",
+         "0.08",
+         "0.41"
+        ],
+        [
+         "P6",
+         "0.45",
+         "0.30"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is training and validation set ? Explain the various validation techniques with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Regression. Explain linear and logistic regression with code snapshots."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short note on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "KNN"
+        },
+        {
+         "label": "(ii)",
+         "md": "NumPy"
+        },
+        {
+         "label": "(iii)",
+         "md": "SVM"
+        },
+        {
+         "label": "(iv)",
+         "md": "ANN"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Day",
+        "Temperature",
+        "Wind speed",
+        "Event"
+       ],
+       "rows": [
+        [
+         "01-01-2017",
+         "32",
+         "6",
+         "Rain"
+        ],
+        [
+         "01-04-2017",
+         "",
+         "9",
+         "Sunny"
+        ],
+        [
+         "01-05-2017",
+         "28",
+         "",
+         "Snow"
+        ],
+        [
+         "01-06-2017",
+         "",
+         "7",
+         ""
+        ],
+        [
+         "01-07-2017",
+         "32",
+         "",
+         "Rain"
+        ],
+        [
+         "01-08-2017",
+         "",
+         "",
+         "Sunny"
+        ],
+        [
+         "01-09-2017",
+         "",
+         "",
+         ""
+        ],
+        [
+         "01-10-2017",
+         "34",
+         "8",
+         "Cloudy"
+        ],
+        [
+         "01-11-2017",
+         "40",
+         "12",
+         "Sunny"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Based on the above data, write code for the following operations :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Read csv file"
+        },
+        {
+         "label": "(ii)",
+         "md": "Fill all the missing values"
+        },
+        {
+         "label": "(iii)",
+         "md": "Drop NA"
+        },
+        {
+         "label": "(iv)",
+         "md": "Find out the maximum temperature"
+        },
+        {
+         "label": "(v)",
+         "md": "Plot bar chart showing day and temperature"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Data manipulation"
+        },
+        {
+         "label": "(ii)",
+         "md": "Matplotlib"
+        },
+        {
+         "label": "(iii)",
+         "md": "File handling"
+        },
+        {
+         "label": "(iv)",
+         "md": "Built in functions"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Scikit-Learn and Pandas in detail with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "bec3b909d0ecb385e79e3764f100aa71f8d9763cccdc98a7a9485231f7f160cd"
+ }
+}

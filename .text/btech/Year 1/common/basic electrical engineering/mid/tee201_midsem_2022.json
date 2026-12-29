@@ -1,0 +1,322 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electrical engineering/mid/tee201_midsem_2022.pdf",
+  "sha256": "1dbe6e5ae5db424cd55cd255701146316c4dde0678a0ba0aaf8aa0a61fa0b3f9",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TEE-201",
+  "subject": "Basic Electrical Engineering",
+  "course": "B. TECH.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, 2021-22",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate branch currents using mesh analysis :"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        635,
+        127,
+        869,
+        937
+       ],
+       "alt": "circuit with a current source, a voltage source, and four resistors",
+       "image": "tee201_midsem_2022-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate current across 5 ohm using nodal analysis :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        176,
+        119,
+        343,
+        831
+       ],
+       "alt": "circuit with a current source, a voltage source, and four resistors",
+       "image": "tee201_midsem_2022-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate current across 4 ohm using superposition theorem :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        388,
+        120,
+        558,
+        823
+       ],
+       "alt": "circuit with a voltage source, a current source, and four resistors",
+       "image": "tee201_midsem_2022-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate current in load branch 3 ohm using Thevenin’s theorem :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        651,
+        194,
+        939,
+        803
+       ],
+       "alt": "circuit with a voltage source, a current source, and five resistors",
+       "image": "tee201_midsem_2022-fig4.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive expression for RMS and Average Value for Half Wave AC. What is the significance of form and peak factor ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "An a.c. voltage $V = 200 \\sin 528t$ is applied to an equipment offering resistance of 40 ohms to the current flow. Calculate (i) R. M. S. value, (ii) Average value, (iii) Form factor, (iv) Peak factor."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Phase"
+        },
+        {
+         "label": "(ii)",
+         "md": "Phase Difference"
+        },
+        {
+         "label": "(iii)",
+         "md": "Form Factor"
+        },
+        {
+         "label": "(iv)",
+         "md": "Peak Factor"
+        },
+        {
+         "label": "(v)",
+         "md": "Frequency"
+        },
+        {
+         "label": "(vi)",
+         "md": "Passive Elements"
+        },
+        {
+         "label": "(vii)",
+         "md": "Bilateral Elements"
+        },
+        {
+         "label": "(viii)",
+         "md": "Mesh and Loop"
+        },
+        {
+         "label": "(ix)",
+         "md": "Junction and Node"
+        },
+        {
+         "label": "(x)",
+         "md": "Electrical Circuit"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain condition for resonance in a RLC series circuit. At resonance current is maximum in a series circuit."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Active, Reactive and Apparent Power. Also give significance of Power Factor."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the relation between line and phase quantity for star connection with the help of phasor diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "3126fe3097a6467da0b36e5992b5616db083e7fe1db62cf242319229ec15b56a"
+ }
+}

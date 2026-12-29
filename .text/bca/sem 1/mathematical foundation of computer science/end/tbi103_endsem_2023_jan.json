@@ -1,0 +1,425 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/mathematical foundation of computer science/end/tbi103_endsem_2023_jan.pdf",
+  "sha256": "3abf77e94dda4bac382d479d1bc68f1e9b5e6f56e9b7823992b7489b8c48a3bc",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBI-103",
+  "subject": "Mathematical Foundation of Computer Science",
+  "course": "B. SC. (IT)",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION, JAN., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any *two* sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are **twenty**.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the inverse of matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 8 & 4 & 2 \\\\ 2 & 9 & 4 \\\\ 1 & 2 & 8 \\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Use matrix method to solve the following system of equations :"
+      },
+      {
+       "type": "math",
+       "tex": "5x - 7y = 2"
+      },
+      {
+       "type": "math",
+       "tex": "7x - 5y = 3"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "If the points $(2, -3)$, $(\\lambda, -1)$, $(0, 4)$ are collinear, find the value of $\\lambda$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the area of the triangle with vertices A $(5, 4)$, B $(-2, 4)$ and C $(2, -6)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define pictorial representation of relations with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "If $A = \\{12, 13, 14, 15, 16, 17,\\}$ and $= \\{7, 8, 9\\}$, then find the values of $(A - B)$ and $(B - A)$ ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "If $A = \\{a, b\\}$ and $B = \\{3, 4\\}$. What is the Cartesian product of two sets $A \\times B$ and $B \\times A$. Verify whether they are equal or not ?"
+        },
+        {
+         "label": "(iii)",
+         "md": "Verify De-Morgan's law :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "(A \\cup B)' = A' \\cap B'"
+      },
+      {
+       "type": "text",
+       "md": "using Venn diagrams."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find $gof$ and $fog$, if $f : R \\to R$ and $g : R \\to R$ given by $f(x) = \\cos x$ and $g(x) = 3x^2$. Show that $gof \\neq fog$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Define partially ordered set."
+        },
+        {
+         "label": "(iii)",
+         "md": "Consider set $A = \\{2, 3, 4, 5\\}$ and relation $R = \\{(5, 5), (5, 3), (2, 2), (2, 4), (3, 5), (3, 3), (4, 2), (4, 4)\\}$. Show that it is an equivalence relation."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the recurrence relation :"
+      },
+      {
+       "type": "math",
+       "tex": "a_n - a_{n-1} - 2a_{n-2} = 0,"
+      },
+      {
+       "type": "text",
+       "md": "$n \\ge 2$ with initial conditions $a_0 = 0, a_1 = 1$ using method of characteristics roots."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the recurrence relation :"
+      },
+      {
+       "type": "math",
+       "tex": "a_n = 3a_{n-1} + 7"
+      },
+      {
+       "type": "text",
+       "md": "$n \\ge 2$ with initial conditions $a_0 = 5$ using substitution method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove using mathematical induction that for all $n \\ge 1$ :"
+      },
+      {
+       "type": "math",
+       "tex": "1 + 4 + 7 + \\dots + (3n - 2) = \\frac{n(3n - 1)}{2}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine $n$ if ${}_3^{2n}C : {}_3^nC = 12 : 1$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the number of permutations of the letters of the word “INDEPENDENCE.”"
+        },
+        {
+         "label": "(ii)",
+         "md": "Expand $(98)^3$ using binomial theorem."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the number of ways of choosing 4 cards from a pack of 52 playing cards ? In how many of these ?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "four cards are of the same suit,"
+        },
+        {
+         "label": "(ii)",
+         "md": "four cards belong to four different suits,"
+        },
+        {
+         "label": "(iii)",
+         "md": "two are red cards and two are black cards."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define tautology and contradiction. Check whether the preposition :"
+      },
+      {
+       "type": "math",
+       "tex": "q \\vee [\\sim q \\wedge r) \\wedge \\sim q]"
+      },
+      {
+       "type": "text",
+       "md": "is a tautology or a contradiction."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define logical equivalence. Show that $\\sim(p \\vee q)$ and $\\sim p \\wedge \\sim q$ are logically equivalent."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Obtain the Conjuctive Normal Form (CNF)."
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "[q \\vee (p \\wedge r)] \\wedge \\sim[(p \\vee r) \\wedge q]"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Obtain Disjunctive Normal Form (DNF)."
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "p \\vee (\\sim p \\to (q \\vee (q \\sim r)))"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "c0d1194756525b510ebc77bb4dc133c255097c3cea6b460b7a95df3bf6db50b1"
+ }
+}

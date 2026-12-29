@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/python programming/end/tbl102_tbd102_endsem_2026_nov_11.pdf",
+  "sha256": "37883cb44f3f79fc5b21a4970a2470dabea447354a68ef81d4dd317b914c4bf2",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBD-102/TBL-102",
+  "subject": "Fundamental of Python Programming",
+  "course": "BCA AIDS/CS",
+  "semester": 1,
+  "title": "End Term (Odd Semester) Regular/Back Examination November 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "nov",
+  "day": 11,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A customer purchases several items at the same price per unit. Write a Python program to accept the unit price and quantity, calculate the subtotal, apply a 10% discount if the subtotal exceeds ₹2,000, and display the final amount payable."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the differences between for and while loops. Discuss loop termination, infinite loops, and the role of the range() function. Illustrate how incorrect loop conditions can affect program execution."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss operator precedence and associativity in Python. Evaluate the expression `10 + 2 * 3 ** 2 // 4 - 1` and explain the result of the expression with respective to precedence and associativity of the operators."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A program contains several repeated blocks of code to calculate the area of different geometric shapes. Explain how user-defined functions can be used to redesign the program. Discuss function definition, function calls, parameters, arguments, and the advantages of modular programming with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concepts of recursion and iteration in Python. Differentiate between the two approaches in terms of execution, termination conditions, memory requirements, readability, and efficiency. Illustrate your answer with suitable Python examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following string:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "text = \"Python@2026 Is Fun! 123\""
+      },
+      {
+       "type": "text",
+       "md": "Based on the given string, answer the following questions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write a Python program to count the total number of characters in the string, including spaces and special characters."
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a Python program to count the uppercase letters, lowercase letters, digits, spaces, and special characters separately."
+        },
+        {
+         "label": "(iii)",
+         "md": "Extract the substring \"Python\" using string slicing and convert the entire string to lowercase."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain tuple immutability and its implications for data storage. Discuss tuple assignment, comparison, and unpacking. How can tuple unpacking simplify the exchange of values between variables? Support your answer with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain dictionary creation, insertion, modification, deletion, traversal, and built-in methods. Design a suitable approach for storing and retrieving structured information using dictionaries."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A college stores students marks in the following list:"
+      },
+      {
+       "type": "text",
+       "md": "`marks = [78, 45, 89, 32, 67, 89, 54, 32]`"
+      },
+      {
+       "type": "text",
+       "md": "Perform the following tasks:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Display the highest and second-highest distinct marks."
+        },
+        {
+         "label": "(ii)",
+         "md": "Remove duplicate marks while preserving their original order."
+        },
+        {
+         "label": "(iii)",
+         "md": "Display the marks in ascending order without modifying the original list."
+        },
+        {
+         "label": "(iv)",
+         "md": "Explain why lists are suitable for storing this data."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how two sets of data can be compared in Python to identify common elements, distinct elements, and elements present exclusively in either set. Illustrate your answer with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain file persistence and the different file-opening modes in Python. Analyze how the choice of mode affects existing file contents, reading, writing, and appending. Discuss the importance of closing files and using the with statement. Write a program to copy the content of one file to the other file."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain classes, objects, attributes, and methods in Python. Analyze how encapsulation helps organize and protect an object's data. Illustrate your answer using a class that maintains and updates employee records."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how pop-up dialog boxes can be incorporated into a Python GUI application. Discuss their role in feedback, error reporting, and user interaction."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "An application accepts a student's name and marks through a graphical interface and displays the calculated result after a button is clicked. Explain how entry fields, labels, command buttons, and event handlers can be combined to implement this application. Discuss how invalid input should be handled."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of event-driven programming in Python. Discuss how a GUI application responds to user interactions through events and event handlers. Develop a simple arithmetic calculator using event handling."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Helium did not: p1: Rollno"
+  ],
+  "digest": "d79da75e0baa1090fe1cf65e27778cdffa7e2123e95372cea975a98df6edbc0f"
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/engineering mathematics 2/end/tma201_endsem_back_2022.pdf",
+  "sha256": "06612fa4233fbbd25f4aec2a22853dae0a961f2784da3fc3a317d5b8a9c1129b",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TMA-201",
+  "subject": "Engineering Mathematics II",
+  "course": "B.Tech.",
+  "semester": 2,
+  "title": "Back End Examination 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "3:00 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "Each question contains three parts a, b & c. Attempt any two parts of choice from each question."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10 X 2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the differential equation of $(D^2+D+1)y=\\cos 2x$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $\\frac{d^2y}{dx^2}+y=\\tan x$ using the method of variation of parameters."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $(x^2D^2+4xD+2)y=e^x$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10 X 2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Laplace transform of $\\sin 2t\\cos 3t$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find Laplace inverse of $\\frac{1}{s^2-7s+12}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the Convolution Theorem find $L^{-1}\\left\\{\\frac{s}{(s^2+1)(s^2+4)}\\right\\}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10 X 2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Express $J_5(x)$ in terms of $J_0(x)$ and $J_1(x)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that $\\int_{-1}^{1}x^2P_{n-1}(x)P_{n+1}(x)\\,dx=\\frac{2n(n+1)}{(2n-1)(2n+1)(2n+3)}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that $P_n(x)=\\frac{1}{n!2^n}\\frac{d^n}{dx^n}\\left(x^2-1\\right)^n$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "claude-opus-5-6",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [
+   "question marks add up to 60, paper says 100"
+  ],
+  "digest": "6dcc7ea04f5522dc4a99d4e508a98a3693d97fcbda64096eb6a6a24e0e14d77b"
+ }
+}

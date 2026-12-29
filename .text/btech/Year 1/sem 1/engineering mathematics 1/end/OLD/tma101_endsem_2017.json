@@ -1,0 +1,311 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/engineering mathematics 1/end/OLD/tma101_endsem_2017.pdf",
+  "sha256": "2ac2925fbc604bc02fbb87f4e6f43f0d33ddc964734ffe4854f4ab0fd02e4ac2",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMA-101",
+  "subject": "Engineering Mathematics-I",
+  "course": "B. Tech. (All Branches)",
+  "semester": 1,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y=\\tan^{-1}x$, find $y_n$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y=\\sin^{-1}x$, find $y_n(0)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $x^x y^y z^z=\\lambda$, show that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\left(\\frac{\\partial^2 z}{\\partial x\\partial y}\\right)=-(x\\log ex)^{-1}"
+      },
+      {
+       "type": "text",
+       "md": "at $x=y=z$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the extreme values of function $f(x,y)=x^3y^2(1-x-y)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u=x(1-r^2)^{-1/2}$, $v=y(1-r^2)^{-1/2}$, $w=z(1-r^2)^{-1/2}$ where $r^2=x^2+y^2+z^2$, then show that $\\frac{\\partial(u,v,w)}{\\partial(x,y,z)}=(1-r^2)^{-5/2}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "The pressure $P$ at any point $(x,y,z)$ in space is $P=400xyz^2$. Find the highest pressure at the surface of a unit sphere $x^2+y^2+z^2=1$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the direction in which the directional derivative of $\\phi(x,y)=\\frac{x^2-y^2}{xy}$ at the point $(1,1)$ is zero."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $a$ is constant vector and $r$ is the radius vector, $\\vec r=xi+yj+zk$, prove that curl $(\\vec r\\times\\vec a)=-2a$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Green’s theorem for :"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_C (x^2-2xy)\\,dx+(x^2y+3)\\,dy"
+      },
+      {
+       "type": "text",
+       "md": "around the boundary $C$ of the region $y^2=8x$ and $x=2$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the inverse of the matrix, by using E-transformations, if $A=\\begin{bmatrix}1&-1&1\\\\4&1&0\\\\8&1&1\\end{bmatrix}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Verify Cayley-Hamilton theorem :"
+      },
+      {
+       "type": "math",
+       "tex": "A=\\begin{bmatrix}4&2&-2\\\\-5&3&2\\\\-2&4&1\\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find two non-singular matrix $P$ and $Q$ such that $PAQ$ is normal form $\\begin{bmatrix}1&2&3\\\\3&1&2\\end{bmatrix}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate :"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_0^\\infty x^4e^{-x^2}\\,dx"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate :"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_0^1\\int_0^{\\sqrt{1+x^2}}\\frac{dy\\,dx}{1+x^2+y^2}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate :"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_0^a\\int_0^x\\int_0^{x+y}e^{x+y+z}\\,dz\\,dy\\,dx"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "fe4e8f5a87e336b2da02e63f49ca5c0dbbf5504c9a206a2f98ce14249576b68c"
+ }
+}

@@ -1,0 +1,401 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/r/end/tmc105_endsem_2023_jan.pdf",
+  "sha256": "1157259198f71fd75af112f577d0303177a8efb29ada820d9cd9cc82bf724fa7",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TMC-105",
+  "subject": "Statistical Data Analytics with R",
+  "course": "M. C. A. (H)",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two of the sub-questions among a, b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given that $n = 25$, $\\Sigma X = 125$, $\\Sigma Y = 100$, $\\Sigma XY = 520$, $\\Sigma X^2 = 650$, $\\Sigma Y^2 = 436$. Obtain the value of correlation coefficient."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly discuss the methods of collecting statistical data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Following are the runs scored by two batsmen in 5 cricket matches. Who is more consistent is scoring runs ?"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Batsman A",
+        "Batsman B"
+       ],
+       "rows": [
+        [
+         "38",
+         "37"
+        ],
+        [
+         "47",
+         "35"
+        ],
+        [
+         "34",
+         "41"
+        ],
+        [
+         "18",
+         "27"
+        ],
+        [
+         "33",
+         "35"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "100 students appeared for two examinations. 60 passed the first, 50 passed the second and 30 passed both. Find the probability that a student selected at random has failed in both the examinations."
+        },
+        {
+         "label": "(ii)",
+         "md": "A bag contains 25 balls, numbered from 1 to 25, one is to be drawn at random. Find the probability that the number of the drawn ball will be a multiple of 5 or 7."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the Bays’ theorem with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly explain three types of graphical representation with example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between the Z test and T test and explain the methods."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss type I and type II errors in Hypothesis briefly."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain both the regression lines from the following data :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X",
+        "Y"
+       ],
+       "rows": [
+        [
+         "1",
+         "15"
+        ],
+        [
+         "3",
+         "18"
+        ],
+        [
+         "5",
+         "21"
+        ],
+        [
+         "7",
+         "23"
+        ],
+        [
+         "9",
+         "22"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Make a factorial function by using the R concept."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss at least 5 inbuilt packages in R with their uses and example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "The following table gives the yields on 12 sample plots under three varieties of seed A, B and C. Set up a table of analysis of variance and find out whether there is a significant difference between the mean yields of three varieties."
+      },
+      {
+       "type": "table",
+       "head": [
+        "A",
+        "B",
+        "C"
+       ],
+       "rows": [
+        [
+         "10",
+         "9",
+         "4"
+        ],
+        [
+         "6",
+         "7",
+         "8"
+        ],
+        [
+         "7",
+         "7",
+         "6"
+        ],
+        [
+         "9",
+         "5",
+         "6"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different data structures in R ? Briefly explain about them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give examples of “rbind( )” and “cbind()” functions in R."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a code to import excel file as CSV and find the Z test and T test for one of the numeric fields."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "c72aa062d8d1a44f391c7681c7b3a899d86a311e474666c6ac39b61980c4d163"
+ }
+}

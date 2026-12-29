@@ -1,0 +1,370 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/mid/tcs402_midsem_2025_mar.pdf",
+  "sha256": "765f5e7a9a689a80bec9e313abbce149795cfdc76f20ff92b01319f1d32cf032",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-402",
+  "subject": "Finite Automata and Formal Languages",
+  "course": "B. Tech. CSE IV Core, Int., AI/DS, CS",
+  "semester": 4,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a DFA over the input alphabet $\\Sigma = \\{a, b\\}$ such that it does not accept the strings ending with either “aab” or “aba”."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a DFA over the input alphabet $\\Sigma = \\{0, 1\\}$ such that it accepts only the binary strings whose decimal equivalent is divisible by 5."
+      },
+      {
+       "type": "text",
+       "md": "[For Example, 101, 0101, 1010, 1111, etc. are divisible by 5 so all these inputs should be accepted while, 100, 1100, 0111, etc. are not divisible by 5 so should be rejected]"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Myhill-Nerode theorem to minimize the given DFA:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$Q / \\Sigma$",
+        "0",
+        "1"
+       ],
+       "rows": [
+        [
+         "$\\rightarrow q_0$",
+         "$q_1$",
+         "$q_2$"
+        ],
+        [
+         "$q_1$",
+         "$q_3$",
+         "$q_5$"
+        ],
+        [
+         "$q_2$",
+         "$q_5$",
+         "$q_4$"
+        ],
+        [
+         "$*q_3$",
+         "$q_3$",
+         "$q_3$"
+        ],
+        [
+         "$*q_4$",
+         "$q_4$",
+         "$q_4$"
+        ],
+        [
+         "$q_5$",
+         "$q_5$",
+         "$q_5$"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the given $\\varepsilon$-NFA into an equivalent DFA where $\\Sigma = \\{0, 1, 2\\}$:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "State/ symbol",
+        "$\\varepsilon$",
+        "0",
+        "1",
+        "2"
+       ],
+       "rows": [
+        [
+         "$\\rightarrow p$",
+         "$\\{q,r\\}$",
+         "-",
+         "$\\{q\\}$",
+         "$\\{r\\}$"
+        ],
+        [
+         "$q$",
+         "-",
+         "$\\{p\\}$",
+         "$\\{r\\}$",
+         "$\\{p,q\\}$"
+        ],
+        [
+         "$*r$",
+         "-",
+         "-",
+         "-",
+         "-"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Moore machine as a sequence detector over the input alphabet $\\Sigma = \\{a, b\\}$. The Moore machine should generate a “1” whenever there is “abb” in the input sequence otherwise nothing."
+      },
+      {
+       "type": "text",
+       "md": "[Samples are: Input: abbaabbaa, Output: 11"
+      },
+      {
+       "type": "text",
+       "md": "Input: abbbabbbabb, Output: 111]"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the given Mealy machine to an equivalent Moore machine. Also, Test the output of Mealy and Moore machine for the input “101101” to prove the equivalence."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Present State",
+        "Input = 0: Next State",
+        "Input = 0: Output",
+        "Input = 1: Next State",
+        "Input = 1: Output"
+       ],
+       "rows": [
+        [
+         "$\\rightarrow q_1$",
+         "$q_3$",
+         "A",
+         "$q_2$",
+         "A"
+        ],
+        [
+         "$q_2$",
+         "$q_1$",
+         "A",
+         "$q_4$",
+         "B"
+        ],
+        [
+         "$q_3$",
+         "$q_2$",
+         "B",
+         "$q_1$",
+         "A"
+        ],
+        [
+         "$q_4$",
+         "$q_4$",
+         "A",
+         "$q_3$",
+         "B"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define $\\varepsilon$-closure (Epsilon-closure). State and prove Kleene’s Theorem for showing the equivalence between Regular Expression and Finite Automata."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the regular expression for the given finite automata using Arden’s theorem:"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        479,
+        251,
+        654,
+        719
+       ],
+       "alt": "finite automaton state diagram",
+       "image": "tcs402_midsem_2025_mar-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define NFA (Non-Deterministic Finite Automata). Convert the given NFA to equivalent DFA:"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        673,
+        261,
+        830,
+        645
+       ],
+       "alt": "NFA state diagram",
+       "image": "tcs402_midsem_2025_mar-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "State pumping lemma for regular languages. Prove that the given language L is non-regular:"
+      },
+      {
+       "type": "math",
+       "tex": "L=\\{a^i b^j c^k \\mid k>i+j\\}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "cc53a8edd3b00da9f54c1e7b2520b664386bbc76fe5ab4f36a3a33eae546e779"
+ }
+}

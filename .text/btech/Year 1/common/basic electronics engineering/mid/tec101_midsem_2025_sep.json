@@ -1,0 +1,288 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/mid/tec101_midsem_2025_sep.pdf",
+  "sha256": "8d2872540f706c25028131cf3ec640532aff3f44aa0dfb61444bb26943894409",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-101",
+  "subject": "Basic Electronics Engineering",
+  "course": "BTech",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Verify the below function with the help of truth table method:"
+      },
+      {
+       "type": "math",
+       "tex": "A + (B.C) = (A + B) . (A + C)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the following by K map and realize the minimized function by NAND gate only"
+      },
+      {
+       "type": "math",
+       "tex": "F(A, B, C, D) = \\pi M (0, 1, 3, 5, 7, 8, 9, 11, 13, 14, 15)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive Boolean expression for output X for given digital circuit and sketch truth table. Identify the min-terms and max-terms as well."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        507,
+        147,
+        668,
+        671
+       ],
+       "alt": "digital logic circuit with inputs A, B, C and output X using NOT, AND, and OR gates",
+       "image": "tec101_midsem_2025_sep-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(7653.21)_8 = (?)_3 = (?)_{16}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "If $(211)_x = (152)_8$ find the value of base x"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Express $F(A, B, C, D) = (AB'C) + (A'B') + (ABC'D)$ in canonical SOP and canonical POS form and minimize the function by K-map."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the minimal SOP expression, with the help of k-map, for the following function and implement the same using NOR gate only:"
+      },
+      {
+       "type": "math",
+       "tex": "F(A, B, C, D) = \\sum m(0, 1, 3, 4, 5, 7, 12, 13, 15) + \\sum d(8, 9)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove De Morgan's theorem. Explain min-terms and max-terms."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(C8D83.0C)_{16} = (?)_{10}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\sqrt{(34)_x} = (5)_x$, find the base “x”."
+        },
+        {
+         "label": "(iii)",
+         "md": "$(3655)_7 = (?)_{10}$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(656753)_8 = (?)_{16}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(4362.25)_7 = (?)_4 = (?)_8$"
+        },
+        {
+         "label": "(ii)",
+         "md": "The solution of the quadratic equation $x^2 - 11x + 22 = 0$ are $x = 3$ or $x = 6$. What is the base of the numbers?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify folloing expressions with the help of Boolean algebra:"
+      },
+      {
+       "type": "text",
+       "md": "$Y = AB + (AC)' + AB'C(AB + C)$"
+      },
+      {
+       "type": "text",
+       "md": "$Y = (A + A'B + A'B')' + (A + B')'$"
+      },
+      {
+       "type": "text",
+       "md": "$Y = (C + D)' + A'CD' + AB'C + ACD'$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "5a6c0271747a1a7a41444412903f6acde9a02714e7857e0a7a8658a462ddec0f"
+ }
+}

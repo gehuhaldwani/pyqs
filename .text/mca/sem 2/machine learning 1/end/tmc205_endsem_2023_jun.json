@@ -1,0 +1,602 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/machine learning 1/end/tmc205_endsem_2023_jun.pdf",
+  "sha256": "3e8ee09b9d391c89cc2dc4f69a07a6f15883259cad8d4ab14a097e8cb0d9544c",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMC-205",
+  "subject": "Machine Learning Using Python",
+  "course": "MCA",
+  "semester": 2,
+  "title": "End Semester Examination 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the steps involved in the machine learning workflow with an explanation of the types of Machine Learning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The height details of the boys and girls are given in the table 1:"
+      },
+      {
+       "type": "text",
+       "md": "Table 1: Sample Data"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Height of the Boys ($x_i$)",
+        "65",
+        "70",
+        "75",
+        "78"
+       ],
+       "rows": [
+        [
+         "Height of the Girls ($y_i$)",
+         "63",
+         "67",
+         "70",
+         "73"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Fit a Suitable line of best fit for the above data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a regression tree using the following table 2 which comprises of 10 instances and 3 attributes ‘Assessment’, ‘Assignment’ and ‘Project’. The target attribute ‘Result’ is a continuous attribute."
+      },
+      {
+       "type": "text",
+       "md": "Table 2: Training Dataset"
+      },
+      {
+       "type": "table",
+       "head": [
+        "S.No.",
+        "Assessment",
+        "Assignment",
+        "Project",
+        "Result(%)"
+       ],
+       "rows": [
+        [
+         "1",
+         "Good",
+         "Yes",
+         "Yes",
+         "95"
+        ],
+        [
+         "2",
+         "Average",
+         "Yes",
+         "No",
+         "70"
+        ],
+        [
+         "3",
+         "Good",
+         "No",
+         "Yes",
+         "75"
+        ],
+        [
+         "4",
+         "Poor",
+         "No",
+         "No",
+         "45"
+        ],
+        [
+         "5",
+         "Good",
+         "Yes",
+         "Yes",
+         "98"
+        ],
+        [
+         "6",
+         "Average",
+         "No",
+         "Yes",
+         "80"
+        ],
+        [
+         "7",
+         "Good",
+         "No",
+         "No",
+         "75"
+        ],
+        [
+         "8",
+         "Poor",
+         "Yes",
+         "Yes",
+         "65"
+        ],
+        [
+         "9",
+         "Average",
+         "No",
+         "No",
+         "58"
+        ],
+        [
+         "10",
+         "Good",
+         "Yes",
+         "Yes",
+         "89"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is regression analysis and how is it different from classification? Explain the concept of dependent and independent variables in regression using an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a feed-forward neural network with the following details:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Input layer: 3 neurons (x1, x2, x3)"
+        },
+        {
+         "label": "-",
+         "md": "Hidden layer: 4 neurons (h1, h2, h3, h4)"
+        },
+        {
+         "label": "-",
+         "md": "Output layer: 2 neurons (o1, o2)"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Given the following inputs and biases:"
+      },
+      {
+       "type": "text",
+       "md": "Inputs:"
+      },
+      {
+       "type": "text",
+       "md": "$x1 = 0.2, x2 = 0.5, x3 = 0.8$"
+      },
+      {
+       "type": "text",
+       "md": "Biases:"
+      },
+      {
+       "type": "text",
+       "md": "$Bias\\_h1 = -0.3, Bias\\_h2 = 0.1, Bias\\_h3 = 0.5, Bias\\_h4 = -0.2$"
+      },
+      {
+       "type": "text",
+       "md": "$Bias\\_o1 = 0.4, Bias\\_o2 = 0.6$"
+      },
+      {
+       "type": "text",
+       "md": "Assume the following weights :"
+      },
+      {
+       "type": "text",
+       "md": "Weights:"
+      },
+      {
+       "type": "text",
+       "md": "$w1\\_h1 = 0.6, w1\\_h2 = 0.3, w1\\_h3 = 0.8, w1\\_h4 = -0.5$"
+      },
+      {
+       "type": "text",
+       "md": "$w2\\_h1 = -0.2, w2\\_h2 = 0.7, w2\\_h3 = 0.9, w2\\_h4 = 0.1$"
+      },
+      {
+       "type": "text",
+       "md": "$w3\\_h1 = 0.4, w3\\_h2 = -0.6, w3\\_h3 = 0.2, w3\\_h4 = 0.5$"
+      },
+      {
+       "type": "text",
+       "md": "$w1\\_o1 = 0.3, w1\\_o2 = -0.1, w2\\_o1 = -0.4, w2\\_o2 = 0.2$"
+      },
+      {
+       "type": "text",
+       "md": "$w3\\_o1 = 0.7, w3\\_o2 = 0.5, w4\\_o1 = -0.6, w4\\_o2 = 0.8$"
+      },
+      {
+       "type": "text",
+       "md": "Calculate the output values (o1, o2) for the given inputs."
+      },
+      {
+       "type": "text",
+       "md": "Note: The activation function used in this question is the sigmoid function."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a dataset containing the following values: 10, 15, 18, 22, 25, 30, 35, 40"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Normalize the dataset using min-max normalization, where the normalized values will be scaled between 0 and 1."
+        },
+        {
+         "label": "-",
+         "md": "Suppose we have a new data point with a value of 28. Normalize this data point using the same min-max normalization technique."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an agent in the context of Reinforcement Learning? Describe the algorithm of Q-Learning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following training dataset of 10 instances shown in the Table 3 which describes the award performance of the individual students based on the GPA and no. of projects done. The target variable is ‘Award’ which is a discrete valued variable that takes 2 values ‘Yes’ or ‘No’."
+      },
+      {
+       "type": "text",
+       "md": "Table 3"
+      },
+      {
+       "type": "table",
+       "head": [
+        "S.NO.",
+        "GPA",
+        "No. of Projects Done",
+        "Award"
+       ],
+       "rows": [
+        [
+         "1",
+         "9.5",
+         "5",
+         "Yes"
+        ],
+        [
+         "2",
+         "8.0",
+         "4",
+         "Yes"
+        ],
+        [
+         "3",
+         "7.2",
+         "1",
+         "No"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "| 4 | 6.5 | 5 | Yes |"
+      },
+      {
+       "type": "text",
+       "md": "| 5 | 9.5 | 4 | Yes |"
+      },
+      {
+       "type": "text",
+       "md": "| 6 | 3.2 | 1 | No |"
+      },
+      {
+       "type": "text",
+       "md": "| 7 | 6.6 | 1 | No |"
+      },
+      {
+       "type": "text",
+       "md": "| 8 | 5.4 | 1 | No |"
+      },
+      {
+       "type": "text",
+       "md": "| 9 | 8.9 | 3 | Yes |"
+      },
+      {
+       "type": "text",
+       "md": "| 10 | 7.2 | 4 | Yes |"
+      },
+      {
+       "type": "text",
+       "md": "Given a test instance (GPA- 7.8, No. of projects done- 4), use the training set to classify the test instance. Choose k=3"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "k-Nearest Neighbor Classifier"
+        },
+        {
+         "label": "-",
+         "md": "Weighted k-Nearest Neighbor Classifier"
+        },
+        {
+         "label": "-",
+         "md": "Nearest Centroid Classifier"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the concepts of support vectors and margin in SVM and Discuss the difference between hard margin and soft margin SVM."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Consider the following data and calculate the Euclidean, Manhattan and Chebyshev distances."
+        },
+        {
+         "label": "(a)",
+         "md": "$(2\\ 3\\ 4)$ and $(1\\ 5\\ 6)$ and (b) $(2\\ 2\\ 9)$ and $(7\\ 8\\ 9)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the distance between"
+        },
+        {
+         "label": "(a)",
+         "md": "Employee ID: 1000 and 1001 (b) Employee Name: John & John and John & Joan"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define bagging and explain how it works in the context of ensemble learning and describe the key steps involved in the bagging algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain SARSA learning and SARSA algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset with five data points:"
+      },
+      {
+       "type": "text",
+       "md": "Data points: $(2, 4), (3, 6), (4, 8), (7, 3), (8, 5)$"
+      },
+      {
+       "type": "text",
+       "md": "Perform k-means clustering with $k = 2$. Initialize the cluster centroids randomly. Iterate until convergence and assign each data point to its closest centroid. Calculate the final cluster centroids."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset with seven data points:"
+      },
+      {
+       "type": "text",
+       "md": "Data points: $(1, 1), (2, 2), (2, 4), (3, 3), (4, 3), (4, 4), (5, 4)$"
+      },
+      {
+       "type": "text",
+       "md": "Perform agglomerative clustering step by step, merging the two closest clusters based on the complete linkage criterion"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset $S=\\{12,14,19,22,24,26,28,31,34\\}$. Apply various binning techniques and show the result."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "a2e9b3c6a95cb99e17070b7f908564e8947c3b4fc46cab7f5321ee2a3089086c"
+ }
+}

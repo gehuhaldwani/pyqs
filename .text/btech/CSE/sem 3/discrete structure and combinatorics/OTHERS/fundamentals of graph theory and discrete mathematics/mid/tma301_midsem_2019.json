@@ -1,0 +1,419 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/OTHERS/fundamentals of graph theory and discrete mathematics/mid/tma301_midsem_2019.pdf",
+  "sha256": "b3b753fd9d5ed4655aa7f728e0211e34707c4f73266927e4b34e849fa0c2c80d",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TMA-301",
+  "subject": "Fundamentals of Graph Theory and Discrete Mathematics",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, 2019",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2019,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1 : 30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A given connected graph is Euler if and only if all vertices are of odd degree."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The sum of degrees of all vertices is twice the number of vertices."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "There is one and only one path between a pair of vertices in a tree."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Every Euler graph is a Hamiltonian graph."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A connected graph can have more than one minimal spanning tree."
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "State True-False :"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define path, circuit and trail with example."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a cutset ? Explain vertex connectivity and edge connectivity with example."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is planar graph ? Show that $\\text{K}_{2.5}$ is planar."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the following Graph :"
+      },
+      {
+       "type": "text",
+       "md": "$\\text{K}_6$, $\\text{W}_9$ and $\\text{C}_6$."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Complete Binary Tree ? Explain with example."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the centre, radius and diameter of the Tree given below :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        653,
+        145,
+        935,
+        911
+       ],
+       "alt": "tree with labeled vertices",
+       "image": "tma301_midsem_2019-fig1.webp"
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts :"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Adjacency and Incidence matrix for the graphs given below :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        251,
+        194,
+        483,
+        881
+       ],
+       "alt": "graph with labeled vertices and edges",
+       "image": "tma301_midsem_2019-fig2.webp"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the number of vertices of odd degree in a graph is always even."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Union, Intersection, Ring sum and complement of the graphs given below :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        625,
+        260,
+        933,
+        753
+       ],
+       "alt": "two graphs with labeled vertices and edges",
+       "image": "tma301_midsem_2019-fig3.webp"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that every tree has one or two centres."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a Binary search tree with the following keys :"
+      },
+      {
+       "type": "text",
+       "md": "(20, 15, 14, 12, 25, 10, 9, 12, 30, 23, 28, 13)"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the minimal spanning tree for the graph given below :"
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        417,
+        230,
+        604,
+        793
+       ],
+       "alt": "weighted undirected graph with labeled vertices",
+       "image": "tma301_midsem_2019-fig4.webp"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that in a full binary tree with $n$ vertices, the number of pendant vertices is $\\frac{n+1}{2}$."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a tree with $n_1$ vertices of degree 1, 4 vertices of degree 2, 5 vertices of degree 3, 3 vertices of degree 4 and 6 vertices of degree 5. Find $n_1$."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the shortest path from vertex $\\text{V}_1$ to $\\text{V}_6$ using Dijkstra’s algorithm."
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        170,
+        202,
+        494,
+        774
+       ],
+       "alt": "weighted undirected graph with labeled vertices",
+       "image": "tma301_midsem_2019-fig5.webp"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "A.Q1a: mentions a figure but none was marked",
+   "A.Q2d: mentions a figure but none was marked"
+  ],
+  "digest": "0797e5fdd49656510b1ceb127c4cf9b3162753fb9f62010815c21d181af2c00e"
+ }
+}

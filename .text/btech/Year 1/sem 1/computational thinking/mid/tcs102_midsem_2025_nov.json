@@ -1,0 +1,323 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/computational thinking/mid/tcs102_midsem_2025_nov.pdf",
+  "sha256": "3b05e43e1974375164de92098c2d8cf203c148234797cd019adc4293925e43b7",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-102",
+  "subject": "Introduction to Python Programming",
+  "course": "B.Tech",
+  "semester": 1,
+  "title": "MID TERM ODD SEMESTER EXAMINATION-2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing *any one of the sub questions*.",
+  "Each question carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe and differentiate between LAN, WAN, PAN, MAN in terms of range, cost, usage and example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the block diagram of a computer system and mention the examples of each."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the term internet and discuss its importance in today's world. Mention 5 services of the internet."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart and develop a python program that takes total voltage and 2 currents as input from the user to calculate equivalent resistances in series and parallel. Rs = R1+ R2, Rp = ((1/R1)+(1/R2))."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the following operators present in python along with a code:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a.",
+         "md": "Bitwise operator"
+        },
+        {
+         "label": "b.",
+         "md": "Identity operator"
+        },
+        {
+         "label": "c.",
+         "md": "Membership operator"
+        },
+        {
+         "label": "d.",
+         "md": "Logical operators"
+        },
+        {
+         "label": "e.",
+         "md": "Relational operators"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a Python program that asks the user to enter a shape. If the user enters \"circle\", then accept the radius and calculate the area of the circle. If the user enters \"rectangle\", then accept the length and breadth and calculate the area of the rectangle. Display the computed area based on the selected shape."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output of the following Python code and justify your answer. Assume below code snippets are free from syntax errors."
+      },
+      {
+       "type": "text",
+       "md": "i)"
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "def func(*args):\n    return sum(args)\nprint(func(2))\nprint(func(3, 4))"
+      },
+      {
+       "type": "text",
+       "md": "ii)"
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "s = \"I like python programming\"\nprint(s[-1::-2])"
+      },
+      {
+       "type": "text",
+       "md": "iii)"
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "x = 8\ny = 2\nprint(x>>y, x<<y)"
+      },
+      {
+       "type": "text",
+       "md": "iv)"
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "sol= lambda x: 2*x**2+2*x+1\nprint( sol (3))"
+      },
+      {
+       "type": "text",
+       "md": "v)"
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "for i in range(1, 10):\n    if i % 2 == 0:\n        print(i)\n    elif i%2!=0:\n        continue\n    elif i==5:\n        break"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain exception handling in python. Implement a python program to demonstrate try, except, finally and else statement in exception handling."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Build a menu driven program to perform the following tasks:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a.",
+         "md": "Find the sum of odd digits in a number using recursion."
+        },
+        {
+         "label": "b.",
+         "md": "Find the exponent (a**b) using recursion."
+        },
+        {
+         "label": "c.",
+         "md": "Find the product of digits in a number using recursion"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A delivery company records the distances (in kilometers) covered by each delivery truck for 30 days. Develop a Python program that using a for loop to accept the distance covered each day, and compute the total distance, average daily distance, and count of days the truck traveled more than 100 km. The program should display the computed values along with the proper message."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Helium did not: p1: EVALUATION"
+  ],
+  "digest": "135b7a26134655475a8aa8cbbae11cd08c1eaec43cdc1581473e923402354cba"
+ }
+}

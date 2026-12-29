@@ -1,0 +1,267 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/engineering mathematics 2/mid/tma201_midsem_2023_apr_17.pdf",
+  "sha256": "396cbbdbc10e05202c37f073d14843e75570d7e67f2211c507def43555b7d5f9",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMA-201",
+  "subject": "Engineering Mathematics-II",
+  "course": "B. TECH.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": 17,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "(x \\sec^2 y - x^2 \\cos y)dy = (\\tan y - 3x^4)dx."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^2y}{dx^2} - (a + b)\\frac{dy}{dx} + aby = e^{ax} + e^{bx}."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "(D^4 - 1)y = e^x \\cos x"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^2y}{dx^2} - 4\\frac{dy}{dx} + 4y = 8x^2 e^{2x} \\sin 2x"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^3y}{dx^3} - 3\\frac{d^2y}{dx^2} + 4\\frac{dy}{dx} - 2y = e^x + \\cos x"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "x^2\\frac{d^2y}{dx^2} + x\\frac{dy}{dx} - y = x^3 e^x"
+      },
+      {
+       "type": "text",
+       "md": "by using variation of parameters method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Laplace transform of :"
+      },
+      {
+       "type": "math",
+       "tex": "f(t) = \\begin{cases} \\sin \\omega t, & \\text{for } 0 < t < \\frac{\\pi}{\\omega} \\\\ 0, & \\text{for } \\frac{\\pi}{\\omega} < t < \\frac{2\\pi}{\\omega} \\end{cases}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $f(t) = \\frac{e^{at} - \\cos bt}{t}$, find the Laplace transform of $f(t)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find inverse Laplace transform of"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{s^2}{(s^2 + a^2)(s^2 + b^2)}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Convolution Theorem, find"
+      },
+      {
+       "type": "math",
+       "tex": "L^{-1}\\left\\{\\frac{s}{(s^2 + 1)(s^2 + 4)}\\right\\}."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "a8d493d2e41a2a03ed306aac1e6e56d4e77ffd5b08edb0c9b0588b983363b1f2"
+ }
+}

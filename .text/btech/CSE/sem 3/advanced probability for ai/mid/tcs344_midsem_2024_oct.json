@@ -1,0 +1,460 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/advanced probability for ai/mid/tcs344_midsem_2024_oct.pdf",
+  "sha256": "df6f260632dd6238107c5d4468d54f389bf474df798a4eda7d2945fa25ccbc13",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-344",
+  "subject": "Probability and Random Processes",
+  "course": "B.tech (SPL. of AI/ML, 3rd semester)",
+  "semester": null,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks.",
+  "Use of a non-scientific calculator is allowed."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Two unbiased dice are thrown. Find the probability that:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Both the dice show the same number,"
+        },
+        {
+         "label": "(ii)",
+         "md": "The first die shows 6,"
+        },
+        {
+         "label": "(iii)",
+         "md": "The total of the numbers on the dice is 8,"
+        },
+        {
+         "label": "(iv)",
+         "md": "The total of the numbers on the dice is greater than 8."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "In a certain town there are equal numbers of male and female residents. It is known that 5% of females and 20% of males are unemployed. If any unemployed person is picked up at random, what is the probability that:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "It is male, and"
+        },
+        {
+         "label": "(ii)",
+         "md": "It is female? Use Baye’s theorem"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable $X$ has the following probability function:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$:",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ],
+       "rows": [
+        [
+         "$p(x)$:",
+         "0",
+         "$K$",
+         "$2K$",
+         "$2K$",
+         "$3K$",
+         "$K^2$",
+         "$2K^2$",
+         "$7K^2+K$"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find $K$,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Evaluate $P(X<6)$, $P(X≥6)$ and $P(0<X<5)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the probability mass function (p.m.f) of Binomial distribution. Ten coins are thrown simultaneously. Find the probability of getting at least 7 heads."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A car hire firm has two cars, which it hires out day by day. The number of demands for a car on each day is distributed as a Poisson distribution with a mean 1.5. Calculate the proportion of days on which"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Neither car is used"
+        },
+        {
+         "label": "(ii)",
+         "md": "Some demand is refused."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "State Central limit theorem. In a communication system each data packet consists of 1000 bits. Due to the noise, each bit may be received in error with a probability 0.1. It is assumed bit errors occur independently. Find the probability that there are more than 120 errors in a certain data packet."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The joint probability distribution of two random variables $X$ and $Y$ is given by:"
+      },
+      {
+       "type": "text",
+       "md": "$P(X=0, Y=1)=1/3$, $P(X=1, Y=-1)=1/3$ and $P(X=1, Y=1)=1/3$"
+      },
+      {
+       "type": "text",
+       "md": "Find (i) Marginal distribution of $X$ and $Y$ and"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "The conditional probability distribution of $X$ given $Y=1$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the following bivariate probability distribution of $X$ and $Y$, find:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$P(X≤1, Y=2)$,"
+        },
+        {
+         "label": "(ii)",
+         "md": "$P(X≤1)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$P(Y≤3)$ and"
+        },
+        {
+         "label": "(iv)",
+         "md": "$P(X<3, Y≤4)$"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Y",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       "rows": [
+        [
+         "X",
+         "",
+         "",
+         "",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "0",
+         "",
+         "0",
+         "0",
+         "$1/32$",
+         "$2/32$",
+         "$2/32$",
+         "$3/32$"
+        ],
+        [
+         "1",
+         "",
+         "$1/16$",
+         "$1/16$",
+         "$1/8$",
+         "$1/8$",
+         "$1/8$",
+         "$1/8$"
+        ],
+        [
+         "2",
+         "",
+         "$1/32$",
+         "$1/32$",
+         "$1/64$",
+         "$1/64$",
+         "0",
+         "$2/64$"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the coefficient of correlation between $X$ and $Y$ from the following data:"
+      },
+      {
+       "type": "text",
+       "md": "$X$: 65 66 67 67 68 69 70 72"
+      },
+      {
+       "type": "text",
+       "md": "$Y$: 67 68 65 68 72 72 69 71"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "The following table shows the number of motor registrations in a certain territory for a term of 5 years and the sale of motor tyres by a firm in that territory for the same period."
+      },
+      {
+       "type": "text",
+       "md": "Find the regression equation to estimate sale of tyres when registration is 850."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Year",
+        "Motor registrations",
+        "Number of tyres sold"
+       ],
+       "rows": [
+        [
+         "1",
+         "600",
+         "1250"
+        ],
+        [
+         "2",
+         "630",
+         "1100"
+        ],
+        [
+         "3",
+         "720",
+         "1300"
+        ],
+        [
+         "4",
+         "750",
+         "1350"
+        ],
+        [
+         "5",
+         "800",
+         "1500"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "8fbf527136a6608475718b2b23406e853ce6c4c0203c2a322906952a0de1c15d"
+ }
+}

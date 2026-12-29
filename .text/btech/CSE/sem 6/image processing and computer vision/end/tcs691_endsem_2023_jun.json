@@ -1,0 +1,421 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/image processing and computer vision/end/tcs691_endsem_2023_jun.pdf",
+  "sha256": "a7c6fd4a7535123550093f0eee11d5525ea708d5b11c1bc5e125b2dc487caa33",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-691",
+  "subject": "Image Processing and Computer Vision",
+  "course": "B. TECH. (CSE)",
+  "semester": 6,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any *two* sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How the process segmentation is useful in object detection ? Explain the various available techniques of image segmentation in spatial domain."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Give a gray scale image on paper whose physical dimension in $12.5\\text{ inch} \\times 12.5\\text{ inch}$, scanned at the rate of 300 dpi. Then calculate (i) How many bits are required to represent the image, (ii) How much time is required to transmit the image if the modem is 128 kbps, (iii) Estimate these two values if it were a binary image."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Name and explain few methods or function that are available in above libraries with example."
+        },
+        {
+         "label": "(ii)",
+         "md": "Short notes on low level, Mid-level and High level computer vision."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by the term Visual Saliency ? Explain with the help of an example. Also explain the different saliency detection algorithms used in image process."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "\"Structural element plays an important role for applying morphological processes.\" Comment on the statement. Explain four morphological operations with the help of example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the available spatial domain and frequency domain filters for image enhancement."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept and usage of OTSU thresholding in detail with the help of an example. What is the benefit of using thresholding in image processing ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the model of image degradation or restoration with suitable function."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply histogram stretching transformation on $8 \\times 8$, eight grey level grey image, the grey-level distribution of which is given as :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Grey Level ($r_k$)",
+        "No. of Pixel ($n_k$)"
+       ],
+       "rows": [
+        [
+         "0",
+         "0"
+        ],
+        [
+         "1",
+         "0"
+        ],
+        [
+         "2",
+         "5"
+        ],
+        [
+         "3",
+         "20"
+        ],
+        [
+         "4",
+         "20"
+        ],
+        [
+         "5",
+         "14"
+        ],
+        [
+         "6",
+         "5"
+        ],
+        [
+         "7",
+         "0"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Edge Detection ? Explain its importance in Image Processing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With respect to image processing name and explain the various research areas and application of image processing in real life."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the following deep learning models :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "AlexNet"
+        },
+        {
+         "label": "(ii)",
+         "md": "VGG"
+        },
+        {
+         "label": "(iii)",
+         "md": "GoogleNet"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform histogram equalization for the following image :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "0",
+         "2",
+         "3",
+         "3"
+        ],
+        [
+         "5",
+         "4",
+         "6",
+         "6"
+        ],
+        [
+         "6",
+         "5",
+         "6",
+         "1"
+        ],
+        [
+         "6",
+         "7",
+         "2",
+         "3"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that the continuous intensity value in an image have the PDF function :"
+      },
+      {
+       "type": "math",
+       "tex": "p_r(r) = \\begin{cases} \\frac{2r}{(L-1)^2}, & \\text{for } 0 \\le r \\le L-1 \\\\ 0, & \\text{otherwise} \\end{cases}"
+      },
+      {
+       "type": "text",
+       "md": "Then calculate $p_s(s)$ for the above given function."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Self Drive Cars"
+        },
+        {
+         "label": "(ii)",
+         "md": "Automatic Activity Recognition System"
+        },
+        {
+         "label": "(iii)",
+         "md": "Anomaly Detection"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "6872420743aae9746c2de257525d4935f48dec2c642b541c951fc9d0aa9a4019"
+ }
+}

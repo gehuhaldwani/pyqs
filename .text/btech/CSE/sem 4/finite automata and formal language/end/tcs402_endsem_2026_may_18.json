@@ -1,0 +1,441 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/end/tcs402_endsem_2026_may_18.pdf",
+  "sha256": "75ae8d525114204b62fc409b5cef39e8914d0fc6ac99171727029b2b9dd42c5f",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-402",
+  "subject": "Finite Automata and Formal Languages",
+  "course": "B.Tech CSE- CORE, AI-ML, AI-DS, CS",
+  "semester": 4,
+  "title": "End Term (Even) Semester Regular/Back Examination May 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "may",
+  "day": 18,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a DFA over the alphabet $\\Sigma = \\{a, b\\}$ that accepts all the strings from the given language $L$:"
+      },
+      {
+       "type": "math",
+       "tex": "L = \\{a^p b^q \\mid p \\ge 2 \\text{ and } q \\text{ is a multiple of } 3 \\text{ like } 3, 6, 9\\ldots\\}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the given Epsilon-NFA to equivalent DFA where $\\Sigma = \\{0, 1, 2\\}$:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "State/ symbol",
+        "$\\varepsilon$",
+        "0",
+        "1",
+        "2"
+       ],
+       "rows": [
+        [
+         "$\\rightarrow a$",
+         "$\\{b, c\\}$",
+         "-",
+         "$\\{b\\}$",
+         "$\\{c\\}$"
+        ],
+        [
+         "$b$",
+         "-",
+         "$\\{a\\}$",
+         "$\\{c\\}$",
+         "$\\{a, b\\}$"
+        ],
+        [
+         "$*c$",
+         "-",
+         "-",
+         "-",
+         "-"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a DFA over the alphabet $\\Sigma = \\{0, 1, 2\\}$ that accepts all the strings “Where every ‘0’ is followed by a ‘1’ and ‘2’”. [Example of accepted strings: 1, 2, 012, 11, 22, 1012, 20121, etc.]"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State pumping lemma for regular languages. Prove that the language $L = \\{0^p, \\text{ where } p \\text{ is a perfect square}\\}$ is not regular."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Arden’s theorem to find the regular expression for the given finite automata:"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        564,
+        253,
+        701,
+        723
+       ],
+       "alt": "state diagram of a finite automaton with states q0, q1, q2, q3",
+       "image": "tcs402_endsem_2026_may_18-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the given DFA:"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        718,
+        254,
+        903,
+        701
+       ],
+       "alt": "state diagram of a DFA with states a, b, c, d, e, f",
+       "image": "tcs402_endsem_2026_may_18-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the given CFG by removing useless, null and unit productions:"
+      },
+      {
+       "type": "math",
+       "tex": "S \\rightarrow A1B \\mid 1S \\mid AB"
+      },
+      {
+       "type": "math",
+       "tex": "A \\rightarrow 0A \\mid \\varepsilon"
+      },
+      {
+       "type": "math",
+       "tex": "B \\rightarrow 0B \\mid 1C \\mid \\varepsilon"
+      },
+      {
+       "type": "math",
+       "tex": "C \\rightarrow 0C \\mid 1C \\mid \\varepsilon"
+      },
+      {
+       "type": "math",
+       "tex": "D \\rightarrow 0D \\mid 1D"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the given CFG to CNF (Chomsky normal form), where $V = \\{S, A, B\\}$ and $T = \\{a, b\\}$:"
+      },
+      {
+       "type": "math",
+       "tex": "S \\rightarrow abAB"
+      },
+      {
+       "type": "math",
+       "tex": "A \\rightarrow bAB \\mid \\varepsilon"
+      },
+      {
+       "type": "math",
+       "tex": "B \\rightarrow BAa \\mid A \\mid \\varepsilon"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the CFG for the given CFL:"
+      },
+      {
+       "type": "math",
+       "tex": "L = \\{a^n b^m \\mid n != m, n, m > 0\\}"
+      },
+      {
+       "type": "text",
+       "md": "Further, validate the CFG by showing the production sequence for the strings $a^3b^4$ and $a^4b^3$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct an equivalent PDA from the given CFG:"
+      },
+      {
+       "type": "math",
+       "tex": "S \\rightarrow aAA \\mid aA \\mid a"
+      },
+      {
+       "type": "math",
+       "tex": "A \\rightarrow aS \\mid BS \\mid b"
+      },
+      {
+       "type": "math",
+       "tex": "B \\rightarrow aB \\mid bB \\mid \\varepsilon"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a PDA using acceptance by empty stack that accept the strings from the given language $L$:"
+      },
+      {
+       "type": "math",
+       "tex": "L = \\{W W^R \\mid W = (a+b)^*\\}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define two-stack PDA. Design a two-stack PDA that recognize the given language $L$:"
+      },
+      {
+       "type": "math",
+       "tex": "L = \\{a^m b^n c^m d^n \\mid m >= 2, n >= 1\\}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Moore machine that observes a waveform having three levels a (high), b (neutral) and c (low). The machine generates a “1” whenever signal goes from b to a, generates a “0” when signal goes from b to c, otherwise generates “2”."
+      },
+      {
+       "type": "text",
+       "md": "Further, convert this Moore machine to equivalent Mealy machine."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Turing Machine that accepts the strings from the given language:"
+      },
+      {
+       "type": "math",
+       "tex": "L = \\{x^n y^n z^n \\mid n >= 1\\}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss following terms using suitable examples:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Universal Turing machine"
+        },
+        {
+         "label": "(ii)",
+         "md": "Post-correspondence problem (PCP)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "b1d9ed0fb17bb798d264bb7b3d06f9277436ed776e93a5195e48cd5a15dc5dee"
+ }
+}

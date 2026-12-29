@@ -1,0 +1,316 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/engineering mathematics 1/mid/tma101_midsem_2023_jan.pdf",
+  "sha256": "daf75441f6db2846968e9933781f166237277f778d6a26a4bc0ea0d5834d3e3c",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMA-101",
+  "subject": "Engineering Mathematics-I",
+  "course": "B. TECH. (CSE)",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any *one* of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "(AB)C = A(BC)"
+      },
+      {
+       "type": "text",
+       "md": "where $A$, $B$ and $C$ are matrices conformable for multiplication."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Verify Cayley-Hamilton theorem for the matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 1 & 2 & 0 \\\\ 2 & -1 & 0 \\\\ 0 & 0 & -1 \\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Test the consistency and solve the following system of equations :"
+      },
+      {
+       "type": "math",
+       "tex": "2x - y + 3z = 8"
+      },
+      {
+       "type": "math",
+       "tex": "-x + 2y + z = 4"
+      },
+      {
+       "type": "math",
+       "tex": "3x + y - 4z = 0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Examine the values of $\\lambda$ and $\\mu$ so that the equations :"
+      },
+      {
+       "type": "math",
+       "tex": "x + y + z = 6,"
+      },
+      {
+       "type": "math",
+       "tex": "x + 2y + 3z = 10"
+      },
+      {
+       "type": "text",
+       "md": "and"
+      },
+      {
+       "type": "math",
+       "tex": "x + 2y + \\lambda z = \\mu"
+      },
+      {
+       "type": "text",
+       "md": "have :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "a unique solution"
+        },
+        {
+         "label": "(ii)",
+         "md": "an infinite number of solutions"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y = (x^2 - 1)^n$, use Leibnitz's theorem to show :"
+      },
+      {
+       "type": "math",
+       "tex": "(1 - x^2) y_{n+2} - 2x y_{n+1} + n(n+1) y_n = 0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Cauchy's root test, and test for convergence of the series whose $n$th term is :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{n^{n^2}}{(n+1)^{n^2}}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If"
+      },
+      {
+       "type": "math",
+       "tex": "u = \\tan^{-1}\\left(\\frac{x^3 + y^3}{x + y}\\right),"
+      },
+      {
+       "type": "text",
+       "md": "then show that :"
+      },
+      {
+       "type": "math",
+       "tex": "x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = \\sin 2u."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the first six terms of the expansion of the function $e^x \\sin y$ in a Taylor's series about $(0, 0)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the function :"
+      },
+      {
+       "type": "math",
+       "tex": "f(x, y) = \\frac{xy^3}{x^2 + y^6}, x \\neq 0, y \\neq 0"
+      },
+      {
+       "type": "text",
+       "md": "and $f(0, 0) = 0$ is not continuous at $(0, 0)$ in $(x, y)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that :"
+      },
+      {
+       "type": "math",
+       "tex": "e^{e^x} = e\\left[1 + x + x^2 + \\frac{5}{6}x^3 + \\frac{5}{8}x^4 + \\dots\\right]"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "845f8c6d91906727eefc7825eefd70ff5a876e1874f3595e80f3546e3cb768ea"
+ }
+}

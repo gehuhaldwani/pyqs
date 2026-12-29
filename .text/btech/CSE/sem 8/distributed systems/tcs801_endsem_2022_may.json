@@ -1,0 +1,361 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 8/distributed systems/tcs801_endsem_2022_may.pdf",
+  "sha256": "fd7702009962dd03a100aef7cef2379632bc00c44747bdddff1f458d15919be5",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-801",
+  "subject": "Distributed Systems",
+  "course": "B. TECH. (CSE)",
+  "semester": 8,
+  "title": "END SEMESTER EXAMINATION, May, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State various types of clocks : Physical clocks and Logical clocks. Explain Lamport and vector logical clocks with the help of an suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Resource Sharing"
+        },
+        {
+         "label": "(ii)",
+         "md": "Absence of global clock"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Answer the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Causal ordering of messages",
+         "marks": 3
+        },
+        {
+         "label": "(ii)",
+         "md": "Describe Huang’s termination detection algorithm. Give an example to support your answer.",
+         "marks": 7
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss token-based and non-token based algorithms in brief. Explain Meekawa Quorum Based Algorithms. Use proper steps and data structures in support of your answer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Performance metric for distributed mutual exclusion algorithms"
+        },
+        {
+         "label": "(ii)",
+         "md": "Requirements and basic idea of distributed mutual exclusion algorithms"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What to do you understand from the term Leader election in a ring ? State LeLann, Chang-Robert’s algorithm and its complexity using an example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Distributed Deadlock Detection. Describe system model and deadlock handling strategies in distributed deadlock detection."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Answer the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Discuss centralized dead lock detection and global wait for graph."
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain Path Pushing algorithm with proper steps and example."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Agreement Protocols ? Give basic system model. Elaborate Byzantine agreement problem with the help of an suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State Distributed Transactions and basic issues in distributed transactions. Explain Distributed Two-phase commit protocol by mentioning proper steps."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Answer the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What are the various types of failures in distributed databases ? Discuss handling of Failures) : Site failure, Coordinator failure, Network Partition."
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain Recovery mechanism and check-pointing in distributed databases."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is self-stabilization ? Discuss various types of algorithms and issues in design of these algorithms. Elaborate."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Distributed File System. Explain working and architecture of distributed file system. Also give various features of distributed file system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is NFS ? Discuss stateless and statement protocols of NFS. Also, give basic architecture and some common messages of NFS protocol."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Give a detailed case study on distributed file system by using any example. Explain its design overview containing basic points, constraints and architecture."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "ccd8fadd71edf012e6014b73f808ab6998681a8ce210763fa3965d27ea3cced2"
+ }
+}

@@ -1,0 +1,358 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 4/algorithm design and analysis/end/tbc401_endsem_2025_jun.pdf",
+  "sha256": "d790d81062876280e57ad5daf5f02b7dba3e526aa679c344970a7641cd7926e6",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-401",
+  "subject": "Introduction to Design and Analysis of Algorithms",
+  "course": "BCA",
+  "semester": 4,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the time and space complexity for recursive binary search algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For $T(n)=7T(n/2)+18n2$ Solve the recurrence relation and find the time complexity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the time complexity for a given piece of code using asymptotic notation."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main() {\n    int n = 10;\n    for (int i = 0; i < n; i++) {\n        for (int j = 0; j < n; j++) {\n            printf(\"%d %d\\n\", i, j);\n        }\n    }\n    return 0;\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the drawbacks of Quick Sort and suggest improvements."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare divide-and-conquer algorithms with brute-force approaches."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the following items with their respective weights and values:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Weight (kg)",
+        "Value (₹)",
+        "Value/Weight Ratio (₹/kg)"
+       ],
+       "rows": [
+        [
+         "10",
+         "60",
+         "6"
+        ],
+        [
+         "2",
+         "10",
+         "5"
+        ],
+        [
+         "3",
+         "12",
+         "4"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "You have a knapsack with a capacity of 13 kg. Using the Fractional Knapsack Algorithm, determine the maximum value that can be obtained by filling the knapsack. Show the step-by-step process of selecting items, including any fractional selections. Also calculate the total value and weight of the items selected for the knapsack."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain General method of Greedy algorithms. Find the greedy solution for following job sequencing with deadlines problem $n = 7$, $(p1,p2,p3,p4,p5,p6,p7) = (3,5,20,18,1,6,30)$,"
+      },
+      {
+       "type": "text",
+       "md": "$(d1,d2,d3,d4,d5,d6,d7) = (1,3,4,3,2,1,2)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the principle of optimality in dynamic programming with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Kruskal’s algorithm on a given graph to find the minimum spanning tree."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        263,
+        245,
+        460,
+        687
+       ],
+       "alt": "weighted graph",
+       "image": "tbc401_endsem_2025_jun-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the All-Pairs Shortest Path problem using Floyd-Warshall algorithm."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        478,
+        314,
+        708,
+        661
+       ],
+       "alt": "directed weighted graph",
+       "image": "tbc401_endsem_2025_jun-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the difference between Bellman ford algorithm and Dijkstra algorithm and prove with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about Optimal Binary Search Tree with Successful and Unsuccessful search probabilities with suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Identify real-world problems where branch-and-bound techniques are suitable."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How 8-Queen’s problem can be solved using back tracking and explain with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an algorithm for solving the Hamiltonian cycle problem using backtracking."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "fb749a29fb4e3b040b8da30cc7275ed2fa4e6b43327311152a46c29452579850"
+ }
+}

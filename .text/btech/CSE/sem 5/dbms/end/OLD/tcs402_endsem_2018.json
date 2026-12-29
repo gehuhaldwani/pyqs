@@ -1,0 +1,406 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/dbms/end/OLD/tcs402_endsem_2018.pdf",
+  "sha256": "7676b4685549451a799d379e5b9c82f03d5cdac78cbb9ee8a9ff2419d71c39ed",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-402/TIT-402",
+  "subject": "Database Management System",
+  "course": "B. TECH. (CS/IT)",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "View of Data"
+        },
+        {
+         "label": "(ii)",
+         "md": "Three schema architecture of database"
+        },
+        {
+         "label": "(iii)",
+         "md": "Extension and Intension"
+        },
+        {
+         "label": "(iv)",
+         "md": "Data Independence"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are data models ? Explain different categories of data models."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the different types of user-friendly interfaces and types of database utilities."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is relation ? Differentiate between a relation schema and relation instance. Define the referential integrity constraint and degree of a relation. What are domain constraints ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how to build ER model for university with entities department, instructor, student, and class. Instructors and students belong to one department only. Instructors and students related to a class with many to many relations. Assume suitable attributes. Explain how the ER model can be translated to relations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the fundamental operations in relational algebra with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the various advantages of SQL ? When are null values used ? Explain the following Operators in SQL with examples :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "LIKE"
+        },
+        {
+         "label": "(ii)",
+         "md": "IN"
+        },
+        {
+         "label": "(iii)",
+         "md": "Between"
+        },
+        {
+         "label": "(iv)",
+         "md": "Auto Increment"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the SQL Queries for the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(A)",
+         "md": "EMP (Emp no, ename, job, mgr, hiredate, sal, comm., dept no)"
+        },
+        {
+         "label": "(B)",
+         "md": "Dept (Dept no, dname, loc)"
+        },
+        {
+         "label": "(C)",
+         "md": "Salgrade (grade, losal, hisal)"
+        },
+        {
+         "label": "(i)",
+         "md": "Find the employees who earn the highest salary in each job type. Sort in descending salary order."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the most recently hired employees in each department ordered by hired date."
+        },
+        {
+         "label": "(iii)",
+         "md": "Explain the terms DQL and TCL."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Compute the closer of the following set of functional dependencies for a relation scheme. $R(A,B,C,D,E)$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$F = \\{A \\to BC, CD \\to E, B \\to D, E \\to A\\}$"
+      },
+      {
+       "type": "text",
+       "md": "List out the candidate keys of R."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "What are cursors and triggers ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What three data anomalies are likely to be the result of data redundancy ? How can such anomalies be eliminated ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following relation $R(A,B,C,D,E)$ and FD’s $A \\to BC$, $C \\to A$, $D \\to E$, $F \\to A$, $E \\to D$ is the decomposition of R into $R1(A, C, (d)$, $R2(B, C, D)$ AND $R3(E, F, D)$ lossless."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "MVD"
+        },
+        {
+         "label": "(ii)",
+         "md": "4NF"
+        },
+        {
+         "label": "(iii)",
+         "md": "5NF"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is transaction ? Explain the ACID properties of transactions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why is concurrency control required ? Explain the locking techniques in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "View serializability"
+        },
+        {
+         "label": "(ii)",
+         "md": "Checkpoints"
+        },
+        {
+         "label": "(iii)",
+         "md": "Deadlock"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "cb0f33e78d88196b6a7f9734ade23943845619b8bd499895598bbcc07c82f217"
+ }
+}

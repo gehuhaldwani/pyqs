@@ -1,0 +1,258 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/data structures with c/mid/tcs302_midsem_2023_oct_13.pdf",
+  "sha256": "2fc71ea10e485a795f2ce4b2353e01e4498849f44d73e56f8af0d17e021230ae",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-302",
+  "subject": "Data Structure with 'C' language",
+  "course": "B.Tech (CSE)",
+  "semester": 3,
+  "title": "Mid Semester Examination 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": 13,
+  "set": null,
+  "time": "1:30 Hrs",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Each question carries two parts a or b. Attempt either parts a or b of each question.",
+  "Total marks assigned to each question are ten."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10*1",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a Stack implemented with linked list, pointer Top is pointing to the top most node. Write a C function to print the stack in reverse order i.e. from bottom to top.(Do not use array)."
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain dynamic array. Write a 'C' function to create a dynamic array to store N elements and then print 3rd non repeating element in the array."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10*1",
+   "co": [
+    "CO1",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a Circular linked list with a pointer, Ptr. Write a C function to insert a new node after the node pointed by pointer Ptr, in the linked list."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        510,
+        125,
+        604,
+        884
+       ],
+       "alt": "circular linked list diagram",
+       "image": "tcs302_midsem_2023_oct_13-fig1.webp"
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the following postfix expression using stack (Show all the steps)."
+      },
+      {
+       "type": "text",
+       "md": "$4, 3, -, 6, 2, +, *, 8, 2, /, 6, *, -$"
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10*1",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a single linked list, first node of the linked list is pointed by a pointer Ptr. Write a C function to delete a node from the linked list as per the choice given by the user."
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a double linked list, First node of the linked list is pointed by a pointer P. Write a C function to insert a node before the last node in the linked list."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        814,
+        87,
+        927,
+        928
+       ],
+       "alt": "doubly linked list diagram",
+       "image": "tcs302_midsem_2023_oct_13-fig2.webp"
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10*1",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "We have a singly linked list; first node of the linked list is pointed by a pointer PTR. Write a C function to print the node having highest information in that singly linked list."
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assuming that you have two single linked lists, pointers P1 and P2 are pointing to the first node of the linked lists respectively. Write a C function to print the addition of the data in the given linked lists."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        240,
+        113,
+        350,
+        936
+       ],
+       "alt": "two linked list diagrams",
+       "image": "tcs302_midsem_2023_oct_13-fig3.webp"
+      },
+      {
+       "type": "text",
+       "md": "Output: 25, 27,29, 27, 23"
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10*1",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a single linked list. Write a C function to count the nodes having information multiple of 3."
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a single linked list; first node of the linked list is pointed by a pointer P. Write a C function to print alternate nodes in the linked list."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "7c02e73d959496bdce96a0c0ef684cb6a80374b17dfbe2583e55f865ab65960e"
+ }
+}

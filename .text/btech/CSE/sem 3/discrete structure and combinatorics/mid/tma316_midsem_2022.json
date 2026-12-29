@@ -1,0 +1,350 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/mid/tma316_midsem_2022.pdf",
+  "sha256": "927e44f4d51262746f2005a0c826361589b6b5fb34f895c3aae6be196baceb84",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMA-316",
+  "subject": "Discrete Structures and Combinatorics",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any *one* of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "State and prove De-Morgan’s law."
+        },
+        {
+         "label": "(ii)",
+         "md": "Define the following :\nInvertible function and Composition of function."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the relation :"
+      },
+      {
+       "type": "math",
+       "tex": "R = \\{(a, b) : (a - b) \\text{ is divisible by } 6 \\ \\forall \\ a, b \\in Z\\}"
+      },
+      {
+       "type": "text",
+       "md": "is an equivalence relation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the relation “less than and equal to” is a partial order relation on the set of integers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Lattices with properties"
+        },
+        {
+         "label": "(ii)",
+         "md": "Sub-lattice and isomorphic lattice"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Poisson distribution"
+        },
+        {
+         "label": "(ii)",
+         "md": "Random variables"
+        },
+        {
+         "label": "(iii)",
+         "md": "Bayes’ theorem"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the mean and variance of the number of points obtained in a single throw with an ordinary dice."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable $X$ has the following probability distribution :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$X$",
+        "$P(x)$"
+       ],
+       "rows": [
+        [
+         "0",
+         "$k$"
+        ],
+        [
+         "1",
+         "$3k$"
+        ],
+        [
+         "2",
+         "$5k$"
+        ],
+        [
+         "3",
+         "$7k$"
+        ],
+        [
+         "4",
+         "$9k$"
+        ],
+        [
+         "5",
+         "$11k$"
+        ],
+        [
+         "6",
+         "$13k$"
+        ],
+        [
+         "7",
+         "$15k$"
+        ],
+        [
+         "8",
+         "$17k$"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Find :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "the value of $k$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$P(X < 3)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$P(2 < X < 6)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A die is thrown 8 times and it is required to find the probability that 3 will show (i) exactly 2 times, (ii) at least seven times and (iii) at least once."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the Hasse diagram for the Poset $A = \\{1, 2, 3, 4, 12\\}$ under the relation “$a$ divides $b$” when $a \\leq b$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "In a bolt factory machines A, B and C manufacture respectively 25%, 35% and 40% of the total. Of their output 5%, 4% and 2% are defective bolts. A bolt is drawn at random from the product and is found to be defective. What is the probability that it was manufactured by machines A, B and C ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "59ec13fe5d5662f67b14ebf8cfd1ef2d770d4f210dcbb117a964997db2d9fc00"
+ }
+}

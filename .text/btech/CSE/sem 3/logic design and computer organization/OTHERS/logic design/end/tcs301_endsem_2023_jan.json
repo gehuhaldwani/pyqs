@@ -1,0 +1,347 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/OTHERS/logic design/end/tcs301_endsem_2023_jan.pdf",
+  "sha256": "018591fc90a9845b7d335ec923a237fb99e14b31b507cb6bd5a10a94cca99812",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-301",
+  "subject": "Logic Design",
+  "course": "B. TECH.",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "3+3=6",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Prove that :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "(AB + CD) = ((AB)'.(CD)')'"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "$(A + B).(C + D) = ((A + B)' + (C + D)')'$ with the fact that AND-OR configuration is equivalent to NAND-NAND and OR-AND configuration is equivalent to NOR-NOR configuration."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "7",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify using K-map."
+      },
+      {
+       "type": "math",
+       "tex": "f(A, B, C, D, E, F) = \\pi M (4, 5, 6, 7, 8, 12, 13, 16, 17, 18, 19, 21, 22, 25, 28, 32, 35, 37, 38, 39, 40, 53)."
+      }
+     ],
+     "marks": 7
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "7",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following by finding the essential prime implicants :"
+      },
+      {
+       "type": "math",
+       "tex": "f(A, B, C, D) = \\Sigma (1, 3, 4, 5, 10, 11, 12, 13, 14, 15)."
+      }
+     ],
+     "marks": 7
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a 3-bit majority circuit which gives output '1' when input variables have more number of '1's then '0's."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct 5 to 32 line decoder using 3 to 8 decoder and 2 to 4 decoder as enable circuits."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Realize circuit $f(A, B, C, D) = \\Sigma (0, 2, 5, 7, 11, 14)$ using $8 : 1$ mux with $D$ as control variable."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "printedMarks": "4×5=20",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design combinational circuits :"
+      },
+      {
+       "type": "text",
+       "md": "$F1(A, B, C) = \\Sigma (3, 5, 6)$"
+      },
+      {
+       "type": "text",
+       "md": "$F2(A, B, C) = \\Sigma (1, 4)$"
+      },
+      {
+       "type": "text",
+       "md": "$F3(A, B, C) = \\Sigma (2, 3, 5, 6, 7)$ using decoder and NAND gates."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "8",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Realized JK flip-flop and T Flip-flop from D-flip-flop. Draw the relevant diagram for conversion and deduce the characteristics equation."
+      }
+     ],
+     "marks": 8
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "8",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A sequential circuit has two JK flip-flops, two inputs $x$ and $y$ and one output $Z$. Draw the logic diagram (Circuit diagram). Deduce the state table and state diagram."
+      },
+      {
+       "type": "math",
+       "tex": "J_A = Bx + \\bar{B}y : K_A = \\bar{B}x\\bar{y}, J_B = \\bar{A}x"
+      },
+      {
+       "type": "math",
+       "tex": "k_B = A = x\\bar{y}, Z = A\\bar{x}\\bar{y} + B\\bar{x}\\bar{y}."
+      }
+     ],
+     "marks": 8
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Reduce that state transition diagram by row elimination method and implication table method. Deduce the output of the new states for the input string 0110110101110."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        622,
+        184,
+        928,
+        867
+       ],
+       "alt": "state transition diagram with five states",
+       "image": "tcs301_endsem_2023_jan-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How data 01101001 is transferred through SIPO with suitable circuit diagram realized with JK flip-flop. How the circuit gets modified if the data transferred in SISO and PIPO configuration."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "6",
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design synchronous 4-bit Up/Down Counter using JK flip-flop."
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "6",
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design mod 6 counter using T flip-flop."
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "printedMarks": "8",
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design asynchronous sequential logic circuit that has 2 inputs A & B, one output 'x'. Output goes high when $A = 1$ and $B$ makes transition from 1 to 0. X remains high as this $A = 1$ and $B = 0$. It becomes '1' when $A = 1$ and $B$ goes from 1 to 0. Draw the state transition diagram, state reduction table, modified state diagram and circuit diagram."
+      }
+     ],
+     "marks": 8
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "a1788cc320b56cbfcb618839aaf42de439035e881ca1968c85cf6476f3e1307a"
+ }
+}

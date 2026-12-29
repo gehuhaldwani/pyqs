@@ -1,0 +1,305 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/communication models and protocols/tcs531_endsem_2024_dec.pdf",
+  "sha256": "85037fc66296fa9bf204c70737223f1c8be46d7fd0a75cd8c7423880ac35857b",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TCS-531",
+  "subject": "Communication Model and Protocols",
+  "course": "B.Tech CSE",
+  "semester": null,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty). Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the components of Data communication in detail. What are the different types of mediums used for data communication? Explain various types of Network topologies and their advantages and disadvantages."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the Throughput, Bandwidth and Latency of a Network? A network with a bandwidth of 15 Mbps can pass 15000 frames per minute where each frame carries an average of 12000 bits. What will be the throughput of this network?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the terms Link, Hub, Router, Repeater, and Switch. What are the different types of Networks? What is the difference between TCP and UDP?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between ISO and OSI? Explain the OSI layered Protocol model in detail. Also compare the TCP/IP model with OSI models."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are network criteria? What is the total latency for a frame of size $6\\times10^6$ bits that is being sent by 5 routers each having a queueing time of 3 μs and processing time of 2 μs? The link has a bandwidth of 6 Mbps. The link length is 3000 Km and the speed of light inside the link is $1.5\\times 108$ m/s."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on DNS, HTTP, SMTP and FTP protocols of the Application Layer."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is line coding? Consider that the bit sequence 101100101 is transmitted. Draw the resulting waveform of different line codes (1) Unipolar NRZ & Polar RZ (2) AMI & pseudo ternary (3) Manchester (4) 2B1Q Multilevel (5) MLT-3 Multi transition, Three-level."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Analog to digital conversion? What is Pulse code modulation? Differentiate PCM and DM with a suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Digital to analog conversion? Compare ASK, PSK and FSK techniques in detail. What is synchronous and asynchronous data transmission? Explain with a suitable diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the communication process at the data link layer. What is Ethernet and its types? What is an Ethernet link layer frame?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain different types of Error detection and correction techniques in detail. Explain CRC with a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on VLAN, PPP, ARP and Data center Networking."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the characteristics of wireless communication links. Discuss the architecture of IEEE 802.11 Wireless LANs (Wi-Fi) in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO5",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is CDMA and compare it with TDMA and FDMA. Explain cellular network access and differentiate 3G with LTE."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is mobility? Explain its principles. What are the mobility management challenges in cellular networks."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "32262f9c4974ec076e400b27cf5908c49abba773da3f807089a7863a696653c8"
+ }
+}

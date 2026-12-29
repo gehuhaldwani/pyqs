@@ -1,0 +1,332 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/network and system security/end/tcs619_endsem_2022.pdf",
+  "sha256": "23384058e239f8c7aa0cc00cf1304c6ad774790aef3ab6feecc2213f70a2eab6",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-619",
+  "subject": "Network System Security",
+  "course": "B. TECH. (CSE)",
+  "semester": 6,
+  "title": "END SEMESTER EXAMINATION, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by confusion and diffusion in cryptography ? State the differences between diffusion and confusion with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State about the various security attacks in X.800 security architecture. Also write about the security services and mechanisms used to implement security in any organization."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Access Control ? Write an explain how access control is different from authentication."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of a diagram, briefly discuss the functions performed in a single round in DES. Also draw the block diagram of double and triple DES."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the value of private and public key pair using RSA algorithm, given that $p=7; q=11$. Also show the encryption and decryption steps using the plaintext value of $M=5$. Write all the steps involved."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about digital signature standard with the help of a neat diagram. Also state how it is different than RSA approach."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Authentication ? How is it different from integrity ? Explain X.509 authentication service with relevant diagrams."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Users A and B want to establish a secret key using Diffie-Hellman key exchange protocol using a common prime $q=353$, a primitive root $\\alpha=3$, A’s secret key $X_A=97$ and B’s secret key $X_B=233$. Compute :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A’s public key, $Y_A$"
+        },
+        {
+         "label": "(ii)",
+         "md": "B’s public key, $Y_B$"
+        },
+        {
+         "label": "(iii)",
+         "md": "A’s and B’s common secret key, $K$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about the various technologies which are implemented in network, transport and application layer of OSI network model to impart web security."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about the complete implementation of ipsec security with diagrams. Give details of each phase and also write about the protocols used in each phase."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how e-mail security works. State the differences between PGP and S/MIME."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how security is implemented in wireless networking. Write about WAP end to end security."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Firewall ? Explain how it works. Also state its advantages and disadvantages."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Intrusion Detection System"
+        },
+        {
+         "label": "(ii)",
+         "md": "Gateway"
+        },
+        {
+         "label": "(iii)",
+         "md": "Distributed Denial of Service Attack"
+        },
+        {
+         "label": "(iv)",
+         "md": "Rule Based Firewall"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Malware ? Write about five types of Malwares attacks which has caused wide spread damages in year 2021 onwards."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "3ee812cfa1c0646c39dfefe56d7203cbab2cf034aca70a92d2170f2406f2b94e"
+ }
+}

@@ -1,0 +1,386 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/mid/tec101_midsem_2023_oct.pdf",
+  "sha256": "fc2e66d5072fc347774a274e689ce67caffe99e2e7f91d5e07c8655db5a451cd",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TEC-101",
+  "subject": "Basic Electronics Engineering",
+  "course": "B. TECH.",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(463.71)_8 = (?)_2 = (?)_{16} = (?)_{10}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "If $(45)_x = (41)_y$ and $(42)_x = (35)_y$ find the values of $x$ and $y$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Subtract $(745)_8 - (5A)_{16}$ by 1’s complement method."
+        },
+        {
+         "label": "(ii)",
+         "md": "$(110110)_2 + (3B)_{16} - (76)_8 = (?)_2 = (?)_8 = (?)_{16}$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "If $AB' + A'B = C$, then prove that :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "AC' + A'C = B."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Simplify the given Boolean function :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "X \\oplus Y \\oplus XY."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Express the output $Z$ of given circuit in canonical POS form :"
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        392,
+        244,
+        572,
+        846
+       ],
+       "alt": "logic gate circuit",
+       "image": "tec101_midsem_2023_oct-fig1.webp"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Name the logic gate for the given truth table and realize it using NAND gates only :"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Inputs: A",
+        "Inputs: B",
+        "Output: X"
+       ],
+       "rows": [
+        [
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "0",
+         "1",
+         "1"
+        ],
+        [
+         "1",
+         "0",
+         "1"
+        ],
+        [
+         "1",
+         "1",
+         "0"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the given function by K map and realize the minimized function by (i) basic gates (ii) NAND gates only :"
+      },
+      {
+       "type": "math",
+       "tex": "F(A,B,C,D) = \\Sigma m(0,2,4,7,8,10,12,15)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the given truth table, express output F in minimized SOP and minimized POS form :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X",
+        "Y",
+        "Z",
+        "F"
+       ],
+       "rows": [
+        [
+         "0",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "0",
+         "0",
+         "1",
+         "1"
+        ],
+        [
+         "0",
+         "1",
+         "0",
+         "0"
+        ],
+        [
+         "0",
+         "1",
+         "1",
+         "0"
+        ],
+        [
+         "1",
+         "0",
+         "0",
+         "1"
+        ],
+        [
+         "1",
+         "0",
+         "1",
+         "1"
+        ],
+        [
+         "1",
+         "1",
+         "0",
+         "1"
+        ],
+        [
+         "1",
+         "1",
+         "1",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the significance of doping in semiconductors ? Explain the formation of $n$ type semiconductor by doping."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the drift current produced in a Ge semiconductor having area of cross section $2\\,\\mathrm{cm}^2$ and length $0.4\\,\\mathrm{mm}$. If concentration of free electron is $2 \\times 10^{19}/\\mathrm{m}^3$ and a battery of 2 volts is applied across its length. Given that mobility of free electrons and holes is $0.36\\,\\mathrm{m}^2/\\mathrm{V}$-sec and $0.17\\,\\mathrm{m}^2/\\mathrm{V}$-sec respectively."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain drift current and diffusion current in brief. Find the resistivity of intrinsic Si if intrinsic concentration is $2.5 \\times 10^{10}/\\mathrm{cm}^3$. Mobility of electrons and holes in Si are $1300\\,\\mathrm{cm}^2/\\mathrm{V}$-sec and $500\\,\\mathrm{cm}^2/\\mathrm{V}$-sec respectively."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the formation of built in (or barrier) potential in an unbiased pn junction diode. What is the effect of biasing on width of depletion layer ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "9295c59e620f429c1f6d749e05a601504ffaf0af955326c54530c3eb92e72bdc"
+ }
+}

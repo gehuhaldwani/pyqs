@@ -1,0 +1,501 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/cbnst/end/tma502_endsem_2023_jan.pdf",
+  "sha256": "f6bf169a951f8ed585b01a620ec43b1895606e2cfef0051262b886bf3bd35461",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TMA-502",
+  "subject": "Computer Based Numerical and Statistical Techniques",
+  "course": "B. TECH CSE",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain need of Normalized Floating Point Number Representation. Take an appropriate example to explain underflow and overflow condition of errors in normalized floating-point Addition, Subtraction, Multiplication and Division."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of graphical representations explain all the steps involved in Newton Raphson Method along with the occurrence of fail condition. Solve the given equation using Newton Raphson Method :"
+      },
+      {
+       "type": "math",
+       "tex": "x\\sin x+\\cos x=0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of strictly Diagonal Dominant Matrix. Solve the following system of equations using Gauss Seidel Iterative Method correct up to 3 decimal place."
+      },
+      {
+       "type": "math",
+       "tex": "2x_1-3x_2=-7"
+      },
+      {
+       "type": "math",
+       "tex": "x_1+3x_2-10x_3=9"
+      },
+      {
+       "type": "math",
+       "tex": "3x_1+x_3=13"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The following table gives the scores secured by 100 students in the Numerical Analysis subject :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Range of scores",
+        "Number of students"
+       ],
+       "rows": [
+        [
+         "30—40",
+         "25"
+        ],
+        [
+         "40—50",
+         "35"
+        ],
+        [
+         "50—60",
+         "22"
+        ],
+        [
+         "60—70",
+         "11"
+        ],
+        [
+         "70—80",
+         "7"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Use Newton’s forward difference interpolation formula to find :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The number of students who got scores more than 55."
+        },
+        {
+         "label": "(ii)",
+         "md": "The number of students who secured scores in the range between 36 & 45."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If $f(x)$ is a polynomial and given that :"
+      },
+      {
+       "type": "math",
+       "tex": "f(4)=270,\\quad f(5)=648,\\quad \\Delta f(5)=682,\\quad \\Delta^3 f(4)=132"
+      },
+      {
+       "type": "text",
+       "md": "Find the value of $f(5.8)$ using Gauss’s backward formula."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the following table, using interpolation with unequal interval find $f(x)$ as a polynomial in powers of $(x-5)$ :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$f(x)$"
+       ],
+       "rows": [
+        [
+         "0",
+         "4"
+        ],
+        [
+         "2",
+         "26"
+        ],
+        [
+         "3",
+         "58"
+        ],
+        [
+         "4",
+         "112"
+        ],
+        [
+         "7",
+         "466"
+        ],
+        [
+         "9",
+         "922"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A tank is discharging water through an orifice at a depth of $x$ meter below the surface of the water whose area is A $m_2$. Following are the values of $x$ for the corresponding values of A."
+      },
+      {
+       "type": "table",
+       "head": [
+        "A",
+        "$x$"
+       ],
+       "rows": [
+        [
+         "1.257",
+         "1.5"
+        ],
+        [
+         "1.39",
+         "1.65"
+        ],
+        [
+         "1.52",
+         "1.8"
+        ],
+        [
+         "1.65",
+         "1.95"
+        ],
+        [
+         "1.81",
+         "2.1"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "A",
+        "$x$"
+       ],
+       "rows": [
+        [
+         "1.962",
+         "2.25"
+        ],
+        [
+         "2.123",
+         "2.4"
+        ],
+        [
+         "2.295",
+         "2.55"
+        ],
+        [
+         "2.462",
+         "2.7"
+        ],
+        [
+         "2.65",
+         "2.85"
+        ],
+        [
+         "2.827",
+         "3"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Using the formula $(0.018)\\ T=\\int_{1.5}^{3.0}\\frac{A}{\\sqrt{x}}dx$,"
+      },
+      {
+       "type": "text",
+       "md": "Calculate T, the time (in second) for the level of the water to drop from 3.0 m to 1.5 m above the orifice."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the given integral, step size $=\\frac{6}{7}$ : $\\int_0^6\\frac{x^2+2}{x^2+1}dx$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Do comparative analysis of all the numerical methods for solving integral equation in terms of speed and reliability. Also write the formula of each one and discuss no. of sub-interval required for each."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given that $\\frac{dy}{dx}=\\log_{10}(x+y)$ with the initial condition that $y=1$ when $x=0$. Find $y$ for $x=0.2$ and $x=0.5$ using Euler’s modified formula."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given $\\frac{dy}{dx}=xy$ with $y(1)=5$. Using the Fourth Order Runge-Kutta Method, find the solution in the interval (1, 1.5) using step size $h=0.1$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given $\\frac{dy}{dx}=\\frac{1}{2}(1+x^2)y^2$, And $y(0.1)$, $y(0.1)=1.06$, $y(0.2)=1.12$, $y(0.3)=1.21$."
+      },
+      {
+       "type": "text",
+       "md": "Evaluate $y(0.5)$ by Milne’s Predictor-Corrector Method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain some benefits of using Graphical representation of frequency distribution; also discuss Histograms and Frequency curve graphical representation for frequency distribution with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the points : $(-1,3)$ $(0,1)$, $(1,2)$, $(3,9)$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the least-squares parabola $f(x)=ax^2+bx+c$ for the points."
+        },
+        {
+         "label": "(ii)",
+         "md": "Use $f(x)$ to estimate all $x$ so that $f(x)=10$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A farmer collected data on the annual rainfall, $x$ cm, and the annual yield of peas, $p$ tones per acre. The data for annual rainfall was coded using $V=\\frac{x-5}{10}$ the following statistics were found."
+      },
+      {
+       "type": "math",
+       "tex": "S_{vv}=5.753,\\quad S_{PV}=1.688,\\quad S_{PP}=1.168,\\quad \\overline P=3.22,\\quad \\overline V=4.42"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the equation of the regression line of $p$ on $v$ in the form $p=a+bv$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Using your regression line estimate the annual yield of peas per acre when the annual rainfall is 85 cm."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "0a422d2efea0080020e4290334f314e0e286071e57e19e5650d0244620a8b933"
+ }
+}

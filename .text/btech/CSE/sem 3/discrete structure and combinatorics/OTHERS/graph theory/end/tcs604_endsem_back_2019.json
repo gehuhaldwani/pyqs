@@ -1,0 +1,361 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/OTHERS/graph theory/end/tcs604_endsem_back_2019.pdf",
+  "sha256": "a4ba8604f66b426a1b0f40774c56770470486d5ee091002edeb837c0875cfd36",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-604/TIT-604",
+  "subject": "Graph Theory",
+  "course": "BTech (CS/IT)",
+  "semester": null,
+  "title": "End Semester Back Paper Examination 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2019,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All Questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "5*2=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "I. Prove that – number of even degree vertices of any graph is always even."
+      },
+      {
+       "type": "text",
+       "md": "II. Define complete graph and complete bi-partite graph."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Travelling Salesman Problem? Explain any one method to solve TSP.(Take an example to explain)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "2.5*4=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Define (with example) – path, trail, circuit and cycle"
+      }
+     ]
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Define – Binary Tree, Fully Binary Tree, Binary Search Tree, AVL Tree"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the shortest path from node ‘$v_3$’ to node ‘$v_6$’ in the graph given below (using Dijkstra’s algorithm)."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        528,
+        283,
+        692,
+        916
+       ],
+       "alt": "weighted graph",
+       "image": "tcs604_endsem_back_2019-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "3+7=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Spanning Tree. Mention some characteristics. Discuss Prim’s Algorithm to find minimal spanning tree formed from a weighted graph with an example."
+      }
+     ]
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw any one graph as per the instruction-"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Graph which has at-least one cut-vertex but doesn’t have any bridge,"
+        },
+        {
+         "label": "ii)",
+         "md": "Graph which has at-least one bridge but doesn’t have any cut-vertex."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the concept of network flow. Consider the network given below and solve it to show that – (here ‘S’ is source and ‘T’ is destination)"
+      },
+      {
+       "type": "text",
+       "md": "Maximal flow = minimal cut."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        232,
+        264,
+        380,
+        774
+       ],
+       "alt": "directed network flow graph",
+       "image": "tcs604_endsem_back_2019-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "In cut-vertex concept Prove that - “For any non-trivial connected graph there will be at-least 2 non-cut vertices”."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5*2=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write notes on –"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Euler Graph"
+        },
+        {
+         "label": "ii)",
+         "md": "Planar Graph and Planarity"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "For the connected graph G given below, form incidence matrix, circuit matrix, cut-set matrix and adjacency matrix. [Name edges by your own]"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        546,
+        290,
+        709,
+        623
+       ],
+       "alt": "graph",
+       "image": "tcs604_endsem_back_2019-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that - maximum size of a disconnected graph of order ‘$n$’ and component ‘$k$’ could be –"
+      },
+      {
+       "type": "math",
+       "tex": "(n-k)*(n-k+1)/2"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Define matching, maximal matching and perfect matching. Explain why - “Every maximal matching is not perfect matching”."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain 4-color problem in graph coloring concept."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Chromatic number? Justify the statement given below –"
+      },
+      {
+       "type": "text",
+       "md": "“Chromatic Number for any graph $<=$ Order of the Graph"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "98dafd71808d26fb718dd9f3627e9db9fe6ca8748a7b3f2564216e3162400212"
+ }
+}

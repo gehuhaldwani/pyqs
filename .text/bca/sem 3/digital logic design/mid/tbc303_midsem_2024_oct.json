@@ -1,0 +1,336 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/digital logic design/mid/tbc303_midsem_2024_oct.pdf",
+  "sha256": "a095f6aa1d362549559122584bfd816ffea4a270c9433c18926876acef6a1fe3",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-303",
+  "subject": "Digital Logic Design",
+  "course": "BCA",
+  "semester": 3,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following"
+      },
+      {
+       "type": "text",
+       "md": "I. $(\\text{B5D})_{16}$ to $(?)_2$"
+      },
+      {
+       "type": "text",
+       "md": "II. $(100101)_2$ to $(?)_8$"
+      },
+      {
+       "type": "text",
+       "md": "III. $(47)_{10}$ to $(?)_8$"
+      },
+      {
+       "type": "text",
+       "md": "IV. $(473)_8$ to $(?)_2$"
+      },
+      {
+       "type": "text",
+       "md": "V. $(10110101)_2$ to $(?)_{16}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Convert binary number to Gray code."
+        },
+        {
+         "label": "(a)",
+         "md": "1011"
+        },
+        {
+         "label": "(b)",
+         "md": "1110"
+        },
+        {
+         "label": "(ii)",
+         "md": "Convert the decimal number 365 to its BCD equivalent."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove the two basic De Morgan’s theorems."
+      },
+      {
+       "type": "text",
+       "md": "Use De Morgan’s law on the expression."
+      },
+      {
+       "type": "math",
+       "tex": "\\overline{\\overline{C}(\\bar{A} + B)}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "i.",
+       "md": "Minimize the following function in SOP minimal form using K-Maps:"
+      }
+     ]
+    },
+    {
+     "type": "math",
+     "tex": "F(A, B, C, D) = m(1, 2, 6, 7, 8, 13, 14, 15) + d(0, 3, 5, 12)"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "ii.",
+       "md": "Using laws of Boolean algebra, prove"
+      }
+     ]
+    },
+    {
+     "type": "math",
+     "tex": "AB + \\bar{A}C + BC = AB + \\bar{A}C"
+    }
+   ],
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by logic gates? Explain all the seven types of logic gates with their truth table, Boolean expression and logic diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and verify."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "iii.",
+         "md": "Associative Law"
+        },
+        {
+         "label": "iv.",
+         "md": "Distributive Law"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the 1's and 2’s complement of the number 1011000."
+      },
+      {
+       "type": "text",
+       "md": "Calculate the 9's and 10’s complement of the number 155."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following Non Canonical form into Canonical form."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "$F(A,B,C) = (A+B).(B+C).(A+C)$"
+        },
+        {
+         "label": "ii.",
+         "md": "$F(A,B,C,D) = AB+BC+AC$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Minterm and Maxterm? Explain."
+      },
+      {
+       "type": "text",
+       "md": "Determine the minterm expansion for the following Boolean expressions."
+      },
+      {
+       "type": "math",
+       "tex": "F(A,B,C) = A'B'C' + A'BC' + A'BC + ABC"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given two binary numbers $X = 1010100$ and $Y = 1000011$, perform the subtraction"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(a)",
+         "md": "$X-Y$ and"
+        },
+        {
+         "label": "(b)",
+         "md": "$Y-X$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "by using 2’s complement."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q2: has 1 parts, every other question has 2",
+   "Q2: parts are not in order: b"
+  ],
+  "digest": "be5b05d2799fb7dd5d602cfcf79b7f16ae52026d0b301e234a806c29244ce992"
+ }
+}

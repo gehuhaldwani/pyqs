@@ -1,0 +1,295 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/mid/tec101_midsem_2024_oct.pdf",
+  "sha256": "212b6199d37b45af1b58d07468bfe451fa962d9f2f6fb183d88b61d5a5f8e8af",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-101",
+  "subject": "Basic Electronics engineering",
+  "course": "_B.Tech",
+  "semester": 1,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(452.71)_8 = (?)_2 = (?)_{16}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(10101110.1011)_2 = (?)_8 = (?)_{16}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(465)_7 = (?)_{10} = (?)_9$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(11011)_2 = (?)_4 = (?)_{16}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "If $(45)_x = (41)_y$ and $(42)_x = (35)_y$ Find the values of $x$ and $y$"
+        },
+        {
+         "label": "(ii)",
+         "md": "If $(233)_x + (156)_x = (411)_x$ , find the value of base $x$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify using Boolean rules"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$$\\overline{\\overline{A\\overline{B} + ABC} + A(B + A\\overline{B})}$$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$$X \\oplus Y \\oplus XY$$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove De Morgan's laws of Boolean algebra."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Express $F(A, B, C,) = (A'+C).(A+B+C').(A'+B)$ in canonical SOP form"
+        },
+        {
+         "label": "(ii)",
+         "md": "Express the output Z of given circuit in canonical POS form"
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        746,
+        124,
+        918,
+        545
+       ],
+       "alt": "logic gate circuit with inputs A, B, C and output Z",
+       "image": "tec101_midsem_2024_oct-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Realize following Logic gates using NAND gates only"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "OR Gate (ii) AND Gate (iii) EX-OR Gate (iv) EX-NOR Gate"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define conductivity. Differentiate conductor, semiconductor and insulator based on energy band diagram and conductivity"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A bar of pure silicon has cross sectional area of $1\\text{mm}^2$ and intrinsic concentration of silicon is $1.5 \\times 10^{16}\\text{m}^{-3}$. The free electron and hole mobilities are $0.13\\text{m}^2/\\text{V-sec}$ and $0.05\\text{m}^2/\\text{V-sec}$ respectively. If resistance of bar is $50\\text{K}\\Omega$, evaluate the conductivity and length of bar"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is doping and its significance in semiconductors. Explain formation of n type semiconductor by doping."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "An intrinsic semiconductor (Si) is doped with a acceptor type impurity such that there is one impurity atom on $10^6 \\text{ atoms/m}^3$ of semiconductor. If total concentration of semiconductor is $5 \\times 10^{22}/\\text{m}^3$ and intrinsic concentration is $2.5 \\times 10^{12}/\\text{m}^3$. Calculate:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Resulting acceptor atom concentration. ii) Resulting electron concentration. iii) Resulting hole concentration. iv) Conductivity of the doped sample if mobility of holes is $0.17\\text{m}^2/\\text{V-s}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "0943ce7d6a53b6800e45b2d56f50923d7909770463046758b2355fd0f5331b99"
+ }
+}

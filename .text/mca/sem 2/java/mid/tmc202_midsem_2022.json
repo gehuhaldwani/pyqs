@@ -1,0 +1,280 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/java/mid/tmc202_midsem_2022.pdf",
+  "sha256": "c33386b8589a638ee2f12d6884551bfb5ef50be3ed3d17adaabac438ff5e2075",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TMC-202",
+  "subject": "Object Oriented Analysis and Java Programming",
+  "course": "M. C. A.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, 2021-22",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a class Author with the following information :"
+      },
+      {
+       "type": "text",
+       "md": "Member variables :"
+      },
+      {
+       "type": "text",
+       "md": "Name (String), e-mail (String) and gender (char)"
+      },
+      {
+       "type": "text",
+       "md": "Parameterized Constructor : To initialize the variables"
+      },
+      {
+       "type": "text",
+       "md": "Create a class Book with the following information :"
+      },
+      {
+       "type": "text",
+       "md": "Member variables :"
+      },
+      {
+       "type": "text",
+       "md": "Name (String), author (of the class Author you have just created, price (double), and qtyInStock(int)"
+      },
+      {
+       "type": "text",
+       "md": "Getters and Setters method for all the member variables."
+      },
+      {
+       "type": "text",
+       "md": "In the main method create a book object and print all details of the book."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain java features in detail. Explain the purpose of the constructor and also explain the default constructor."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between method overloading and method overriding using suitable java code."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a java program to generate a PIN according to the following condition. Enter a line using nextLine( ) method of Scanners class (siring with space) :"
+      },
+      {
+       "type": "text",
+       "md": "Step 1 : Calculate the length of each word in a given string."
+      },
+      {
+       "type": "text",
+       "md": "Step 2 : If the sum of the length of the input string is a single digit, then PIN=SUM."
+      },
+      {
+       "type": "text",
+       "md": "Step 3 : If the sum in “step 1” is (SUM= Two digits) two digits, then calculate the sum of digits again until SUM become single digit number."
+      },
+      {
+       "type": "text",
+       "md": "Input Siring : String s=\"abcd abcdef\", first-word length 4, second word length=6 SUM =>4+6=10."
+      },
+      {
+       "type": "text",
+       "md": "If the sum of length is a single digit, then PIN =SUM."
+      },
+      {
+       "type": "text",
+       "md": "Else calculate the sum of digits again sum =1+0=> PIN=1."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between abstract class and interface. Implement an interface using an anonymous inner class."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain packages in Java. Also explain static import with suitable java program."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the purpose of exception handling. Differentiate checked and unchecked exceptions. Is it possible to have multiple catch statements with a try block ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between throws and throw keywords. Write a Java program to create user define exception UnderAge and OverAge. Enter the age of a person using Scanner class. If the age is less than 18, then throw UnderAgeExceptions with “Age should be greater than 18” message and if the age is greater than 70, then throw OverAgeException with “Too old age” message."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain multi-threading in Java. Explain thread synchronization. Write a Java program to create implement thread synchronization."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between sleep( ) and join( ) method. Write a Java program to create two threads, t1 and main thread t1 thread will wait till main thread completes its execution (use “join( )” method)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "86b4ed60e319993ddad40d20e0ac541fa6acf01b52cc6822d4157f905289dc6f"
+ }
+}

@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/mid/tma316_midsem_2024_oct.pdf",
+  "sha256": "59d00b8b89129ecbe5398e54c18ddf2b789c7e89f74eaa5b676f3847d7b87459",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-316",
+  "subject": "Discrete Structure and Combinatoric",
+  "course": "B.Tech.",
+  "semester": 3,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Give example of a relation on the set of positive integersS which is"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Symmetric and reflexive but not transitive"
+        },
+        {
+         "label": "(ii)",
+         "md": "Reflexive and transitive but not symmetric"
+        },
+        {
+         "label": "(iii)",
+         "md": "Symmetric, transitive but not reflexive"
+        },
+        {
+         "label": "(iv)",
+         "md": "Reflexive but neither symmetric nor transitive"
+        },
+        {
+         "label": "(v)",
+         "md": "Neither symmetric nor antisymmetric"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the following"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(A\\cup B)'=A'\\cap B'$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(A\\cap B)'=A'\\cup B'$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$A\\cup(B\\cap C)=(A\\cup B)\\cap(A\\cup C)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "let $A=\\{1,2,3,6\\}$ where a is related to be by divisibility, meaning “a divides b.” prove that the relation is a partial order, construct a Hasse diagram, and determine its maximal and minimal elements."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the Hasse diagram of the following sets under the partial order relation divides and indicate which are chains. $A=\\{2,4,12,24\\}$, $B=\\{1,3,5,15,30\\}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable X has the following probability function values"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ],
+       "rows": [
+        [
+         "$P(x=X)$",
+         "0",
+         "$b$",
+         "$2b$",
+         "$2b$",
+         "$3b$",
+         "$b^2$",
+         "$2b^2$",
+         "$7b^2+b$"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the value of $b$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Determine the distribution function of random variable X"
+        },
+        {
+         "label": "(iii)",
+         "md": "Evaluate $P(X<6), P(X\\geq 6), P(0<X<5)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Experience shows that a box of 400 component of a company has 1% of defective items. Find the probability that such a box has"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "No defective items"
+        },
+        {
+         "label": "(ii)",
+         "md": "One component is defective"
+        },
+        {
+         "label": "(iii)",
+         "md": "At most 3 components are defective, given that $e^{-4}=0.0183$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A bag I contains 4 white and 6 black balls while another Bag II contains 4 white and 3 black balls. One ball is drawn at random from one of the bags, and it is found to be black. Find the probability that it was drawn from Bag I."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "There are four fused bulbs with a lot of 10 good bulbs. If three bulbs are drawn at random with replacement, find the probability of distribution of the number of fused bulbs drawn."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If X is a Poisson variate such that $P(x=2)=9P(x=4)+90P(x=6)$. Find $\\lambda$ (the mean for X)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Daily income of workers follows Normal distribution with mean Rs. 1000 and standard deviation Rs. 100. Find the probability of the income"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Less than 1100 Rs."
+        },
+        {
+         "label": "(ii)",
+         "md": "More than 1100 Rs."
+        },
+        {
+         "label": "(iii)",
+         "md": "Less than 790 Rs."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Given that $P(Z=1)=0.3413$, $P(Z=2.1)=0.4821$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "432fb9e6853f783b2e62c4f4e01bac33741d5540ba9146d135625d028ca0f0d9"
+ }
+}

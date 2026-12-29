@@ -1,0 +1,315 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/introduction to cryptography/end/tcs491_endsem_2022_jun.pdf",
+  "sha256": "6826f6aec9e5edc82b51215204af67720c093aef14eed50cfdbef38513234a7c",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-491",
+  "subject": "Introduction to Cryptography",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, June/July, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by confusion and diffusion in cryptography ? State the differences between diffusion and confusion with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State about the various security attacks stated in x.800 security architecture. Also write about the security services and mechanisms used to implement security in an organization."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Access Control ? Write and explain how Access control is different from Authentication ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of a diagram briefly discuss the functions performed in a single round in DES. Also draw the block diagram of Double and Triple DES."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain what do you mean by Stream Cipher ? State the importance of pseudo random number generators in a Stream Cipher."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State how Modern Block ciphers converts a plain Text into Cipher Text. State how cryptographic strength is increased in a modern block cipher."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the role of Modular arithmetic in cryptography. What do you mean by Euclid’s Theorem and Fermet’s Theorem ? Explain them with a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with suitable diagram the various Key distribution techniques available in symmetri key distribution."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the various ways public key is distributed in an Asymmetric Encryption."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with the help of suitable block diagram how Confidentiality, Authentication and Integrity is achieved in Message Authentication using Message Authentication Code."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about Digital Signature with the help of a block diagram. Also state how message authentication and public key cryptography is used in a Digital Signature."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the value of Private and Public key pair using RSA algorithm, given that $p = 11$; $q = 13$. Also show the Encryption and Decryption steps using the plain text value of $M = 5$. Write all the steps involved."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how confidentiality, integrity and authentication is offered by PGP (pretty good privacy) State what extra services are offered (apart from the 3 services stated above) by GP in email security."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Intrusion detection system"
+        },
+        {
+         "label": "(ii)",
+         "md": "Packet Filter Firewall"
+        },
+        {
+         "label": "(iii)",
+         "md": "Distributed Denial of Service Attack (DDoS)"
+        },
+        {
+         "label": "(iv)",
+         "md": "Intellectual Property"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Malware ? Write about 5 types of Malware attacks which has caused widespread damages in recent times."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "95b813b5937da4d40734116018b260b347c6f06f79f6a6fcead935808a73dc01"
+ }
+}

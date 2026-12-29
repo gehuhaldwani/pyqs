@@ -1,0 +1,342 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electrical engineering/mid/tee101_midsem_2023_jan.pdf",
+  "sha256": "7cfb0a3915df6ef22e349d72f379ec9ddb335ac367dbfb96960317c952106f43",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TEE-101",
+  "subject": "Basic Electrical Engineering",
+  "course": "B. TECH.",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Distributed Network"
+        },
+        {
+         "label": "(ii)",
+         "md": "Kirchoff’s Voltage and Current Law"
+        },
+        {
+         "label": "(iii)",
+         "md": "Lumped Network"
+        },
+        {
+         "label": "(iv)",
+         "md": "Active Network"
+        },
+        {
+         "label": "(v)",
+         "md": "Linear Network"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate current in all resistors using mesh analysis."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        226,
+        198,
+        399,
+        772
+       ],
+       "alt": "circuit with three voltage sources and four resistors",
+       "image": "tee101_midsem_2023_jan-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate current in 30 Ohm resistor using Thevenin’s theorem."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        471,
+        141,
+        624,
+        807
+       ],
+       "alt": "circuit with a voltage source and four resistors",
+       "image": "tee101_midsem_2023_jan-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "State the maximum power transfer theorem and also derive the expression for maximum power delivered."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Give the statement of Norton’s theorem also describe the procedures (step by step) to solve a circuit by Norton’s theorem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A pure inductive coil allows a current of 10A to flow from a 230V, 50 Hz supply. Find :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Inductive reactance"
+        },
+        {
+         "label": "(ii)",
+         "md": "Inductance of coil"
+        },
+        {
+         "label": "(iii)",
+         "md": "Power Absorbed"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "RMS value"
+        },
+        {
+         "label": "(ii)",
+         "md": "Form Factor"
+        },
+        {
+         "label": "(iii)",
+         "md": "Crest Factor"
+        },
+        {
+         "label": "(iv)",
+         "md": "Average Value"
+        },
+        {
+         "label": "(v)",
+         "md": "Power Factor"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate current in branch using nodal analysis (all branch) :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        720,
+        166,
+        919,
+        937
+       ],
+       "alt": "circuit with two voltage sources and five resistors",
+       "image": "tee101_midsem_2023_jan-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define active, reactive and apparent power with power triangle and also give significance of power factor."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate current in 6 Ohm resistor using superposition theorem."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        349,
+        121,
+        605,
+        864
+       ],
+       "alt": "circuit with two voltage sources and five resistors",
+       "image": "tee101_midsem_2023_jan-fig4.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "91a35ac7cb6e4ec7d0ca126f03a00363b3e120c58141e6a2c473497e75f0b040"
+ }
+}

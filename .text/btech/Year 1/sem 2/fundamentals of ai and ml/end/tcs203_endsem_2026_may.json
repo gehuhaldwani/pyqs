@@ -1,0 +1,676 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/fundamentals of ai and ml/end/tcs203_endsem_2026_may.pdf",
+  "sha256": "3aee7c5b01425494c8bc74cd3fd62e39f1ad677e0841c3ea75c1d7c86a975778",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-203",
+  "subject": "Fundamentals of Artificial Intelligence and Machine Learning",
+  "course": "B. Tech (AIML and AIDS)",
+  "semester": null,
+  "title": "End Term (Even) Semester Regular/Back Examination May 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List and explain the different types of intelligent agents with examples:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Simple Reflex Agent"
+        },
+        {
+         "label": "ii.",
+         "md": "Model-Based Agent"
+        },
+        {
+         "label": "iii.",
+         "md": "Goal-Based Agent"
+        },
+        {
+         "label": "iv.",
+         "md": "Utility-Based Agent"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A bank uses Logistic Regression to predict whether a loan applicant will default (1) or not default (0) based on two features:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "$x1$ = Income Score"
+        },
+        {
+         "label": "-",
+         "md": "$x2$ = Credit Score"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "The model parameters are: $w1 = 0.6$, $w2 = -0.4$, $b= 0.3$. For a point $X = (3,2)$ compute the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Compute the linear combination $z = w1x1+w2x2$."
+        },
+        {
+         "label": "ii.",
+         "md": "Apply sigmoid function to compute the predicted probability."
+        },
+        {
+         "label": "iii.",
+         "md": "Predict the class label using threshold = 0.5."
+        },
+        {
+         "label": "iv.",
+         "md": "If actual class is 1, compute the Loss."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the following terms with the help of an example:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Actuators"
+        },
+        {
+         "label": "ii.",
+         "md": "Environment"
+        },
+        {
+         "label": "iii.",
+         "md": "State"
+        },
+        {
+         "label": "iv.",
+         "md": "Agent"
+        },
+        {
+         "label": "v.",
+         "md": "Performance"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain K-Means Clustering and Hierarchical Clustering in brief. Compare both techniques based on working principle, advantages, and limitations. Also evaluate which clustering method is more appropriate for large datasets."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the working of the Apriori Algorithm for association rule learning with the help of a given example. Explain how frequent itemsets are generated using minimum support and how association rules are formed using minimum confidence."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Transaction ID",
+        "Items Purchased"
+       ],
+       "rows": [
+        [
+         "T1",
+         "Milk, Bread"
+        ],
+        [
+         "T2",
+         "Milk, Butter"
+        ],
+        [
+         "T3",
+         "Bread, Butter"
+        ],
+        [
+         "T4",
+         "Milk, Bread, Butter"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A manufacturing company studies the relationship between Machine Operating Hours and Units Produced. Given the dataset having machine operating hours as feature and production output as target."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Machine Operating Hours(X)",
+        "1",
+        "3",
+        "5",
+        "7",
+        "9"
+       ],
+       "rows": [
+        [
+         "Units Produced(Y)",
+         "3",
+         "6",
+         "7",
+         "10",
+         "12"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Compute the slope and intercept of the regression line."
+        },
+        {
+         "label": "ii.",
+         "md": "Find the equation of best fit line."
+        },
+        {
+         "label": "iii.",
+         "md": "Predict the Units Produced when the machine operates for 9 hours."
+        },
+        {
+         "label": "iv.",
+         "md": "Calculate the MAE (Mean Absolute Error) and MSE (Mean Squared Error) for the dataset."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A hospital has deployed an AI model to detect whether a patient has a Serious Disease (Class 1 = Disease, Class 0 = Healthy). Below is the record of 10 patients evaluated during a pilot test:"
+      },
+      {
+       "type": "text",
+       "md": "Actual = $[1,0,1,1,0,0,1,0,1,0]$"
+      },
+      {
+       "type": "text",
+       "md": "Predicted = $[1,0,1,0,0,1,1,0,1,0]$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Construct the confusion matrix for the data provided."
+        },
+        {
+         "label": "ii.",
+         "md": "Calculate the accuracy of the model."
+        },
+        {
+         "label": "iii.",
+         "md": "Compute the Precision of the model."
+        },
+        {
+         "label": "iv.",
+         "md": "Find the Recall of the model."
+        },
+        {
+         "label": "v.",
+         "md": "Compute the F1-Score of the model."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of A* algorithm with the help of an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following graph with starting node as A and goal node as G. Apply DFS algorithm to find the path from starting node to goal node and display the use of stack for each node."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        634,
+        383,
+        798,
+        624
+       ],
+       "alt": "graph of nodes",
+       "image": "tcs203_endsem_2026_may-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the following terms with respect to SVM and demonstrate using a diagram."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Kernels"
+        },
+        {
+         "label": "ii.",
+         "md": "Hyperplanes"
+        },
+        {
+         "label": "iii.",
+         "md": "Margin"
+        },
+        {
+         "label": "iv.",
+         "md": "Support Vector"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A hospital wants to classify whether a patient is High Risk (H) or Low Risk (L) based on two health indicators: $X1$ = Blood Pressure Score, $X2$ = Cholesterol Score. Apply KNN with $K= 3$ to classify the patient with feature $X = (6, 6)$"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Patient",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8"
+       ],
+       "rows": [
+        [
+         "X1",
+         "2",
+         "3",
+         "4",
+         "6",
+         "7",
+         "8",
+         "5",
+         "9"
+        ],
+        [
+         "X2",
+         "3",
+         "2",
+         "4",
+         "5",
+         "7",
+         "6",
+         "3",
+         "8"
+        ],
+        [
+         "Risk Class",
+         "L",
+         "L",
+         "L",
+         "H",
+         "H",
+         "H",
+         "L",
+         "H"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the need for regularization in regression models. Describe the working of Ridge Regression and Lasso Regression with their cost functions, and compare both techniques in terms of coefficient shrinkage, feature selection, and applications."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A retail company wants to segment its customers based on their monthly purchase amount (in ₹1000) and Number_of_Visits_Per_Month. The management decides to group customers with similar spending patterns. The monthly purchase amounts of 8 customers are given below:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Customer",
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8"
+       ],
+       "rows": [
+        [
+         "Amount",
+         "1",
+         "2",
+         "5",
+         "6",
+         "10",
+         "11",
+         "15",
+         "16"
+        ],
+        [
+         "Visits",
+         "2",
+         "3",
+         "4",
+         "5",
+         "8",
+         "9",
+         "10",
+         "11"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Apply K-means clustering with $k=2$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a code to implement Logistic Regression on a dataset containing features StudyHours, Attendance, PreviousMarks, AssignmentScore and PassStatus as label. The code should perform the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Load dataset from a csv file named student_dataset.csv."
+        },
+        {
+         "label": "ii.",
+         "md": "Extract the features and labels."
+        },
+        {
+         "label": "iii.",
+         "md": "Split the dataset into training and testing sets in the ratio of 80:20."
+        },
+        {
+         "label": "iv.",
+         "md": "Train the logistic regression model on the training data and make predictions on the testing data."
+        },
+        {
+         "label": "v.",
+         "md": "Display accuracy, precision, recall, F1-score, and confusion matrix of the model."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Demonstrate the working of Decision Tree Classifier discussing the importance of Gini Index."
+        },
+        {
+         "label": "ii.",
+         "md": "Consider the following dataset for predicting whether a student will Pass or Fail based on Study_Hours and Attendance using Decision Tree Classifier."
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Student",
+        "Study_Hours",
+        "Attendance",
+        "Result"
+       ],
+       "rows": [
+        [
+         "S1",
+         "High",
+         "High",
+         "Pass"
+        ],
+        [
+         "S2",
+         "High",
+         "Low",
+         "Pass"
+        ],
+        [
+         "S3",
+         "Low",
+         "High",
+         "Fail"
+        ],
+        [
+         "S4",
+         "Low",
+         "Low",
+         "Fail"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "35c5e94b5aeb16256b288daf19c60587076f04f67d05d02e4c0cb056199bfeaa"
+ }
+}

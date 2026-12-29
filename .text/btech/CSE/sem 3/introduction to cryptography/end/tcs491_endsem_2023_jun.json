@@ -1,0 +1,361 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/introduction to cryptography/end/tcs491_endsem_2023_jun.pdf",
+  "sha256": "1270383503ad075651338c0a8ae223d24b066da8801daa4c378392b8bf2ead53",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-491",
+  "subject": "Introduction to Cryptography",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Brute Force attack in cryptography ? State the various ways of conducting Brute Force attack. State the various solutions to solve the problem of Brute force attack."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean byX.800 security architecture ? Write about the various security services and mechanisms stated in the X.800 architecture."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Decrypt the sequence : \"PQFVCKFUFB\" using Playfair classical cipher using the key = 'PAYMENT'. Write the appropriate steps for Decryption."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the values of round keysK1, K2 using S-DES symmetric algorithm. Given that the value of key $K = 1111100000$ and the values of $P10 = \\{3, 5, 2, 7, 4, 10, 1, 9, 8, 6\\}$ and $P8 = \\{6, 3, 7, 4, 8, 5, 10, 9\\}$. Explain the steps involved and draw the block diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the importance of pseudo random number generators in a Stream Cipher. State the properties of a true random number."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State how modern block ciphers converts a plain text into cipher text with the help of suitable block diagrams. State how cryptographic strength is increased in a modern block cipher."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the values of the following using the Fermet's Theorem :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$2^{246} \\bmod 11$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$2^{50} \\bmod 17$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$13^{32} \\bmod 17$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$13^{40} \\bmod 17$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with suitable diagram the key distribution techniques available in symmetric key distribution in symmetric encryption."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Users A and B want to share a secret key 'K' using Diffie-Hellman key exchange protocol using a common prime $q = 353$, a primitive root $\\alpha = 3$, A's secret key $X_A = 97$ and B's secret key $X_B = 233$."
+      },
+      {
+       "type": "text",
+       "md": "Compute (i) A's public key, $Y_A$ (ii) B's public key, $Y_B$ (iii) A's and B's common secret key, K."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with the help of suitable block diagram how confidentiality and authentications achieved in message authentication using message encryption technique."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by message authentication ? State how message authentication is implemented using Message Authentication Code (MAC)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the value of private and public key pair using RSA algorithm, given that $p = 17$; $q = 13$. Also show the encryption and decryption steps using the plain text value of $M = 7$. Write all the steps involved."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Email Security ? Explain how confidentiality, integrity and authentication is offered by PGP (Pretty Good Privacy)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Intrusion Detection System (IDS)"
+        },
+        {
+         "label": "(ii)",
+         "md": "Firewall"
+        },
+        {
+         "label": "(iii)",
+         "md": "Distributed Denial of Service Attack (DDoS)"
+        },
+        {
+         "label": "(iv)",
+         "md": "S/MIME"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Rootkit"
+        },
+        {
+         "label": "(ii)",
+         "md": "Phishing"
+        },
+        {
+         "label": "(iii)",
+         "md": "Cryptojacking"
+        },
+        {
+         "label": "(iv)",
+         "md": "Keystroke logging"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "a21ea28b97dcbbe9183c8eba3b4af23957d8222534bcc81c0c7e2036481ac399"
+ }
+}

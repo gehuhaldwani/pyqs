@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/probability and statistics/mid/tmd101_midsem_2025_sep.pdf",
+  "sha256": "9bcee358cc5da7d2df8886bf86be869f3fa97cf1a2e5c06a5cf462efa5938070",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMD-101",
+  "subject": "Probability and Statistics",
+  "course": "MCA AI & DS",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by data analysis? Give a brief introduction to the components of data science."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A die is thrown twice. Let the event $A$ be “the sum of the numbers is 7” and event $B$ be “at least one number is even.”"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write down the sample space."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find $P(A)$, $P(B)$, and $P(A\\cap B)$."
+        },
+        {
+         "label": "(iii)",
+         "md": "Check whether $A$ and $B$ are independent."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Moment"
+        },
+        {
+         "label": "(ii)",
+         "md": "Standard deviation"
+        },
+        {
+         "label": "(iii)",
+         "md": "Variance"
+        },
+        {
+         "label": "(iv)",
+         "md": "Expectation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Binomial distribution? Write its probability mass function (PMF). Show that the mean of a Binomial distribution is $np$ and the variance is $npq$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define random variables. Write the probability function and probability distribution of a random variable. Illustrate your answer with an example of a coin toss or die throw."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define mathematical expectation. Derive and prove the following two properties."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$E(X+Y)=E(X)+E(Y)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "If $X$ and $Y$ are independent, then $E(XY)=E(X)E(Y)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The length of a species of fish is normally distributed with mean of 5.3 cm and standard deviation of 2.5. A fish is selected at random, what is the probability that its length is"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Less than 4.5 cm"
+        },
+        {
+         "label": "(ii)",
+         "md": "Greater than 6.4 cm"
+        },
+        {
+         "label": "(iii)",
+         "md": "Between 3.6cm and 5.9 cm"
+        },
+        {
+         "label": "(iv)",
+         "md": "Between 2.8cm and 4.9cm"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "From Z-table"
+      },
+      {
+       "type": "text",
+       "md": "$P(Z<-0.32)=0.3745$, $P(Z<0.44)=0.6700$, $P(Z<-0.68)=0.2483$, $P(Z<0.24)=0.5948$, $P(Z<-1.0)=0.1587$, $P(Z<-0.16)=0.4364$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the table given as follow"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "-3",
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3"
+       ],
+       "rows": [
+        [
+         "$P(x)$",
+         "0.05",
+         "0.10",
+         "0.30",
+         "0",
+         "0.30",
+         "0.15",
+         "0.10"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Compute"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$E(X)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$E(X^2)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "Variance"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define covariance and find a covariance matrix for the following dataset."
+      },
+      {
+       "type": "math",
+       "tex": "X=\\begin{bmatrix}1\\\\2\\\\3\\end{bmatrix}\\qquad Y=\\begin{bmatrix}4\\\\5\\\\6\\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let the random variable $X$ has the distribution:"
+      },
+      {
+       "type": "text",
+       "md": "$P(X=0)=P(X=2)=p$; $P(X=1)=1-2p$ for $0\\le p\\le \\frac12$"
+      },
+      {
+       "type": "text",
+       "md": "For what values of $p$ is the $\\operatorname{Var}(X)$ a maximum."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "35c1642ff81f353a1b02accb55c1ee812bff778ce2555de7f3acbd20e9b97fe7"
+ }
+}

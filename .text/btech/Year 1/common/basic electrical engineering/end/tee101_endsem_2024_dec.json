@@ -1,0 +1,411 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electrical engineering/end/tee101_endsem_2024_dec.pdf",
+  "sha256": "03b4e6fd06241a2641bc11fc42b62b66db4c7378d1f9998ab38b55cc472ed114",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEE-101",
+  "subject": "Basic Electrical Engineering",
+  "course": "B.tech",
+  "semester": 1,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Give the derivation for conversion of star to delta network."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the current through the 20 ohm resistor using Nortons theorem:"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        402,
+        235,
+        529,
+        691
+       ],
+       "alt": "circuit with a voltage source, a current source and three resistors",
+       "image": "tee101_endsem_2024_dec-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For the network given below, find the current through branch AB using nodal analysis:"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        545,
+        230,
+        707,
+        691
+       ],
+       "alt": "circuit with a current source, a voltage source and four resistors",
+       "image": "tee101_endsem_2024_dec-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the expression for the bandwidth of a series RLC circuit. Analyze the factors that influence bandwidth. Additionally, explain the concept of the quality factor of a coil and its significance in resonance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define following terms, briefly:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Time period of a waveform"
+        },
+        {
+         "label": "ii)",
+         "md": "Frequency and Angular frequency"
+        },
+        {
+         "label": "iii)",
+         "md": "Leading and lagging phasors"
+        },
+        {
+         "label": "iv)",
+         "md": "Power factor"
+        },
+        {
+         "label": "v)",
+         "md": "Resonant frequency in series RLC circuit."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A reactor having a negligible resistance and inductance of 0.1 H is connected in series with a resistor of 15 ohm. The circuit is connected across a 250 V, 50 HZ single phase supply. Find the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Current flowing in the circuit"
+        },
+        {
+         "label": "ii)",
+         "md": "Power factor of the circuit"
+        },
+        {
+         "label": "iii)",
+         "md": "Voltage across the reactor and resistor"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using superposition theorem, find the current in 23 $\\Omega$ resistor in the circuit shown in Fig."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        357,
+        286,
+        465,
+        613
+       ],
+       "alt": "circuit with a voltage source, a current source and four resistors",
+       "image": "tee101_endsem_2024_dec-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different types of power flow in the AC circuit? Give the significance of each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A circuit having a resistance of 15 ohms, inductance of 0.4 H and a variable capacitance, is connected in series across supply of 120 V, 50 Hz supply. Calculate the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Value of capacitance to have resonance in the circuit"
+        },
+        {
+         "label": "ii)",
+         "md": "Current at the time of resonance"
+        },
+        {
+         "label": "iii)",
+         "md": "Quality factor of the coil."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A 208-V, 10hp, four pole, 60 Hz, Y-connected induction motor has a full-load slip of 5 percent. Calculate (i) synchronous speed of this motor, (ii) rotor speed of this motor at rated load and (iii) the rotor frequency of this motor at rated load."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A 4 pole DC generator with LAP connected armature supplies a load of 100 A at 200 V. The armature resistance is 0.1 ohms and field resistance as 80 ohms. Find the current in the armature and the generated EMF."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of Lead acid batteries also discuss the construction part."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is earthing and why it is necessary in power system? Define any one kind of earthing technique with its diagram of installation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Give comparison between MCB and MCCB protection devices."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on two of the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "DPDT switch"
+        },
+        {
+         "label": "ii)",
+         "md": "Stair case wiring"
+        },
+        {
+         "label": "iii)",
+         "md": "Two-way Switch"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "02d875c4d3e038595310ea7d16bc9508864cf1b507de10c57e3cf95986bcd271"
+ }
+}

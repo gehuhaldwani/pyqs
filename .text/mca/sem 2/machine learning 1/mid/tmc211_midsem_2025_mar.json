@@ -1,0 +1,365 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/machine learning 1/mid/tmc211_midsem_2025_mar.pdf",
+  "sha256": "3a6ebd27564b32976b5b80563aecddb188a9fc4a5b671ee985c097b0803c7075",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-211",
+  "subject": "Machine Learning-1",
+  "course": "MCA",
+  "semester": 2,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define machine learning and describe its three main approaches: Supervised, Unsupervised, and Reinforcement Learning. Provide examples of real-world applications for each approach."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "rows": [
+        [
+         "Y",
+         "2",
+         "3",
+         "5",
+         "5",
+         "5"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Use linear regression to determine the equation of the best-fitting line. Specifically, calculate the slope(m) and the intercept(b) of the line."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following data types with an example of each."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Numerical data"
+        },
+        {
+         "label": "(ii)",
+         "md": "Discrete data"
+        },
+        {
+         "label": "(iii)",
+         "md": "Continuous data"
+        },
+        {
+         "label": "(iv)",
+         "md": "Categorical data"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X1",
+        "6",
+        "46",
+        "14",
+        "46"
+       ],
+       "rows": [
+        [
+         "X2",
+         "5",
+         "11",
+         "14",
+         "6"
+        ],
+        [
+         "Y",
+         "1",
+         "0",
+         "1",
+         "0"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Apply the logistic regression using gradient descent. The initial values of the weights are: w0=1, w1=1, w2=1 and the learning rate ($\\alpha$) is 0.5. Perform the first iteration of gradient descent and calculate the updated values of the weights w0, w1 and w2."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Scikit-learn? Discuss its features and functionalities for ML model development."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A classification model has the following confusion matrix for a test dataset:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Predicted Value",
+        "Predicted Negative"
+       ],
+       "rows": [
+        [
+         "Actual Positive",
+         "50",
+         "10"
+        ],
+        [
+         "Actual Negative",
+         "5",
+         "35"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Calculate the accuracy, precision, recall and F1-score of the model."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss bias-variance tradeoff in Machine Learning. How does it impact model generalization?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Maths Score",
+        "80",
+        "70",
+        "60",
+        "85",
+        "65"
+       ],
+       "rows": [
+        [
+         "Science Score",
+         "70",
+         "80",
+         "60",
+         "75",
+         "65"
+        ],
+        [
+         "Status",
+         "Pass",
+         "Pass",
+         "Fail",
+         "Pass",
+         "Fail"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Classify a new student with a Math score of 75 and a Science score of 72 using KNN with k=3."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are NumPy and Pandas? Explain their role in data preprocessing and manipulation in Machine Learning projects."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain decision tree classification algorithm. Also discuss attribute selection methods."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "c34046580d390d1066efeaa8787b029976d5bee0b60c8af8e89a7589ea146a88"
+ }
+}

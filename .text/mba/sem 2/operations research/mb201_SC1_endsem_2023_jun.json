@@ -1,0 +1,507 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mba/sem 2/operations research/mb201_SC1_endsem_2023_jun.pdf",
+  "sha256": "e615fd3107ac81f6875dd1d1396ba1084c8ad583f09dd3143cf2e88bff3a42ef",
+  "pages": 5
+ },
+ "paper": {
+  "code": "MB-201(SC1)",
+  "subject": "Operations Research",
+  "course": "M. B. A.",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This questions paper contains two Sections—Section A and Section B.",
+  "Both sections are compulsory.",
+  "Answer any *two* sub-questions among (a), (b) and (c) in each main question of Section A. Each sub-question carries 10 marks.",
+  "Section B consisting of case study in compulsory. Section B is of 20 marks."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [],
+   "marks": 20
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Operations research ? Define its application areas and limitations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the maximum value of :"
+      },
+      {
+       "type": "math",
+       "tex": "z = 4x_1 + 3x_2"
+      },
+      {
+       "type": "text",
+       "md": "subject to :"
+      },
+      {
+       "type": "math",
+       "tex": "3x_1 + x_2 \\le 15"
+      },
+      {
+       "type": "math",
+       "tex": "3x_1 + 4x_2 \\le 24"
+      },
+      {
+       "type": "math",
+       "tex": "x_1 \\ge 0"
+      },
+      {
+       "type": "math",
+       "tex": "x_2 \\ge 0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Maximize :"
+      },
+      {
+       "type": "math",
+       "tex": "Z = 3x - 4y"
+      },
+      {
+       "type": "text",
+       "md": "subject to :"
+      },
+      {
+       "type": "math",
+       "tex": "x - 2y \\le 0"
+      },
+      {
+       "type": "math",
+       "tex": "-3x + y \\le 4"
+      },
+      {
+       "type": "math",
+       "tex": "x - y \\le 6"
+      },
+      {
+       "type": "math",
+       "tex": "x, y \\ge 0"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between assignment and transportation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the given transportation problem using Vogel's approximation method :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Destination centers: $D_1$",
+        "Destination centers: $D_2$",
+        "Destination centers: $D_3$",
+        "Destination centers: $D_4$",
+        ""
+       ],
+       "rows": [
+        [
+         "Factories",
+         "$D_1$",
+         "$D_2$",
+         "$D_3$",
+         "$D_4$",
+         "Supply"
+        ],
+        [
+         "$F_1$",
+         "3",
+         "2",
+         "7",
+         "6",
+         "50"
+        ],
+        [
+         "$F_2$",
+         "7",
+         "5",
+         "2",
+         "3",
+         "60"
+        ],
+        [
+         "$F_3$",
+         "2",
+         "5",
+         "4",
+         "5",
+         "25"
+        ],
+        [
+         "Demand",
+         "60",
+         "40",
+         "20",
+         "50",
+         ""
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A dairy plant has five milk tankers I, II, III, IV and V. These milk tankers are to be used on five delivery routes A, B, C, D and E. The distances (in kms) between dairy plant and delivery routes are given in the following distance matrix :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+       ],
+       "rows": [
+        [
+         "A",
+         "160",
+         "130",
+         "175",
+         "190",
+         "200"
+        ],
+        [
+         "B",
+         "135",
+         "120",
+         "130",
+         "160",
+         "175"
+        ],
+        [
+         "C",
+         "140",
+         "110",
+         "155",
+         "170",
+         "185"
+        ],
+        [
+         "D",
+         "50",
+         "50",
+         "80",
+         "80",
+         "110"
+        ],
+        [
+         "E",
+         "55",
+         "35",
+         "70",
+         "80",
+         "105"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "How the milk tankers should be assigned to the chilling centers so as to minimize the distance travelled ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the assumptions and application areas of Queuing Theory ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A repair shop attended by a single mechanic has an average of 4 customers per hour who brings small appliances for repair. The repairman takes 6 minutes on the average. Find out system length and queue length."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In a self service store with one cashier, 8 customer arrive on an average of every 5 mins. and the cashier can serve 10 in 5 mins. If both arrival and service time are exponentially distributed, then determine :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Average number of customer waiting in the queue for average."
+        },
+        {
+         "label": "(ii)",
+         "md": "Expected waiting time in the queue."
+        },
+        {
+         "label": "(iii)",
+         "md": "What is the probability of having more than 6 customers ? In the system."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by game theory ? Discuss in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following pay-off matrix :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Player B: Strategies",
+        "Player B: I",
+        "Player B: II",
+        "Player B: III"
+       ],
+       "rows": [
+        [
+         "Player A",
+         "I",
+         "6",
+         "8",
+         "6"
+        ],
+        [
+         "Player A",
+         "II",
+         "4",
+         "12",
+         "2"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following game by graphical method :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Player B: Strategies",
+        "Player B: I",
+        "Player B: II",
+        "Player B: III"
+       ],
+       "rows": [
+        [
+         "Player A",
+         "I",
+         "6",
+         "4",
+         "3"
+        ],
+        [
+         "Player A",
+         "II",
+         "2",
+         "4",
+         "8"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "co": [
+    "CO5"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Case study :"
+    },
+    {
+     "type": "text",
+     "md": "Consider the inventory system with the following data : annual demand is 10000/year, unit cost is rupees 10 and holding cost is rupees 0.80 per month, cost of ordering is rupees 200 per order. Determine optimal order quantity, numbers of order per year and time between two orders."
+    }
+   ],
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "db248c7ad0c8fcaa25348be84d147e68bd038bdd98b438799694ab42ad236b57"
+ }
+}

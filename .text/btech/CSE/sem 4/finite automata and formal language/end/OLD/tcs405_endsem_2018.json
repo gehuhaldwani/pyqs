@@ -1,0 +1,412 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/end/OLD/tcs405_endsem_2018.pdf",
+  "sha256": "27eb284172fb690eec8d92151feb41594414325594e14300a610d14740e53938",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-405/TIT-405",
+  "subject": "Theory of Computation",
+  "course": "B. TECH. (CS/IT)",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Chomsky classification of languages ? Explain with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give CFG to represent the language $L(G)$ with string consisting of :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "At least one occurrence of ‘aaa’."
+        },
+        {
+         "label": "(ii)",
+         "md": "Without consecutive occurrence of ‘b’."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by congruence relation ? Suppose $A=\\{1,2,\\ldots,9\\}$ and $\\sim$ relation on $A\\times A$ is defined by $(m,n)\\sim(p,q)$ if $m+q=n+p$, then prove that $\\sim$ is an equivalence relation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct the DFA for the string :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "having odd number of ‘0’."
+        },
+        {
+         "label": "(ii)",
+         "md": "having even number of ‘0’ and even number of ‘1’."
+        },
+        {
+         "label": "(iii)",
+         "md": "having even number of ‘0’."
+        },
+        {
+         "label": "(iv)",
+         "md": "having a subword ‘aba’."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct the NFA for the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$L=\\{a^n:n>=0\\}\\cup\\{b^na:n>=1\\}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$L=\\{abab^n:n>=0\\}\\cup\\{aba^n:n>=0\\}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$L=(bb*(a+b))$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct the DFA with minimum states for the DFA given below :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        637,
+        188,
+        883,
+        827
+       ],
+       "alt": "DFA state diagram",
+       "image": "tcs405_endsem_2018-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by finite automata with output ? Explain with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a Mealy machine which is equivalent to the Moore machine given as :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        313,
+        171,
+        578,
+        829
+       ],
+       "alt": "Moore machine state diagram",
+       "image": "tcs405_endsem_2018-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by regular expression ? Write the regular expression for the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Language of strings over $\\{a,b\\}$ that do not contain three consecutive ‘a’."
+        },
+        {
+         "label": "(ii)",
+         "md": "Language of strings over $\\{a,b\\}$ that contains at most three ‘a’."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is CNF and GNF ? Change the given ahead grammar into CNF :"
+      },
+      {
+       "type": "math",
+       "tex": "SS\\to 1A\\mid 0B"
+      },
+      {
+       "type": "math",
+       "tex": "A\\to 1AA\\mid 0S\\mid 0"
+      },
+      {
+       "type": "math",
+       "tex": "B\\to 0BB\\mid 1"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the language generated by the CFG’s with the given production rule :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A\\to a, A\\to aB, A\\to\\varepsilon$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$S\\to aS, S\\to\\varepsilon$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$A\\to aS, S\\to bS, S\\to\\varepsilon$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$S\\to aS, S\\to bS, S\\to a$"
+        },
+        {
+         "label": "(v)",
+         "md": "$S\\to ab, S\\to bS, S\\to a, S\\to b$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is PDA ? Design a PDA for the following language :"
+      },
+      {
+       "type": "math",
+       "tex": "L=\\{a^nb^{2n}:n>0\\}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Turing machine ? How many types of representation of Turing machine are there ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Turing machine for the language"
+      },
+      {
+       "type": "math",
+       "tex": "L=\\{wCw^R:w\\in(0+1)*\\}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by recursive and recursively enumerable language ? What are the properties of these languages ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "2701e5e6fe178c52499fb4b69aa637c284710cb1ac299e73cf87a28bebbe7815"
+ }
+}

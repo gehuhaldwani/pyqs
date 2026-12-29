@@ -1,0 +1,370 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/end/tec201_endsem_2024_jun.pdf",
+  "sha256": "7de55945e72b6513ce825200b4a0f9d7d321fb25632e0c6875f7f68d0df7c15c",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TEC-201",
+  "subject": "Basic Electronics Engineering",
+  "course": "B.Tech",
+  "semester": 2,
+  "title": "END Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10X2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following using laws of Boolean algebra:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$X+XY+X'Z$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(X+Y')(Y+Z')(X'+Z)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$A'B'C'+A'B'C+A'BC+AB'C'+AB'C+ABC$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following Boolean function using the K- map. Realize the simplified expressions using NAND gates only :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$f(A,B,C,D) = \\Sigma m(0,1,3,4,5,10,14)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$f(A,B,C,D) = \\pi M(0,4,5,7,8,12,13,15)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Perform $(49)_{10} - (38)_{10}$ using 1's complement."
+        },
+        {
+         "label": "(ii)",
+         "md": "Perform $(34)_8 - (17)_8$ using 2's complement."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10X2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Distinguish between insulators, semiconductors, and conductors on the basis of energy band theory. Explain mass action law for semiconductors."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In a P-type germanium, intrinsic carrier concentration $n_i = 2.1 \\times 10^{19}\\text{ m}^{-3}$,density of Aluminium is $6 \\times 10^{25}\\text{ atoms /m}^3$. The electron and hole mobility are 0.38 and 0.8 $\\text{m}^2\\text{ v}^{-1}\\text{ s}^{-1}$ respectively. What is its conductivity before and after addition of Aluminium atoms ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by the Barrier Potential of a P-N junction diode? Discuss the biasing of a P-N junction diode."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10X2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the circuit of a half wave rectifier and derive the expressions for average and r.m.s. values of load current for it."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In a center tapped full wave rectifier circuit having $2000\\ \\Omega$ load resistance and 10:1 transformer turn ratio, the primary is connected to 200 V, 50 Hz ac supply. Find (i) dc voltage across the load (ii) r.m.s value of load current (iii) rectification efficiency. Take forward resistance of both diodes equal to $12\\ \\Omega$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a neat circuit diagram of a Zener diode based voltage regulator. Explain how it stabilizes the load voltage?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10X2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the circuits and output characteristics of CB and CE configurations of BJT. Clearly highlight active, saturation, and cutoff regions on these characteristics."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by leakage currents $I_{\\text{CBO}}$ and $I_{\\text{CEO}}$ of BJT . Derive the following expression. Here symbols have their usual meanings."
+      },
+      {
+       "type": "math",
+       "tex": "I_C = \\beta I_B + (1 + \\beta) I_{CBO}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For the following circuit, derive the expression for stability factor (S) in terms of $R_B$, $R_C$, and current gain $\\beta$. Also plot the d.c. load line."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        420,
+        117,
+        895,
+        486
+       ],
+       "alt": "BJT collector-to-base bias circuit with two resistors and a DC supply",
+       "image": "tec201_endsem_2024_jun-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "10X2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define open loop gain and CMRR of an OP-AMP. Write the characteristics of an ideal OP-AMP."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the circuit of an integrator and derive the expression of output voltage for it."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For the following circuit, show that output voltage ,"
+      },
+      {
+       "type": "math",
+       "tex": "V_o = \\frac{R_2}{R_1}(V_1 - V_2)"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        210,
+        106,
+        536,
+        613
+       ],
+       "alt": "differential amplifier circuit with an op-amp and four resistors",
+       "image": "tec201_endsem_2024_jun-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "7e1247549c843d4db9557ea0f2bdf3590471752f455f427ceceed2507233a22c"
+ }
+}

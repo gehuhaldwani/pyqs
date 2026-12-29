@@ -1,0 +1,295 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer network 1/mid/tcs604_midsem_2024_mar.pdf",
+  "sha256": "7610c7ed82923cc4df7095078de1b53946dd27aac3b140a4c9099bc1614f7c2c",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-604",
+  "subject": "Computer Networks-I",
+  "course": "B. TECH. (CSE)",
+  "semester": 6,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly discuss the layering concept using TCP/IP stack."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working and significant difference between packet switching and circuit switching."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various types of packet delays in computer networks having $n$ number of routers between source to destination."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following figure and assume data travels through the links at the speed of light :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        386,
+        311,
+        627,
+        770
+       ],
+       "alt": "network diagram with four nodes and labelled links",
+       "image": "tcs604_midsem_2024_mar-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "Problem 1 : What is the transmission delay, if :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "A sends a 500-byte packet to B"
+        },
+        {
+         "label": "-",
+         "md": "B sends a 125-byte packet to D"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Problem 2 : What is the propagation delay between :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "A to B"
+        },
+        {
+         "label": "-",
+         "md": "B to D"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "If a packet travels from a source to a destination across a network with an average propagation speed of $2.5 × 10^8$ metres per second and a distance of 5000 kilometres, what is the propagation delay ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "A network link has a transmission rate of 10 Mbps. If the size of a packet is 1500 bytes, what is the transmission delay on this link ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "How peers’ architecture is different from client-server architecture ? Compare the performance for both architectures having $n$ number of active hosts for data frame of size $F$ bits in terms of delay."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Proxy Server"
+        },
+        {
+         "label": "(ii)",
+         "md": "Conditional GET"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the process of establishing a connection and transferring files using FTP accompanied by suitable diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the process of sending an e-mail, incorporating the SMTP protocol, accompanied by an illustrative diagram. Additionally, discuss the importance of POP3 and IMAP protocols in e-mail communication."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is DNS and what purpose does it serve in computer networks ? Explain the overall working of DNS with a neat diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "05de30e4735ad727b037444fbcf9d6a0a41d4aa915908e8e02b0559c943ca990"
+ }
+}

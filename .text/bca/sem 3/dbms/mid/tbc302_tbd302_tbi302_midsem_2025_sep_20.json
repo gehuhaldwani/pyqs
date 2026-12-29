@@ -1,0 +1,286 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/dbms/mid/tbc302_tbd302_tbi302_midsem_2025_sep_20.pdf",
+  "sha256": "cacedd2cd5df6f070ab30b67db6b269a7556f48fe152f1a6e4e4bea94785c643",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-302",
+  "subject": "Introduction to Database Management System",
+  "course": "BCA",
+  "semester": 3,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": 20,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain in detail the differences between a File System and a Database Management System (DBMS)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Data Independence? Discuss its types with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an ER model for a University Database."
+      },
+      {
+       "type": "text",
+       "md": "The university database should include entities such as Students, Courses, and Professors. Clearly define:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "The entities and their key attributes."
+        },
+        {
+         "label": "-",
+         "md": "The relationships among Students, Courses, and Professors."
+        },
+        {
+         "label": "-",
+         "md": "The constraints such as cardinality (one-to-one, one-to-many, or many-to-many)."
+        },
+        {
+         "label": "-",
+         "md": "Any additional entities (e.g., Departments, Enrollment, Grades) that enhance the model."
+        },
+        {
+         "label": "-",
+         "md": "Draw a well-labelled ER diagram representing the structure"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain mapping constraints in ER modeling. Give suitable examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define DBMS languages and list the commands associated with each type."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain any Five codd’s rule."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the important role of keys in database design and data integrity. Describe different types of keys in DBMS with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define integrity constraints in the relational data model and list their types with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following terms:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Schema and Instances"
+        },
+        {
+         "label": "-",
+         "md": "Generalization"
+        },
+        {
+         "label": "-",
+         "md": "Aggregation"
+        },
+        {
+         "label": "-",
+         "md": "Strong Entity and Weak Entity"
+        },
+        {
+         "label": "-",
+         "md": "Single Valued and Multi Valued attribute"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the role of a Database Administrator (DBA). Explain the major responsibilities of a DBA in database management."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "602547336733fae69e7897551feb02d8cdf0db1e7ecab5b71779e8bc46983c5f"
+ }
+}

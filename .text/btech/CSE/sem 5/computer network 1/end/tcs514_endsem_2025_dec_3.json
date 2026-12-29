@@ -1,0 +1,438 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer network 1/end/tcs514_endsem_2025_dec_3.pdf",
+  "sha256": "d4888be12d2cc95bf9001e34c61e45ea0a8f3900287bb6fc3ca2429c21b032c4",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-514",
+  "subject": "Computer Networks-1",
+  "course": "B.Tech CSE",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": 3,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Circuit switching and Packet switching with the help of diagrams. Give at least 5 differences among these. Also, explain types of packet switching in brief."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A packet of size 2,000 bytes is sent over three links with transmission rates of 5 Mbps, 10 Mbps, and 20 Mbps. Compute:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Transmission delay on each link"
+        },
+        {
+         "label": "ii.",
+         "md": "Total transmission delay"
+        },
+        {
+         "label": "iii.",
+         "md": "If propagation delay per link is 5 ms, calculate the end-to-end delay."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the layered architecture of the Internet protocol stack. Describe the functions of each layer and compare it with the OSI reference model. Also discuss why the TCP/IP model became more widely adopted than OSI."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe DNS Query resolving. State Iterative and Recursive DNS resolving mechanisms with the help of proper diagram and steps. Also state DNS caching concept in brief."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A non-persistent HTTP connection is used to download a web page that includes 1 base HTML file and 6 images. Assume:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Each object requires 1 RTT for request–response"
+        },
+        {
+         "label": "ii.",
+         "md": "TCP connection setup requires 1 RTT"
+        },
+        {
+         "label": "iii.",
+         "md": "Transmission time is negligible"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Calculate the total time required to download the entire page using:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Non-persistent HTTP without parallel connections"
+        },
+        {
+         "label": "ii.",
+         "md": "Persistent HTTP (without and with pipelining)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is P2P file distribution? In a BitTorrent P2P file distribution, a file of size 400 MB is shared among $N = 20$ peers."
+      },
+      {
+       "type": "text",
+       "md": "Given:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Each peer has an upload rate of 2 Mbps"
+        },
+        {
+         "label": "ii.",
+         "md": "The original server has an upload rate of 5 Mbps"
+        },
+        {
+         "label": "iii.",
+         "md": "Peers upload as soon as they receive pieces"
+        },
+        {
+         "label": "iv.",
+         "md": "BitTorrent distributes file pieces in parallel"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Using the P2P file distribution, Compute the minimum time required to distribute the file to all peers."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between connection-oriented and connectionless services in the Transport Layer. Discuss how these two approaches affect reliability, ordering, congestion control, and overhead."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Station A needs to send a message consisting of 9 data packets to station B using a sliding window (window size =3) and Go-Back-N error control strategy. All packets are ready and immediately available for transmission. If every 5th data packet that A transmits gets lost (but no ACKs from B ever get lost), then what is the number of packets that A will transmit for sending message to B."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe in detail the UDP segment structure. Explain the purpose of each field and discuss why UDP includes a checksum even though it is a connectionless protocol. Also state how checksum is used to handle errors."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the process of TCP Connection Establishment and termination using the three-way handshake and four-step connection teardown. Discuss sequence number and acknowledgement number values with the help of an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a Selective Repeat sliding window protocol that uses a frame size of 1KB to send data on a 1.5Mbps link with one-way latency of 50msec. To achieve a link utilization of 60%, find the minimum number of bits required to represent the sequence number field."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the TCP Congestion Control Mechanisms in detail:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Slow Start"
+        },
+        {
+         "label": "ii.",
+         "md": "Congestion Avoidance"
+        },
+        {
+         "label": "iii.",
+         "md": "Congestion Detect"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Describe how each stage modifies the congestion window and ensures network stability."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain IPv4 Header with the help of suitable diagram. State the significance of fields present in the IPv4 Header structure. Also, compare these to IPv6 Header in brief."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the IPv4 address 172.16.35.200/20, answer the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Find the network address of the subnet containing this host."
+        },
+        {
+         "label": "ii.",
+         "md": "Find the broadcast address for this subnet."
+        },
+        {
+         "label": "iii.",
+         "md": "Calculate the number of usable hosts in this /20 subnet."
+        },
+        {
+         "label": "iv.",
+         "md": "Determine the range of usable host addresses for this subnet."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Present the answers in dotted-decimal notation and show how you determine the asked values."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Answer the followings:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Discuss the limitations of Classful addressing and describe how CIDR overcomes these limitations."
+        },
+        {
+         "label": "ii.",
+         "md": "State the major steps involved in transitioning from IPv4 to IPv6"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "2260217a33ce4f9fb8cc841327f98c146676958ae898f0daf85ab4b691eaebf8"
+ }
+}

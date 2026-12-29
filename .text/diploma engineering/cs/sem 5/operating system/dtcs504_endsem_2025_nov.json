@@ -1,0 +1,391 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "diploma engineering/cs/sem 5/operating system/dtcs504_endsem_2025_nov.pdf",
+  "sha256": "e20bf46df2ec04c0ec2f7947aac0cd9e2f6607ea78b2a0450201e9fb829c73f2",
+  "pages": 2
+ },
+ "paper": {
+  "code": "DTCS-504",
+  "subject": "Operating System",
+  "course": "Diploma CS",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define an Operating System. Explain its main functions and objectives in managing computer resources."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Trace the development of Operating Systems from the first to the fourth generation of computers, emphasizing how hardware progress shaped OS design."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Multitasking and Multiprogramming. Explain key differences between them with suitable examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by system calls? Discuss the major types of system calls and explain their functions with relevant examples from common operating systems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Outline the steps involved in the booting process of an Operating System. Clarify the difference between cold and warm booting using suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare the Monolithic and Microkernel architectures of an Operating System. Highlight their structure, operation, advantages, and limitations with neat, labeled diagrams."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a process. Explain the various states of a process and describe the role of the Process Control Block (PCB) in process management with a neat diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are threads in an operating system? Discuss the advantages of multithreading and differentiate between user-level and kernel-level threads with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Inter-Process Communication (IPC) techniques and contrast direct and indirect communication methods."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following processes:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process ID",
+        "Arrival Time",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "3",
+         "1"
+        ],
+        [
+         "P2",
+         "1",
+         "4"
+        ],
+        [
+         "P3",
+         "4",
+         "2"
+        ],
+        [
+         "P4",
+         "0",
+         "6"
+        ],
+        [
+         "P5",
+         "2",
+         "3"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Using Shortest Job First (Non-Preemptive) scheduling, draw the Gantt chart and calculate the Completion Time (CT), Turnaround Time (TAT), and Waiting Time (WT) for each process. Also find the Average TAT and Average WT."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following processes:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process ID",
+        "Arrival Time",
+        "Burst Time",
+        "Priority"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "4",
+         "2"
+        ],
+        [
+         "P2",
+         "1",
+         "3",
+         "3"
+        ],
+        [
+         "P3",
+         "2",
+         "1",
+         "4"
+        ],
+        [
+         "P4",
+         "3",
+         "5",
+         "5"
+        ],
+        [
+         "P5",
+         "4",
+         "2",
+         "5"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Using Priority (Preemptive) Scheduling, draw the Gantt chart and calculate the Completion Time (CT), Turnaround Time (TAT), and Waiting Time (WT) for each process."
+      },
+      {
+       "type": "text",
+       "md": "Also, find the Average TAT and Average WT."
+      },
+      {
+       "type": "text",
+       "md": "(Higher number represents higher priority)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define deadlock in the context of operating systems. Describe the system model associated with deadlocks and discuss the essential conditions that must be satisfied for a deadlock to take place."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a file? Explain the main attributes of a file and list the basic operations that can be performed on files."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare Single-Level and Two-Level Directory Structures. Mention how they work, their benefits, and their limitations with neat, labeled diagrams."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the FIFO (First-In, First-Out) Page Replacement Algorithm? Explain its working using the reference string 5, 2, 3, 2, 7, 1, 3, 4, 5, 1 with 3 page frames, and demonstrate the page replacement process step-by-step."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "779577ea8c5cf4e0d43376a284136165f25f937b894a06464792558ae6541b4e"
+ }
+}

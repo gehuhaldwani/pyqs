@@ -1,0 +1,424 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/mid/OLD/tcs101_midsem_2019_sep.pdf",
+  "sha256": "bed610e461864977e87eb672bc8f91302b45738197ec7ba4165fdf31af5ecdaa",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamentals of Computers and Introduction to Programming",
+  "course": "B.Tech.",
+  "semester": 1,
+  "title": "Mid Semester Examination, September, 2019",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2019,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Question paper contains two sections.",
+  "Both sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Question Nos. 3, 4 and 5 each contains three sub-questions a, b & c. Attempt any two sub-questions from each of the questions."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1 x 5 = 5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A Computer uses __________ number system to store information."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "1 Petabyte = __________ Terabytes= __________ Gigabytes."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "ULSI technology is used in __________ generation of computers."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "‘C’ program execution begins from __________ ."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Keywords in C can be used as variable names. T/F"
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Fill in the blanks/True-False"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "3 x 5 = 15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "List important characteristics of an Algorithm. Write an algorithm to convert & display the temperature in degrees Centigrade by accepting the temperature in degrees Farenheit from the keyboard."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume a videographer is recording a video show for 20 hours. About how much data will be recorded in GB and TB? (Assume HD (1080p) video will use as much as 12MB per minute)"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to find factorial of a number accepted from the user. Check for valid number before computing the factorial."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the rules for declaring a valid identifier in C language?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the output of following code in 16 bit Machine:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nvoid main()\n{\n    int x,y = 5, z = 5;\n    printf(\"%d\", x=y);\n    printf(\"%d\", y==z);\n}"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nvoid main()\n{\n    int x = 11, y=2;\n    float z = x/y;\n    float f = (float) x/y;\n    printf(\"z = %f\", z);\n    printf(\"f = %f\", f);\n}"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a ‘C’ program to input three numbers and find the largest number using a ternary operator."
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five questions."
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5 x 2 = 10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain block diagram of a Computer System with a neat sketch."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain computer system memory hierarchy with neat diagram by considering the factors like cost, storage capacity, access time & performance."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain various symbols used in a flowchart. Draw a flowchart to find whether the number accepted from the keyboard is positive, negative or zero. Display appropriate message."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5 x 2 = 10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain fourth and fifth generation computers with examples."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm or flowchart to interchange the contents of the variables P and Q without using a third variable. Accept the two numbers through the keyboard. Also, write its corresponding C program."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to accept the marks of a student in three subjects (Maximum Marks 100). If student scores more than 40% then display “Pass” else display “Fails”."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "5 x 2 = 10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to compute the gross salary of an employee. (GS=BP +HRA+TA+DA)"
+      },
+      {
+       "type": "text",
+       "md": "Where GS: Gross Salary (to be computed by the user), BP (Basic Pay is entered by the user)"
+      },
+      {
+       "type": "text",
+       "md": "HRA=10% of BP"
+      },
+      {
+       "type": "text",
+       "md": "TA= 5% of BP"
+      },
+      {
+       "type": "text",
+       "md": "DA = 50% of BP"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "1+1+2+1=5",
+     "body": [
+      {
+       "type": "text",
+       "md": "What would be the output of the following programs:"
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "void main()\n{\nfloat a=15,b=8;\nint c;\nc=a%b;\nprintf(\"%d\", c);\n}"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{\nfloat x=9.8356;\nprintf(\"%.2f \\n\", x);\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{\nint p=10,q,s;\nq=p++;\ns=p+q;\nprintf(\"\\n%d%d\",q,s);\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iv)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "void main()\n{\nint x =-5, y=-8, z;\n\nz= !(x>y) && (y< -10 || x!=5)\nprintf(\"%d\",z)\n}"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on **any two** of the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Functions of Operating System"
+        },
+        {
+         "label": "ii.",
+         "md": "Types of Networks"
+        },
+        {
+         "label": "iii.",
+         "md": "Type Conversion in C"
+        },
+        {
+         "label": "iv.",
+         "md": "Life Cycle of a C program"
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [
+   "page 2 has a paper heading of its own, so this PDF may hold more than one paper"
+  ],
+  "digest": "7d3165eaaeaf8a5b410f7aaa3b506de00e3b5f69efdae76c75dbd2e1b44415e0"
+ }
+}

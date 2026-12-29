@@ -1,0 +1,253 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/engineering mathematics 2/end/OLD/tma201_endsem_2019_jan_28.pdf",
+  "sha256": "404439da690adbd1097c7908cf37cd4dd32e57d7fb29391d71e1899bf500e332",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TMA-201",
+  "subject": "Engineering Mathematics- II",
+  "course": "B.Tech – Ist year",
+  "semester": null,
+  "title": "End Semester Examination, 2019",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2019,
+  "month": "jan",
+  "day": 28,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice. All questions are compulsory",
+  "Each question carries four parts a,b,c and d. Attempt either parts a and b or attempt parts c and d of each question",
+  "Each part carries ten marks .Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $\\frac{d^2y}{dx^2}+2\\frac{dy}{dx}+2y=Cos2x$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Variation of parameters method to solve $\\frac{d^2y}{dx^2}+y=Sec(x)$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain general solution of the D.E $x^2y''+xy'-y=x^3e^x$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find Laplace transformation of the function $f(t)=\\begin{cases}1&1<t<2\\\\t^2&2<t<3\\end{cases}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Laplace transform of $f(t)=\\frac{1}{t}-\\frac{Cost}{t}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the Differential equation by using Laplace transformation"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^2y}{dx^2}+2\\frac{dy}{dx}+2y=5Sin\\,t,\\quad y(0)=y'(0)=0."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier series for the function $f(x)=x,-\\pi<x<\\pi$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier series of the function $f(x)=Sin(x),-\\pi<x<\\pi$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier series Cosine series of the function $f(x)=\\begin{cases}0,&0<x<\\pi/2\\\\1,&\\pi/2<x<\\pi\\end{cases}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the Orthogonality of Bessel’s function."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove Rodrigue’s formula"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove generating function of Bessel's polynomial."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve PDE by using separation of variable method"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{\\partial^2u}{\\partial x^2}-\\frac{\\partial u}{\\partial y}-2u=0,\\quad where\\ u(0,y)=0,\\frac{\\partial u}{\\partial x}(0,y)=1+e^{3y}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve PDE by using separation of variable method $\\frac{\\partial^2u}{\\partial x^2}-2\\frac{\\partial u}{\\partial x}+\\frac{\\partial u}{\\partial y}=0$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Solution of 1D wave equation by using separation of variable method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Terra did not: p1: Date 281119 time 1130 pm 70 4130pm"
+  ],
+  "digest": "16f99d5132c4eb88f3f5dd1c1e53d63f25173f89fdcc783f85bedfe09653b407"
+ }
+}

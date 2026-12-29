@@ -1,0 +1,339 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/computational thinking/end/tcs102_endsem_2025_dec.pdf",
+  "sha256": "f3c36199c04cf1f7ba2ba8d0b27ac78541e8dd9c259b2a5b1e233f411564ac10",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-102",
+  "subject": "Introduction to Python Programming",
+  "course": "B.Tech.",
+  "semester": 1,
+  "title": "End Term (Odd) Semester Examination December 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain different types of operating systems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various generations of computers mentioning the key technological changes and their impact on computing performance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast between system software and application software. Differentiate between compiler and interpreter with example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3",
+    "CO6",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Mention any 5 inbuilt functions of lists and strings each with their functionality and a python code."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe functions in python with the help of syntax. Explain positional arguments, variable length positional arguments, keyword arguments and variable length keyword arguments with example of each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a python module named python_util.py that contains the following functions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "find_min_max() that takes a numpy array as an input and returns minimum and maximum from the array."
+        },
+        {
+         "label": "ii.",
+         "md": "find_eigen() that takes a 2-D numpy array as an input and finds the eigen values and eigen vector."
+        },
+        {
+         "label": "iii.",
+         "md": "find_upper() that takes string as an input and return the count of spaces and digits."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Create a file demo.py to import the module and call its functions."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss indexing, negative indexing, slicing in terms of tuples. Illustrate with the help of code how an element can be added in a tuple. Compare and contrast between dictionary and a set in python."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Mention various file opening modes for writing into a file along with a code snippet. Show how read(), readline() and readlines() functions differ in reading data from a file."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a python program to read a text file input.txt and perform the following with the help of regular expressions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Find the count of uppercase letters."
+        },
+        {
+         "label": "ii.",
+         "md": "Find the words starting with vowels."
+        },
+        {
+         "label": "iii.",
+         "md": "Check if the string starts with the word Python or not."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "The output of each part should be written to a file output.txt."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain and analyze polymorphism in object oriented programming. Compare function overloading and function overriding with the help of an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Build a python class named Person with attributes age and name and a function display details. Build another classes Student and Teacher that inherits Person class. Student should have roll_number and marks, Teacher should have subject and salary and a function display details in each class to demonstration inheritance, encapsulation (private marks or salary), and function overriding by calling a display_details()."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate different types of inheritance supported by python with the help of a real life example and implement a python code for each."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5",
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate why the cleaning of data is necessary? Mention different ways how a data can be cleaned."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate and analyze numpy array and a python list in terms of storage, performance, homogenous/non-homogenous. List atleast 3 statistical functions and 3 algebraic functions present in numpy with the help of a syntax."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "You are given a 2 dataframes stud_per_record that contains stud_id, name, age, city and stud_acad_records that contain stud_id, sem, cgpa. You are analyzing the records of the students and thus need to perform the following operations:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Merge the two dataframes with inner join."
+        },
+        {
+         "label": "ii.",
+         "md": "Show the statistical information (mean, count, 1 quantile, 2 quantile, etc.) of the merged dataframe."
+        },
+        {
+         "label": "iii.",
+         "md": "Find the average cgpa of students grouped by sem."
+        },
+        {
+         "label": "iv.",
+         "md": "Show a scatter plot between sem and cgpa."
+        },
+        {
+         "label": "v.",
+         "md": "Filter the records of all the students with age more than 20 or sem less than 3."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "cdabf298077362a2de3ad7ee9c491669aaccddc95bd833d0858a9bee955863d1"
+ }
+}

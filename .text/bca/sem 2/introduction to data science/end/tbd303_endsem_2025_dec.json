@@ -1,0 +1,399 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/introduction to data science/end/tbd303_endsem_2025_dec.pdf",
+  "sha256": "650fb9c9d800162e7aea7d4c6783e7acd04a11dd2c17b81c57be657b7cce496f",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBD-303",
+  "subject": "Introduction to Data Science",
+  "course": "BCA",
+  "semester": null,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "List and explain 5 applications of data science in real world."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the concept of Hadoop and its components."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various security related issues associated with data. Explain the various facets of Data science."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate the role of Exploratory Data Analysis (EDA) in the Data Science Process. Mention 5 techniques used in EDA."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the need of cleaning the data. Discuss various techniques used for cleaning a data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the steps involved in retrieving, cleaning, and integrating data in a data science project."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "You are working as a data scientist and got a project to analyse the data of a school. You are given marks of 10 students: 50, 60, 70, 65, 95, 80, 85, 65, 50, 55."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Compute mean, median, mode of the given data."
+        },
+        {
+         "label": "ii.",
+         "md": "Show how these stats can help to identify week students."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Describe how Z-Score is used for detecting the outliers?"
+        },
+        {
+         "label": "ii.",
+         "md": "A logistics company tracks delivery times and finds they follow a normal distribution, with Mean delivery time = 48 minutes, Standard deviation = 6 minutes. Calculate the Z-score for a delivery completed in 60 minutes. Show the scenario graphically using appropriate curve."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Compare and contrast the following types of t-tests with suitable examples of when each should be applied:\nI.One-sample t-test"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "II. Independent two-sample t-test"
+      },
+      {
+       "type": "text",
+       "md": "III. Paired t-test"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "ii.",
+         "md": "Differentiate between the chi-square test for independence and the chi-square goodness-of-fit test with appropriate real-life examples."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A data scientist must create a dashboard summarizing customer purchasing behavior."
+      },
+      {
+       "type": "text",
+       "md": "The dataset contains numerical variables (age, spending score), categorical variables (gender, region), and time-based sales data."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Analyze the difference between exploratory and explanatory visualizations in this context."
+        },
+        {
+         "label": "ii.",
+         "md": "Analyze which visualization techniques (line chart, bar chart, scatter plot, heatmap, box plot, pie chart) are most appropriate for each variable type."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A retail company wants to analyze correlations between variables like price, discount, sales quantity, and customer rating."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Analyze and recommend whether a **heatmap**, **pair plot**, or **scatter plot matrix** is more suitable and explain why mentioning the advantage and disadvantage of each."
+        },
+        {
+         "label": "ii.",
+         "md": "Explain how a correlation matrix can be misleading and how visualization resolves these issues."
+        },
+        {
+         "label": "iii.",
+         "md": "Plot a boxplot and show how boxplot is used for detecting outliers."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the following with diagram and use case of each in real lifer scenario:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "BoxPlot"
+        },
+        {
+         "label": "ii.",
+         "md": "Pie Chart"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "iii.Donut Chart"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "iv.",
+         "md": "Pair Plot"
+        },
+        {
+         "label": "v.",
+         "md": "Radar Chart"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5",
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between supervised and unsupervised learning with the help of an algorithm of each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a dataset containing points: $(2,3)$, $(1,2)$, $(2,4)$, $(7,8)$, $(9,10)$ with labels as 1, 1, 0, 0, 1. A new point $(4,6)$ is obtained. Apply kNN to find the label of a new point with $\\text{k} = 3$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A machine learning model is used to detect whether an email is *spam* or *not spam*. After testing the model on 200 emails, the following results were obtained: True Positives (TP) = 48, True Negatives (TN) = 120, False Positives (FP) = 12, False Negatives (FN) = 20. Calculate the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Accuracy"
+        },
+        {
+         "label": "ii.",
+         "md": "Precision"
+        },
+        {
+         "label": "iii.",
+         "md": "Recall"
+        },
+        {
+         "label": "iv.",
+         "md": "F1-Score"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "d9daab92a72eb784c87e9ebb2ebee85a7f31c3db1e5b84634ea8f89c860451d8"
+ }
+}

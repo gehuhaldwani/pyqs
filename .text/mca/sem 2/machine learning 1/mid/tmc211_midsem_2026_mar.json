@@ -1,0 +1,290 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/machine learning 1/mid/tmc211_midsem_2026_mar.pdf",
+  "sha256": "d70c55eba4f494cae7007dbeedd3ac4af26ce511def6bdb530e3b3eebdb1cfeb",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-211",
+  "subject": "Machine Learning-1",
+  "course": "MCA",
+  "semester": 2,
+  "title": "Term Evaluation Theory (Even) Semester Regular Examination February 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the followings."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Entropy ii) information gain iii) Classification iv) Machine V) Accuracy of a model"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Distinguish between supervised learning and Reinforcement learning. Illustrate with an example. Discuss any four examples of machine learning applications."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give - ID3 algorithm for construction of decision tree."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create Confusion matrix and find out Accuracy, Precision and F-1 Score for prediction machine learning model."
+      },
+      {
+       "type": "table",
+       "head": [
+        "ACTUAL",
+        "Y",
+        "Y",
+        "N",
+        "Y",
+        "N",
+        "Y",
+        "Y",
+        "N",
+        "Y",
+        "Y"
+       ],
+       "rows": [
+        [
+         "PREDICTED",
+         "Y",
+         "Y",
+         "Y",
+         "N",
+         "N",
+         "Y",
+         "N",
+         "N",
+         "Y",
+         "N"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use k-NN classifier to classify the data point $u$ $(4,5)$ given in figure, give two characteristic of Knn classifier."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        720,
+        82,
+        908,
+        924
+       ],
+       "alt": "hand-drawn plot of labelled data points in two classes",
+       "image": "tmc211_midsem_2026_mar-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on any one in brief"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Numerical python (NumPy)"
+        },
+        {
+         "label": "ii)",
+         "md": "Logistic Regression"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is cross validation? Explain the various methods to perform cross validation"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is List and tuple in Python? How the slicing, addition and deletion operation performed on list explain with example?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Kernel trick in SVM with help of an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Fit a line this data (linear regression) and find value of $y$ for $x=11$."
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        ": 1",
+        "2",
+        "4",
+        "6",
+        "8",
+        ""
+       ],
+       "rows": [
+        [
+         "$y$",
+         ": 3",
+         "4",
+         "7",
+         "4",
+         "10",
+         ""
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "4e5fb7dd71471ec6e5ef18cff63cf636a6274933ad6f4f7b7f169a2bf5e9feff"
+ }
+}

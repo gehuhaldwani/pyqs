@@ -1,0 +1,248 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 5/analog and digital communication/tec501_midsem_2025_sep.pdf",
+  "sha256": "acbb011a343a20fd1da38e03f50da27ddb6270ecdb2c71158fa34924b61fd470",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TEC-501",
+  "subject": "Analog and Digital Communication",
+  "course": "Btech (ECE)",
+  "semester": null,
+  "title": "Mid Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the block diagram of communication system and explain the function of each block."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define modulation. Explain the need of modulation in communication system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define frequency modulation. Derive an expression for a single tone frequency modulated wave."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "An angle modulated signal is described by:"
+      },
+      {
+       "type": "math",
+       "tex": "S(t) = 5\\cos[2\\pi 10^6t + 200\\sin(10^3\\pi t)]."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": ". Considering $S(t)$ as a PM signal with $k_p = 100$ rad/volt, find the modulating signal $m(t)$."
+        },
+        {
+         "label": "(ii)",
+         "md": ". Considering $S(t)$ as an FM signal with $k_f = 10^5$ Hz/volt, find the modulating signal $m(t)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the method of generation of SSB-SC signal."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "An AM broadcast radio transfer radiates 10 K watts of power if modulation percentage is 60. Calculate how much of this is the carrier power."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss simple slope detector method of FM demodulation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A single-tone FM is represented by the voltage equation as:"
+      },
+      {
+       "type": "math",
+       "tex": "V(t)=12\\cos(6\\times10^8t+5\\sin 1250t)"
+      },
+      {
+       "type": "text",
+       "md": "Determine the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Carrier Frequency"
+        },
+        {
+         "label": "ii.",
+         "md": "Modulation Frequency"
+        },
+        {
+         "label": "iii.",
+         "md": "Modulation Index"
+        },
+        {
+         "label": "iv.",
+         "md": "What power will FM wave dissipate in 10-ohm resistors."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive an expression for the frequency spectrum and bandwidth of an amplitude modulated signal."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of Pre-Emphasis and De-Emphasis in FM systems."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "b0dc3e13e13ceeb8b7f996bf013b970d83ef4059b3f8a605b2966d5f4f449fc7"
+ }
+}

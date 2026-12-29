@@ -1,0 +1,592 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/operating systems/end/tcs502_endsem_2022.pdf",
+  "sha256": "6a51cea34d37902f5dd59499adcb873f0bc44f2b1498d8210c7d0f2aa18d552c",
+  "pages": 12
+ },
+ "paper": {
+  "code": "TCS-502",
+  "subject": "Operating System",
+  "course": "B. TECH. (CS/IT)",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, 2021-22",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) & (c) in each main question.",
+  "Total marks in each main questions are **twenty**.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What are the differences between Batch processing system and Real time processing system ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What are the inconveniences that a user can face while interacting with a computer system, which is without an operating system ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the purpose of command interpreter ? Why is it usually separate from the kernel ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What do chmod, chown and chgrp commands do ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What are the things which are not shared by each thread inside a process ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Suppose a web server is running a process of 10 MB which listens to each incoming client requests and then creates a separate threads to service each client requests. Each thread takes 100 KB memory space. Consider web server has a total 1 GB of main memory and server memory stores only user processes, threads."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Find the number of maximum client connections supported by this server."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is critical section problem and what are the requirements that need to be satisfied by any solution to critical section problem ? Give a solution to a 2-process critical section problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A uni-processor computer system has three processes, which alternate 20 ms CPU bursts with 80 ms I/O bursts. All the processes were created at nearly the same time. The I/O of all the processes can proceed in parallel. What will be the CPU utilization (over a long period of time) using FCFS and Round Robin (time quantum 10 ms) for this system ? Show all calculations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Given a system using SJF algorithm for short-term scheduling and exponential averaging with $\\alpha = 0.7$, what would be the next expected burst time for a process with burst times of 5, 9, 3 and 5 and an initial value for T1 of 20 ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Consider a preemptive priority scheduling algorithm based on dynamically changing priorities. Larger priority numbers imply higher priority. When a process is waiting for the CPU (in the ready queue, but not running), its priority changes at a rate of $\\propto$ ; when it is running, its priority changes at a rate $\\beta$. All processes are given a priority of 0 when they enter the ready queue. The parameters $\\propto$ and $\\beta$ can be set to give many different scheduling algorithms."
+        },
+        {
+         "label": "(i)",
+         "md": "What is the algorithm that results from $\\beta > \\alpha > 0$ ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What is the algorithm that results from $\\alpha < \\beta < 0$?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "3",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Answer the following questions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "List the two differences between the two mechanisms/models of Inter-process communication in tabular form."
+        },
+        {
+         "label": "(ii)",
+         "md": "Name a technique which is used to implement virtual memory concept. What is the motivation behind using that technique ?"
+        },
+        {
+         "label": "(iii)",
+         "md": "Consider a system having below segmentation memory management technique implemented. The virtual address is divided as follows :"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Segment Number (8 bits)",
+        "Offset (12 bits)"
+       ],
+       "rows": []
+      },
+      {
+       "type": "text",
+       "md": "Then what can be the maximum size of process in this system ?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(iv)",
+         "md": "Why are page sizes always in powers of 2 ?"
+        },
+        {
+         "label": "(v)",
+         "md": "What do you mean by thrashing ? List the one solution for it."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following snapshot of a system. A, B , C, D are different types of resources :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Max: A",
+        "Max: B",
+        "Max: C",
+        "Max: D",
+        "Allocation: A",
+        "Allocation: B",
+        "Allocation: C",
+        "Allocation: D"
+       ],
+       "rows": [
+        [
+         "P0",
+         "0",
+         "0",
+         "1",
+         "2",
+         "0",
+         "0",
+         "1",
+         "2"
+        ],
+        [
+         "P1",
+         "1",
+         "7",
+         "5",
+         "0",
+         "1",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "P2",
+         "2",
+         "3",
+         "5",
+         "6",
+         "1",
+         "3",
+         "5",
+         "4"
+        ],
+        [
+         "P3",
+         "0",
+         "6",
+         "5",
+         "2",
+         "0",
+         "6",
+         "3",
+         "2"
+        ],
+        [
+         "P4",
+         "0",
+         "6",
+         "5",
+         "6",
+         "0",
+         "0",
+         "1",
+         "4"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Available : 1, 5, 2, 0"
+      },
+      {
+       "type": "text",
+       "md": "Answer the following questions using the Banker’s algorithm :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Is the system in a safe state ? If yes, then find any one safe sequence showing all calculations. If not, then state the proper reason."
+        },
+        {
+         "label": "(ii)",
+         "md": "If a request from process P1 arrives for (0, 4, 2, 0), can the request be granted immediately ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Consider a single level paging scheme. The virtual address space is 4 GB and page size is 128 KB. What is the maximum page table entry size possible such that the entire page table fits well in one page ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Consider a main memory with five page frames and the following sequence of page references :\n3, 8, 2, 3, 9, 1, 6, 3, 8, 9, 3, 6, 2, 1, 3."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Using Least Recently (LRU) page replacement policy, find the number of page faults and number of page hits."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "4",
+   "page": 7,
+   "parts": [
+    {
+     "no": "a",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Name any four techniques used for managing the free space of secondary storage blocks ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Name the four different types of directory structures w.r.t. secondary storage."
+        },
+        {
+         "label": "(iii)",
+         "md": "Find the number of hard disk blocks needed to store a 100 KB file, if each hard disk block size is 16 KB."
+        },
+        {
+         "label": "(iv)",
+         "md": "Define cylinder, track and sector in context of disk."
+        },
+        {
+         "label": "(v)",
+         "md": "What is shell and shell script w.r.t. operating system ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 8,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that the disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 53. The queue of pending request, in FIFO order is : 98, 183, 37, 122, 14, 124, 14, 124, 65, 67. Starting from the current head position, what is the total distance (in cylinder) that the disk arm moves to satisfy the entire pending request for each of the following disk scheduling algorithms ?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "FCFS"
+        },
+        {
+         "label": "(ii)",
+         "md": "SSTF"
+        },
+        {
+         "label": "(iii)",
+         "md": "SCAN"
+        },
+        {
+         "label": "(iv)",
+         "md": "C-SCAN"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 9,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a 500 GB hard disk having 32 KB block sizes. The size of the block pointer is 2 bytes. File allocation table (FAT) based file system is used to keep track of allocated blocks on hard disk. Then :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What will be the total no. of entries in the FAT ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the size of the file allocation table (FAT) in Megabytes (MB)."
+        },
+        {
+         "label": "(iii)",
+         "md": "How many HDD blocks are needed to store FAT ?"
+        },
+        {
+         "label": "(iv)",
+         "md": "How much percentage of HDD is used to store FAT ?"
+        },
+        {
+         "label": "(v)",
+         "md": "Find the maximum size of a file that can be stored on this disk as per above FAT."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "5",
+   "page": 10,
+   "parts": [
+    {
+     "no": "a",
+     "page": 10,
+     "co": [
+      "CO3",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is translation lookaside buffer ? What is stored inside it ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What is page fault ? What actions are taken after page fault ?"
+        },
+        {
+         "label": "(iii)",
+         "md": "On what factors does the allocation of minimum and maximum number of page frames to a process in a system depend ?"
+        },
+        {
+         "label": "(iv)",
+         "md": "Draw a mechanism for enforcing memory protection in order to prevent a program from modifying the memory associated with other programs."
+        },
+        {
+         "label": "(v)",
+         "md": "Consider a computer system with 40-bit virtual addressing and page size of 16 KB. If the computer system has a one-level page table per process and each page table entry requires 48 bits, then find the size of the per-process page table in megabytes (MB)."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 11,
+     "co": [
+      "CO3",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a demand-paging system with a paging disk that has an average access and transfer time of 20 ms. Addresses are translated through a page table in main memory, with an access time of 1 $\\mu$ per memory access. Thus, each memory reference through the page table takes two accesses. To improve this time, we have added an associative memory that reduces access time to one memory reference, if the page-table entry is in the associative memory. Assume that 80% of the time the data or instructions are found in the associative memory, 10% of the remaining time, data or instruction access cause page faults and for the rest of the time; it is found in main memory. What is the effective memory access time ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 12,
+     "co": [
+      "CO3",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write a shell script to enter 2 strings from the user. Print whether the entered strings are the same or not. Also check whether the length of each string is equal to zero or not and print appropriate messages."
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain in brief five different types of shell environment variables."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "ae4b0dc814c75d8e74a35d84386d3d5268205dcacddeefaaedf12067665eb87f"
+ }
+}

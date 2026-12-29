@@ -1,0 +1,304 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/dbms/mid/tbc302_tbi302_tbs303_midsem_2023_oct.pdf",
+  "sha256": "d77245ea8eb0cf57372e20f16ebc82c8b8bff89ade5a68725c7e3b7cbf914bf4",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TBC-302/TBI-302/TBS-303",
+  "subject": "Database Management System",
+  "course": "B. C. A./B. SC. (IT)/B. SC. (H) (CS)",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Database and Database Management System. Describe the advantages and disadvantages of using of DBMS."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different types of database end users ? Describe the responsibilities of the DBA and the database designer."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Logical database design and Physical database design."
+        },
+        {
+         "label": "(ii)",
+         "md": "Flat file system and DBMS"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the three level architecture/components of DBMS. Explain how it is useful for achieving data independence."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Why do we use E-R model while designing a database ? What are the various components used to draw an E-R diagram ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that you are designing a schema to record information about reality shows on TV. Tour database needs to record the following information :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "For each reality show, its name, genre, basic_info and participants name. Any reality show has at least two or more participants."
+        },
+        {
+         "label": "(ii)",
+         "md": "For each producer, the company name, company country. A show is produced by exactly one producer. And one producer produce sexactly one show."
+        },
+        {
+         "label": "(iii)",
+         "md": "For each television, its name, start year, head office. A television may broadcasts multiple shows. Each show is broadcast by exactly one television."
+        },
+        {
+         "label": "(iv)",
+         "md": "For each user, his/her username, password, and age. A user may rate multiple shows, and a show may be rated by multiple users. Each rating has a score of 0 to 10."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Draw an entity relationship diagram for this database."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Enlist various types of database constraints. Also differentiate between entity intigrity and referential integrity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between DBMS and RDBMS. List and explain different types of keys."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is relation algebra ? What are the different operators used in relation algebra ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following relational database schema consisting of the four relation schemas :"
+      },
+      {
+       "type": "text",
+       "md": "passenger (pid, pname, pgender, pcity)"
+      },
+      {
+       "type": "text",
+       "md": "agency (aid, aname, acity)"
+      },
+      {
+       "type": "text",
+       "md": "flight (fid, fdate, time, src, dest)"
+      },
+      {
+       "type": "text",
+       "md": "booking (pid, aid, fid, fdate)"
+      },
+      {
+       "type": "text",
+       "md": "Answer the following questions using relational algebra queries :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Get the complete details of all flights to New Delhi."
+        },
+        {
+         "label": "(ii)",
+         "md": "Get the details about all flights from Chennai to New Delhi."
+        },
+        {
+         "label": "(iii)",
+         "md": "Find only the flight numbers for passenger with pid 123 for flights to Chennai before 06/11/2023"
+        },
+        {
+         "label": "(iv)",
+         "md": "Find the passenger names for passengers who have bookings on at least one flight."
+        },
+        {
+         "label": "(v)",
+         "md": "Find the passenger names for those who do not have any bookings in any flights."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "841cefd6efcc6dc264d626da27da46eebdc703d7637b3491002f96d03910e313"
+ }
+}

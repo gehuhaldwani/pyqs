@@ -1,0 +1,336 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/java programming/end/tcs408_endsem_2025_jun_6.pdf",
+  "sha256": "bf3a221addc72468787ee7e32f0891cd5c43b78c0b3118140295312b715e79f3",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-408",
+  "subject": "Programming in Java",
+  "course": "B.Tech",
+  "semester": 4,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": 6,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a java program to run multiple threads simultaneously by using Runnable interface.?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Java package and how is it used? What are the advantages of Packages in Java?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the internal architecture of JVM and explain different JVM memory areas."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the use of user defined Custom exceptions in java. With the help of a real case Scenario create your own Custom Exception and implement it using a java code."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a Java program to create a class Called Strdemo with following members:"
+      },
+      {
+       "type": "text",
+       "md": "Data Members"
+      },
+      {
+       "type": "text",
+       "md": "String str1"
+      },
+      {
+       "type": "text",
+       "md": "String str2"
+      },
+      {
+       "type": "text",
+       "md": "Method Members"
+      },
+      {
+       "type": "text",
+       "md": "Constructor to initialize value of str1 and str2"
+      },
+      {
+       "type": "text",
+       "md": "void countvowel() method will count number of vowels in both string"
+      },
+      {
+       "type": "text",
+       "md": "void countchar() method will count number of uppercase letters in both string"
+      },
+      {
+       "type": "text",
+       "md": "In main method create object of class Strdemo and perform the above task"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a java program to accept and print the student details during runtime. The details will include name, rollno and course. The program should raise an exception if user inputs incorrect data. The entered value should meet the following conditions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "First letter of student name should be in uppercase."
+        },
+        {
+         "label": "(ii)",
+         "md": "Student rollno should be an integer between 100 and 200."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "If the above conditions are not met then the application should raise an exception and execute."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain different states in the lifecycle of a Thread with the help of a proper example? What is the use of wait() and notify() method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "How inter thread communication is established in Java?With the help of a proper java code explain Producer consumer problem in multithreading."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "How multiple inheritance is incorporated in java?Explain with the help of a proper java code also explain the use of default method in java."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss various access modifiers in java? How access modifiers affect the visibility of a member in different access locations? Comment with suitable java code in support of your answer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the use of Listeners in Java?Explain any two types of listeners with the help of proper java code."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a GUI program using Swing,to develop an application that receives a string in one text field, and count number of vowels in a string and returns it in another text field, when the button named “CountVowel” is clicked.When the button named “Reset” is clicked it will reset the value of textfield one and Textfield two .When the button named “Exit” is clicked it will close the application."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        567,
+        78,
+        809,
+        599
+       ],
+       "alt": "example graphical user interface",
+       "image": "tcs408_endsem_2025_jun_6-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5",
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a JDBC program to first check for a duplicate RollNo in a database with table Stud (Name, Age, RollNo, Marks, Sem), and then insert a new record if it doesn’t already exist."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a java program that demonstrates writing to a file and reading from a file using different java filestreams."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the need of collection framework in java?Implement List,iterator,Set,ArrayList with the help of java program"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "75893daa0301c8a649eaa2d9fd2af28bd1f4d267c7b4426bf8fc17233bee4d1f"
+ }
+}

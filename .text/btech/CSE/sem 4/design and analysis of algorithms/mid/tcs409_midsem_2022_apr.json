@@ -1,0 +1,361 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/design and analysis of algorithms/mid/tcs409_midsem_2022_apr.pdf",
+  "sha256": "13122d46d88e42b655368cf26d9531878605f9243b2ef7d8cca4d12a172f35af",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-409",
+  "subject": "Design and Analysis of Algorithms",
+  "course": "B. TECH. (CS)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, April/May, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "5 + 5 = 10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following three asymptotic notations : $O, \\theta, \\Omega$. Also prove or disprove the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Is $2^{2n} = O(2^n)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Is $(\\log n)^{10} = \\Omega(n)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "2 × 5 = 10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following questions as asked :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Algorithms A and B spend exactly $T_A(n) = c_A n \\log_2 n$ and $T_B(n) = c_B n^2$ microseconds, respectively, for a problem of size $n$. Find the best algorithm out of A and B (with proper calculations) for processing $n = 2^{20}$ data items if algorithm A spends 10 microseconds to process 1024 items and algorithm B spends only 1 microsecond to process 1024 items."
+        },
+        {
+         "label": "(ii)",
+         "md": "Order the following expressions by their asymptotic growth (fastest to slowest) :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "2^{\\log_{10} n}, n^{\\log_2 10}, n^3, n^{7/2}, 2^{2^n}, 4^n, 5.1^n"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the recursive psedudocode for Binary search along with the proper explanation of its time and space complexities. Mention what can be the place of the overflow situation in binary search algorithm/pseudocode and how to resolve it."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the recursive pseudocode for finding the sum of the Fibonacci series up to $n$ terms along with the proper explanation of its time and space complexities. Mention what is the exact time complexity of printing the Fibonacci series in terms of $\\theta$ (theta notation). 10 Marks (CO1)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "2 × 5 = 10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve each of the below recurrence relations :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$T(n) = T(n/3) + T(n/6) + T(n/9) + n$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$T(n) = 2T(\\sqrt{n}) + \\log_2 n$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "5 × 2 = 10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following Pseudocode :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "foo (a [0, ....n -1]\n{\n    while (n > 1)\n    {\n        i = 0, j = n -1;\n        while (i < j)\n        {\n            a [i] = a [i] + a [j];\n            i++, j--;\n        }"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "        n = (n + 1)/2;\n    }\n}"
+      },
+      {
+       "type": "text",
+       "md": "Answer the following questions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Calculate the time complexity of foo() ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Run the above algorithm for the following instance of input and show the final contents in the array, a[] :\n$a[] = \\{2, 1, 9, 6, 3, 11, 9, 5, 4\\};$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is sorting ? Explain stable and unstable sorting with the help of a suitable example."
+      },
+      {
+       "type": "text",
+       "md": "Write a pseudo-code for 2 way merge-sort and run it on the following list of elements :"
+      },
+      {
+       "type": "text",
+       "md": "$\\{29, 12, 55, 17, 28, 35, 27, 48, 33, 52, 45, 14\\}$"
+      },
+      {
+       "type": "text",
+       "md": "Explain the space and time complexities in the best case and worst case for 2 way merge sort."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given two sorted lists of values list 1 and list 2, we would like to find the list of common elements, and this final list should also be sorted."
+      },
+      {
+       "type": "text",
+       "md": "For example list 1 = [2, 2, 3, 7] and list 2 = [2, 3, 3, 3, 5, 7], the list of common elements is [2, 3, 7]."
+      },
+      {
+       "type": "text",
+       "md": "Write an algorithm/pseudocode for the above problem. Also find the time and space complexity of your proposed solution in terms of $m$ and $n$, where $m$ = size of list 1, $n$ = size of list 2."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "printedMarks": "5 × 2 = 10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Answer the following questions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What can be the possible input type/s on which the running time complexity of Quicksort becomes $O(n^2)$ ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Can we reduce the number of comparisons in insertion sort, which are normally done using linear search to find the proper position of an element ? If Yes/No, give a proper explanation for you answer."
+        },
+        {
+         "label": "(iii)",
+         "md": "Give an example of a situation where bubble sort is faster than Quicksort."
+        },
+        {
+         "label": "(iv)",
+         "md": "Explain why the counting sort algorithm is (or isn’t) in-place."
+        },
+        {
+         "label": "(v)",
+         "md": "What are Online Sorting and Offline sorting ? Give one example of each."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "printedMarks": "5 × 2 = 10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Answer the following questions as asked :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Prove that the creation of a binary max-heap takes $\\theta(n)$ time with an array on $n$ elements."
+        },
+        {
+         "label": "(ii)",
+         "md": "Show with the help of pseudocode/algorithm that extracting a maximum element from a max heap takes $\\theta(\\log n)$ time."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "0245ef0cb80d4b45ea6950427338663c4d618138bf90327c18cba9d315f4dbdd"
+ }
+}

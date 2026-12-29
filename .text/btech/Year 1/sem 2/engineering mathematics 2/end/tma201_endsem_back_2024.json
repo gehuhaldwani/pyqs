@@ -1,0 +1,283 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/engineering mathematics 2/end/tma201_endsem_back_2024.pdf",
+  "sha256": "a66b8bc6eed61e3721c27501f3cda8fe14f01482bae555e6f2077224db855c37",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TMA-201",
+  "subject": "Engineering Mathematics II",
+  "course": "B.Tech",
+  "semester": 2,
+  "title": "End Semester (Back Paper) Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2024,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub part carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve: $(x^2+y^2)dx+2xy\\,dy=0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve: $(D^2-2D+1)y=x\\sin x$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve by the method of variation of parameters: $\\frac{d^2y}{dx^2}+y=\\cos ec\\,x$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $L[t^2e^{2t}\\sin t]$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using convolution theorem prove that"
+      },
+      {
+       "type": "math",
+       "tex": "L^{-1}\\left\\{\\frac{s^2}{(s^2+a^2)(s^2+b^2)}\\right\\}=\\frac{a\\sin at-b\\sin bt}{a^2-b^2}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the differential equation using Laplace transform method."
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^2x}{dt^2}+9x=\\cos 2t,\\quad x(0)=1,\\quad x\\left(\\frac{\\pi}{2}\\right)=-1"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Expand the function $f(x)=x\\sin x$, as a Fourier series in the interval $-\\pi\\leq x\\leq\\pi$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier series expansion of the periodic function of period $2\\pi$."
+      },
+      {
+       "type": "math",
+       "tex": "f(x)=e^x,\\quad 0<x<2\\pi"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the Fourier series expansion of $f(x)=\\begin{cases}x,&0<x<\\pi\\\\-x,&-\\pi<x<0\\end{cases}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $\\frac{\\partial^2z}{\\partial x^2}-3\\frac{\\partial^2z}{\\partial x\\partial y}+2\\frac{\\partial^2z}{\\partial y^2}=e^{2x-y}+e^{x+y}+\\cos(x+2y)$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $\\frac{\\partial u}{\\partial x}=2\\frac{\\partial u}{\\partial t}+u$ ; $u(x,0)=6e^{-3x}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the temperature in a bar of length 2 whose ends kept at zero and lateral surface insulated if initial temperature is $\\sin\\frac{\\pi x}{2}+3\\sin\\frac{5\\pi x}{2}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that: $\\int_{-1}^{1}P_m(x)P_n(x)dx=0$, if $m\\ne n$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that: $xJ_n'(x)=nJ_n(x)-xJ_{n+1}(x)$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that: $(2n+1)xP_n=(n+1)P_{n+1}+nP_{n-1}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Terra did not: p1: Name o"
+  ],
+  "digest": "881ae8faa024c77e534ccb4c4143aab7c06c3a6e7379f2efe184e50a16baba84"
+ }
+}

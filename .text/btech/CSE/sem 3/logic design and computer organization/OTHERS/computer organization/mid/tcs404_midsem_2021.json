@@ -1,0 +1,333 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/OTHERS/computer organization/mid/tcs404_midsem_2021.pdf",
+  "sha256": "bf7ff184ee762d8ddbb45f673a582679af248a64d5506008fc96371892e29dbf",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-404",
+  "subject": "Computer Organization",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, 2021",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2021,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any *one* of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Draw and explain basic structure of CPU."
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain The Evolution of the Intel x86 Architecture."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What do you mean by Moore's Law ? Explain the types of computer. Explain with diagram where needed."
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain Von Neumann and Non Von Neumann Model in detail."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Multiply (+8) and (-5) using Booth's Algorithm."
+        },
+        {
+         "label": "(ii)",
+         "md": "What do you understand by Error detection and find the fixed point representation of"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "(10000000010101110100000000110)_2"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Considering the IEEE-754 32-bit floating point notation decipher its Decimal equivalent for the following given binary number :\n00100010101101101011000000000110"
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the subtraction of $(+ 36) - (-10)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What do you understand by parity bit and overflow ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Draw the flow chart of address sequencing in Micro-programmed CU."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "An Instruction is stored at location 400 with its address field at location 401. The address field has the value 500. A processor register has the value 200. Evaluate effective address if the addressing mode of the Instruction is :"
+        },
+        {
+         "label": "(I)",
+         "md": "direct"
+        },
+        {
+         "label": "(II)",
+         "md": "immediate"
+        },
+        {
+         "label": "(III)",
+         "md": "relative"
+        },
+        {
+         "label": "(ii)",
+         "md": "The CPU has a control system which is called CU. Instructions are passed into the CU. Explain the memory reference instruction set along with the format."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What are the various addressing modes ? Explain them with diagram."
+        },
+        {
+         "label": "(ii)",
+         "md": "The system uses a control memory of 1024 words of 32 bits each. The micro-instruction has three fields. The micro-op field has 16 bits :"
+        },
+        {
+         "label": "(I)",
+         "md": "How many bits are there in branch address field and the select field ?"
+        },
+        {
+         "label": "(II)",
+         "md": "If there are 16 status bit in the system, how many bits of the branch logic are used to select a status bit ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the difference between the Hardwired Control Unit and the Micro-programmed Control Unit ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What are Shift Micro operations ? Starting from initial value of $R = 110010100$ determine the sequence of binary values in R after a Logical shift left, followed by a circular shift right, followed by an arithmetic shift right and circular shift right."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of computer instruction and instruction cycle with the help of block diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with diagram the bus structure in the microprocessor."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "12e21f80c3b94661251c85f0d75b4a6a77c4f77ca1f7678b4a8224ace472b7bb"
+ }
+}

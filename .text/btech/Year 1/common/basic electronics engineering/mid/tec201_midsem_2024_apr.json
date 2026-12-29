@@ -1,0 +1,338 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/mid/tec201_midsem_2024_apr.pdf",
+  "sha256": "fc68f0611245247db752faafeba9e3efec623e9645945fe776838660e2e1ff21",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TEC-201",
+  "subject": "Basic Electronics Engineering",
+  "course": "B. TECH.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Realize NOT, AND, OR, XOR, XNOR gates using only :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "NAND gates"
+        },
+        {
+         "label": "(ii)",
+         "md": "NOR gates"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Convert :\n$(A2C.8)_{16} = (?)_2 = (?)_8 = (?)_{10}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Perform $(265)_8 + (734)_8$."
+        },
+        {
+         "label": "(iii)",
+         "md": "Perform $(9C)_{16} - (E8)_{16}$ using 2's complement."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine both the Minterms and Maxterms of the following functions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$F(A, B, C) = A + B'C'$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$F(A, B, C) = (A' + B)(A + C)(A' + B + C)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Realize the following functions as directed :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$F(A, B, C, D) = A'B'C' + ABD'$ (using Basic gates)"
+        },
+        {
+         "label": "(ii)",
+         "md": "$F(A, B, C) = A'B' + AB + AC'$ (using NAND gates)"
+        },
+        {
+         "label": "(iii)",
+         "md": "$F(A, B, C, D) = (A + C)(B + D)$ (using NAND gates)"
+        },
+        {
+         "label": "(iv)",
+         "md": "$F(A, B, C, D) = (A' + D')(B + C)$ (using NOR gates)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following functions using K-map :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$F(A, B, C, D) = \\Pi M(0, 1, 2, 4, 6, 10, 14)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$F(A, B, C, D) = \\Sigma_m(1, 5, 10, 11) + d(7, 8, 13, 15)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following functions using laws of Boolean Algebra :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$AB + AB'C + A'BC$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(AB + A'B')'$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(A + B)(A + C) + AB$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the energy band diagram of semiconductors. Discuss the formation of P-type and N-type semiconductors."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Consider a P-N junction diode operating at room temperature with Forward bias voltage = 0.7 V, Reverse saturation current = $10^{-12}$ A, and Ideality factor = 1. Determine the value of diode current."
+        },
+        {
+         "label": "(ii)",
+         "md": "Determine the current I in the following circuit :"
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        738,
+        268,
+        933,
+        877
+       ],
+       "alt": "circuit with two voltage sources, a resistor, and two diodes in parallel",
+       "image": "tec201_midsem_2024_apr-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the V-I characteristics of a P-N junction diode. Discuss the breakdown mechanism in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a silicon semiconductor with an intrinsic carrier concentration ($n_i$) of $1.5 \\times 10^{10}/\\text{cm}^3$ at room temperature. Find its conductivity. Now if it is doped with phosphorus atoms at a concentration of $1 \\times 10^{15}/\\text{cm}^3$, calculate the majority and minority carrier concentrations. Also find its conductivity after doping considering only majority carrier concentration. (Given : Electron mobility = $1500\\text{ cm}^2/\\text{V-s}$ and Hole mobility = $500\\text{ cm}^2/\\text{V-s}$)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "dd7033a15a0b084a3b807fcda62ff2e22522c7d61253192757d1209e9b67a636"
+ }
+}

@@ -1,0 +1,812 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/machine learning/end/tcs509_endsem_2024_dec_27.pdf",
+  "sha256": "6e1bcfca958bb5f16a23af4d3c1f0c8809352bd2c06938e2d644317ad9f14733",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-509",
+  "subject": "Machine Learning",
+  "course": "B. Tech (CSE)",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": 27,
+  "set": null,
+  "time": "3-hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset representing the Names ages of participants in a survey:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Name",
+        "Ram",
+        "Raj",
+        "Rai",
+        "Robin",
+        "Aman",
+        "Niki",
+        "Atul",
+        "Ajay",
+        "Ali",
+        "Bob",
+        "Tom",
+        "Tonny"
+       ],
+       "rows": [
+        [
+         "Age",
+         "25",
+         "32",
+         "29",
+         "34",
+         "41",
+         "28",
+         "35",
+         "30",
+         "37",
+         "45",
+         "38",
+         "40"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Tasks:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Calculate the Mean, Median, and Mode of the dataset."
+        },
+        {
+         "label": "2.",
+         "md": "Identify and comment on any outliers."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define machine learning and describe its three main approaches: Supervised, Unsupervised, and Reinforcement Learning. Provide examples of real-world applications for each approach."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute the following for the below mentioned Dataset"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Age",
+        "Frequency"
+       ],
+       "rows": [
+        [
+         "0 – 5",
+         "5"
+        ],
+        [
+         "6-10",
+         "7"
+        ],
+        [
+         "11-15",
+         "4"
+        ],
+        [
+         "16-20",
+         "6"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Range of the data."
+        },
+        {
+         "label": "2.",
+         "md": "Average Deviation"
+        },
+        {
+         "label": "3.",
+         "md": "Absolute Deviation"
+        },
+        {
+         "label": "4.",
+         "md": "Squared Deviation"
+        },
+        {
+         "label": "5.",
+         "md": "Standard Deviation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset with missing values"
+      },
+      {
+       "type": "table",
+       "head": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "rows": [
+        [
+         "7.0",
+         "40.0",
+         "NaN",
+         "0.02"
+        ],
+        [
+         "4.0",
+         "40.0",
+         "NaN",
+         "NaN"
+        ],
+        [
+         "8.0",
+         "30.0",
+         "NaN",
+         "-0.53"
+        ],
+        [
+         "NaN",
+         "20.0",
+         "5.0",
+         "-0.11"
+        ],
+        [
+         "7.0",
+         "NaN",
+         "5.0",
+         "0.22"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Write a python code to handle the missing values using the following techniques individually. Also display the content of dataset after each operation."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Drop missing values"
+        },
+        {
+         "label": "2.",
+         "md": "Fill missing values with the mean"
+        },
+        {
+         "label": "3.",
+         "md": "Forward fill"
+        },
+        {
+         "label": "4.",
+         "md": "Interpolate missing values"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the role of outliers in statistical data analysis. How can outliers affect measures such as mean and standard deviation, and what methods can be used to handle them?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Exploratory Data Analysis (EDA) and explain its importance in the data analysis process. Describe the key steps involved in performing EDA."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following data types with an example of each."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Numerical Data"
+        },
+        {
+         "label": "2.",
+         "md": "Discrete Data"
+        },
+        {
+         "label": "3.",
+         "md": "Continuous Data"
+        },
+        {
+         "label": "4.",
+         "md": "Categorical data"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X",
+        "Y"
+       ],
+       "rows": [
+        [
+         "1",
+         "2"
+        ],
+        [
+         "2",
+         "4"
+        ],
+        [
+         "3",
+         "5"
+        ],
+        [
+         "4",
+         "4"
+        ],
+        [
+         "5",
+         "5"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Use linear regression to determine the equation of the best-fitting line. Specifically, calculate:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "The slope (m) of the line."
+        },
+        {
+         "label": "2.",
+         "md": "The y-intercept (b) of the line."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x_1$",
+        "$x_2$",
+        "Y"
+       ],
+       "rows": [
+        [
+         "6",
+         "5",
+         "1"
+        ],
+        [
+         "46",
+         "11",
+         "0"
+        ],
+        [
+         "14",
+         "14",
+         "1"
+        ],
+        [
+         "46",
+         "6",
+         "0"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "and apply the logistic regression using gradient descent. The initial values of the weights are:"
+      },
+      {
+       "type": "text",
+       "md": "$w_0 = 1$"
+      },
+      {
+       "type": "text",
+       "md": "$w_1 = 1$"
+      },
+      {
+       "type": "text",
+       "md": "$w_2 = 1$"
+      },
+      {
+       "type": "text",
+       "md": "The learning rate ($\\alpha$) is 0.5"
+      },
+      {
+       "type": "text",
+       "md": "Perform the first iteration of gradient descent and calculate the updated values of the weights $w_0$, $w_1$, and $w_2$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset with five data points (A, B, C, D, E) in a 2D space"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Data Point",
+        "X",
+        "Y"
+       ],
+       "rows": [
+        [
+         "A",
+         "1",
+         "2"
+        ],
+        [
+         "B",
+         "2",
+         "1"
+        ],
+        [
+         "C",
+         "4",
+         "5"
+        ],
+        [
+         "D",
+         "7",
+         "8"
+        ],
+        [
+         "E",
+         "8",
+         "7"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Perform the following tasks."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Draw the dendrogram based on the hierarchical clustering process."
+        },
+        {
+         "label": "2.",
+         "md": "Interpret the dendrogram and determine the number of clusters if the distance threshold is set to $d = 5$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset with six data points in a 2D space:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Data Point",
+        "X",
+        "Y"
+       ],
+       "rows": [
+        [
+         "A",
+         "1.0",
+         "1.0"
+        ],
+        [
+         "B",
+         "2.0",
+         "2.0"
+        ],
+        [
+         "C",
+         "3.0",
+         "3.0"
+        ],
+        [
+         "D",
+         "8.0",
+         "8.0"
+        ],
+        [
+         "E",
+         "8.5",
+         "8.0"
+        ],
+        [
+         "F",
+         "9.0",
+         "9.0"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Using the DBSCAN algorithm with the following parameters:"
+      },
+      {
+       "type": "text",
+       "md": "$\\varepsilon = 2.5$ (neighborhood radius)"
+      },
+      {
+       "type": "text",
+       "md": "Minimum points (MinPts) = 2"
+      },
+      {
+       "type": "text",
+       "md": "Perform the following tasks:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Identify core points, border points, and noise points."
+        },
+        {
+         "label": "2.",
+         "md": "Perform clustering and assign clusters to the points."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "You are given the following 6 data points in a 2D space:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Data Point",
+        "X",
+        "Y"
+       ],
+       "rows": [
+        [
+         "A",
+         "6",
+         "3"
+        ],
+        [
+         "B",
+         "2",
+         "8"
+        ],
+        [
+         "C",
+         "1",
+         "2"
+        ],
+        [
+         "D",
+         "7",
+         "9"
+        ],
+        [
+         "E",
+         "4",
+         "5"
+        ],
+        [
+         "F",
+         "3",
+         "4"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Perform k-means clustering with $k = 2$. Use the following initial cluster centroids:"
+      },
+      {
+       "type": "text",
+       "md": "Centroid 1: (2, 3), Centroid 2: (6, 8) and recompute the centroids after the assignment."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5",
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset generate a correlation matrix and determine the features having high correlation."
+      },
+      {
+       "type": "table",
+       "head": [
+        "X",
+        "Y",
+        "Z"
+       ],
+       "rows": [
+        [
+         "2",
+         "2",
+         "6"
+        ],
+        [
+         "3",
+         "4",
+         "5"
+        ],
+        [
+         "4",
+         "6",
+         "4"
+        ],
+        [
+         "5",
+         "8",
+         "3"
+        ],
+        [
+         "6",
+         "10",
+         "2"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define following."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1)",
+         "md": "k-Fold Cross-Validation"
+        },
+        {
+         "label": "2)",
+         "md": "Precision"
+        },
+        {
+         "label": "3)",
+         "md": "Recall"
+        },
+        {
+         "label": "4)",
+         "md": "F1-Score"
+        },
+        {
+         "label": "5)",
+         "md": "Accuracy"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "A classification model has the following confusion matrix for a test dataset:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Predicted Positive",
+        "Predicted Negative"
+       ],
+       "rows": [
+        [
+         "Actual Positive",
+         "50",
+         "10"
+        ],
+        [
+         "Actual Negative",
+         "5",
+         "35"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Calculate the model's accuracy, precision, recall, and F1-score."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "62698d4e2cd7bbe77ff8cd320bed2b05790559d692fead0b5b9ca7facf9072c9"
+ }
+}

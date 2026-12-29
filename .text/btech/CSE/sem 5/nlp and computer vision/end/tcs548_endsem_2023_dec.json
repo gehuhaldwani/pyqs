@@ -1,0 +1,382 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/nlp and computer vision/end/tcs548_endsem_2023_dec.pdf",
+  "sha256": "c5a39440ddc2a413546ac27d9335d9df65168de26d47a0ff6c161646088e7dcd",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-548",
+  "subject": "Computer Vision",
+  "course": "B. TECH. (CSE)",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write different steps which are automated by Computer Vision. Explain the working of Computer Vision."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Hough Transform. What are the possible applications where it can be used ? Justify your selection of applications."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the major open problems in computer vision ? Explain in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is feature extraction in image processing, and why is this technique important in computer vision ? Provide an example of an application of feature extraction in computer vision."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the functioning of graph cut approach for image segmentation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose you want to make your village/town smart by using computer vision techniques. What are different applications where you will deploy vision-based framework."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following operations :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Contrast stretching"
+        },
+        {
+         "label": "(ii)",
+         "md": "Bit-plane slicing"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform region splitting and merging by taking suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Why we require histogram equalization. Explain histogram equalization by taking suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Why coding system required for image compression ? Explain by calculating the average code length for the Huffman code for below image matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{bmatrix}1&1&0&4&0\\\\0&0&0&1&2\\\\1&2&1&1&3\\\\4&0&2&0&3\\\\0&4&0&1&0\\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare Mean and median filters, in terms of their effectiveness for achieving image smoothness. Provide an explanation and demonstrate the potential differences by considering $7\\times7$ image matrix."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe application of Motion analysis using vision-based frameworks. How MHI can be used for encoding motion information."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Histogram of a 3 bit image is shown in the following table :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Gray Level",
+        "Number of pixels"
+       ],
+       "rows": [
+        [
+         "0",
+         "1"
+        ],
+        [
+         "1",
+         "5"
+        ],
+        [
+         "2",
+         "4"
+        ],
+        [
+         "3",
+         "4"
+        ],
+        [
+         "4",
+         "4"
+        ],
+        [
+         "5",
+         "3"
+        ],
+        [
+         "6",
+         "2"
+        ],
+        [
+         "7",
+         "2"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Find optimal threshold using Otsu."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the architecture of a typical Convolutional Neural Network (CNN). Discuss which layer is responsible for dimensionality reduction particularly in CNN ? Justify your answer with a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform Dilation on image X using structuring element Y. On resultant image (X’) perform erosion using structuring element Z. X, Y and Z are as follows :"
+      },
+      {
+       "type": "text",
+       "md": "Image X"
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{bmatrix}0&0&0&0&0&0&0\\\\0&0&1&1&0&1&0\\\\0&1&1&1&1&1&0\\\\0&1&1&1&1&0&0\\\\0&0&1&1&0&1&0\\\\0&0&1&0&0&0&0\\\\0&0&0&0&0&0&0\\end{bmatrix}"
+      },
+      {
+       "type": "text",
+       "md": "Structuring Element Y"
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{bmatrix}0&1&0\\\\1&1&1\\\\0&1&0\\end{bmatrix}"
+      },
+      {
+       "type": "text",
+       "md": "Structuring Element Z"
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{bmatrix}1&1&0\\\\1&1&1\\\\0&1&1\\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q4a: mentions a figure but none was marked"
+  ],
+  "digest": "87975309951fac789eafc4b07bf9f4e2cfdf2c864a2b90e5273c76a719b7b5b8"
+ }
+}

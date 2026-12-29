@@ -1,0 +1,401 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/image processing and computer vision/end/tmc304_endsem_2022_dec.pdf",
+  "sha256": "91d0e957d638f78ccf197ad6edc013a437e9f76e695f0fe36703a7b2d1d31b8d",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-304",
+  "subject": "Image Processing and Computer Vision",
+  "course": "M. C. A.",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any *two* sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain in detail the various steps in Digital image processing with a neat diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by adjacency ? Differentiate between 4, 8 and M adjacency."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the two image subsets $\\text{S}_1$ and $\\text{S}_2$ shown in the following figure. For $\\text{V} = \\{1\\}$, determine whether these two subsets are (i) 4-adjacent, (ii) 8-adjacent, or (iii) *m*-adjacent."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        380,
+        152,
+        586,
+        881
+       ],
+       "alt": "binary pixel grid showing two outlined image subsets S1 and S2",
+       "image": "tmc304_endsem_2022_dec-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the histogram of the image given below. Is it required to equivalize this histogram ?"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "253",
+         "255",
+         "255",
+         "255",
+         "255"
+        ],
+        [
+         "255",
+         "255",
+         "255",
+         "255",
+         "253"
+        ],
+        [
+         "253",
+         "253",
+         "255",
+         "255",
+         "255"
+        ],
+        [
+         "253",
+         "255",
+         "253",
+         "255",
+         "255"
+        ],
+        [
+         "253",
+         "255",
+         "255",
+         "255",
+         "255"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Spatial filtering in detail. What are the non-linear filters used for Image Enhancement."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Correlation and Convolution with an example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Gaussian, Gamma, Salt and Pepper and, Rayleigh noise emphasizing on its probability distribution function."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Sketch the RGB components of the following colours as they would appear on a monochrome monitor."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Black",
+        "Red",
+        "Yellow",
+        "Green",
+        "Cyan",
+        "Blue",
+        "Magenta",
+        "White",
+        "Gray"
+       ],
+       "rows": []
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain RGB colour model with a neat diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compress the sybmols given below using Huffman Coding."
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "S1",
+         "0.25"
+        ],
+        [
+         "S2",
+         "0.21"
+        ],
+        [
+         "S3",
+         "0.15"
+        ],
+        [
+         "S4",
+         "0.14"
+        ],
+        [
+         "S5",
+         "0.0625"
+        ],
+        [
+         "S6",
+         "0.0625"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by image morphology ? Differentiate between opening and closing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Spatial and Temporal redundancy in detail with an example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Pattern Matching ? Explain the commonly used pattern arrangements."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Image Segmentation ? Explain the different approaches for image segmentation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the regional description in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "08e97c064a933ed5cf2fe2cbb5c432d846dc7d1f1a1b161ee48d3b2a1736de9a"
+ }
+}

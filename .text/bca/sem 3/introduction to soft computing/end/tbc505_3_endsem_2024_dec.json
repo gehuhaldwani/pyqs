@@ -1,0 +1,394 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/introduction to soft computing/end/tbc505_3_endsem_2024_dec.pdf",
+  "sha256": "1e4bbb264bcf5ba50d2675efc8de41f74724cc16b0307a8d62b185870a7855c5",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-505(3)",
+  "subject": "Soft Computing",
+  "course": "BCA",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory.",
+  "Answer any two sub-questions among a, b, and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is soft computing? Explain its necessity and how it differs from hard computing with suitable examples. Identify and explain two real-world applications of soft computing, detailing how they address challenges that hard computing cannot solve."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the McCulloch-Pitts Neuron Model. Implement XOR function using McCulloch-Pitts Neuron (consider binary data)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Perceptron Learning Rule vs Delta Learning Rule"
+        },
+        {
+         "label": "(ii)",
+         "md": "BNN vs ANN"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of the Back Propagation Network (BPN) in detail. Discuss the following aspects:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Architecture of BPN."
+        },
+        {
+         "label": "(ii)",
+         "md": "Steps involved in the forward pass and backward pass."
+        },
+        {
+         "label": "(iii)",
+         "md": "The role of the learning rate in weight adjustments"
+        },
+        {
+         "label": "(iv)",
+         "md": "Applications of BPN in real-world scenarios."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Support your explanation with suitable mathematical expressions and a diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a Kohonen self-organizing net with two cluster units and five input units. The weight vectors for the cluster units are $w1 = [1.0, 0.8, 0.6, 0.4, 0.2]$ & $w2 = [0.2, 0.4, 0.6, 0.8, 1.0]$ Use the square of the Euclidean distance to find winning cluster unit for the input pattern $x = [0.5, 1.0, 0.5, 0.0 0.0]$ Using a learning rate of 0.2, find the new weights for the winning unit."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Bidirectional Associative Memory (BAM)? Explain its architecture and how it differs from Hopfield Networks."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define fuzzy logic and fuzzy set. State the importance of fuzzy sets. Discuss in detail the properties of fuzzy sets."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on the following."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Justify the following statement: Partial membership is allowed in fuzzy sets."
+        },
+        {
+         "label": "(ii)",
+         "md": "Classical and Fuzzy relations"
+        },
+        {
+         "label": "(iii)",
+         "md": "Fuzzy variable"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the operations of fuzzy sets. Given the two fuzzy sets."
+      },
+      {
+       "type": "math",
+       "tex": "A = \\left\\{\\frac{1}{2.0}+\\frac{0.65}{4.0}+\\frac{0.5}{6.0}+\\frac{0.35}{8.0}+\\frac{0}{10.0}\\right\\}"
+      },
+      {
+       "type": "math",
+       "tex": "B = \\left\\{\\frac{0}{2.0}+\\frac{0.35}{4.0}+\\frac{0.5}{6.0}+\\frac{0.65}{8.0}+\\frac{1}{10.0}\\right\\}"
+      },
+      {
+       "type": "text",
+       "md": "Find the following: (i) $A \\cup B$ (ii) $A \\cap B$ (iii) $A|B$ (iv) $\\overline{A \\cup B}$ (v) $A \\cap \\bar A$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(v)",
+         "md": "Algebraic sum (vi) Algebraic product (vii) Bounded sum (viii) Bounded difference"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the architecture and workings of a fuzzy inference system (FIS) using a block diagram. Explain the methods of FIS in brief."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain –"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The methods used to decompose compound linguistic rules into canonical ones."
+        },
+        {
+         "label": "(ii)",
+         "md": "Operations on fuzzy relations"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different types of membership functions used in fuzzy logic systems. For each type, provide a mathematical representation. Discuss the features of membership functions."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO1",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast traditional algorithm and genetic algorithm. With a neat flowchart, explain the operations of a simple genetic algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the biological inspiration of Genetic Algorithms (GA). Discuss how the following concepts are modeled after biological processes."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Selection"
+        },
+        {
+         "label": "(ii)",
+         "md": "mutation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the Applications of GA."
+      },
+      {
+       "type": "text",
+       "md": "A Genetic Algorithm is applied to maximize the function $f(x)=(x^2)$ over the range $x=0$ to $x=7$."
+      },
+      {
+       "type": "text",
+       "md": "Perform:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Binary encoding for the range"
+        },
+        {
+         "label": "(ii)",
+         "md": "Calculate the fitness for $P=\\{011,101,001,111\\}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "8e9f29fb70f84c70e4da1f9fb1f3aa7698143aa16ad388b10afbff06b8298c4c"
+ }
+}

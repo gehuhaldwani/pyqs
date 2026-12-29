@@ -1,0 +1,502 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 4/OTHERS/cbnst/end/tbc405_endsem_back_2024_dec.pdf",
+  "sha256": "84da4377b6adec850b2b4ccb2141f87e1064e0a17dfc73b5d251057f3fd6aa9d",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-405",
+  "subject": "Computer Based Numerical Techniques",
+  "course": "BCA",
+  "semester": 4,
+  "title": "End term Back Paper Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 20 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by error in numerical computation? Explain different types of error in numerical computation with the help of suitable examples."
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe absolute and relative and percentage errors. Find the absolute, percentage and relative errors if $x$ is rounded-off to three decimal digits. Given $x = 0.005998$."
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find a real root of the equation $x^3 - 2x - 5 = 0$using bisection method up 4 iteration only."
+      }
+     ],
+     "marks": 20
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following system of linear equations using Gauss Elimination method."
+      },
+      {
+       "type": "math",
+       "tex": "x + 2y + z = 3"
+      },
+      {
+       "type": "math",
+       "tex": "2x + 3y + 3z = 10"
+      },
+      {
+       "type": "math",
+       "tex": "3x - y + 2z = 13"
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find f(10) using the following data:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "x",
+        "5",
+        "6",
+        "9",
+        "11"
+       ],
+       "rows": [
+        [
+         "f(x)",
+         "12",
+         "13",
+         "14",
+         "16"
+        ]
+       ]
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Newton forward difference formula, find a cubic polynomial which takes the following data:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "x",
+        "0",
+        "1",
+        "2",
+        "3"
+       ],
+       "rows": [
+        [
+         "f(x)",
+         "1",
+         "0",
+         "1",
+         "10"
+        ]
+       ]
+      }
+     ],
+     "marks": 20
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the integral using Simpson's 1/3 rule."
+      },
+      {
+       "type": "math",
+       "tex": "\\int_0^1 \\frac{1}{1+x^2} dx"
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Estimate the missing terms in the following table:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "rows": [
+        [
+         "$f(x)$",
+         "1",
+         "3",
+         "9",
+         "?",
+         "81"
+        ]
+       ]
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the solution of the differential equation"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{dy}{dx} = y - x"
+      },
+      {
+       "type": "text",
+       "md": "given $y(0) = 2$using Runge Kutta method at $x = 0.2$."
+      }
+     ],
+     "marks": 20
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following terms:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Histogram"
+        },
+        {
+         "label": "2.",
+         "md": "Frequency polygon"
+        },
+        {
+         "label": "3.",
+         "md": "Less than cumulative frequency curve (less than ogive)"
+        },
+        {
+         "label": "4.",
+         "md": "More than cumulative frequency curve (more than ogive)"
+        }
+       ]
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the Gauss backward interpolation formula, find the population for the year 1836given that."
+      },
+      {
+       "type": "table",
+       "head": [
+        "year",
+        "1801",
+        "1811",
+        "1821",
+        "1831",
+        "1841",
+        "1851"
+       ],
+       "rows": [
+        [
+         "population",
+         "12",
+         "15",
+         "20",
+         "27",
+         "39",
+         "52"
+        ]
+       ]
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the curve of best fit of the type $y = ae^{bx}$ to the following data by the method of least squares:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "x",
+        "1",
+        "5",
+        "7",
+        "9",
+        "12"
+       ],
+       "rows": [
+        [
+         "y",
+         "10",
+         "15",
+         "12",
+         "15",
+         "21"
+        ]
+       ]
+      }
+     ],
+     "marks": 20
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the trend line by semi-average method using the given data."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Year",
+        "1998",
+        "1999",
+        "2000",
+        "2001",
+        "2002",
+        "2003"
+       ],
+       "rows": [
+        [
+         "Production (in Tons)",
+         "253",
+         "260",
+         "255",
+         "266",
+         "259",
+         "264"
+        ]
+       ]
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various component of time series?"
+      }
+     ],
+     "marks": 20
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the three yearly moving average of profits of a commercial concern from the following."
+      },
+      {
+       "type": "table",
+       "head": [
+        "year",
+        "1991",
+        "1992",
+        "1993",
+        "1994",
+        "1995",
+        "1996",
+        "1997",
+        "1998"
+       ],
+       "rows": [
+        [
+         "profit",
+         "42",
+         "47",
+         "52",
+         "45",
+         "13",
+         "65",
+         "37",
+         "57"
+        ]
+       ]
+      }
+     ],
+     "marks": 20
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Helium did not: p1: Rollno. 2271.2.9.7"
+  ],
+  "digest": "8d57c00c838e8df58a3716d1ab3214c49b25de597fbe0449526e08f9443c7cd2"
+ }
+}

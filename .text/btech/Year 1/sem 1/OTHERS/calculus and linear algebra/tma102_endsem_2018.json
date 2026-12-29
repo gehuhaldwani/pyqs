@@ -1,0 +1,395 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/OTHERS/calculus and linear algebra/tma102_endsem_2018.pdf",
+  "sha256": "4e0776fb4724fdd9b172363f4cfa706d33da8b30abd934021d8e82998dccd9c6",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TMA-102",
+  "subject": "Calculus and Linear Algebra",
+  "course": "B. TECH. (CS)",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Each question carries three Parts (a), (b), and (c). Attempt *any two* question of choice from (a), (b) and (c).",
+  "Total marks assigned to each question are **twenty**."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define singular and non-singular matrix with an example and find $A^{-1}$ with the help of Gauss-Jordan method, where :"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{pmatrix} 2 & 1 & 3 \\\\ 0 & 2 & 1 \\\\ 1 & 1 & 2 \\end{pmatrix}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following system of equations :"
+      },
+      {
+       "type": "math",
+       "tex": "x - 3y + 2z - w = 2,"
+      },
+      {
+       "type": "math",
+       "tex": "z + 2w = 8,"
+      },
+      {
+       "type": "math",
+       "tex": "2x - 6y + 5z = 12,"
+      },
+      {
+       "type": "math",
+       "tex": "3x - 9y + 8z + 4w = 31."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that row vectors of the matrix"
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{pmatrix} 1 & 2 & -2 \\\\ -1 & 3 & 0 \\\\ 0 & -2 & 1 \\end{pmatrix}"
+      },
+      {
+       "type": "text",
+       "md": "are linearly independent."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define vector space, and Let $V$ be the set of all pairs $(x, y)$ of real numbers and let $F$ be the field of real numbers, define :"
+      },
+      {
+       "type": "math",
+       "tex": "(x, y) + (x_1, y_1) = (3y + 3y_1, -x - x_1)"
+      },
+      {
+       "type": "math",
+       "tex": "c(x, y) = (3cy, -cx)"
+      },
+      {
+       "type": "text",
+       "md": "Verify that $V$ with these operations is not a vector space over the field of real numbers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Basis of vector space and show that the vectors $(1, 2, 1)$ $(2, 1, 0)$, $(1, -1, 2)$ form a basis of $\\mathbb{R}^3$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the range, rank, kernel and nullity of the linear transformation :"
+      },
+      {
+       "type": "math",
+       "tex": "T : \\mathbb{R}^3 \\rightarrow \\mathbb{R}^3 \\text{ given by}"
+      },
+      {
+       "type": "math",
+       "tex": "T(x_1, x_2, x_3) = (3x_1, -x_1 - x_2, 2x_1 + x_2 + x_3)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $T : \\mathbb{R}^3 \\rightarrow \\mathbb{R}^3$ be a linear operator where :"
+      },
+      {
+       "type": "math",
+       "tex": "T(e_1) = 5e_1 - 6e_2 - 6e_3,"
+      },
+      {
+       "type": "math",
+       "tex": "T(e_2) = -e_1 + 4e_2 + 2e_3,"
+      },
+      {
+       "type": "math",
+       "tex": "T(e_3) = 3e_1 - 6e_2 - 4e_3"
+      },
+      {
+       "type": "text",
+       "md": "Find the characteristic values of $T$ and compute the corresponding characteristic vectors."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "A square matrix $A$ is defined by"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{pmatrix} 1 & 2 & -2 \\\\ 1 & 2 & 1 \\\\ -1 & -1 & 0 \\end{pmatrix}."
+      },
+      {
+       "type": "text",
+       "md": "Find the Eigen bases and the resulting diagonal matrix $D$ of $A$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define inner product space, if :"
+      },
+      {
+       "type": "math",
+       "tex": "\\alpha = (a_1, a_2), \\quad \\beta = (b_1, b_2) \\in V_2(\\mathbb{R})"
+      },
+      {
+       "type": "text",
+       "md": "Define :"
+      },
+      {
+       "type": "math",
+       "tex": "(\\alpha, \\beta) = a_1 b_1 - a_2 b_1 - a_1 b_2 + 4a_2 b_2"
+      },
+      {
+       "type": "text",
+       "md": "Verify that this is inner product space or not."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the area bounded by the lines :"
+      },
+      {
+       "type": "math",
+       "tex": "y = x + 2, \\quad y = -x + 2, \\quad x = 5."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Beta and Gamma function with examples and prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\Gamma\\left(\\frac{1}{2}\\right) = \\sqrt{\\pi}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "To prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_0^{\\frac{\\pi}{2}} \\sin^p \\theta \\cos^q \\theta \\, d\\theta = \\frac{\\Gamma\\left(\\frac{p+1}{2}\\right)\\Gamma\\left(\\frac{q+1}{2}\\right)}{2\\Gamma\\left(\\frac{p+q+2}{2}\\right)}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Examine :"
+      },
+      {
+       "type": "math",
+       "tex": "f(x, y) = x^3 + y^3 - 3axy"
+      },
+      {
+       "type": "text",
+       "md": "for maximum and minimum values."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u = \\tan^{-1}\\left(\\frac{x^3 + y^3}{x - y}\\right)$, prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "x^2 \\frac{\\partial^2 u}{\\partial x^2} + 2xy \\frac{\\partial^2 u}{\\partial x \\partial y} + y^2 \\frac{\\partial^2 u}{\\partial y^2} = 2 \\cos 3u \\sin u."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define mean value theorem with an example and solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\lim_{x \\to 0} \\frac{e^x + e^{-x} - 2\\cos x}{x \\sin x}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any *two* questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "6909a06fd05b92ceb2ff3f911ea00147ec6f4c1dc802a9a9084e941c5e072098"
+ }
+}

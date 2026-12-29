@@ -1,0 +1,324 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/design and analysis of algorithms/end/tcs409_endsem_back_2025_jan_10.pdf",
+  "sha256": "7b61341ea77dafa1e65b971cb4613022b228ee2d3770f3d4b7a040b3411397af",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-409",
+  "subject": "Design and Analysis of Algorithms",
+  "course": "BTech CSE",
+  "semester": 4,
+  "title": "Even Semester Back/Debarred/Special Examination Jan 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2025,
+  "month": "jan",
+  "day": 10,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain in detail the concept of asymptotic notations in algorithm analysis and provide examples of commonly used notations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the drawbacks of the recursive Fibonacci algorithm and propose an alternative approach to compute Fibonacci numbers. Compare the time complexity of the recursive and alternative solutions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a tower of Hanoi problem? Write a recursive algorithm to solve the tower of Hanoi problem. Also analyze the algorithm and find it complexity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm to implement quick sort using recursion and compute the complexity of the algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast the selection sort and insertion sort algorithms in detail. Provide a thorough explanation of the differences between these two sorting techniques"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the algorithm of heap sort. With the help of diagrams explain different steps involved to sort the following list of integers using heap sort."
+      },
+      {
+       "type": "text",
+       "md": "List: $\\{8,3,5,1,2,6,9,7,4\\}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a graph? How is it represented? Write an algorithm to find a cycle in graph."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a minimum spanning tree? Explain the working of Prim's and Kruskal's algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the shortest path between all the pair of vertices of the given graph using Floyd-Warshall algorithm. Also write an algorithm for the same."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        684,
+        139,
+        914,
+        497
+       ],
+       "alt": "directed weighted graph with four vertices",
+       "image": "tcs409_endsem_back_2025_jan_10-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the significance of Huffman code? Explain with the help of an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the following items available in the departmental store. Find the solution considering Fractional Knapsack and 0/1 Knapsack Problem. Capacity of bag is 9 kg."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Item",
+        "Weight",
+        "Price"
+       ],
+       "rows": [
+        [
+         "A",
+         "2",
+         "2"
+        ],
+        [
+         "B",
+         "4",
+         "6"
+        ],
+        [
+         "C",
+         "6",
+         "3"
+        ],
+        [
+         "D",
+         "5",
+         "4"
+        ],
+        [
+         "E",
+         "3",
+         "6"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the longest common subsequence between the given strings using dynamic programming."
+      },
+      {
+       "type": "text",
+       "md": "String1: LONGEST"
+      },
+      {
+       "type": "text",
+       "md": "String2: HONEST"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define NP-completeness and its significance in the field of computational complexity. Explain the difference between P, NP, NP-Complete, and NP-hard problems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define hashing. What are different collision handling techniques used in hashing?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast the Naive string-matching algorithm and Rabin Karp string matching algorithms. Additionally, present the step-by-step algorithms for both."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "664bebf3cccd98617bd89e7e03a7226ff954b8360234f5ea44c6559cd73b17c3"
+ }
+}

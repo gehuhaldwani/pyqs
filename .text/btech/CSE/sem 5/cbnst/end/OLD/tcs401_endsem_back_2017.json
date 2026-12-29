@@ -1,0 +1,358 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/cbnst/end/OLD/tcs401_endsem_back_2017.pdf",
+  "sha256": "264ad17de3a09537ec8828b41671cd68369ec9891f7ea148f775bfca7d395516",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-401",
+  "subject": "Cbnst",
+  "course": "B.Tech CSE",
+  "semester": 4,
+  "title": "End Term (Back) Examination, Even Semester 2016-2017",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Floating point arithmetic? Discuss Floating point representations and their pitfalls. Also describe “Normalization” along with some examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the root of the equation $x.e^x = \\cos x$ using the Secant method correct up to four decimal places."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give and explain rate of convergence of various iterative methods."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by finite differences? Explain various difference operators. Also give some (five) properties of forward difference operator."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the cubic polynomial which takes the following values:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "0",
+        "1",
+        "2",
+        "3"
+       ],
+       "rows": [
+        [
+         "$f(x)$",
+         "1",
+         "2",
+         "1",
+         "10"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Hence or otherwise evaluate $f(4)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Gauss-backward difference formula, find $f(8)$ from the following table:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "0",
+        "5",
+        "10",
+        "15",
+        "20",
+        "25"
+       ],
+       "rows": [
+        [
+         "$f(x)$",
+         "7",
+         "11",
+         "14",
+         "18",
+         "24",
+         "32"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the value of the integral $\\int_0^6 \\frac{dx}{1+x^2}$ by using Trapezoidal Rule."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the value of $y$ for $x=0.1$ by Picard’s method, given that $\\frac{dy}{dx}=\\frac{y-x}{y+x}$ and $y(0)=1$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is numerical differentiation and numerical integration? Explain the various numerical integration methods. Also give applications of these types (both numerical differentiation and integration) of methods."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by “Curve Fitting”? Also explain “Methods of least squares”. Give required mathematical formulas and expression in support of your answer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the term “Correlation and Scatter diagram”. Also calculate the correlation coefficient between the following data:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "5",
+        "9",
+        "13",
+        "17",
+        "21"
+       ],
+       "rows": [
+        [
+         "$y$",
+         "12",
+         "20",
+         "25",
+         "33",
+         "35"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Solve the following equations using Gauss-Seidel method."
+      },
+      {
+       "type": "math",
+       "tex": "27x+6y-z=85"
+      },
+      {
+       "type": "math",
+       "tex": "x+y+54z=110"
+      },
+      {
+       "type": "math",
+       "tex": "6x+15y+2z=72"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by “Regression analysis”? Also describe Linear, Non-Linear and Multiple Regression using suitable expressions and example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain method of moving averages using suitable example. Show each step of the method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand from “Statistical Quality Control Methods”? Explain in detail along with few advantages of Statistical Quality Control Methods."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from a, b and c"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "a26b0d00d6cbc7e5936c8662db1d5963ff5fe4303b9047e98b38c9d21b9f821b"
+ }
+}

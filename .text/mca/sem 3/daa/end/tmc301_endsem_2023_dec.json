@@ -1,0 +1,339 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/daa/end/tmc301_endsem_2023_dec.pdf",
+  "sha256": "c99ed8b62773eb8a6ead5bbd40574f8bed590e18ade09d50eb45aafe2cb77add",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-301",
+  "subject": "Design and Analysis of Algorithm",
+  "course": "M. C. A.",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define an Algorithm. Write a recursive Algorithm to find the Factorial of a function and find its complexity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following notation for growth rate of function :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$O$ (big-Oh)"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\theta$ (theta)"
+        },
+        {
+         "label": "(iii)",
+         "md": "$\\Omega$ (omega)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Divide–And–Conquer recursive Quick sort algorithm and analyse the algorithm for average time complexity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various cases of insertion of key in red-black tree for given sequence of key in an empty red-black tree :"
+      },
+      {
+       "type": "math",
+       "tex": "\\{15, 13, 12, 16, 19, 23, 5, 8\\}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm for In-order and Pre-order traversal. Also analyse its time and space complexity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show the results of inserting the keys :"
+      },
+      {
+       "type": "text",
+       "md": "F, S, Q, K, C, L, H, T, V, W, M, R, N, P, A, B, X, Y, D, Z, E"
+      },
+      {
+       "type": "text",
+       "md": "in order into an empty B-tree. Use $t = 3$, where $t$ is the minimum degree of B-tree."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Backtracking Method. What is N-Queens Problem ? Give solution of 4-Queens Problem using Bactracking Method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Matrix Chain Multiplication with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find an optimal solution to the knapsack instance $n = 4$ objects and the capacity of knapsack $m = 15$, profits $(10, 5, 7, 11)$ and weight are $(3, 4, 3, 5)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Breadth First Traversal Method for Graph with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Minimum Spanning Tree (MST) ? Explain Kruskal’s algorithm to create the MST for the following graph :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        711,
+        214,
+        930,
+        855
+       ],
+       "alt": "weighted graph",
+       "image": "tmc301_endsem_2023_dec-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Bellman Ford Algorithm with proper example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare between NP-hard and NP-complete."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Robin-Karp Algorithm for Pattern Searching with the help of an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct an optimal travelling sales person tour using Dynamic Programming."
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{pmatrix}0&10&9&3\\\\5&0&6&2\\\\9&6&0&7\\\\7&3&5&0\\end{pmatrix}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "fc63722138c41c7754bf33b5ec6b560c6a8c58d2437e38b2ebe20d7cdeeff556"
+ }
+}

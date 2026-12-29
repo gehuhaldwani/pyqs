@@ -1,0 +1,363 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/oops with cpp/mid/tcs307_midsem_2025_sep_22.pdf",
+  "sha256": "af42205d0ff5449cae362b088f94145a9e20ca506ff01118b07574938e299988",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-307",
+  "subject": "Object Oriented Programming with C++",
+  "course": "B.Tech",
+  "semester": 3,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": 22,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Different features of Object-oriented paradigm using proper C++ code"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a C++ program to input a paragraph (multiple lines) and display:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "total number of characters,"
+        },
+        {
+         "label": "-",
+         "md": "total number of words, and"
+        },
+        {
+         "label": "-",
+         "md": "total number of sentences."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the role of this pointer in C++. Implement a C++ program to return an object using this pointer only."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a C++ program to input an array of n integers and:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Find the maximum element"
+        },
+        {
+         "label": "-",
+         "md": "Find the minimum element"
+        },
+        {
+         "label": "-",
+         "md": "Display the difference between maximum and minimum element."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With respect to C++ justify the statement “Friendship is granted not taken” in your own words with proper examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a C++ program by creating a class BankAccount with"
+      },
+      {
+       "type": "text",
+       "md": "**Private Data Members:**"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "int accNo"
+        },
+        {
+         "label": "-",
+         "md": "string name"
+        },
+        {
+         "label": "-",
+         "md": "float balance"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "**Private Member Function:**"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "float interest() → returns 5% interest on current balance."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "**Public Member Functions:**"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Constructor to initialize account details."
+        },
+        {
+         "label": "-",
+         "md": "display() : shows account details with balance after adding interest."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "In main(), create an array of 5 accounts and display their final balances."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a class MyString with:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "**Private Data Member:**"
+        },
+        {
+         "label": "-",
+         "md": "char str[50]"
+        },
+        {
+         "label": "-",
+         "md": "**Public Member Functions:**"
+        },
+        {
+         "label": "-",
+         "md": "Constructor to initialize string."
+        },
+        {
+         "label": "-",
+         "md": "display() :prints the string."
+        },
+        {
+         "label": "-",
+         "md": "Overload operators:"
+        },
+        {
+         "label": "-",
+         "md": "+ : to concatenate two strings."
+        },
+        {
+         "label": "-",
+         "md": "== : to compare two strings."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "In main(), create two strings and demonstrate concatenation and comparison."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a C++ program to Overload binary - operator using the concept of operator overloading"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of C++ Program overload post increment operator -- using friend function only"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Classify different types of constructors in C++ . Implement a proper c++ program to demonstrate the working of copy constructor."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "2f564e3e8b69162db94d7a3d28ae6900671da1169120d8b2a7ae08645a0c1d6b"
+ }
+}

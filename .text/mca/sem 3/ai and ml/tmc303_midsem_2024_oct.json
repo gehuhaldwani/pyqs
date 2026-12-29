@@ -1,0 +1,244 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/ai and ml/tmc303_midsem_2024_oct.pdf",
+  "sha256": "7a461450e6069ff58a98a2c966091b89b8f132ab7dd317c10391a0c51d45ee50",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-303",
+  "subject": "Artificial Intelligence & Machine Learning",
+  "course": "MCA",
+  "semester": 3,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the rational agent approach to AI? How is this approach different from other approaches to AI? Discuss the characteristics of a rational agent in the context of an AI system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the Hill Climbing algorithm? Discuss the basic concept and limitations of hill climbing in AI. Solve the following numerical example using hill climbing: Maximize the function $f(x)=-x^2+6x-5$. Start with an initial guess $x=2$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define state-space search in the context of AI. How is the state-space search used to model problem-solving processes in AI? Provide a diagram to illustrate a simple state-space search problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of control strategies in production systems. Discuss the differences between blind and informed search control strategies, and provide examples of each."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain what is meant by problem spaces in AI. Discuss how problems can be formulated in terms of states, actions, goals, and operators. Provide an example of a problem and its corresponding problem space."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Best-First Search algorithm. How does it differ from BFS and DFS? Solve the following problem using Best-First Search:"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        678,
+        255,
+        850,
+        737
+       ],
+       "alt": "labelled search graph with heuristic values",
+       "image": "tmc303_midsem_2024_oct-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast the Turing Test approach and the Rational Agent approach to AI. Which one is more suited to modern AI systems? Justify your answer with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Constraint Satisfaction Problem (CSP)? Explain how CSPs can be solved using search algorithms. Solve the given problem using CSP. ($SEND+MORE=MONEY$)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of a production system in AI. What are the key components of a production system? Provide an example of a production system to solve a simple problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast BFS and DFS in terms of completeness, optimality, time complexity, and space complexity. Provide examples of problems where BFS is more suitable and others where DFS performs better."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "12c7b6d9ccb590022bdb8d68d603d758d542f787ebe531e79e8bf2cd4b4624ca"
+ }
+}

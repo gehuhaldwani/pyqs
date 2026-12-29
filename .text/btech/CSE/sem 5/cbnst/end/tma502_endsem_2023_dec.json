@@ -1,0 +1,624 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/cbnst/end/tma502_endsem_2023_dec.pdf",
+  "sha256": "6ba1594cc75e140253c69ba2135db8e43c659e849c2e5d95779aa15608538f27",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TMA-502",
+  "subject": "Computer Based Numerical and Statistical Techniques",
+  "course": "B. TECH. (CSE)",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find a real, which lies between 2 and 3 of the equation $x\\log_{10}x - 1.2 = 0$ using the method of bisection."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "By using fixed point iteration method, find a real root of $2x - \\cos x - 3 = 0$ correct to three decimal places."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following equations by Gauss-Seidel method upto 4 iterations :"
+      },
+      {
+       "type": "math",
+       "tex": "x + y + 54z = 110"
+      },
+      {
+       "type": "math",
+       "tex": "27x + 6y - z = 85"
+      },
+      {
+       "type": "math",
+       "tex": "6x + 15y + 2z = 72"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Lagrange interpolating polynomial of degree 2 approximating the function $y = \\ln x$ defined by the following table of values. Hence determine the value of $\\ln 2.7$."
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$y = \\ln x$"
+       ],
+       "rows": [
+        [
+         "2",
+         "0.69315"
+        ],
+        [
+         "2.5",
+         "0.91629"
+        ],
+        [
+         "3",
+         "1.09861"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The population of a city as follows :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Year ($x$)",
+        "Population in lakhs ($y$)"
+       ],
+       "rows": [
+        [
+         "1941",
+         "20"
+        ],
+        [
+         "1951",
+         "24"
+        ],
+        [
+         "1961",
+         "29"
+        ],
+        [
+         "1971",
+         "36"
+        ],
+        [
+         "1981",
+         "46"
+        ],
+        [
+         "1991",
+         "51"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Estimate the population during the period 1946 to 1976."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the following relations :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$\\text{E} = \\Delta + 1$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\text{E} = e^{h\\text{D}}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$\\Delta - \\nabla = \\delta^2$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$\\Delta\\nabla = \\Delta - \\nabla$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Newton's divided difference formula, find $f'(10)$ and $f''(10)$ from the following table :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$f(x)$"
+       ],
+       "rows": [
+        [
+         "3",
+         "$-13$"
+        ],
+        [
+         "5",
+         "23"
+        ],
+        [
+         "11",
+         "899"
+        ],
+        [
+         "27",
+         "17315"
+        ],
+        [
+         "34",
+         "35606"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the solution of one dimensional heat equation $\\frac{\\partial u}{\\partial t} = c^2 \\frac{\\partial^2 u}{\\partial x^2}$ with boundary condition $u(0, t) = u(1, t) = 0, t > 0$ and initial condition $u(x, 0) = x$ by using finite difference method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Euler's Modified method find the solution of the equation $\\frac{dy}{dx} = x + \\sqrt{y}$, with initial condition $y = 1$ at $x = 0$, for the range $0 \\le x \\le 0.6$ in steps of 0.2."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Fit a straight line to the following data :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$y$"
+       ],
+       "rows": [
+        [
+         "6",
+         "5"
+        ],
+        [
+         "7",
+         "5"
+        ],
+        [
+         "7",
+         "4"
+        ],
+        [
+         "8",
+         "5"
+        ],
+        [
+         "8",
+         "4"
+        ],
+        [
+         "8",
+         "3"
+        ],
+        [
+         "9",
+         "4"
+        ],
+        [
+         "9",
+         "3"
+        ],
+        [
+         "10",
+         "3"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain curve fitting and its significance. Also fit a second degree parabola to the following data :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "$y$"
+       ],
+       "rows": [
+        [
+         "1989",
+         "352"
+        ],
+        [
+         "1990",
+         "356"
+        ],
+        [
+         "1991",
+         "357"
+        ],
+        [
+         "1992",
+         "358"
+        ],
+        [
+         "1993",
+         "360"
+        ],
+        [
+         "1994",
+         "361"
+        ],
+        [
+         "1995",
+         "361"
+        ],
+        [
+         "1996",
+         "360"
+        ],
+        [
+         "1997",
+         "359"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Cubic Spline Interpolation ? Calculate Cubic Splines for the given data and find $y(0.5)$ :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X",
+        "0",
+        "1",
+        "2"
+       ],
+       "rows": [
+        [
+         "Y",
+         "$-5$",
+         "$-4$",
+         "3"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Correlation and Correlation Coefficient."
+      },
+      {
+       "type": "text",
+       "md": "The following marks have has obtained by a class of students in statistics :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Paper I",
+        "Paper II"
+       ],
+       "rows": [
+        [
+         "80",
+         "81"
+        ],
+        [
+         "45",
+         "56"
+        ],
+        [
+         "55",
+         "50"
+        ],
+        [
+         "56",
+         "48"
+        ],
+        [
+         "58",
+         "60"
+        ],
+        [
+         "60",
+         "62"
+        ],
+        [
+         "65",
+         "64"
+        ],
+        [
+         "68",
+         "65"
+        ],
+        [
+         "70",
+         "70"
+        ],
+        [
+         "75",
+         "74"
+        ],
+        [
+         "85",
+         "90"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Compute the coefficient of correlation for the above data and find the lines of regression."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For 10 observations on price ($x$) and supply ($y$), the following data were obtained (in appropriate units) :"
+      },
+      {
+       "type": "math",
+       "tex": "\\Sigma x = 130, \\quad \\Sigma y = 220, \\quad \\Sigma x^2 = 2288,"
+      },
+      {
+       "type": "math",
+       "tex": "\\Sigma y^2 = 5506, \\text{ and } \\Sigma xy = 3467"
+      },
+      {
+       "type": "text",
+       "md": "Obtain the two lines of regression and estimate and estimate the supply when the price is 16 units."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain a regression place by using multiple linear regression to fit the data given below :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X",
+        "Y",
+        "Z"
+       ],
+       "rows": [
+        [
+         "1",
+         "12",
+         "0"
+        ],
+        [
+         "2",
+         "18",
+         "1"
+        ],
+        [
+         "3",
+         "24",
+         "2"
+        ],
+        [
+         "4",
+         "30",
+         "3"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "ac54ee47a14a33bed2b83dcb1d044bceeaafdf048cf48a4467dc3704a11a4f7a"
+ }
+}

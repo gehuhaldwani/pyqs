@@ -1,0 +1,325 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer network 1/end/tcs604_endsem_2024_jun.pdf",
+  "sha256": "024b610cad2534d76d1d3e7ac1387f6ac42dc37b769b03049896ffe91c35436d",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-604",
+  "subject": "Computer Network-I",
+  "course": "B.Tech (CSE)",
+  "semester": 6,
+  "title": "End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-sections among a, b, and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each questions carry ten marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do encapsulation and De-encapsulation mean? Explain with neat diagram. Why are they needed in a layered protocol stack."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Which layers in the Internet Protocol stack does a router process? Which layers does a switch process? Which layer does a host process?"
+      },
+      {
+       "type": "text",
+       "md": "Describe all the above three layers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider two host A and B, connected by a single link of rate R bps. Suppose that the two hosts are separated by m meters, and suppose the propagation speed along the link is s meters/sec. Host A is to send a packet of size L bits to Host B."
+      },
+      {
+       "type": "text",
+       "md": "1: Express the propagation delay, $d_{\\text{prop}}$, in terms of m and s."
+      },
+      {
+       "type": "text",
+       "md": "2: Determine the transmission time of the packet, $d_{\\text{trans}}$, in terms of L and R."
+      },
+      {
+       "type": "text",
+       "md": "3: Suppose $s = 2.5 * 10^8$, $L = 100$ bits, and $R = 28$ Kbps. Find the distance m so that $d_{\\text{prop}}$ equals $d_{\\text{trans}}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "How does TCP protocol provide reliablility? Write down the names of services provided by the TCP? Write the name of well known ports used by TCP."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose Alice, with a web based e-mail account (such as Hotmail or Gmail) sends a message to Bob, whoc accessed his mail from his mail server using IMAP. Discuss how the message gets from Alice's host to Bob's host. Be sure to list the series of application-layer protocols that are used to move the message between the two hosts."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the factors that influence the RTT. Why is the calculation of RTT is advantageous. Also what are the measures to reduce the RTT."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different services provided by the Transport layer? Explain the transport layer protocol used for DNS and also state why it is suitable for DNS."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose Host A and Host B use a GBN protocol with window size N=3 and a long enough range of sequence numbers. Assume Host A send 6 applications messages to Host B and that all messages are correctly received, except for the first acknowledgment and the fifth data segment. Draw the timing diagram showing the data segements and acknowledgments sent along with the corresponding sequence and acknowledge numbers respectively."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A: Using the following illustration, what would be the IP address of E0 if you were using the eighth subnet? The network ID is 192.168.10.0/28 and you need to use the last available IP address in the range. The zero subnet should not be considered valid for this question."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        69,
+        272,
+        297,
+        721
+       ],
+       "alt": "network diagram with a router, a switch, and two computers",
+       "image": "tcs604_endsem_2024_jun-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "B: Using the illustration from the previous question, what would be the IP address of S0 if you were using the first subnet? The network ID is 192.168.10.0/28 and you need to use the last available IP address in the range. Again, the zero subnet should not be considered valid for this question."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A sender wants to send 4 frames each of 8 bits to a receiver, where the frames are 11001100, 10101010, 11110000 and 11000011. Compute the checksum at sender's side."
+      },
+      {
+       "type": "text",
+       "md": "The receiver receives the data 11001100, 10101011, 11110000 and 11000011. Now Compute the checksum at receiver's side. And check whether the data received is error free or not."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "How many phases are there in TCP congestion control algorithm, explain each phase in detail. What is the threshold value and how it will be decided."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the drawback of stop-and-wait protocol? How it can be solved and what protocols can be used to solve the problem of stop-and-wait protocol."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "We know that a router typically consist of input ports, output ports, a switching fabric and a routing processor. Which of these are implemented in hardware and which are implemented in software? Why? Returning to the notion of the Network layer's data plane and control plane, which are implemented in hardware and which are implemented in software? Why?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A: Suppose, we have a big single network having IP Address 200.1.2.0. Divide this network into 4 subnets."
+      },
+      {
+       "type": "text",
+       "md": "B: What is the subnetwork address for a host with the IP address 200.10.5.68/28?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working functionality of the following:"
+      },
+      {
+       "type": "text",
+       "md": "1: DHCP"
+      },
+      {
+       "type": "text",
+       "md": "2: Network Address Translation (NAT)"
+      },
+      {
+       "type": "text",
+       "md": "3: Internet Control Message Protocol (ICMP)"
+      },
+      {
+       "type": "text",
+       "md": "4: IP Security in IPV4"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "921c7b9bfa35f02fad3aee011db460a293b624f7b9a0b650bf25ad67ac5fc162"
+ }
+}

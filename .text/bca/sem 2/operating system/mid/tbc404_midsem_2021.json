@@ -1,0 +1,322 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/operating system/mid/tbc404_midsem_2021.pdf",
+  "sha256": "b13a2b1dc86e967d6d5cb5a126eee8714be318ad87ad8fd069db13e2adeeeef9",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-404/TBS-404",
+  "subject": "Operating System/operating System using Linux",
+  "course": "B. C. A./B. SC. (CS)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, 2021",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2021,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO3",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following scenario of processes in a system :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Time Arrival",
+        "Execution Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "5"
+        ],
+        [
+         "P2",
+         "2",
+         "4"
+        ],
+        [
+         "P3",
+         "3",
+         "7"
+        ],
+        [
+         "P4",
+         "5",
+         "6"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Draw a Gantt chart for the execution of the processes, showing their start time and end time using FCFS algorithm. Calculate turnaround time, and waiting time for each process, and average turnaround time and average waiting time for the system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO3",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "\"Operating System provides different services to the user and to the system.\" What are these services ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following scenario of processes in a system :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Time Arrival",
+        "Execution Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "3"
+        ],
+        [
+         "P2",
+         "1",
+         "4"
+        ],
+        [
+         "P3",
+         "2",
+         "4"
+        ],
+        [
+         "P4",
+         "3",
+         "6"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Draw a Gantt chart for the execution of the processes, showing their start time and end time using Round Robin algorithm with time quantum two. Calculate turnaround time, normalized turnaround time, and waiting time for each process, and average turnaround time, average normalized turnaround, and average waiting time for the system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the term schedulers in operating system ? Explain its various types."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly explain process control block with a diagram. Explain system call and library function in operating system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the process of context switching with a neat diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Dispatcher"
+        },
+        {
+         "label": "(ii)",
+         "md": "Thread"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the life cycle of a process."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the term operating System. Also explain its layered architecture with a diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the term process scheduling. Explain its various types."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "a3780cfa71a4f881f753034dc74d120e92c3ba29da7083c4603c01aaeecb2093"
+ }
+}

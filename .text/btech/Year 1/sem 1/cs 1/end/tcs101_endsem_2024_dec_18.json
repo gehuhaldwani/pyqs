@@ -1,0 +1,401 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/end/tcs101_endsem_2024_dec_18.pdf",
+  "sha256": "2ca8f39ddb6dc7151d53637ab5f510c14c6e613596eddd4407f83f0ba0205f74",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamental of Computer and Introduction to Programming",
+  "course": "B.Tech",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION DEC – 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": 18,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b & c in each main question.",
+  "Q3. is having only two parts. Attempt both the parts.",
+  "Each question carry 20 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a neat sketch of a Von Neumann Architecture. Explain each component involved in the architecture."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a computer network and explain its key components which help facilitate communication and data transfer. Additionally, explain the characteristics and applications of networks based on local, metropolitan and wide-area coverage, providing each example"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe various memories available in computer system and also compare them. Differentiate RAM and ROM along with its type."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "20",
+   "co": [
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe various decision-making statements available in ‘C’ with suitable syntax and example. Compare else-if ladder and switch-case by highlighting their advantages on each other."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Accept a positive number from the keyboard then if the first bit i.e. least significant bit (LSB) is one then find the value by raising it to the power of 2 else find the value by EX-ORing with 15. Implement a C program and write an algorithm for the same."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input",
+        "Sample Output"
+       ],
+       "rows": [
+        [
+         "Inputted Number: 5<br>8-bit Binary equivalent is 00000101 then LSB is 1.<br>Hence, $2^5$ is 32",
+         "32"
+        ],
+        [
+         "Inputted Number: 12<br>8-bit Binary equivalent is 00001100 then LSB is 0.<br>Hence, 12 EX-OR 15 = 00000011 equals 7.",
+         "12"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to generate the following pattern for $n$ rows."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "    1\n   1 0 1\n  1 0 1 0 1\n 1 0 1 0 1 0 1\n1 0 1 0 1 0 1 0 1"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "20",
+   "co": [
+    "CO2",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to generate the final water bill as charged by municipal authority according to following criteria:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Base price of water: 35 paisa/liter"
+        },
+        {
+         "label": "2.",
+         "md": "Surcharge on consumption of water as per below rules:"
+        },
+        {
+         "label": "i)",
+         "md": "Water consumption up to 400 liters: No surcharge"
+        },
+        {
+         "label": "ii)",
+         "md": "Water consumption greater than 400 liters up to 800 liters: surcharge is 10 paisa/liters"
+        },
+        {
+         "label": "iii)",
+         "md": "Water consumption greater than 800 liters: surcharge is 18 paisa/liters"
+        },
+        {
+         "label": "3.",
+         "md": "A additional amount of 5% GST is added to final bill."
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input",
+        "Sample Output"
+       ],
+       "rows": [
+        [
+         "Water Consumption: 1000 liters<br>Cost per liter: 35<br>Base charge: $1000*35=35000$ paisa (Rs. 350)<br>Surcharge:<br>Till first 400 liters: 0 paisa<br>401 to 800 liters: $(800-400)*10=4000$ paisa (Rs. 40)<br>801 to 1000 liters: $(1000-800)*18=3600$ paisa (Rs. 36)<br>Total surcharge: $4000+3600=7600$ paisa (Rs. 76)<br>Total bill (excluding GST): Base charge + surcharge: $35000+7600=42600$ paisa (Rs. 426)<br>GST: 5% of 42600 = 2130 paisa (Rs. 21.30)<br>Final Bill: Total bill + GST = $42600+2130=44730$ paisa (Rs. 447.30)",
+         "Rs. 447.30"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5*2=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output of the following C programs. Assume that all the programs are free of syntax errors. Justify your answers."
+      },
+      {
+       "type": "text",
+       "md": "(1)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nvoid main()\n{\n    char ch=69;\n    while(1!=0)\n    {\n        if(ch < 'H')\n            ch++;\n        else\n            ch--;\n            break;\n    }\n    printf(\"%c\", ch);\n}"
+      },
+      {
+       "type": "text",
+       "md": "(2)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nvoid func()\n{\n    static int x;\n    printf(\" %d\", x);\n    x++;\n}\nint main()\n{\n    func();\n    func();\n    func();\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(3)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nint main()\n{\n    int i, j;\n    for(i=0; i<4; i++)\n    {\n        for(j=0; j<4; j++)\n        {\n            if (i==j)\n            {\n                break;\n            }\n            printf(\"%d %d\", i, j);\n        }\n    }\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(4)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nvoid main()\n{\n    int i, j=4, sum=0;\n    int num[]={1, 0, 0, 1, 0};\n    for (i=0; j>0; i++, j--)\n    {\n        if(num[i]>num[j])\n        {\n            sum+=num[i];\n        }\n    }\n    printf(\"%d \", sum);\n}"
+      },
+      {
+       "type": "text",
+       "md": "(5)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nvoid main()\n{\n    unsigned int a = 8;\n    int result = a << 2;\n    printf(\" %d\", result);\n    result = a>>1;\n    printf(\" %d\", result);\n}"
+      }
+     ],
+     "marks": 20
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Define array. Explain need of array by describing its advantages. Also describe any two demerits of array with proper explanation. Describe different ways to initialize an array during compile time with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "A store keeper has a list having the detail of the expiry month of N products. As new year is coming, he wants to arrange the products in the shelf according to their expiry month in such a manner as the product having expiry month soon will be placing first followed by the product having expiry month later. Write a ‘C’ program to help him to arrange the products according to their expiry months."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a ‘C’ program to input N integer elements in an array. Replace each element of array placed at even index with their square and elements placed at odd index with their cube."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input",
+        "Sample Output"
+       ],
+       "rows": [
+        [
+         "Number of elements in array(N): 6<br>Elements in array: 2 4 6 1 5 3",
+         "Final elements in array after changes:<br>4 64 36 1 25 27"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "20",
+   "co": [
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Demonstrate the call by value method with an example. Also explain actual parameters and formal parameters. Also explain the automatic and static storage classes supported in a C program with an appropriate example for each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "On a certain polling booth station, a program tracks the number of voters casting the votes during an electoral process. Voter ID is valid only if it is an 8-digit integer number. Design a C function which accept an 8-digit Voter ID (integer only) and returns 1 if person is eligible to cast vote and 0 if person is not eligible to cast vote. Assume the casting vote starts from 8 am onwards & closes at 5 pm which is indicated by the control authority at the booth by entering a ‘#’ character. Write a ‘C’ program to display the final count at the end of the day (EOD)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is recursion? How it is different from iteration? Design a recursive function to evaluate the sum of following series."
+      },
+      {
+       "type": "text",
+       "md": "$1+3+5+7+9+\\cdots+N$ (where N is an odd number)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q3: has 2 parts, every other question has 3"
+  ],
+  "digest": "fd5eb8f5539e88d3855a36bc05ad4b75b72806a849cda0eac5502fb85e28bc85"
+ }
+}

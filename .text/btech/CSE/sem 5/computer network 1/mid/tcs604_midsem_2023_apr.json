@@ -1,0 +1,273 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/computer network 1/mid/tcs604_midsem_2023_apr.pdf",
+  "sha256": "2ecb28adec55e7bebba4a2e9bacdcedbb451fde93d9fbfde365ade189783cf9b",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-604",
+  "subject": "Computer Network-I",
+  "course": "B. TECH. (CSE)",
+  "semester": 6,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain OSI reference model with the proper functionality of each layer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working and significant difference between packet switching and circuit switching. Also, define the Bandwidth distribution using TDM, and FDM."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the involved various types of Packet delays in computer networks having n number of routers between source to destination."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following figure, and Assume data travels through the links at the speed of light."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        328,
+        232,
+        672,
+        850
+       ],
+       "alt": "network diagram with four nodes and three links labeled with distances and bandwidths",
+       "image": "tcs604_midsem_2023_apr-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "Problem 1 : What is the transmission delay if"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "A sends a 500-byte packet to B"
+        },
+        {
+         "label": "-",
+         "md": "B sends a 125-byte packet to D"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Problem 2 : What is the propagation delay between"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "A to B"
+        },
+        {
+         "label": "-",
+         "md": "B to D"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What will be the latency of the network for a data packet size of 20 MB, If the bandwidth of the network is 2 Gbps ? Assume that the total 20 number of routers found between source to destination and signal travels with the speed of $2 \\times 10^{8}$ meter per second. The queuing delay for first 5 routers is 20 MS and remaining has 10 MS and information processing time for each router in 10MS."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "How peers' architecture is different from client-server architecture ? Compare the performance for both architectures having n number of active hosts for data frame of size F bits in terms of delay. What is Peer architecture, explain with the help of bit torrent and a diagram ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of cookies with the help of examples and suitable diagrams."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "How can we send an email ? Explain with help of SMTP and a suitable diagram. What is the significance of POP3 and IMAP protocol ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of HTTP protocol with help of the Persistent and non-persistent methods."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different services provided by the Transport layer."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "58e64133cd3af6cb5f4f7d4c364d2aed42a21667d2d93bf419a57f84dd6db9e5"
+ }
+}

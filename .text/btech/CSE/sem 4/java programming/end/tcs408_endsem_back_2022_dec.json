@@ -1,0 +1,337 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/java programming/end/tcs408_endsem_back_2022_dec.pdf",
+  "sha256": "91ec0073e79ba4976b61b4cef126fedb276f4e0dedb803ad58621ff452202dbc",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-408",
+  "subject": "Java Programming",
+  "course": "B.Tech",
+  "semester": 4,
+  "title": "B.Tech End Semester (Back) Examination, Dec,2022",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2022,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are **twenty**."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the internal architecture of JVM with help of a diagram."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "List & explain the features of Java."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the importance of string constant pool. Also, compare StringBuffer with String classes."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by run time polymorphism? How \"*one interface multiple method*\" form of polymorphism can be achieved. Explain with suitable programming code."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1)",
+         "md": "Abstract Class vs Interface"
+        },
+        {
+         "label": "2)",
+         "md": "Overloading and Overriding"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a class to represent bank account. Includes the following members:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Name of depositor"
+        },
+        {
+         "label": "-",
+         "md": "Account number"
+        },
+        {
+         "label": "-",
+         "md": "Type of account"
+        },
+        {
+         "label": "-",
+         "md": "Balance amount in the account"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Methods:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "To assign initial values"
+        },
+        {
+         "label": "-",
+         "md": "To deposit an amount"
+        },
+        {
+         "label": "-",
+         "md": "To withdraw an amount after checking balance."
+        },
+        {
+         "label": "-",
+         "md": "To display the name and balance."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Write a program to incorporate the constructor to provide initial values, use **this** keyword and also instantiate its object."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to create two threads, one thread will print odd numbers and second thread will print even numbers between 1 to 20 numbers."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of I/O streams and different streams including character stream, byte stream and file stream. Explain the concept of I/O streams and different streams including character stream, byte stream and file stream."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define an exception called \"MyException\" that is thrown when a string is not equal to \"India\" or \"INDIA\". Write a program that uses this exception."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to create GUI that accepts a city name from the user (through textbox) and adds it to a list box by clicking on the add button. Also write an event handler code for **add>>** and **Exit** buttons. Its screenshot is shown below:"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        127,
+        161,
+        479,
+        763
+       ],
+       "alt": "GUI window screenshot with a text field, a list box, an ADD >> button, and an Exit button",
+       "image": "tcs408_endsem_back_2022_dec-fig1.webp"
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the differences between AWT & Swing in Java? Write suitable code to create two text fields to take two integer inputs a,b and a button (submit) in a frame. When the button gets clicked the $(a^2 - b^2)$ operation will be performed and the result will be shown in the frame."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Collection and Generic Framework in Java? Write java code to insert 10, 20 at the end and 30 at index 2 of an ArrayList<Integer> having elements 1,2,3,4,5."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Event Delegation Model"
+        },
+        {
+         "label": "ii)",
+         "md": "Adapter Classes"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are JDBC drivers in Java? Write about at least two such drivers with suitable diagrams with their unique roles in database connectivity."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the various steps for using JDBC? Write a program to demonstrate each step with suitable example."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "620ecce9a761f173c51070c3ad03306290a7bfe98e73ff0589a7be9c35a50816"
+ }
+}

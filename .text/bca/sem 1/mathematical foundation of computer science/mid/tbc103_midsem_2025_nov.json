@@ -1,0 +1,365 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/mathematical foundation of computer science/mid/tbc103_midsem_2025_nov.pdf",
+  "sha256": "3651e1065d34d3d0eb6316a706436aabb4c660b08c8625af70673d04724e46f6",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-103",
+  "subject": "Mathematical Foundation of Computer Science",
+  "course": "BCA",
+  "semester": 1,
+  "title": "Mid Term Evaluation (Odd) Semester Examination November 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour / (90 Minutes)",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a set? Define the following terms with suitable examples:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Finite Set"
+        },
+        {
+         "label": "(ii)",
+         "md": "Infinite Set"
+        },
+        {
+         "label": "(iii)",
+         "md": "Partitions of Set"
+        },
+        {
+         "label": "(iv)",
+         "md": "Difference of Two Set"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the power set for the following given set:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A = \\{x, y\\}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$B = \\emptyset$ or $\\{\\}$, where $\\emptyset$ or $\\{\\}$ is denote the empty set/null set."
+        },
+        {
+         "label": "(iii)",
+         "md": "$C = \\{\\emptyset, \\{5\\}\\}$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$D = \\{1, 2, 3\\}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the following set in the set builder form:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A = \\{2, 3, 5, 7, 11, 13, 17, 19, 23\\}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$B = \\{1, 4, 9, 16, 25, 36, 49, 64, 81, 100\\}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$C = \\{1, 3, 5, 7, 9, 11, 13, 15, \\dots\\}$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$D = \\{1/2, 2/3, 3/4, 4/5, 5/6, 6/7, 7/8\\}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the Venn Diagram of the following sets:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A - (B \\cup C)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(A - B) \\cap (A - C)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$A \\cup A'$, where $A'$ denotes the complement of the set $A$."
+        },
+        {
+         "label": "(iv)",
+         "md": "Symmetric difference of two sets i.e., $A \\triangle B$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the following Demorgan's Law:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(A \\cup B)' = A' \\cap B'$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(A \\cap B)' = A' \\cup B'$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "where, $A'$ and $B'$ denotes the complement of set $A$ and set $B$, respectively."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $A$ and $B$ are any two sets, then show that:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A \\cap (B - A) = \\emptyset$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(A - B) \\cap B = \\emptyset$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the functions with an example. Also define the following terms:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Range and domain of a function"
+        },
+        {
+         "label": "(ii)",
+         "md": "One-to-One function"
+        },
+        {
+         "label": "(iii)",
+         "md": "Onto function"
+        },
+        {
+         "label": "(iv)",
+         "md": "Inverse function"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "List all possible functions on $X = \\{1, 2, 3\\}$ to $Y = \\{a, b\\}$ and indicate in each case whether the function is one-to-one and onto. How many total numbers of functions are there from $X$ to $Y$ and $Y$ to $X$?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between relations and functions, give an example in support of your answer. Also define the following terms:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Reflexive Relation"
+        },
+        {
+         "label": "(ii)",
+         "md": "Symmetric Relation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is partial order relation? Give an example of a relation that is reflexive, symmetric, and transitive."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "0b7fc2476ca2db789efcbc87c1da7b2e0548afe28d5b426d4621532bd6bc4c1a"
+ }
+}

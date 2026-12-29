@@ -1,0 +1,384 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 3/signal and systems/tec304_endsem_2025_dec.pdf",
+  "sha256": "2678556313d4ce8abfbe71c6084eb0ead1ba7a2a96de2e73e78d1e889f6c0381",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-304",
+  "subject": "Signal and Systems",
+  "course": "B.Tech.",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define signals and system? What is the role of signals and systems in various branches of engineering and science? Explain in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine whether the following signals are energy signals, power signals, or neither"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$x(t)=e^{-at}u(t), a>0$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$x(t)=tu(t)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine whether or not each of the following signals is periodic. If a signal is periodic, determine its fundamental period."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$x(t)=\\cos(t)+\\sin(\\sqrt{2}t)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$x[n]=e^{j2\\pi n/3}+e^{j3\\pi n/4}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a discrete-time LTI system with impulse response $h[n]$ given by $h[n]=a^n u[n]$ (a) Is this system causal? (b) Is this system BIBO stable?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Check whether the given system $y(t)=even\\{x(t)\\}$ is"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Linear or nonlinear"
+        },
+        {
+         "label": "(ii)",
+         "md": "time invariant or time variant."
+        },
+        {
+         "label": "(iii)",
+         "md": "Causal and non-Causal."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Verify the associative property, that is,"
+      },
+      {
+       "type": "math",
+       "tex": "\\{x(t)*h_1(t)\\}*h_2(t)=x(t)*\\{h_1(t)*h_2(t)\\}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the exponential Fourier series and sketch the corresponding spectra for the periodic impulse train $\\delta_T(t)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the complex exponential Fourier series representation for each of the following signals: (a) $x(t)=\\cos(\\omega_0t)$ (b) $x(t)=\\sin(\\omega_0t)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier transform of the following signals:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$x(t)=u(t)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$x(t)=te^{-at}u(t)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$x(t)=\\sin(\\omega_0t)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the initial value theorem for unilateral Laplace transform is"
+      },
+      {
+       "type": "math",
+       "tex": "x(0^+)=\\lim_{s\\to\\infty}sX(s)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find Laplace transform of the following signals"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$x(t)=e^{-(t+1)}u(t+1)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$x(t)=-te^{-2t}u(t)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$x(t)=\\delta(t)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find Laplace transform of the following signals"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$x(t)=e^{-(t+1)}u(t+1)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$x(t)=-te^{-2t}u(t)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine all possible signals that can have the following Z transforms:"
+      },
+      {
+       "type": "math",
+       "tex": "X(z)=\\frac{1}{1-1.5z^{-1}+0.5z^{-2}}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "State and proof the Sampling Theorem for Lowpass Signal."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Z transform of the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "$x(n)=(0.5)^n u(n)$"
+        },
+        {
+         "label": "ii)",
+         "md": "$x(n)=\\cos(n\\omega_0)u(n)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "c44d65775afdee110f1dcbe7a6e7ccb7b56cc6128db742f86c55d0c4c71ffccd"
+ }
+}

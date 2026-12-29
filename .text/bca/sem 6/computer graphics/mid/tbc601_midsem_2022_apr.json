@@ -1,0 +1,296 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 6/computer graphics/mid/tbc601_midsem_2022_apr.pdf",
+  "sha256": "682f3fadec0006c0ecc51a0319c7b0b096bd268bf6031b0849261c2774a13818",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-601/TBI-602",
+  "subject": "Computer Graphics and Animation",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 6,
+  "title": "MID SEMESTER EXAMINATION, April/May, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define computer graphics. What are the applications areas of computer graphics ? Explain."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of CRT with block diagram. How colors are formed in display devices ? Explain."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Aspect ratio"
+        },
+        {
+         "label": "(ii)",
+         "md": "Frame buffer"
+        },
+        {
+         "label": "(iii)",
+         "md": "Raster scan"
+        },
+        {
+         "label": "(iv)",
+         "md": "Bitmap"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write difference between the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Raster scan vs. random scan"
+        },
+        {
+         "label": "(ii)",
+         "md": "Horizontal vs. vertical retraces"
+        },
+        {
+         "label": "(iii)",
+         "md": "LED vs. LCD"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a raster system with the resolution of $1024 \\times 768$ pixels and the color palette calls for 65,536 colors. What is the minimum amount of video RAM that the computer must have to support the above-mentioned resolution and number of colors ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "How much time is spent scanning across each row of pixels during screen refresh on a raster system with resolution of $1280 \\times 1024$ and a refresh rate of 60 frames per second ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Point representation"
+        },
+        {
+         "label": "(ii)",
+         "md": "RGB and CMY color model"
+        },
+        {
+         "label": "(iii)",
+         "md": "Scalar and Vector"
+        },
+        {
+         "label": "(iv)",
+         "md": "Properties of Matrices"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define identity and null matrix. If $A=\\begin{bmatrix}1&2\\\\2&1\\end{bmatrix}$ and $B=\\begin{bmatrix}2&1\\\\1&2\\end{bmatrix}$, find $A.(BA)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain DDA algorithm in detail. Digitize a line segment between points $A(7,9)$ and $B(14,15)$ using DDA algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Digitize a line segment between points $A(7,9)$ and $B(14,15)$ using Bresenham line drawing algorithm. Explain the advantages of Bresenham line drawing over DDA line drawing algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "b6cb1530e289822d2889ef72a3b4f80f2d34adcb13a070a0674d2376d3594111"
+ }
+}

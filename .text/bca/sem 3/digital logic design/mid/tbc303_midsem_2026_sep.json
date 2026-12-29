@@ -1,0 +1,543 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/digital logic design/mid/tbc303_midsem_2026_sep.pdf",
+  "sha256": "6691a3e35499c368dce67849dd582f1a26b4ff38dedef28c2782960482657f0f",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-303",
+  "subject": "Digital Logic Design",
+  "course": "Bachelor of Computer Applications",
+  "semester": null,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ's. Attempt any 5. Each question carries 1 mark."
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 sub-question out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the decimal equivalent of $(101101)_2$?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "43"
+        },
+        {
+         "label": "B.",
+         "md": "45"
+        },
+        {
+         "label": "C.",
+         "md": "47"
+        },
+        {
+         "label": "D.",
+         "md": "49"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the 2's complement of 00101101?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "11010010"
+        },
+        {
+         "label": "B.",
+         "md": "11010011"
+        },
+        {
+         "label": "C.",
+         "md": "10110011"
+        },
+        {
+         "label": "D.",
+         "md": "11010110"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which gates can be used individually to construct any basic logic gate?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "AND only"
+        },
+        {
+         "label": "B.",
+         "md": "OR only"
+        },
+        {
+         "label": "C.",
+         "md": "NAND and NOR"
+        },
+        {
+         "label": "D.",
+         "md": "XOR and XNOR"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The Gray code equivalent of binary 1010 is:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "1111"
+        },
+        {
+         "label": "B.",
+         "md": "1011"
+        },
+        {
+         "label": "C.",
+         "md": "1101"
+        },
+        {
+         "label": "D.",
+         "md": "1001"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using De Morgan's theorem, $(A + B)'$ is equal to:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "$A' + B'$"
+        },
+        {
+         "label": "B.",
+         "md": "$A'B'$"
+        },
+        {
+         "label": "C.",
+         "md": "$AB$"
+        },
+        {
+         "label": "D.",
+         "md": "$AB' + A'B$"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "f",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How many cells are present in a 3-variable Karnaugh Map?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "4"
+        },
+        {
+         "label": "B.",
+         "md": "6"
+        },
+        {
+         "label": "C.",
+         "md": "8"
+        },
+        {
+         "label": "D.",
+         "md": "16"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "g",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which Boolean expression represents the Absorption Law?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "$A + A = A$"
+        },
+        {
+         "label": "B.",
+         "md": "$A(A + B) = A$"
+        },
+        {
+         "label": "C.",
+         "md": "$A + AB = A$"
+        },
+        {
+         "label": "D.",
+         "md": "$A + A' = 1$"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "h",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "SOP Simplification Using K-Map"
+      },
+      {
+       "type": "text",
+       "md": "$F(A,B,C) = \\Sigma m(1,3,5,7)$, the simplified SOP expression is:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "$A$"
+        },
+        {
+         "label": "B.",
+         "md": "$B$"
+        },
+        {
+         "label": "C.",
+         "md": "$C$"
+        },
+        {
+         "label": "D.",
+         "md": "$A + B$"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [],
+   "attempt": 5,
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the following conversions:"
+      },
+      {
+       "type": "text",
+       "md": "I. $(101101.101)_2$ to Decimal"
+      },
+      {
+       "type": "text",
+       "md": "II. $(45)_{10}$ to Binary"
+      },
+      {
+       "type": "text",
+       "md": "III. $(2\\text{F})_{16}$ to Octal."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the 2's complement method, perform and Show all intermediate steps."
+      },
+      {
+       "type": "text",
+       "md": "$(101101)_2 - (011011)_2$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain BCD, Gray Code, and ASCII with suitable examples. Convert the binary number $(1011)_2$ into Gray Code and explain the steps involved."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain AND, OR, NOT, NAND, NOR, XOR, and XNOR gates with truth tables. Also Explain why NAND and NOR are called universal gates."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "section": "C",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain any five fundamental laws and identities of Boolean Algebra. Simplify the following expression using Boolean algebra:"
+      },
+      {
+       "type": "text",
+       "md": "$F = A + A'B + AB'$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove De Morgan's Theorems using truth tables. Then simplify the following Boolean expression using De Morgan's laws:"
+      },
+      {
+       "type": "text",
+       "md": "$F = [(A + B)(C + D)]'$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following using a 3-variable Karnaugh Map:"
+      },
+      {
+       "type": "text",
+       "md": "$F(A, B, C) = \\Sigma m(1, 2, 3, 5, 7)$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following using a 4-variable Karnaugh Map:"
+      },
+      {
+       "type": "text",
+       "md": "$F(A, B, C, D) = \\Pi M(0, 2, 5, 7, 8, 10, 13, 15)$"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "4ee2e5a3bb4cd151cde280c1b55a61fa0bd44b80ac06eb85665a7b7ba75f31be"
+ }
+}

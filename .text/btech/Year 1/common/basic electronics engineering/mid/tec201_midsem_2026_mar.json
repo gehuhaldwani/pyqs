@@ -1,0 +1,296 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/mid/tec201_midsem_2026_mar.pdf",
+  "sha256": "9afed9bb04c10cdfc60b098efd3bb7050b7d9cb30dc827046391b98fa670212b",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-201",
+  "subject": "Basic Electronics Engineering",
+  "course": "BTech",
+  "semester": 2,
+  "title": "Term Evaluation Theory (Even) Semester Regular Examination February 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the following by K map and realize the minimized function by NAND and NOR gate only"
+      },
+      {
+       "type": "math",
+       "tex": "F(A,B,C,D)=\\pi M(0,1,3,5,7,8,9,11,13,14,15)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following function with the help of K Map:"
+      },
+      {
+       "type": "math",
+       "tex": "F(A,B,C,D)=A+BC'+ABD'+ABCD"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain min-terms and max-terms. State and prove De-Morgan’s law."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following functions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$\\{(AB'+ABC)'+A(B+AB')\\}'$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$A'B'C+(A+B+C)'+A'B'C'D$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the number conversion given below:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(111011101)_2=(?)_{10}=(?)_{16}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(88BAE)_{16}=(?)_8=(?)_{10}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify following expression and realize the minimized function by NOR gate only"
+      },
+      {
+       "type": "math",
+       "tex": "F(A,B,C)=A'B'C+A'BC'+A'B+B'C'"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the following number conversion"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(A9BC2.0C)_{16}=(?)_{10}=(?)_6$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(432)_x=(225)_7$, find the base “$x$”."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the output ‘Y’ of the logic circuit given below and write the truth table for the same."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        165,
+        264,
+        321,
+        839
+       ],
+       "alt": "logic circuit",
+       "image": "tec201_midsem_2026_mar-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the following function with the help of K map and realize the minimized function by NAND gate only as well as NOR gate only"
+      },
+      {
+       "type": "math",
+       "tex": "F(A,B,C,D)=\\Sigma m(1,3,4,6,8,9,11,13,15)+\\Sigma d(0,2,14)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the output ‘Q’ of the logic circuit given below and write the truth table for the same. Also. find the min-terms and max-terms."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        450,
+        313,
+        689,
+        811
+       ],
+       "alt": "logic circuit",
+       "image": "tec201_midsem_2026_mar-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "4798d4f2987913235ddb57db46d0aa9eaaf5e7d5ba0d89c16d96cb8c44e0cf04"
+ }
+}

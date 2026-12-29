@@ -1,0 +1,335 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/data structures/end/tmc203_endsem_2024_jun.pdf",
+  "sha256": "d095db7fe67166e57e106aa3db0739fcad8d3a1052331c4ac3a0d4b54abb654a",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMC-203",
+  "subject": "Data Structure",
+  "course": "MCA",
+  "semester": 2,
+  "title": "END SEMESTER Examination",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b & c in each main question."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO3",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a single linked list, first node of the list is pointed by pointer P, write a C function to insert a new node after the node having highest information in the list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Huffman's algorithm to find Huffman's tree and code, for $a=1,b=2,c=3,d=2,e=3,f=2$. Also find the minimum weighted path length. (show all steps)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a 'C' function to create a binary search tree and write another function to count the nodes having left child only in the BST."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain hash collision with an example. Consider a hash table of size 12, using linear probing ,insert the following keys into the hash table 12,13,20,26,89,90,39,45,60. (show all steps)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain balance factors in an AVL tree. Draw an AVL tree with following keys: 15,10,12,9,8,16,2018,17,22. (show all steps)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have single linked list, First node of the linked list is pointed by a pointer Ptr. Write a C function to reverse the linked list.(Do not print in the reverse order)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO4",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following infix expression into postfix expression using stack (Show all steps)."
+      },
+      {
+       "type": "text",
+       "md": "$(A+B/C*D)\\%E+F^G\\%H-I$"
+      },
+      {
+       "type": "text",
+       "md": "(show all steps)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm to delete a node from a binary search tree. Discuss algorithm with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write applications of B + tree. Draw a B - tree of order 3 with following keys: 10,2,1,20,30,9,15,35,16,40. (show all steps)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give linked representation and memory representation of following graph:"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        386,
+        102,
+        583,
+        669
+       ],
+       "alt": "directed graph",
+       "image": "tmc203_endsem_2024_jun-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give name and apply a graph traversal technique on the given graph, such that the number of nodes between A to K, are minimum. (show all steps)."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        620,
+        146,
+        877,
+        672
+       ],
+       "alt": "graph",
+       "image": "tmc203_endsem_2024_jun-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain sequential file organization and index sequential file organization with suitable examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "A",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain minimal spanning tree. Find minimal spanning tree of following graph, using Kurskal's algorithm. (show all steps)."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        265,
+        76,
+        484,
+        593
+       ],
+       "alt": "weighted graph",
+       "image": "tmc203_endsem_2024_jun-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "B",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Dijkstra's algorithm, find the shortest distance from source vertex ‘S’ to remaining vertices in the following graph- (show all steps)."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        551,
+        119,
+        791,
+        719
+       ],
+       "alt": "weighted graph",
+       "image": "tmc203_endsem_2024_jun-fig4.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "C",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply merge sort technique to sort the following sequences of elements 60, 12, 34,15,30,70,55,66,10 (Do not write the code) (show all steps)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Terra did not: p1: NSTRUCTIONS TO STUDENTS"
+  ],
+  "digest": "a919bb9f323f11d4e8b0cf69e2f0e90891e06331607516566835c4858d5440d6"
+ }
+}

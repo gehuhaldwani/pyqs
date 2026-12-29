@@ -1,0 +1,399 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/java programming/end/tbc303_tbi305_endsem_2023_jan.pdf",
+  "sha256": "a80fd8103903fb216a4b3244c3227fc709f635fb0cefa7913e3c75eebd0df4a5",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TBC-303/TBI-305",
+  "subject": "Java Programming",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Arrays in Java. State its classification. Write a Java programme to accept 10, 45, 67, 45, 67 values in an Array through user and print them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Interface in Java. Explain its usage. Explain how interfaces are used for implementing multiple inheritance in Java."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Program in Java to calculate Simple Interest. (SI : $\\text{P}*\\text{R}*\\text{T}/100$). Here accept the values for P, R, T by user through Scanner class."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe packages in Java. State the benefits of using packages in Java. Write a programme to create package shape and add the following (as given below) in the package."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Interface : Test"
+       ],
+       "rows": [
+        [
+         "Area (int I, int b)"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Class : Rectangle"
+       ],
+       "rows": [
+        [
+         "Area (int I, int b)"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "The above package must contain interface Test and Class Rectangle."
+        },
+        {
+         "label": "-",
+         "md": "Also, write a code for the following :\n○ To show the inheritance between Test and Rectangle"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "○ Write a code for Area () method"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate the usage of throw and throws by using suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Exceptions in Java. Write a Java code to show the implementation of Array-IndexOutofBoundException and ArithmeticException."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Multithreading in Java ? Explain life cycle of thread ? State the programme which shows the difference between Runnable and Thread class."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain collections in Java. Write a programme to insert following values (5, 6, 7, 8, 4, 5) through ArrayList Class. Also state the difference while adding these contents through simple array or by using array list class ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to create a file, which stores information about (roll, name, address). All the information is provided by the user during run time."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Sockets in Java ? Write a programme to design the chat application."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Swing in Java ? Explain any five Java components associated with Swing by using suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        323,
+        160,
+        576,
+        893
+       ],
+       "alt": "GUI form mockup with three input fields and four buttons",
+       "image": "tbc303_tbi305_endsem_2023_jan-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "In above code Add/Sub/Multiply and Divide are the button(s). Now perform the following task by using Applet/Swing to design the above application."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Write a code by using Adapter or Interface for the following :\n○ Add : Button to add two numbers and display the result"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "○ Sub : Button to subtract two numbers and display the result"
+      },
+      {
+       "type": "text",
+       "md": "○ Multiply : Button to multiply two numbers and display the result"
+      },
+      {
+       "type": "text",
+       "md": "○ Divide : Button to divide two numbers and display the result"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Servlet. Show the life cycle of Servlet and explain some commonly used methods of Servlet."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define JSP ? Write some merits of JSP in comparison to servlets ? Write a JSP programme to accept two numbers and print greater number."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        558,
+        167,
+        929,
+        901
+       ],
+       "alt": "GUI form mockup with five input fields and three buttons",
+       "image": "tbc303_tbi305_endsem_2023_jan-fig2.webp"
+      },
+      {
+       "type": "text",
+       "md": "Write a Java Code to perform the following task [Search, Save and Update are Buttons] :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Write a JDBC code (Assume table emp(e_id,e_name,_course,e_address)"
+        },
+        {
+         "label": "-",
+         "md": "Write a code to save the data in respective table."
+        },
+        {
+         "label": "-",
+         "md": "Write a code to Update the record (As per the roll no)."
+        },
+        {
+         "label": "-",
+         "md": "Write a code to search the record as per the Search (Button mentioned above)."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "7a6da8bc898ab5a3f9023fc3625cc21c7fa00a30b0283019a0601cb5bcd427c8"
+ }
+}

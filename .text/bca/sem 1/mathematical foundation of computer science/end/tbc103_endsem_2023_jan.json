@@ -1,0 +1,349 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/mathematical foundation of computer science/end/tbc103_endsem_2023_jan.pdf",
+  "sha256": "0ecf33bb75d08d7ed4065e42c80f2a54910e75195ee621dd1759a2a2f1dd0277",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-103",
+  "subject": "Mathematical Foundation of Computer Science",
+  "course": "B. C. A.",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Equivalence relation ? Find the equivalence class of 0, 1, 2, 3 for congruence modulo 4."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define partial order relation. Show that the relation '$\\ge$' is partial order relation on the set of integers Z."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the Hasse diagram representing the partial ordering $\\{(a, b) \\mid a \\text{ divided } b\\}$ on $\\{1, 2, 3, 4, 5, 8, 12\\}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the mapping $f : \\text{R} \\rightarrow \\text{R}$ be defined by $f(x) = ax + b$ is inertible. Define its inverse."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the function $(x, y) = x + y$ is a primitive recursive function. Also find the value of $f(2, 4)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with suitable example :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "One-to-one function"
+        },
+        {
+         "label": "(ii)",
+         "md": "Onto function"
+        },
+        {
+         "label": "(iii)",
+         "md": "Into function"
+        },
+        {
+         "label": "(iv)",
+         "md": "Bijective function"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the sum of first $n$ natural number is given by $\\frac{n(n+1)}{2}$ by mathematical induction."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the generating function of the sequence $\\{a_k\\}$ is $a_k = 2 + 3k$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the recurrence relation :"
+      },
+      {
+       "type": "math",
+       "tex": "y_{n+2} + y_{n+1} + 2y_n = n^2."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the fourth root of unity $\\{1, -1, i, -i\\}$ form an abelian multiplicative group."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is cyclic group ? Show that the multiplicative group $\\{1, \\omega, \\omega^2\\}$ is a cyclic group."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define group with suitable examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a truth table for each compound proposition :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$P \\land (\\sim q \\lor q)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\sim (p \\lor q) \\lor (\\sim p \\land \\sim q)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the following prepositions are tautology :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$p \\lor \\sim p$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\sim (p \\land q) \\lor q$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$p \\rightarrow (p \\lor q)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is proposition ? Define different laws of the algebra of propositions."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "7b694e19f4c39c09b4d66ad506475be4e84e14cd599380c67c434940c33eedea"
+ }
+}

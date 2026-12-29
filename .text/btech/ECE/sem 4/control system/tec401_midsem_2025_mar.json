@@ -1,0 +1,230 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 4/control system/tec401_midsem_2025_mar.pdf",
+  "sha256": "949ac9aa47e7f158db614d0e357308f1e3405e59956950b0c5a42228e0b384e0",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-401",
+  "subject": "Control System",
+  "course": "B.Tech. ECE",
+  "semester": null,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive closed loop transfer function of a feedback control system whose forward path transfer function is $G(s)$ and feedback path transfer function is $H(s)$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw signal flow graph for the following set of simultaneous equations and determine its transfer function using Mason’s Gain Formula"
+      },
+      {
+       "type": "math",
+       "tex": "X_2 = 3X_1 + 2X_2"
+      },
+      {
+       "type": "math",
+       "tex": "X_3 = 4X_1 + 5X_2 + 7X_3"
+      },
+      {
+       "type": "math",
+       "tex": "X_4 = 6X_2 + 8X_3"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Check the following system for its linearity and time variance"
+      },
+      {
+       "type": "math",
+       "tex": "Y(t) = 3x(t) + 6"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between open loop and closed loop control system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive overall transfer function for the following block diagram -"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        709,
+        107,
+        811,
+        589
+       ],
+       "alt": "control system block diagram",
+       "image": "tec401_midsem_2025_mar-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on (i) LVDT (ii) Potentiometer (iii) Performance Indices"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Indicate rise time, peak time, steady-state error and settling time in an under damped unit step response of a second order system. Mention formulae for rise time and settling time."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "a",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine unity feedback control system response, whose transfer function is given as $C(s)/R(s) = 1/(1+5s)$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the expression for Maximum overshoot percentage for under damped system in a feedback second order control system"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the unit step response for a second order system in the case of underdamped response and represent it graphically."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "08998fdca51b85225517b98aa1e4b7b73aa3f5355d0d9cd3d9fd62994b9ace40"
+ }
+}

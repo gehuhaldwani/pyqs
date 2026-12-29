@@ -1,0 +1,376 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/mid/OLD/tcs405_midsem_2018.pdf",
+  "sha256": "b042fafd96206d0fee8c24bd1d15b4c955047ac9e8a4db1e448903673a1aa848",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS/TIT-405",
+  "subject": "Theory of Computation",
+  "course": "B. TECH. (CS & IT)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, 2018",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1 : 30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The transition function maps ........ in Deterministic Finite Automata."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The transition function maps ............ in Non-Deterministic Finite Automata."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the regular expression $(0+1)(0+1)$ .........$n$ times. The minimum state finite automation that recognizes the language represented by this regular expression contains ........ states."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given an arbitrary non-deterministic finite automation (NFA) with N states, the maximum number of states in an equivalent minimized DFA is ........"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "The symbol \"$\\Delta$\" in FA with output denotes ........."
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Fill in the blanks :"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Finite Automata ? Define its types with examples."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "How many substrings (of all lengths inclusive) can be formed from a character string of length n ? Assume all characters to be distinct. Prove your answer with an example."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Finite Automata with output (Moore and Mealy machines)."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Set, Power Set and Subset with the help of examples."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Pumping Lemma for regular language."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give the regular expression over $\\{0,1\\}$ to denote the set of proper non-null substrings of the string “0010”."
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts :"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the theory of automata, computability and complexity."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Covert the following NFA into equivalent DFA :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        190,
+        205,
+        503,
+        767
+       ],
+       "alt": "state diagram of an NFA",
+       "image": "tcs405_midsem_2018-fig1.webp"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design the DFA for the following regular expression :"
+      },
+      {
+       "type": "math",
+       "tex": "(0+11(1+0)^*1+00+101)"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give minimal DFA that performs as a Mod-3 1’s counter, i. e., outputs a 1 each time the number of 1’s in the input sequence is a multiple of 3."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a minimum state deterministic finite automation accepting the language $L=\\{w|w\\text{ belongs to }\\{0,1\\}^*,\\text{ number of 0’s and 1’s in }w\\text{ are divisible by 3 and 5}\\}$."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the regular expression of the following Finite Automata :"
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        142,
+        214,
+        386,
+        808
+       ],
+       "alt": "state diagram of a finite automaton",
+       "image": "tcs405_midsem_2018-fig2.webp"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Finite Automata to recognize the strings containing odd number of 0’s and odd number of 1’s over $\\Sigma=\\{0,1\\}$."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a DFA for the language over $\\Sigma=\\{0,1\\}$ such that the Decimal equivalent of the Binary string is divisible by 3."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the language $L=\\{a^nb^n / n>=1\\}$ is not regular."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "bbc9ef47abdef44defd2a70cb88e62afe639a5ab70477496eaa0a81d2658c9ef"
+ }
+}

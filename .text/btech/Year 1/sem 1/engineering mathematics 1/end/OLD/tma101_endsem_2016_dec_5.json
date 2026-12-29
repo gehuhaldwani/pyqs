@@ -1,0 +1,335 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/engineering mathematics 1/end/OLD/tma101_endsem_2016_dec_5.pdf",
+  "sha256": "4edfb9d4965614a098608b60c76449e8f45766afa538b570a1457e7c9d08ae16",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMA-101",
+  "subject": "Engineering Mathematics-I",
+  "course": "B. Tech. (All Branches)",
+  "semester": 1,
+  "title": "End Semester EXAMINATION, 2016",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2016,
+  "month": "dec",
+  "day": 5,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2x10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y = \\sin(m \\sin^{-1} x)$, find the value of $y_n$ at $x = 0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $x = r \\cos \\theta, y = r \\sin \\theta$, prove that $\\frac{\\partial r}{\\partial x} = \\frac{\\partial x}{\\partial r}$ and $\\frac{1 \\partial x}{r \\partial \\theta} = r \\frac{\\partial \\theta}{\\partial x}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y = \\frac{x^4}{x^2 - 3x + 2}$, find $y_n$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2x10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u = x \\phi\\left(\\frac{y}{x}\\right) + \\psi\\left(\\frac{y}{x}\\right)$, prove that by Euler theorem on homogeneous function that :"
+      },
+      {
+       "type": "math",
+       "tex": "x^2 \\frac{\\partial^2 u}{\\partial x^2} + 2xy \\frac{\\partial^2 u}{\\partial x \\partial y} + y^2 \\frac{\\partial^2 u}{\\partial y^2} = 0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u = \\frac{x+y}{z}, v = \\frac{y+z}{x}, w = \\frac{y(x+y+z)}{xz}$, then show that $u, v, w$ are dependent."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Expand $y^x$ at $(1, 1)$ upto. second degree terms."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2x10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the directional derivative of $f(x, y, z) = xyz$ at the point $P(1, -1, -2)$ in the direction of the vector $2\\hat{i} - 2\\hat{j} + 2\\hat{k}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Verify Green's theorem for"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_C (x^2 - 2xy)dx + (x^2 y + 3)dy"
+      },
+      {
+       "type": "text",
+       "md": "around the boundary $c$ of the region $y^2 = 8x$ and $x = 2$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the total work done by a force :"
+      },
+      {
+       "type": "math",
+       "tex": "F = (x^2 + y^2)i - 2xyj"
+      },
+      {
+       "type": "text",
+       "md": "moving a point at $(0, 0)$ to $(a, b)$ along the rectangle bounded by the lines $x = 0, y = 0, x = a$ and $y = b$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2x10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Reduce the matrix into normal form and find of rank of matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{bmatrix} 0 & 1 & -3 & -1 \\\\ 1 & 0 & 1 & 1 \\\\ 3 & 1 & 0 & 2 \\\\ 1 & 1 & -2 & 0 \\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Eigen values and Eigen vectors of the matrix :"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 3 & 2 & 3 \\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the value of $k$ for which the system of equations :"
+      },
+      {
+       "type": "math",
+       "tex": "3x - y + 4z = 3"
+      },
+      {
+       "type": "math",
+       "tex": "x + 2y - 3z = -2"
+      },
+      {
+       "type": "math",
+       "tex": "6x + 5y + kz = -3"
+      },
+      {
+       "type": "text",
+       "md": "has a unique solution. Find the solution for $k = -5$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2x10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate :"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_0^{\\pi/2} \\int_0^y \\cos 2y \\sqrt{1 - a^2 \\sin^2 x} \\, dx \\, dy"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate :"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_1^e \\int_1^{\\log y} \\int_1^{e^x} \\log z \\, dz \\, dx \\, dy"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Change the order of integration and hence evaluate :"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_0^1 \\int_x^{2-x} \\left(\\frac{x}{y}\\right) dy \\, dx"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "ae37d0f9a9534f24f40aaa027762f576efe37477ad44ca7dd837edc6b59fe0c0"
+ }
+}

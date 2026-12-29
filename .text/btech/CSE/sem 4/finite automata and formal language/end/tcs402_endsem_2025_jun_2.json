@@ -1,0 +1,384 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/end/tcs402_endsem_2025_jun_2.pdf",
+  "sha256": "dbf1890250b5733cf5928089e1143e0a17961f8235ff922940ebf22f6aec08dc",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-402",
+  "subject": "Finite Automata and Formal Languages",
+  "course": "B.Tech CSE Core, Int., AI/ML, AI/DS, CS",
+  "semester": 4,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": 2,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a TM to recognize all strings consisting of even no. of 1's."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the regular expression for the following FA"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        421,
+        100,
+        592,
+        510
+       ],
+       "alt": "state diagram of a finite automaton with three states",
+       "image": "tcs402_endsem_2025_jun_2-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Construct DFA accepting odd number of 0s and odd number of 1s"
+        },
+        {
+         "label": "(ii)",
+         "md": "Design a Moore Machine for residue of mod 4. And also show the remainder of 19."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct PDA for the following CFG $G = (\\{S,T\\}, \\{a,b,\\varepsilon\\}, P, S)$ where $P$ consists of following productions:"
+      },
+      {
+       "type": "math",
+       "tex": "S \\rightarrow aTb | b,"
+      },
+      {
+       "type": "math",
+       "tex": "T \\rightarrow Ta | \\varepsilon."
+      },
+      {
+       "type": "text",
+       "md": "Check for the acceptance of $w = \\text{aaaab}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design DFA for the following R.E."
+      },
+      {
+       "type": "text",
+       "md": "$010^* + 0(01+10)^*11$ over $\\{0,1\\}$."
+      },
+      {
+       "type": "text",
+       "md": "Design Transition Table, Transition Graph and also check that the given string $(010110100)$ belongs to above DFA"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert CFG to GNF"
+      },
+      {
+       "type": "text",
+       "md": "$S \\rightarrow XA | BB$"
+      },
+      {
+       "type": "text",
+       "md": "$B \\rightarrow b | SB$"
+      },
+      {
+       "type": "text",
+       "md": "$X \\rightarrow b$"
+      },
+      {
+       "type": "text",
+       "md": "$A \\rightarrow a$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following CFG into CNF $S \\rightarrow XY | Xn | p$; $X \\rightarrow mX | m$; $Y \\rightarrow Xn | o$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "$C = \\{ w \\in \\Sigma^* \\mid n_a(w) \\bmod 4 = 1 \\}$, where $\\Sigma = \\{a, b\\}$ and $n_a(w)$ is the number of $a$'s in string $w$. For example, $n_a(\\text{babaabb}) = 3$. Also, recall $j \\bmod k$ returns the remainder after dividing $j$ by $k$, e.g., $3 \\bmod 4 = 3$, and $9 \\bmod 4 = 1$."
+      },
+      {
+       "type": "text",
+       "md": "Recognize the type of language and design the required machine with language."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $L1$, $L2$, and $L3$ be languages defined over the alphabet $\\Sigma = \\{a, b\\}$, where"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "$L1$ consists of all possible strings over $\\Sigma$ except the strings $w1, w2, \\dots, w100$; i.e., start with all possible strings over the alphabet, take out 100 particular strings, and the remaining strings form the language $L1$;"
+        },
+        {
+         "label": "-",
+         "md": "$L2$ is recognized by an NFA; and"
+        },
+        {
+         "label": "-",
+         "md": "$L3$ is recognized by a PDA."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Prove that $(L1 \\cap L2)L3$ is a context-free language or not."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a PDA from the following CFG. $G = (\\{S, A\\}, \\{a, b\\}, P, S)$ where the productions are: $S \\rightarrow AS \\mid \\varepsilon$, $A \\rightarrow aAb \\mid Ab \\mid ab$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Does the Turing machine finish computing of the string $w$ in a finite number of steps?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following Non-Deterministic Finite Automata (NFA) to Deterministic Finite Automata (DFA)."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        410,
+        99,
+        720,
+        542
+       ],
+       "alt": "state diagram of an NFA with four states",
+       "image": "tcs402_endsem_2025_jun_2-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Turing machine which accepts the language which contains equal number of a's followed by equal number of b's followed by equal number of c's over input alphabet $\\{a,b,c\\}$. Also check the decidability of that turing machine."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Give the transition functions $\\delta$ (i.e., specify the domains and ranges) of a DFA, NFA, PDA, Turing machine and nondeterministic Turing machine. Show the evolution of machines and differences."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "$D = \\{ b^n a^n b^k c^k \\mid n \\geq 0, k \\geq 0 \\}$. Design PDA for given CFL."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "486193798f82ff75aed43f6678fc8ea4ec1e78917f999ba6bbb962a2e5674883"
+ }
+}

@@ -1,0 +1,357 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/oops with cpp/end/tcs307_endsem_2026_dec_5.pdf",
+  "sha256": "3f7c7def39261cc4320f0758c1dd5a414b4f7c1c048a05b79fcc380f9607d01a",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-307",
+  "subject": "Object Oriented Programming with C++",
+  "course": "B.Tech (CSE, AI/ML, AI/DS, CS)",
+  "semester": 3,
+  "title": "End Term (Odd Semester) Regular/Back Examination November 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "dec",
+  "day": 5,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the fundamental features of C++. Also, Compare Procedure-Oriented Programming (POP) and Object-Oriented Programming (OOP), highlighting the need and advantages of OOP."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the need for namespaces in C++. A university has two departments, Computer Science and Mathematics, each having a function named void display(){ } to print its department name. Write a C++ program using the namespaces “computerScience” and “mathematics”, and invoke both functions from the main() function."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of inline functions in C++ with suitable code. A weather station records the daily maximum temperatures of a city for (N) days in an array. Write a C++ program to:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Display all temperatures above 35°C."
+        },
+        {
+         "label": "(ii)",
+         "md": "Count the number of hot days (temperature above 35°C)."
+        },
+        {
+         "label": "(iii)",
+         "md": "Find the highest and lowest temperatures recorded."
+        },
+        {
+         "label": "(iv)",
+         "md": "Calculate the average temperature for the period."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the need for operator overloading in C++. A company maintains employee salaries using a class “employee”. The HR department wants to compare two employee objects using the “>” operator to determine which employee earns more. Write a C++ program to overload the “>” operator to compare the salaries of two employee objects and display the employee with the higher salary."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a constructor in C++ and explain the different types of constructors with suitable examples. A library maintains the details of its books, including the book title and price. Write a C++ program to create a class “book” with appropriate data members and constructors to initialize the book details. Create objects using different types of constructors and display their details using a member function display()."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of static variables in C++. A company maintains employee records using a class “employee”. Write a program to store the employee’s name and use a static variable to count and display the total number of employees created."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the need for inheritance in C++ and describe the different types of inheritance with suitable diagrams and code examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the diamond problem in C++ inheritance with a suitable diagram and code example, and demonstrate (using code) how it can be resolved."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how a derived class constructor passes arguments to a parameterized base class constructor. Also write a program for the following scenario."
+      },
+      {
+       "type": "text",
+       "md": "A university maintains information about its employees, where the base class “employee” stores the employee's ID and name, and the derived class faculty stores the subject taught. Write a C++ program to demonstrate this concept by passing appropriate arguments from the “faculty” class constructor to the “employee” class constructor. Define the void showInformation() method inside the “faculty” class to display all the information of a faculty member."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the concept and need for virtual functions in C++. Write a C++ program using a base class “employee” and a derived class “manager” to demonstrate runtime polymorphism by overriding a virtual function named display() and calling it through a base class pointer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the need for virtual destructors in C++. Write a C++ program using a base class “person” and a derived class “student” to demonstrate the proper execution of both base class and derived class destructors when a derived class object is deleted through a base class pointer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the concept of pure virtual functions in C++. Write a C++ program using an abstract class “shape” with a pure virtual function calculateArea() and derive classes “rectangle” and “circle” to implement the function and calculate their respective areas."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the Standard Template Library (STL) in C++, explaining its major components. Also, write a C++ program for the following scenario:"
+      },
+      {
+       "type": "text",
+       "md": "A teacher wants to maintain the marks obtained by students in a test. The number of students may vary, so a vector is used to store their marks."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Create a vector to store integer marks."
+        },
+        {
+         "label": "(ii)",
+         "md": "Insert the marks of five students."
+        },
+        {
+         "label": "(iii)",
+         "md": "Display all the marks."
+        },
+        {
+         "label": "(iv)",
+         "md": "Display the size of vector."
+        },
+        {
+         "label": "(v)",
+         "md": "Remove the last student's marks and display the updated marks."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain exception handling in C++ using the appropriate keywords and suitable example. Write a program for the following scenario."
+      },
+      {
+       "type": "text",
+       "md": "A banking application allows customers to withdraw money from their accounts. If the withdrawal amount exceeds the available account balance, the application must raise a user-defined exception named lowBalanceException and display an appropriate error message."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different file opening modes in C++ with their descriptions. A teacher maintains a text file containing students' names and other academic information. Write a C++ program to search for a specified student's name in the existing file and count the number of times it occurs. Display the searched student's name along with its frequency."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "e7048cb5972f9b3afd0ea061da750a804e52ef33489153542ab33d879f1ad90a"
+ }
+}

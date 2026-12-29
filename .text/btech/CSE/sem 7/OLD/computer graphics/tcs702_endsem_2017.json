@@ -1,0 +1,349 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/OLD/computer graphics/tcs702_endsem_2017.pdf",
+  "sha256": "ed484c097145a0d8a669a4f1ab8e5f2fb61889c71622fba04ff1adc51b4ad508",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-702",
+  "subject": "Computer Graphics",
+  "course": "B. Tech. (CSE)",
+  "semester": 7,
+  "title": "End Semester EXAMINATION, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Computer Graphics ? What are its applications ? Explain the working of a CRT."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "List the operating characteristics for the following display technologies : Raster refresh systems, Vector refresh systems, plasma panels and LCDs."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss basic syntax of OPEN GL Program. List various libraries and header files used in OPEN GL."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is homogeneous coordinate system ? Using homogeneous coordinate system how can we represent two-dimensional Translation, Rotation and Scaling matrix."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that transformation matrix, for a reflection about the line $Y = X$, is equivalent to a reflection relative to the X-axis followed by a counter clockwise rotation of $90°$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Inverse Transformations"
+        },
+        {
+         "label": "(ii)",
+         "md": "Two-dimensional Composite Transformations"
+        },
+        {
+         "label": "(iii)",
+         "md": "Reflection and Shearing"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with diagram the two-dimensional viewing transformation pipeline."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Clipping ? Write and describe Cohen-Sutherland Line Clipping algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Curve Clipping"
+        },
+        {
+         "label": "(ii)",
+         "md": "Text Clipping"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Sutherland-Hodgman algorithm to clip the given polygon."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        459,
+        303,
+        658,
+        789
+       ],
+       "alt": "polygon and clipping rectangle",
+       "image": "tcs702_endsem_2017-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a B-Spline curve ? Explain with example the steps involved in designing a cubic B-spline curve with given control points."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Polyhedra"
+        },
+        {
+         "label": "(ii)",
+         "md": "Quadric Surface"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is visible surface detection ? Briefly explain Back face detection and Depth buffer algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an illumination model ? Discuss Ambient Light and Diffuse Reflection model in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Gouraud Shading"
+        },
+        {
+         "label": "(ii)",
+         "md": "Phong Shading"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [
+   "Q4a: 20% of the figure box on page 2 or 3 is text that was transcribed, so the box may be in the wrong place"
+  ],
+  "digest": "bd4d9a67cb1572fe953216d05b3a5dde139553a22e7901137c0599004eec5dc5"
+ }
+}

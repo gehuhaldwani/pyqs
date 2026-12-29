@@ -1,0 +1,257 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/advanced machine learning/tcs682_midsem_2025_mar.pdf",
+  "sha256": "33a0c075de0e7b95bb6f402e53442f537261766502ea8510a701565bc0458ea2",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-682",
+  "subject": "Advanced Machine Learning",
+  "course": "B.Tech",
+  "semester": 6,
+  "title": "MID SEMESTER EXAMINATION MARCH 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "90 Minutes",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each questions carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the properties of a probability distribution? Discuss with examples of uniform and normal distributions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a note on Decision Theory. Explain what the misclassification rate (error rate) is in the context of classification problems. How is it calculated, and what are its implications on model performance?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare the advantages and disadvantages of parametric and non-parametric methods in terms of model flexibility, interpretability, and computation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a dataset with 1000 samples and 50 features. If you increase the dimensionality to 1000 features without increasing the number of samples, explain the impact on the performance of a clustering algorithm like K-means."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between the Maximum Likelihood Estimation (MLE) approach and the Bayesian approach to parameter estimation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "For a classification problem with a confusion matrix:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Predicted Positive",
+        "Predicted Negative"
+       ],
+       "rows": [
+        [
+         "Actual Positive",
+         "40",
+         "10"
+        ],
+        [
+         "Actual Negative",
+         "20",
+         "30"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Calculate Precision, Recall, and Accuracy."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "You have trained a machine learning model on a dataset and computed the bias and variance for the model's predictions. The bias is high, and the variance is low. How would you modify the model to improve its performance?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Lasso regression, and how does it help in feature selection?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a set of data points $X=\\{3,4,5,6,7\\}$, apply Kernel Density Estimation (KDE) with a Gaussian kernel and bandwidth of 1.0. Calculate the estimated density at $x=5$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is entropy in information theory? How does information gain relate to entropy?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "dbd05bfdab6feeca84380b76d4ff1425f9fdcfe453d246450918271bf36bb8b3"
+ }
+}

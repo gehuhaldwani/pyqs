@@ -1,0 +1,430 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/machine learning/end/tcs509_endsem_2025_nov_26.pdf",
+  "sha256": "7ee7838a07a7a0564b660caffd0f5b6c645219f9194fb2d21e5471f57f503c19",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-509",
+  "subject": "Machine Learning",
+  "course": "B.TECH(CSE)",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": 26,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python program that reads a text file, calculates how often each word appears, and saves the results in a dictionary arranged in order of word frequency."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Provide an overview of reinforcement learning. How does it differ from supervised and unsupervised learning paradigms?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Why is handling missing data a crucial step in data analysis? What are some common techniques for replacing values in a dataset during data transformation?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the data set shown in table below. Estimate all the parameters for training Naïve Bayes classifier and classify the given test sample $(A=1, B=1)$ using estimated parameters."
+      },
+      {
+       "type": "table",
+       "head": [
+        "A",
+        "B",
+        "Class"
+       ],
+       "rows": [
+        [
+         "1",
+         "0",
+         "Positive"
+        ],
+        [
+         "0",
+         "0",
+         "Negative"
+        ],
+        [
+         "0",
+         "1",
+         "Negative"
+        ],
+        [
+         "0",
+         "1",
+         "Negative"
+        ],
+        [
+         "0",
+         "0",
+         "Positive"
+        ],
+        [
+         "1",
+         "0",
+         "Positive"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how Support Vector Machine can be used for classification of linearly separable data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Curse of Dimensionality. How does it affect the performance of machine learning models, especially clustering?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following training set having three different attributes namely x1, x2, x3:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X1",
+        "X2",
+        "X3",
+        "Class"
+       ],
+       "rows": [
+        [
+         "-1",
+         "1",
+         "1",
+         "Negative"
+        ],
+        [
+         "5",
+         "1",
+         "0",
+         "Positive"
+        ],
+        [
+         "0",
+         "2",
+         "1",
+         "Negative"
+        ],
+        [
+         "-4",
+         "-1",
+         "0",
+         "Negative"
+        ],
+        [
+         "0",
+         "0",
+         "1",
+         "Positive"
+        ],
+        [
+         "9",
+         "2",
+         "1",
+         "Positive"
+        ],
+        [
+         "2",
+         "2",
+         "0",
+         "Negative"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Using the K-nearest algorithm (kNN) algorithm with $K=3$, Classify the following points"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(1,1,2)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(2,1,1)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(0,0,0)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the logistic regression model. Derive the loss function using cross-entropy."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the covariance matrix:"
+      },
+      {
+       "type": "math",
+       "tex": "\\Sigma=\\begin{bmatrix}2 & 0.8\\\\0.8 & 0.6\\end{bmatrix}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Compute the eigenvalues and eigenvectors."
+        },
+        {
+         "label": "(ii)",
+         "md": "Identify which principal component captures the maximum variance."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply the K-means algorithm (one iteration only) on the following data points with $k=2$: Points: $(1, 2)$, $(1, 4)$, $(5, 6)$, $(6, 5)$. Initial centroids: $(1, 2)$ and $(5, 6)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the main differences and similarities between Matplotlib and Seaborn for data visualization? Suggest an appropriate Matplotlib or Seaborn plot to visualize the distribution of a single numerical variable. Justify your choice."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the points $A(3, 7)$, $B(4, 6)$, $C(5, 5)$, $D(6, 4)$, $E(7, 3)$, $F(6, 2)$, $G(7, 2)$, $H(8, 4)$, $I(3,3)$, $J(2,6)$, $K(3,5)$, and $L(2,4)$. Find the core points and outliers using DBSCAN. Take $Eps = 1.9$ and $MinPts = 4$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss different types of cross validation techniques in details."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss various performance measures used by supervised and unsupervised machine learning models with their formula, preferences according to use and importance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the short notes on: i) Hyperparameter Tuning  ii) Random Search  iii) Hierarchical Clustering."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "74e15089255f09aa2e5730dd6f98a78620d8b82eecf6536aad7d275ceb91c08c"
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/discrete structures and combinatorics/mid/tmc105_3_midsem_2023_oct.pdf",
+  "sha256": "8bd14419600110f1c12b96b1aaf9cb99217d6ae85656b6c6fcafd0d3387597c6",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMC-105(3)",
+  "subject": "Discrete Structure and Combinatorics",
+  "course": "M. C. A.",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the Hasse diagram for the divisibility relation on the following sets :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$\\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\{1, 2, 5, 8, 16, 32\\}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "The relation $R$ on a set $A = \\{1, 2, 3, 4\\}$ is defined by $R = \\{(1, 3), (1, 4), (3, 2), (3, 3), (3, 4)\\}$. Draw the directed graph of $R$ and hence $R^{-1}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $A = \\{1, 2, 3, 4\\}$ and consider the relation $R = \\{(1, 1), (2, 1), (2, 2), (3, 1), (3, 3), (3, 4), (4, 4)\\}$. Show that $R$ is a partial order relation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the mapping $f : R \\to R$ be defined by $f(x)=ax+b$, where $a,b,x \\in R$, $a \\ne 0$ is invertible. Define its inverse."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the following statement is a tautology :"
+      },
+      {
+       "type": "math",
+       "tex": "(\\sim P \\land (P \\to Q)) \\to \\sim Q"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use the principle of Mathematical induction to verify that, for $n$ any positive integers $6^n-1$ is divisible by 5."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that $(p \\lor q) \\land (\\sim p \\land \\sim q)$ is a contradiction."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "There are two restaurants next to each other one has signboard that says “Good food is not cheap” and other has signboard that says “cheap food is not good.” Are the sign board saying same thing."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Use truth table to show that :"
+      },
+      {
+       "type": "math",
+       "tex": "p \\to q \\equiv \\sim p \\lor q"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the following propositions are tautology :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$p \\lor \\sim p$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\sim(p \\land q) \\lor q$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "bd0c877b96a634367335a50f806832c9d947096f6066b462d1669941259c4698"
+ }
+}

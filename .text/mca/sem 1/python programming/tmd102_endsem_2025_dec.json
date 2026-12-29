@@ -1,0 +1,426 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/python programming/tmd102_endsem_2025_dec.pdf",
+  "sha256": "2ec1a9ab020e96aa9dcd9d987f81249e0c844a0964571d08700d67a9f5f8426f",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMD-102",
+  "subject": "Python Programming",
+  "course": "MCA",
+  "semester": null,
+  "title": "End Term (Odd) Semester Examination Dec 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3-hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question are 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different conditional statements in Python. Explain the usage of range() function. Write a python program to find all the palindrome numbers up to $n$ where $n$ is taken from user."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define short circuiting techniques in python? Explain it by taking the example of all the logical operators."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain about how exceptions are handled in python? Define the various blocks briefly. Write a python program to handle ZeroDivison Error."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Lambda functions? Explain how lambda functions differ from user defined functions. Define a lambda function to print the square of all the numbers in a list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python program that accepts a multi-line text input from the user and performs the following operations:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Removes all punctuation marks and converts the text to lowercase."
+        },
+        {
+         "label": "2.",
+         "md": "Identifies all unique words and counts their frequencies."
+        },
+        {
+         "label": "3.",
+         "md": "Displays the top five most frequent words along with their counts."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Explain the concept of mutability in Python with reference to lists. How does it differ from the behavior of tuples? Give suitable examples."
+        },
+        {
+         "label": "ii.",
+         "md": "Write a Python program that accepts a list of integers and performs the following operations:"
+        },
+        {
+         "label": "1.",
+         "md": "Removes duplicate elements without using a set."
+        },
+        {
+         "label": "2.",
+         "md": "Sorts the unique elements in descending order using a user-defined function."
+        },
+        {
+         "label": "3.",
+         "md": "Calculates and displays the sum and average of the final list."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of key-value mapping in Python dictionaries. How does elements are accessed in dictionary? Write a Python program that accepts a paragraph as input and creates a dictionary where:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Each unique word is a key."
+        },
+        {
+         "label": "2.",
+         "md": "The frequency of the word is the corresponding value."
+        },
+        {
+         "label": "3.",
+         "md": "The program then displays the top three most frequent words with their counts."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different modes of opening a file. Write a python program to copy the content of one file to another."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the key properties of sets in Python. How do they differ from lists and tuples in terms of mutability, ordering, and duplication? Illustrate with suitable examples. Explain any three methods used for sets operation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss how instance variables and class variables differ in terms of scope and memory allocation in Python classes.Write a Python program to define a class Rectangle with:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "A constructor that initializes the length and breadth of the rectangle."
+        },
+        {
+         "label": "2.",
+         "md": "A method area() that returns the area of the rectangle."
+        },
+        {
+         "label": "3.",
+         "md": "A method perimeter() that returns the perimeter of the rectangle."
+        },
+        {
+         "label": "4.",
+         "md": "A suitable main section to create two rectangle objects and display their area and perimeter."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a python program to overload power(**) operator to find the power of one object to the power of other object."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of inheritance in Python. How does it promote code reusability? Write a Python program to demonstrate constructor invocation in inheritance:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Create a base class Person with a constructor that initializes name and age, and a method display() to show these details."
+        },
+        {
+         "label": "-",
+         "md": "Derive a subclass Student that inherits from Person and has an additional attribute student_id."
+        },
+        {
+         "label": "-",
+         "md": "In the Student class constructor, invoke the base class constructor using super() and display all details of the student using an overridden display() method."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the architecture of the Tkinter module in Python. How does the mainloop() function control the GUI event handling process? Compare and contrast the pack(), grid(), and place() geometry managers in Tkinter with examples of suitable use cases."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python program using Tkinter to create a simple GUI application that contains:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "A Label displaying “Enter your name:”"
+        },
+        {
+         "label": "-",
+         "md": "An Entry widget for user input"
+        },
+        {
+         "label": "-",
+         "md": "A Button labeled “Greet” that, when clicked, displays a greeting message (e.g., Hello, Anushka!) using a Label below the button."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of event-driven programming in Tkinter. How are events like button clicks or key presses handled? Write a Python program using Tkinter to design a simple Temperature Converter application that:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Takes input in Celsius from the user."
+        },
+        {
+         "label": "-",
+         "md": "Converts it to Fahrenheit on button click."
+        },
+        {
+         "label": "-",
+         "md": "Displays the result in a Label widget"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "51e65a905b9d61e5f58e0b1e5065bfb7954b3a24fa9471256aa787c99125dd79"
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/OTHERS/logic design/mid/tcs301_midsem_back_2023.pdf",
+  "sha256": "9e363bfa4e7020cfb700c4d8a5c1c04311021e61dda6133f528207b0c20a5472",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-301",
+  "subject": "Logic Design",
+  "course": "B.Tech.",
+  "semester": 3,
+  "title": "Mid Semester Back Paper Examination, 2023 (Old Syllabus)",
+  "exam": "midsem",
+  "number": null,
+  "back": true,
+  "year": 2023,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1.5 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "All questions are compulsory",
+  "Answer any one sub question (a) OR (b)",
+  "Each sub question carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10X1=10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Convert the $(14)_{10} = (\\ )_{7}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Convert the octal number 57 to its binary representation."
+        },
+        {
+         "label": "(iii)",
+         "md": "Perform the addition of the hexadecimal numbers 14F and 29A."
+        },
+        {
+         "label": "(iv)",
+         "md": "Convert the decimal number 45 to its binary representation."
+        },
+        {
+         "label": "(v)",
+         "md": "What is the hexadecimal representation of the binary number 11010111?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Minimize the following Boolean expression using a Karnaugh map:"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "F = (A + B).(A + C).(A + D)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Convert the given Boolean expression to its truth table and then use a Karnaugh map to find the simplified expression:"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "F = AB + CD'"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10X1=10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Perform the subtraction of the binary numbers 10110 and 1001 using two's complement method."
+        },
+        {
+         "label": "(ii)",
+         "md": "Implement the given Boolean function using NAND gates only."
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "F = AB + B'C + BC"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a combinational circuit with three input $x$, $y$, and $z$ and three outputs $A$, $B$ and $C$. When the binary input is 0, 1, 2, or 3, the binary output is one greater than the input. When the binary input is 4, 5, 6, or 7, the binary output is one less than the input."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10X1=10",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design and implement half adder and full adder using logic gates."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design two bit magnitude comparator using logic gates."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10X1=10",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design the combinational circuit for 2-bit Binary to Gray code converter."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a 2 to 4 line decoder and draw its logic diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10X1=10",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement the expression using 4x1 multiplexer. Where c and d are control inputs"
+      },
+      {
+       "type": "math",
+       "tex": "F(a, b, c, d) = \\sum(0, 2, 3, 6, 8, 9, 12, 14)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A combinational circuit is defined by the following three Boolean functions. Design the circuit with a decoder and external gates."
+      },
+      {
+       "type": "math",
+       "tex": "F_1 = x'y'z' + xz"
+      },
+      {
+       "type": "math",
+       "tex": "F_2 = xy'z' + x'y"
+      },
+      {
+       "type": "math",
+       "tex": "F_3 = x'y'z + xy"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "182a9b1b1be51d9f455494cf3b7050a8d9f845ab74282fa8fd33f64d31e750f6"
+ }
+}

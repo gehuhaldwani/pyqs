@@ -1,0 +1,311 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/mid/tcs402_midsem_2024_apr_2.pdf",
+  "sha256": "3c30dfaf02d10375e8d3d3d57b0a1ab2e58f162f285e5b9097db2e48e5088990",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-402",
+  "subject": "Finite Automata and Formal Languages",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "apr",
+  "day": 2,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a minimal DFA to accept all strings in which every ‘a’ should never be followed by ‘bb’."
+      },
+      {
+       "type": "text",
+       "md": "acceptable strings : abab, ab, ba"
+      },
+      {
+       "type": "text",
+       "md": "not acceptable : abb, babba"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a minimal DFA that accepts all the strings of a’s and b’s where length of string is divisible by 2 or 3."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a NFA for a language $L = (ab \\cup aba)^*$ and convert the NFA to required DFA."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the $\\varepsilon$-NFA to the NFA for given diagram :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        407,
+        145,
+        611,
+        838
+       ],
+       "alt": "State diagram of an epsilon-NFA",
+       "image": "tcs402_midsem_2024_apr_2-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a minimum DFA equivalent to the DFA given in figure below :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        676,
+        160,
+        955,
+        835
+       ],
+       "alt": "State diagram of a DFA",
+       "image": "tcs402_midsem_2024_apr_2-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that $L = \\{WW^R/W \\in (a, b)^*\\}$ is not regular."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a DFA with reduced states equivalent to the regular expression $[ab + (b + aa)b^*a]$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the regular expression from the following automata using Arden’s theorem :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        491,
+        234,
+        745,
+        821
+       ],
+       "alt": "State diagram of an automaton",
+       "image": "tcs402_midsem_2024_apr_2-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Moore machine for all the strings of 0’s and 1’s which when interpreted as decimal no.’s must be divisible by 2 and leaves output as 0 otherwise 1."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a Moore machine equivalent to the Mealy machine M defined in table below :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Current State",
+        "Next State: 0",
+        "Next State: Output",
+        "Next State: 1",
+        "Next State: Output"
+       ],
+       "rows": [
+        [
+         "$\\rightarrow Q_1$",
+         "$Q_1$",
+         "1",
+         "$Q_2$",
+         "0"
+        ],
+        [
+         "$Q_2$",
+         "$Q_4$",
+         "1",
+         "$Q_4$",
+         "1"
+        ],
+        [
+         "$Q_3$",
+         "$Q_2$",
+         "1",
+         "$Q_3$",
+         "1"
+        ],
+        [
+         "$Q_4$",
+         "$Q_3$",
+         "0",
+         "$Q_1$",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "359170568b9ac7c6326f6a828ece2f59e1f0b0bcb48e34a804873172c60e4334"
+ }
+}

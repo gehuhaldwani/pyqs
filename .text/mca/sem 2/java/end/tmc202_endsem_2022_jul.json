@@ -1,0 +1,285 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/java/end/tmc202_endsem_2022_jul.pdf",
+  "sha256": "da005c4a20e03883a2e47503b253c7c31d74de1c3411ec1c8b24d11bbe6c36c5",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TMC-202",
+  "subject": "Object Oriented Analysis and Java Programming",
+  "course": "M. C. A.",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, July/Aug., 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jul",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a class named Shape. It should contain two methods, draw() and erase() that prints \"Drawing shape\" and \"erasing shape\" respectively. For this class, create three sub classes Circle, Triangle, and square. Each sub-class should override the parent class function draw() and erase(). The draw() method should print \"Drawing circle\", \"Drawing Triangle\" and \"Drawing Square\" respectively. Create the objects of Circle, Triangle, and Square using parent class reference. Now demonstrate the polymorphic nature of the class by invoking draw() and erase() using each object. | co=CO1"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a new class Box with a parameterized constructor to initialize the dimensions of a box. The dimensions of the box are width, height, and depth. The class should have a method that can return the volume of the box. Create an Object of the Box class and test the functionality."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain object-oriented features. Differentiate between default constructor and parameterized constructor."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the command line arguments in java. Write a java program that accept two, two digits integers from command line and print TRUE if the last digit of both the integers are same otherwise print FALSE."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between mutability and immutability of string objects. Write a java code that return the first half of the string, if the length of the string is even. If the length is not even then it should return null. Use Scanner/BufferReader to enter String."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain package in java. Is it possible to create user define packages in Java ? If yes then explain how we can create package and execution commands (compile and run) for package programs from command prompt. Create a package called \"test\" package. Define a class Foundation inside the test package. Inside the class declare 4 integer variables with private, <default>, protected and public access modifier. Import the class and package in another class named as \"Base\". Try to access all four variables of the Foundation class in Base class and explain which variable are accessible and which are not. | co=CO2"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between FileWriter and PrintWriter class. Assume two text files one.txt and two.txt. Write a java program to merge the content of one.txt and two.txt into third file three.txt."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Applet Life Cycle. Create GUI application using applet having AWT components TextFileds named as t1 and t2 and one Button.On click Button the values of t1 and t2 TextFileds should be added and the result should be print on Label component."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Thread life cycle. Write a java code to demonstrate thread synchronization."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume a table customer in MySQL/oracle database having id, customer name, mobile no (id should be auto generated and not null). Write a JDBC program to ask a user to enter name and mobile number using scanner class. Now using PreparedStatement insert the asked data into customer table."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Callable statement. Assume a table employee having id, name and salary fields in mysql/oracle. Create a procedure named as selectInfo(IN, OUT) with IN and OUT parameter. Define the procedure with select query and return the name of specified id of IN parameter. Now write a JDBC program and ask a user to enter the id using Scanner/BufferedReader class and invoke selectInfo(IN,OUT) procedure and print the output of procedure in console."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the batch Update in JDBC. Write a JDBC program to demonstrate batchUpdate( )."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Servlet Life cycle. Create a dynamic web project having index.html page. Create a form in index.html page with one text fields and one submit button. Now create a servlet class as Factorial.java and define doGet() method. Fetch the value from textfields and calculate the factorial and display the result in Factorial class."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between RequestDispatcher and sendRedirect( ). Explain forward() and include() method of Servlet. Create a dynamic web project to demonstrate the RequestDispatcher functionality."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain JSP life cycle. Explain the various JSP Scripting element. Assume studinfo table in mysql/oracle database having name, address, mobile number, gender. Create a simple student registration page using JSP having name, address, mobile number, gender. Onclick submit button data should be saved in database table."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "5ac77e58acd0c4da949a739b80996529dd058b7bf0f31749437aa24f3527f2f7"
+ }
+}

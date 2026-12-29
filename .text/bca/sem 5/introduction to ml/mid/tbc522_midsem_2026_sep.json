@@ -1,0 +1,559 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/introduction to ml/mid/tbc522_midsem_2026_sep.pdf",
+  "sha256": "25dec0bdce31f740a5f1862109a61a7914119427a9c8ae61e315339f3698524b",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-522",
+  "subject": "Introduction to Machine Learning",
+  "course": "BCA",
+  "semester": 5,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of the given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following is an application of Machine Learning?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Spam email detection"
+        },
+        {
+         "label": "ii.",
+         "md": "Word processing"
+        },
+        {
+         "label": "iii.",
+         "md": "File compression only"
+        },
+        {
+         "label": "iv.",
+         "md": "Keyboard design"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which type of learning identifies patterns in data without labelled outputs?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Supervised Learning"
+        },
+        {
+         "label": "ii.",
+         "md": "Unsupervised Learning"
+        },
+        {
+         "label": "iii.",
+         "md": "Reinforcement Learning"
+        },
+        {
+         "label": "iv.",
+         "md": "Transfer Learning"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following is generally considered unstructured data?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Spreadsheet"
+        },
+        {
+         "label": "ii.",
+         "md": "SQL table"
+        },
+        {
+         "label": "iii.",
+         "md": "Customer database"
+        },
+        {
+         "label": "iv.",
+         "md": "Image"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Model selection refers to:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Choosing an appropriate algorithm/model"
+        },
+        {
+         "label": "ii.",
+         "md": "Collecting data"
+        },
+        {
+         "label": "iii.",
+         "md": "Removing all features"
+        },
+        {
+         "label": "iv.",
+         "md": "Deploying software"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which method is commonly used to generate predictions in Scikit-learn?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "predict()"
+        },
+        {
+         "label": "ii.",
+         "md": "output()"
+        },
+        {
+         "label": "iii.",
+         "md": "result()"
+        },
+        {
+         "label": "iv.",
+         "md": "forecast_model()"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "f",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "F1-score is the harmonic mean of:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Accuracy and Recall"
+        },
+        {
+         "label": "ii.",
+         "md": "Precision and Recall"
+        },
+        {
+         "label": "iii.",
+         "md": "Accuracy and Precision"
+        },
+        {
+         "label": "iv.",
+         "md": "MSE and $R^2$"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "g",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "An $R^2$ value close to 1 generally indicates:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Poor model fit"
+        },
+        {
+         "label": "ii.",
+         "md": "Strong explanatory power of the model"
+        },
+        {
+         "label": "iii.",
+         "md": "High classification error"
+        },
+        {
+         "label": "iv.",
+         "md": "No relationship between variables"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "h",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Recall measures:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "The proportion of actual positives correctly identified"
+        },
+        {
+         "label": "ii.",
+         "md": "The proportion of predicted positives that are correct"
+        },
+        {
+         "label": "iii.",
+         "md": "Total model errors"
+        },
+        {
+         "label": "iv.",
+         "md": "Model complexity"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ's. Attempt any 5. Each question carries 1 mark."
+    }
+   ],
+   "attempt": 5,
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the three major types of Machine Learning: Supervised, Unsupervised, and Reinforcement Learning, with suitable examples ."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between classification and clustering with suitable examples."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain accuracy, precision, recall, and F1-score used for evaluating classification models"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the importance of splitting a dataset into training and testing sets."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of the given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "a",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain how a Decision Tree performs classification."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "b",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Predict a student's final exam score based on the number of hours they studied. Fit a straight line to the following data."
+    },
+    {
+     "type": "table",
+     "head": [
+      "$x$",
+      "$y$"
+     ],
+     "rows": [
+      [
+       "2",
+       "65"
+      ],
+      [
+       "4",
+       "70"
+      ],
+      [
+       "6",
+       "75"
+      ],
+      [
+       "8",
+       "85"
+      ],
+      [
+       "10",
+       "95"
+      ]
+     ]
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "c",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the advantages and limitations of Linear Regression."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "d",
+   "page": 2,
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Using KNN with K = 3, classify the point (5,4). Rank all observations according to their Euclidean distance from the new point and determine the predicted class."
+    },
+    {
+     "type": "table",
+     "head": [
+      "$X_1$",
+      "$Y_1$",
+      "Class"
+     ],
+     "rows": [
+      [
+       "1",
+       "2",
+       "C1"
+      ],
+      [
+       "2",
+       "4",
+       "C1"
+      ],
+      [
+       "4",
+       "5",
+       "C1"
+      ],
+      [
+       "6",
+       "3",
+       "C2"
+      ],
+      [
+       "7",
+       "4",
+       "C2"
+      ],
+      [
+       "8",
+       "6",
+       "C2"
+      ]
+     ]
+    }
+   ],
+   "marks": 5
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "2b327f859cd0821c446923f14b9c07463016806d0f59b958f363ef3c20c6fae3"
+ }
+}

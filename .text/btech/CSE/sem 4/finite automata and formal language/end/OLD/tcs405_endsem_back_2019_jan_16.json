@@ -1,0 +1,272 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/end/OLD/tcs405_endsem_back_2019_jan_16.pdf",
+  "sha256": "de696510825ba3db445a2d301ae45b032d4c5da0a172abc9a8bff7162c3cf83d",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS/TIT-405",
+  "subject": "Theory of computation",
+  "course": "B.tech (CS&IT)",
+  "semester": 5,
+  "title": "End Semester Back Paper Examination (even), 2019",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2019,
+  "month": "jan",
+  "day": 16,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory..",
+  "Each question carries three parts a,b and c. Attempt any two parts.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Finite automata. Describe the types of automata ."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that a language accepted in DFA is also acceptable in NFA."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by language generator and language recognizer? Explain with example. ."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "2*10=20",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Grammar and language? Explain with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the set $L=\\{0^n 1^{n+1}/n>=1\\}$ is not a regular."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct an NFA equivalent to $(a+b)*(ab+ba)(a+b)*$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the regular expression that denotes the language accepted by the following DFA."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        677,
+        296,
+        806,
+        693
+       ],
+       "alt": "state diagram of a DFA",
+       "image": "tcs405_endsem_back_2019_jan_16-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the regular languages are closed under intersection and reversal."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "State pumping lemma for Context free language with example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let G be a grammar s->OB/1A, A->O/OS/1AA, B->1/1S/OBB. For the string 00110101 find its leftmost derivation and derivation tree"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "What do you understand by ambiguity in CFG ."
+        },
+        {
+         "label": "ii)",
+         "md": "If G is the grammar S->aS/Sa/a, Show that G is ambiguous."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a PDA M accepting $L = \\{a^n b^n / n>==1 \\}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "2*10=20",
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain universal Turing machine in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the properties of Recursive and Recursive enumerable languages."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain halting problem in Turing machine in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "d3e338f470f88c2898c36f569ac6147a0e8ca01c5a8df4080ce0835e8405fb56"
+ }
+}

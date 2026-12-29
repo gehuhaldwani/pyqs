@@ -1,0 +1,404 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/digital logic design/end/tbc205_tbi205_endsem_2023_jun.pdf",
+  "sha256": "cdc556ac2de47ddb26103054c3c709887815be824c1e48f61f473b271e43a912",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-205/TBI-205",
+  "subject": "Digital Electronics",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any *two* sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(5\\text{C}7)_{16} = (?)_{10}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(2598)_{10} = (?)_{16}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(10110)_2 = (?)_{10} = (?)_{16}$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(1011001)_2 = (?)_8$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Fixed Point Representation. Represent the number $\\text{F} = -3.75$ in single precision format (IEEE 754 standard)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find $r$'s and $(r-1)$'s complement of the following numbers :"
+        },
+        {
+         "label": "(I)",
+         "md": "$(137)_{10}$"
+        },
+        {
+         "label": "(II)",
+         "md": "$(1011)_2$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Convert the following Binary number into Gray code :"
+        },
+        {
+         "label": "(I)",
+         "md": "$(1111)$"
+        },
+        {
+         "label": "(II)",
+         "md": "$(1101001)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Distributive Theorem"
+        },
+        {
+         "label": "(ii)",
+         "md": "De Moran's Theorem"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Minimize the following expression using K-map :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "f(P, Q, R, S) = \\sum m(0, 1, 4, 5, 7, 8, 9, 12, 13, 15)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Draw the symbol and write logic expression and truth table of the two input universal logic gates."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following functions into canonical form :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$\\text{AB} + \\text{BC}' + \\text{A}'\\text{B}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(\\text{A} + \\text{B}')(\\text{A}' + \\text{C}')(\\text{B}' + \\text{C}')$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe function of full subtractor circuit with its truth table, K-map simplification and logic diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain 8 to 1 Multiplexer with block diagram, truth table, logic expression and logic diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain a 3 to 8 Decoder with the help of AND gate and NOT gate. Implement 3 to 8 Decoder using two 2 to 4 Decoder."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the operation of 4 bit SISO shift register with the help of block diagram, truth table and timing diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following flip-flop with logic diagram and also write their truth table, characteristic table and characteristic equation :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "SR flip-flop"
+        },
+        {
+         "label": "(ii)",
+         "md": "D flip-flop"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design T flip-flop using JK flip-flop with all the necessary steps."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the operation of 3 bit Asynchronous up counter with truth table and logic diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between the synchronous and asynchronous counter. Also mention their advantages and disadvantages."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Synchronous counter"
+        },
+        {
+         "label": "(ii)",
+         "md": "Ring counter"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "2a4f7454c40eb4156c0591cc85e41ff0e990d9c9db866dd7502a383c98f1e389"
+ }
+}

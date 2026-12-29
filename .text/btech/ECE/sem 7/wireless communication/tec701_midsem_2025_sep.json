@@ -1,0 +1,236 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 7/wireless communication/tec701_midsem_2025_sep.pdf",
+  "sha256": "6700d32cc37e33a754ea2051ca51beee51887d5ec4b4eaa21d94f8a195cca978",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TEC-701",
+  "subject": "Wireless Communication",
+  "course": "B.Tech(ECE)",
+  "semester": 7,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive an expression to show the relationship between co-channel reuse ratio ($Q$) and the cluster size($N$)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain meaning of the terms ‘universal frequency reuse’ and ‘fractional frequency reuse’."
+        },
+        {
+         "label": "(ii)",
+         "md": "Define dwell time and the factors on which the dwell time depends?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A cellular system has a total of 32 cells, with radius of 1.6 km for each cell, using 7 cells in a cluster. It has been assigned a total of 336 duplex channels to handle the voice traffic. What is the area covered by the cellular system? Find the number of channels per cell and state how many simultaneous calls are possible over the cellular system."
+        },
+        {
+         "label": "(ii)",
+         "md": "Why a hexagon is preferred to represent a cell?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assuming 7 cell cluster and UE at the cell boundary, find an expression to indicate SIR in co-channel cells in the downlink."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by hand-off in a cellular system? Use power level consideration to explain the concept."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "How cell splitting is performed? Why it can increase the system capacity?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe free space propagation model for mobile radio wave propagation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a transmitter operating at 1800 MHz transmits 4 watt power. Assume path loss exponent to be 4, shadow effect of 10.5 dB and the power at reference point ($d_0=100m$) is - 32 dB. Find the received power at a distance of 3 km from transmitter and the allowable path loss."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "State significance of two-ray ground reflection model. Explain using suitable diagrams and obtain an expression for the received signal power."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find SIR at the boundary of a cell in case of 7, 9, and 12 cells in a cluster. If the minimum required SIR for acceptable voice quality is 18 dB then which one cannot be preferred? Assume path loss exponent to be 4."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "2f90b12c7bb521a25079d3670dc002a0ec46c7eb50095639704d96fa746d05d9"
+ }
+}

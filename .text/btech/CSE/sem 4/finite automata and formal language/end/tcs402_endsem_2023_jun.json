@@ -1,0 +1,401 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/end/tcs402_endsem_2023_jun.pdf",
+  "sha256": "d66ec39428c91e6f5859c9fbc5c3d0243d6926cef86c0ce55ec34c42782db7da",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-402",
+  "subject": "Finite Automata and Formal Languages",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are **twenty**.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using induction show that if for some state $q$ and some string $n$, $\\delta^*(q, n) = q$, then for every $n > 0$, $\\delta^*(q, n^n) = q$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Design a DFA in which every 00 is followed immediately by a 1, for example, the strings 101, 0010, 0010011001 are in the language, but 0001 and 00100) are not in the language."
+        },
+        {
+         "label": "(ii)",
+         "md": "Design a DFA for the language, containing strings in which leftmost symbol differ from rightmost symbol over alphabet $\\{0, 1\\}$. (CO1)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following NFA to a DFA and informally describe the language it accepts :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "P/S",
+        "N/S: 0",
+        "N/S: 1"
+       ],
+       "rows": [
+        [
+         "$\\to p$",
+         "$\\{p, q\\}$",
+         "$\\{p\\}$"
+        ],
+        [
+         "$q$",
+         "$\\{r\\}$",
+         "$\\{r\\}$"
+        ],
+        [
+         "$r$",
+         "$\\{s\\}$",
+         "—"
+        ],
+        [
+         "$s^*$",
+         "$\\{s\\}$",
+         "$\\{s\\}$"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "CHOMSKY classification of the language"
+        },
+        {
+         "label": "(ii)",
+         "md": "Kleene's theorem"
+        },
+        {
+         "label": "(iii)",
+         "md": "Myhill-Nerode theorem"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State Pumping Lemma for regular sets. Show that the set $L = \\{0^n \\mid n \\text{ is a prime}\\}$ is not regular."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Moore and Mealy machine for a binary input sequence such that if it has a substring 110 the machine outputs A, if it has a substring 101 machine output B, otherwise outputs C."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a grammar in GNF which is equivalent to the grammar :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to AA \\mid a, \\quad A \\to SS \\mid b"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find CFG for the following language :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$L = \\{a^i b^j c^k : i = j \\text{ or } i = k\\}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$L = \\{a^i b^j c^k : i = j - 1 \\text{ or } i \\le k\\}$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the language generated by following grammar. Give leftmost and rightmost derivation of strings \"aabbabba\" :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to aB \\mid bA"
+      },
+      {
+       "type": "math",
+       "tex": "A \\to a \\mid aS \\mid bAA"
+      },
+      {
+       "type": "math",
+       "tex": "B \\to b \\mid bS \\mid aBB"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct PDA for the language :"
+      },
+      {
+       "type": "math",
+       "tex": "L = \\{ww^R : W \\in \\{0, 1\\}^*\\}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that language recognized by final state PDA is also recognized empty stack PDA and vice-versa."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a grammar for the language which has equal no. of a's and b's. Then convert it into PDA."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Halting problem of TM"
+        },
+        {
+         "label": "(ii)",
+         "md": "Universal TM"
+        },
+        {
+         "label": "(iii)",
+         "md": "Church's thesis"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Turing machine which will accept the following language :"
+      },
+      {
+       "type": "math",
+       "tex": "L = \\{a^n b^m a^{n+m} : n > 0, m > 0\\}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a TM to reverse a string over alphabet $\\{a, b\\}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "dbf9b9acdd0b9b1cf4a1f95763d2ed935f2fb04902fb23a40d674fd47612ae03"
+ }
+}

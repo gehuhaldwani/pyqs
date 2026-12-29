@@ -1,0 +1,472 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/machine learning/end/tcs509_endsem_2023_dec.pdf",
+  "sha256": "ab57db25745743f9643a061dfcc017dcfc77cb91184ec2965fee3f997660099e",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-509",
+  "subject": "Machine Learning",
+  "course": "B. TECH. (CSE)",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "There are many machine learning algorithms till now. If given a data set, how can one determine which algorithm to be used for that ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute, mean, median, mode, range, average deviation, absolute deviation, squared deviation, standard deviation, total sum of squares for the following dataset :"
+      },
+      {
+       "type": "text",
+       "md": "$\\{8, 25, 20, 10, 8, 3\\}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by supervised, unsupervised and reinforcement machine learning ? Explain the real time scenarios with examples where all these types of machine learning can be implemented."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume s is a collection containing 14 example, $[9+, 5-]$. Of these 14 examples, suppose 6 of the positive and 2 of the negative examples have wind = weak and the remainder have wind = strong. What will be the information gain on attribute wind ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the class lable for a test instance with $X_1 = 3.8$ and $X_2 = 3.2$ using KNN with $K = 3$ :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sl. No.",
+        "GPA",
+        "No. of projects done",
+        "Award"
+       ],
+       "rows": [
+        [
+         "1",
+         "2.0",
+         "3.5",
+         "A"
+        ],
+        [
+         "2",
+         "4.0",
+         "1.0",
+         "B"
+        ],
+        [
+         "3",
+         "3.0",
+         "2.5",
+         "A"
+        ],
+        [
+         "4",
+         "5.5",
+         "2.0",
+         "B"
+        ],
+        [
+         "5",
+         "6.0",
+         "3.0",
+         "A"
+        ],
+        [
+         "6",
+         "1.5",
+         "4.0",
+         "A"
+        ],
+        [
+         "7",
+         "3.5",
+         "5.0",
+         "B"
+        ],
+        [
+         "8",
+         "4.5",
+         "4.5",
+         "B"
+        ],
+        [
+         "9",
+         "2.5",
+         "2.0",
+         "A"
+        ],
+        [
+         "10",
+         "5.0",
+         "5.0",
+         "B"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the term decision tree in machine learning. How is it different from random forest. Explain the challenges that occur in the implementation of decision trees, and also give the solution to overcome these challenges."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain RELU, Sigmoid and Softmax activation function with help of their working suitability and equations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply apriori algorithm on the grocery store example with support threshold $s = 33.34\\%$ and confidence threshold $c = 60\\%$, where H, B, K, C and P are different items purchased by customers."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Show all final frequent itemsets"
+        },
+        {
+         "label": "(ii)",
+         "md": "Specify the association rule that rare generated"
+        },
+        {
+         "label": "(iii)",
+         "md": "Show final association rules sorted by the confidence"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Transaction ID items"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "T1",
+         "H, B, K"
+        ],
+        [
+         "T2",
+         "H, B"
+        ],
+        [
+         "T3",
+         "H, C, P"
+        ],
+        [
+         "T4",
+         "P, C"
+        ],
+        [
+         "T5",
+         "P, K"
+        ],
+        [
+         "T6",
+         "H, C, P"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a simple two-dimensional dataset with the following data points :"
+      },
+      {
+       "type": "text",
+       "md": "Data points :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(2, 3)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(2, 5)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(3, 4)$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(4, 2)$"
+        },
+        {
+         "label": "(v)",
+         "md": "$(5, 3)$"
+        },
+        {
+         "label": "(vi)",
+         "md": "$(5, 5)$"
+        },
+        {
+         "label": "(vii)",
+         "md": "$(6, 4)$"
+        },
+        {
+         "label": "(viii)",
+         "md": "$(6, 6)$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "where $\\varepsilon$ (epsilon) $= 1.5$ and MinPoints $= 3$"
+      },
+      {
+       "type": "text",
+       "md": "Using DBSCAN form cluster and identify core, Noise, border and outlier (if available)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following set of numbers $S = \\{2, 4, 6, 10, 12\\}$. Use $k = 2$ and cluster the number of set S into two clusters."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Difference between YOLO, ALEXNET, VGG-16, VGG-19 and MOBILE NET in terms of CNN layers and working criteria."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the working methodology (mathematical representation for the program 'face detection using python libraries' with the help of pseudo code."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume A.png and B.png are two images. Write python code to match the pattern of these images with the help of open CV."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of feedforward and back propagation of neural networks with the help of a diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How can reinforcement learning be used to improve the control of autonomous vehicles, like self-driving cars of drones ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "6a518c6e51b30dde96af88e4613aed9ce6eab5235b1fefef22b71edcc327fe0f"
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/ai and ml/tmc303_endsem_2024_dec.pdf",
+  "sha256": "e789a8936338ad64233d961fa040e91123b509739242e804b2d33eaca9d28358",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-303",
+  "subject": "Artificial Intelligence & Machine Learning",
+  "course": "MCA",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question are 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Artificial Intelligence (AI) and explain its four main approaches: acting humanly, thinking humanly, acting rationally, and thinking rationally. Provide an example for each approach."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a rational agent in AI. What are the key components of a rational agent, and how does it differ from a simple reflex agent?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the state-space search method with an example. How are problems represented in state-space search, and what are the roles of the initial state, goal state, and operators?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a production system. Discuss its components, and explain how control strategies are used to manage rule execution in production systems. Provide an example to illustrate your explanation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Constraint Satisfaction Problem (CSP)? Explain with an example how CSPs can be solved using backtracking. Solve the given problem using CSP: ($TOM+NAG=GOAT$)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe Depth First Search (DFS). How does it differ from BFS in terms of implementation, time complexity, and applications? Provide an example to demonstrate its working."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define and compare supervised, unsupervised, and reinforcement learning. Analyze real-world scenarios and provide examples where each type of machine learning is implemented. Discuss the differences in the way they learn from data and solve problems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between inferential and descriptive models. Use real-world examples to illustrate how each model is applied in data analysis and decision-making processes. Discuss the role of these models in gaining insights from data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Identify and evaluate various performance tuning techniques used in model fitting. Discuss methods like cross-validation, regularization, and hyperparameter tuning, and explain how they contribute to improving model performance. Apply these techniques to a given scenario and justify their impact on the model's accuracy."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define regression analysis and differentiate it from classification by comparing their objectives and methodologies. Illustrate the roles of dependent and independent variables in regression with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The height details of the boys and girls are given in table:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Height of the Boys (xi)",
+        "65",
+        "70",
+        "75",
+        "78"
+       ],
+       "rows": [
+        [
+         "Height of the Girls (yi)",
+         "63",
+         "67",
+         "70",
+         "73"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Fit a suitable line of best fit for the above data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of a Support Vector Classifier (SVC) by evaluating its decision boundary using a dataset with two classes ($+1$ and $-1$). Illustrate the process of maximizing the margin with an example of random data points and discuss the significance of support vectors."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Apriori algorithm and its role in association rule mining. Evaluate its application in identifying frequent patterns within a dataset, and provide examples to support your explanation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define dimensionality reduction and analyze its benefits in data processing. Compare dimensionality reduction techniques, explaining how each technique works and its typical use cases."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the purpose of hierarchical clustering and the role of linkage criteria in creating clusters. Consider the similarity matrix given below:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+       ],
+       "rows": [
+        [
+         "P1",
+         "1.00",
+         "0.70",
+         "0.65",
+         "0.40",
+         "0.20",
+         "0.05"
+        ],
+        [
+         "P2",
+         "0.70",
+         "1.00",
+         "0.95",
+         "0.70",
+         "0.50",
+         "0.35"
+        ],
+        [
+         "P3",
+         "0.65",
+         "0.95",
+         "1.00",
+         "0.75",
+         "0.55",
+         "0.40"
+        ],
+        [
+         "P4",
+         "0.40",
+         "0.70",
+         "0.75",
+         "1.00",
+         "0.80",
+         "0.65"
+        ],
+        [
+         "P5",
+         "0.20",
+         "0.50",
+         "0.55",
+         "0.80",
+         "1.00",
+         "0.85"
+        ],
+        [
+         "P6",
+         "0.05",
+         "0.35",
+         "0.40",
+         "0.65",
+         "0.85",
+         "1.00"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Show the hierarchy of clustering created by single-link technique."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "02855051be0cf31734acfc186a4e1e0b0a8af6643f9a1d5f86ce97869a8159a4"
+ }
+}

@@ -1,0 +1,499 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/advance os/end/tmc103_endsem_2023_jan.pdf",
+  "sha256": "0bc045ac1d8cf8fc31894940c409bff2d8ce42c1ffabd291df78c4c90a6bf7da",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TMC-103",
+  "subject": "Operating System",
+  "course": "M. C. A.",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the layered architecture of an operating system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is multiprocessor operating system ? Explain."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain various components of an operating system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Shortest Remaining Time First (SRTF) CPU Scheduling algorithm. Consider the processes, CPU Burst time and Arrival time given below :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Processes",
+        "CPU Burst Time",
+        "Arrival Time"
+       ],
+       "rows": [
+        [
+         "$P_1$",
+         "8",
+         "2"
+        ],
+        [
+         "$P_2$",
+         "1",
+         "7"
+        ],
+        [
+         "$P_3$",
+         "2",
+         "6"
+        ],
+        [
+         "$P_4$",
+         "6",
+         "3"
+        ],
+        [
+         "$P_5$",
+         "4",
+         "5"
+        ],
+        [
+         "$P_6$",
+         "2",
+         "3"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Draw the Gantt chart and calculate the following by using SRTF CPU scheduling algorithm :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Average waiting time"
+        },
+        {
+         "label": "(ii)",
+         "md": "Average turnaround time"
+        },
+        {
+         "label": "(iii)",
+         "md": "CPU utilization"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are schedulers and its various categories ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain process state diagram with the help of a suitable diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write and explain the two Process Solution for Critical Section Proble."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following snapshot of a system :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Allocation: A",
+        "Allocation: B",
+        "Allocation: C",
+        "Allocation: D",
+        "Max: A",
+        "Max: B",
+        "Max: C",
+        "Max: D",
+        "Available: A",
+        "Available: B",
+        "Available: C",
+        "Available: D"
+       ],
+       "rows": [
+        [
+         "$P_0$",
+         "2",
+         "0",
+         "0",
+         "1",
+         "4",
+         "2",
+         "1",
+         "2",
+         "3",
+         "3",
+         "2",
+         "1"
+        ],
+        [
+         "$P_1$",
+         "3",
+         "1",
+         "2",
+         "1",
+         "5",
+         "2",
+         "5",
+         "2",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "$P_2$",
+         "2",
+         "1",
+         "0",
+         "3",
+         "2",
+         "3",
+         "1",
+         "6",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "$P_3$",
+         "1",
+         "3",
+         "1",
+         "2",
+         "1",
+         "4",
+         "2",
+         "4",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "$P_4$",
+         "1",
+         "4",
+         "3",
+         "2",
+         "3",
+         "6",
+         "6",
+         "5",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Answer the following questions using the Banker's algorithm :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Illustrate that the system is in a safe state by demonstrating an order in which the processes may complete."
+        },
+        {
+         "label": "(ii)",
+         "md": "If a request from process $P_1$ arrives for $(1, 1, 0, 0)$, can the request be granted immediately ?"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "If a request from process $P_4$ arrives for $(0, 0, 2, 0)$, can the request be granted immediately ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Resource Allocation Graph ? How can deadlock be detected with the help of resource allocation graph ? Explain with an example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate internal and external fragmentation. What are the various techniques to overcome the problem of external fragmentation ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Page Replacement ? How many page faults would occur for the following reference string for four-page frames using LRU and OPR algorithms ?"
+      },
+      {
+       "type": "text",
+       "md": "4 2 6 4 7 1 3 2 6 3 5 1 2 3"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 53. The queue of pending requests, in FIFO order, is 98, 183, 37, 122, 14, 124, 65, 67. Starting from the current head position, what is the total distance (in cylinders) that the disk arm moves to satisfy all the pending requests for each of the following disk-scheduling algorithms ?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "FCFS"
+        },
+        {
+         "label": "(ii)",
+         "md": "SSTF"
+        },
+        {
+         "label": "(iii)",
+         "md": "SCAN"
+        },
+        {
+         "label": "(iv)",
+         "md": "C-LOOK"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How is protection and security provided in any operating system ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Access Matrix ? How can it be implemented in any operating system ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe various LINUX distributions along with their properties."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "898251f36c8205f06f4e9cc7055b2dfe7ccd95fa71b5cd7fc065895acfdfc902"
+ }
+}

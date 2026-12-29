@@ -1,0 +1,459 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/r programming/mid/tbd502_midsem_2026_sep.pdf",
+  "sha256": "95bd5624e6abd9457c54fcd77d8ee3d7723e41778f558f0a24d04b494580ffa3",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBD-502",
+  "subject": "Programming with ‘R’",
+  "course": "BCA AI&DS",
+  "semester": 5,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ’s. Attempt any 5. Each question carries 1 mark."
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 sub-question out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "R was originally developed by:"
+      },
+      {
+       "type": "text",
+       "md": "I. Dennis Ritchie and Ken Thompson"
+      },
+      {
+       "type": "text",
+       "md": "II. Ross Ihaka and Robert Gentleman"
+      },
+      {
+       "type": "text",
+       "md": "III. James Gosling and Bill Joy"
+      },
+      {
+       "type": "text",
+       "md": "IV. John McCarthy and Marvin Minsky"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which function is used to display the structure of an R object?"
+      },
+      {
+       "type": "text",
+       "md": "I. structure()"
+      },
+      {
+       "type": "text",
+       "md": "II. str()"
+      },
+      {
+       "type": "text",
+       "md": "III. display()"
+      },
+      {
+       "type": "text",
+       "md": "IV. showdata()"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which function can be used to accept input from the keyboard in R?"
+      },
+      {
+       "type": "text",
+       "md": "I. input()"
+      },
+      {
+       "type": "text",
+       "md": "II. scan()"
+      },
+      {
+       "type": "text",
+       "md": "III. keyboard()"
+      },
+      {
+       "type": "text",
+       "md": "IV. read()"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which function is used to determine the data type or mode of an object?"
+      },
+      {
+       "type": "text",
+       "md": "I. typeof()"
+      },
+      {
+       "type": "text",
+       "md": "II. input()"
+      },
+      {
+       "type": "text",
+       "md": "III. library()"
+      },
+      {
+       "type": "text",
+       "md": "IV. install()"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which R data structure can store elements of different data types?"
+      },
+      {
+       "type": "text",
+       "md": "I. Vector"
+      },
+      {
+       "type": "text",
+       "md": "II. Matrix"
+      },
+      {
+       "type": "text",
+       "md": "III. List"
+      },
+      {
+       "type": "text",
+       "md": "IV. Array"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which R data structure is most suitable for storing tabular data where columns may contain different data types?"
+      },
+      {
+       "type": "text",
+       "md": "I. Vector"
+      },
+      {
+       "type": "text",
+       "md": "II. Matrix"
+      },
+      {
+       "type": "text",
+       "md": "III. Data frame"
+      },
+      {
+       "type": "text",
+       "md": "IV. Array"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "g",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What will nchar(\"R Programming\") return?"
+      },
+      {
+       "type": "text",
+       "md": "I. 11"
+      },
+      {
+       "type": "text",
+       "md": "II. 12"
+      },
+      {
+       "type": "text",
+       "md": "III. 13"
+      },
+      {
+       "type": "text",
+       "md": "IV. 10"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "h",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which operator is commonly used to access an element of a list by its name?"
+      },
+      {
+       "type": "text",
+       "md": "I. @"
+      },
+      {
+       "type": "text",
+       "md": "II. \\$"
+      },
+      {
+       "type": "text",
+       "md": "III. #"
+      },
+      {
+       "type": "text",
+       "md": "IV. %"
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [],
+   "attempt": 5,
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the history and evolution of R programming. Explain how R became widely used language for statistical computing."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the basic design and working structure of the R system. Describe the role of the R interpreter, packages, functions, and data objects."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write and explain an R program that demonstrates variable declaration, assignment, arithmetic operations, and displaying results."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the basic data types available in R. Discuss numeric, integer, character, logical, complex, and data structure with suitable examples."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "section": "C",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a data frame containing student marks in three subjects. Calculate the total and average marks and add both as new columns to the data frame."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain string manipulation in R. Demonstrate the use of paste(), strsplit(), nchar(), toupper(), tolower(), and substring() with examples."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain factors in R and their importance in representing categorical data. Create a factor representing different student departments and display its levels."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain matrix indexing in R. Using a suitable matrix, demonstrate how to extract and modify individual elements, complete rows, and complete columns."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "7cca34cf7522a266a2cc1b351c77df6382db4336fa881875a8b7ea5455d75492"
+ }
+}

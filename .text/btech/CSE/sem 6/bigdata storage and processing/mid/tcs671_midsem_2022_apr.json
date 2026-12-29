@@ -1,0 +1,278 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/bigdata storage and processing/mid/tcs671_midsem_2022_apr.pdf",
+  "sha256": "256595aa7f42b47a7f5584f890e1e1e57633714a3af7dc90ecd99243cdbdd8b8",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-671",
+  "subject": "Bigdata Storage and Processing",
+  "course": "B. TECH. (CSE)",
+  "semester": 6,
+  "title": "MID SEMESTER EXAMINATION, April/May, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Summarize the characteristics of Bigdata giving real life examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "It is said that almost 70% work of any Bigdata project is the (Pre) processing step. Summarize the different types of tasks that are done in this step."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Statistical Modeling and Algorithmic Modeling in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the class Wolves draw the Confusion Matrix. Then calculate the Precision, Recall and F1 score."
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "FOX",
+        "JACKAL",
+        "WOLF"
+       ],
+       "rows": [
+        [
+         "FOX",
+         "1200",
+         "400",
+         "190"
+        ],
+        [
+         "JACKAL",
+         "400",
+         "500",
+         "450"
+        ],
+        [
+         "WOLF",
+         "210",
+         "350",
+         "1300"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List the different components of the Hadoop Ecosystem. Explain the HDFS component in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Is Apache Spark a part of Hadoop ecosystem? Explain the Spark architecture in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Name Node and Data Node? Compile the roles of Name Node and Data Node in Hadoop."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Provide a comprehensive description of the following components of Hadoop: YARN, MapReduce, HBASE."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Say you are building a Recommender system to recommend some product. Construct the Oozie workflow for the same."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Say you have recently joined an organization based in New Delhi that distributes sports drinks as a bigdata scientist. The organization is 5 years old, it has two branch offices in Mumbai and"
+      },
+      {
+       "type": "text",
+       "md": "Chennai. It has collected data from around 300 sportsmen, what sports they play and what are their favorite sports drinks. Since the data is fairly small, it is stored in an excel sheet. As a big data scientist you are entrusted with researching the question:"
+      },
+      {
+       "type": "text",
+       "md": "What are the three most popular sports drinks in the four metros of India (Delhi, Chennai, Mumbai and Kolkata)? Devise a strategy in terms of the five steps of data science."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "c74dee36b7217f9d94d14a15feeae738ff621b51a3cac2c5c0d5b363ac369d52"
+ }
+}

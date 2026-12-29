@@ -1,0 +1,304 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/software engineering/end/tcs611_endsem_2025_jun_9.pdf",
+  "sha256": "1a2c34aeadbb3b093cce3400f2a5a20b7edab1a905ea0e06ec822bb66bf27a17",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-611",
+  "subject": "Software Engineering",
+  "course": "B. Tech",
+  "semester": null,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": 9,
+  "set": null,
+  "time": "3-hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "The total mark for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Brooks' \"No Silver Bullet\" argument. What are the essential and accidental difficulties of software development as described by Brooks? How do these impact modern software engineering?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the non-traditional software development processes including Rational Unified Process (RUP), Rapid Application Development (RAD), and Agile Development. How do these strategies vary from conventional models, and what advantages do they offer in modern software applications?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Software Engineering with its historical development. What were the major issues that led to the Software Crisis, and how did they influence the evolution of software engineering as a discipline?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate the sub-phases of requirement analysis. How do functional and non-functional requirements influence the overall quality and performance of a software?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Software Requirements Specification (SRS)? Discuss its structure, purpose, and its role in ensuring requirement clarity and consistency."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the common limitations to eliciting user requirements. How can these challenges be addressed to ensure accurate and complete requirement gathering?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain data driven software design. How does it differ from other design paradigms, and what are the potential benefits and drawbacks of using this approach?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the control flow graph (CFG) for the above function and calculate its cyclomatic complexity using McCabe's method."
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "def check_number(num):\n    if num > 0:\n        print(\"Positive\")\n    elif num == 0:\n        print(\"Zero\")\n    else:\n        print(\"Negative\")\n\n    if num % 2 == 0:\n        print(\"Even\")\n    else:\n        print(\"Odd\")"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the top-down and bottom-up approaches of software design. In which situations do each approach more appropriate? Provide examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast top-down and bottom-up integration testing strategies. What roles do test drivers and test stubs play in each approach?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are alpha and beta testing? Describe their significance in the software release cycle and explain how user feedback during these stages contributes to product improvement."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between functional testing & structural testing. How are black box & white box testing methods applied in software quality assurance (SQA)?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the significance of software re-engineering and reverse engineering in software maintenance. How do these processes contribute to extending software life and reducing maintenance costs?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the key activities involved in Software Configuration Management (SCM). How does the change control process and version control support effective SCM in software projects?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss about SQA? Describe the components of an SQA plan & compare the ISO 9000 and SEI-CMM models in the context of ensuring software quality."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "66921f5b5cdf1e8af76186b70a72262295daa91534944d90ff8cd1be7ff1e526"
+ }
+}

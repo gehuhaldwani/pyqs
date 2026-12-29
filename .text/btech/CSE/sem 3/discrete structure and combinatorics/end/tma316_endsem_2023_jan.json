@@ -1,0 +1,352 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/discrete structure and combinatorics/end/tma316_endsem_2023_jan.pdf",
+  "sha256": "494bc4f68afbf31520fd115504c1857552c74d2d1cb019aacaed7e48b1baf00a",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TMA-316",
+  "subject": "Discrete Structure and Combinatorics",
+  "course": "B. TECH. (C.S.E.)",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $f : \\mathbf{R} \\to \\mathbf{R}$ is a mapping defined by $f(x) = \\sin x$. Find :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The image set of $\\mathbf{R}$ under $f$ and hence conclude whether $f$ is a surjective."
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\left\\{ x : x \\in \\mathbf{R}, f(x) = \\frac{1}{2} \\right\\}$ and hence conclude whether $f$ is an injective."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the set of ordered pair of natural number $\\mathbf{N} \\times \\mathbf{N}$ defined by $(a,b)R(c,d) \\Leftrightarrow a + d = b + c$. Prove that $R$ is an equivalence relation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In a survey of 600 television viewers given the following information : 385 watch cricket matches, 295 watch hockey matches, 215 watch football matches, 145 watch cricket and football matches, 170 watch cricket and hockey matches, 150 watch hockey and football matches and 150 do not watch any of the three kinds of matches."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "How many people in the survey watch all three kinds of matches ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "How many people watch exactly one of the sports ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $X$ have the density function"
+      },
+      {
+       "type": "math",
+       "tex": "f(x) = \\begin{cases} 0.75(1 - x^2), & \\text{if } x \\in [-1, 1] \\\\ 0, & \\text{otherwise} \\end{cases}"
+      },
+      {
+       "type": "text",
+       "md": "Find the distribution function. Find the probabilities $P\\left(\\frac{-1}{2} \\le x \\le \\frac{1}{2}\\right)$ and $P\\left(\\frac{1}{4} \\le x \\le 2\\right)$. Find $x$ such that $P(X, \\le x)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find mean, variance and moment generating function of Exponential distribution. Also prove the lack of memory property of the exponential distribution."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A die is thrown 6 times. If getting an even number is success, find the probabilities of (i) at least one success, (ii) $\\le 3$ success and (iii) 4 successes."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Express the statement"
+      },
+      {
+       "type": "math",
+       "tex": "(\\neg(P \\vee Q)) \\vee ((\\neg P) \\wedge Q)"
+      },
+      {
+       "type": "text",
+       "md": "in simplest possible form."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using truth table, verify the following equivalencies :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$\\neg(P \\leftrightarrow Q) \\equiv (P \\wedge \\neg Q) \\vee (\\neg P \\wedge Q)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$P \\to (Q \\vee R) \\equiv (P \\to Q) \\vee (P \\to R)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the statement by contradiction : There does not exist an integer $k$ such that $4k + 3$ is a perfect square."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The questions paper of discrete contains two questions divided into two groups of five questions each. In how many ways can an examinee answer six questions taking at least two from each group ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State and prove Lagrange's theorem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If for every element $a$ of a group $G$, $a^2 = e$; then prove that $G$ is an abelian group."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For any simple graph of $n$ vertices, prove that the number of edges of $G$ is less than or equal to $\\frac{n(n - 1)}{2}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define cycle graph, bipartite graph, path graph and star graph. Give one example of each of the graph."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that, if $G$ is a tree with $n$ vertices then it has exactly $n - 1$ edges."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "d583c91a1d296af6de83960391dab70a1cb5c558e175a8b2f31f7f31dc9b8ebc"
+ }
+}

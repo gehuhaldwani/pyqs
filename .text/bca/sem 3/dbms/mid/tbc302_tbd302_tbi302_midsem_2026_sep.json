@@ -1,0 +1,546 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/dbms/mid/tbc302_tbd302_tbi302_midsem_2026_sep.pdf",
+  "sha256": "80394b9cb80ec72af38e8ece645e03e9ede8686912831ae5e2b124b65dccdd0e",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC 302/TBD 302/TBI 302",
+  "subject": "Database Management System",
+  "course": "BCA/BCAAI&DS/BScIT",
+  "semester": 3,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ’s. Attempt any 5. Each question carries 1 mark."
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 sub-question out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following is a major advantage of a DBMS over a traditional file system?"
+      },
+      {
+       "type": "text",
+       "md": "I. Increased data redundancy"
+      },
+      {
+       "type": "text",
+       "md": "II. Better data sharing and controlled access"
+      },
+      {
+       "type": "text",
+       "md": "III. Elimination of all data storage"
+      },
+      {
+       "type": "text",
+       "md": "IV. Independent application-specific files"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In the three-schema architecture, the conceptual level primarily describes:"
+      },
+      {
+       "type": "text",
+       "md": "I. Physical storage details"
+      },
+      {
+       "type": "text",
+       "md": "II. Individual user views"
+      },
+      {
+       "type": "text",
+       "md": "III. The overall logical structure of the database"
+      },
+      {
+       "type": "text",
+       "md": "IV. File organization methods"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which key can uniquely identify each record in a relation and may contain more attributes than necessary for uniqueness?"
+      },
+      {
+       "type": "text",
+       "md": "I. Foreign Key"
+      },
+      {
+       "type": "text",
+       "md": "II. Super Key"
+      },
+      {
+       "type": "text",
+       "md": "III. Candidate Key"
+      },
+      {
+       "type": "text",
+       "md": "IV. Alternate Key"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following refers to the ability to modify the conceptual schema without changing external schemas?"
+      },
+      {
+       "type": "text",
+       "md": "I. Physical Data Independence"
+      },
+      {
+       "type": "text",
+       "md": "II. Logical Data Independence"
+      },
+      {
+       "type": "text",
+       "md": "III. Referential Integrity"
+      },
+      {
+       "type": "text",
+       "md": "IV. Entity Integrity"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which integrity constraint ensures that a primary key cannot contain a NULL value?"
+      },
+      {
+       "type": "text",
+       "md": "I. Domain Integrity"
+      },
+      {
+       "type": "text",
+       "md": "II. Referential Integrity"
+      },
+      {
+       "type": "text",
+       "md": "III. Entity Integrity"
+      },
+      {
+       "type": "text",
+       "md": "IV. Foreign Key Constraint"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "f",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which relational algebra operation is used to select specific rows satisfying a given condition?"
+      },
+      {
+       "type": "text",
+       "md": "I. Projection"
+      },
+      {
+       "type": "text",
+       "md": "II. Selection"
+      },
+      {
+       "type": "text",
+       "md": "III. Union"
+      },
+      {
+       "type": "text",
+       "md": "IV. Rename"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "g",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The projection operation in relational algebra is primarily used to:"
+      },
+      {
+       "type": "text",
+       "md": "I. Select particular tuples"
+      },
+      {
+       "type": "text",
+       "md": "II. Select particular attributes"
+      },
+      {
+       "type": "text",
+       "md": "III. Combine two relations"
+      },
+      {
+       "type": "text",
+       "md": "IV. Rename a relation"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "h",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which relational algebra operation combines tuples from two relations having compatible attributes?"
+      },
+      {
+       "type": "text",
+       "md": "I. Selection"
+      },
+      {
+       "type": "text",
+       "md": "II. Projection"
+      },
+      {
+       "type": "text",
+       "md": "III. Union"
+      },
+      {
+       "type": "text",
+       "md": "IV. Rename"
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [],
+   "attempt": 5,
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between a Database Management System and a File Processing System with respect to data redundancy, data consistency, data sharing, security, and data independence."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Three-Schema Architecture of DBMS with a suitable diagram. Describe the functions of the external, conceptual, and internal levels."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Super Key, Candidate Key, Primary Key, and Foreign Key with suitable examples. Clearly distinguish between a super key and a candidate key"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A university database contains information about Students, Courses, Faculty, and Departments. Explain how an Entity Relationship Model can be used to represent this system. Identify suitable entities, attributes, keys, and relationships for the given scenario."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "section": "C",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Relational Data Model and discuss the following integrity constraints with suitable examples: Entity Integrity, Referential Integrity, Key Constraint, and Domain Constraint."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following relations:"
+      },
+      {
+       "type": "text",
+       "md": "STUDENT(SID, Name, Program, Semester)"
+      },
+      {
+       "type": "text",
+       "md": "COURSE(CID, CName, Credits)"
+      },
+      {
+       "type": "text",
+       "md": "ENROLLMENT(SID, CID, Grade)"
+      },
+      {
+       "type": "text",
+       "md": "Write relational algebra expressions to:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Display the names of all students enrolled in the database."
+        },
+        {
+         "label": "ii.",
+         "md": "Display the names of students enrolled in course C101."
+        },
+        {
+         "label": "iii.",
+         "md": "Display the names and programs of students studying in Semester 3."
+        },
+        {
+         "label": "iv.",
+         "md": "Display the course names having 4 credits."
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following relational algebra operations with suitable examples:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Selection"
+        },
+        {
+         "label": "ii.",
+         "md": "Projection"
+        },
+        {
+         "label": "iii.",
+         "md": "Union"
+        },
+        {
+         "label": "iv.",
+         "md": "Intersection"
+        },
+        {
+         "label": "v.",
+         "md": "Set Difference"
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Degree"
+        },
+        {
+         "label": "ii.",
+         "md": "Cardinality"
+        },
+        {
+         "label": "iii.",
+         "md": "Tuple"
+        },
+        {
+         "label": "iv.",
+         "md": "Domain"
+        },
+        {
+         "label": "v.",
+         "md": "Union Compatible"
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "5721af4c80108be21ac856a7ab482b4ce7d4dbbe5400c8a724d23bc1f0a01fd2"
+ }
+}

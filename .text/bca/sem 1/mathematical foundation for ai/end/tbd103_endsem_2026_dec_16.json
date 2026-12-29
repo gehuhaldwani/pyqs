@@ -1,0 +1,515 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/mathematical foundation for ai/end/tbd103_endsem_2026_dec_16.pdf",
+  "sha256": "cd06d2d0256e77164e85de3434c31d25a84acc3f579dda07cda7dc348e276ab4",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBD-103",
+  "subject": "Mathematical Foundation for AI & DS",
+  "course": "BCA (AI/DS)",
+  "semester": 1,
+  "title": "ODD END SEMESTER EXAMINATION DECEMBER - 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "dec",
+  "day": 16,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b & c in each main question",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Given that $U=\\{1,2,3,4,5,6,7,8,9,10\\}$, $A=\\{1,2,4,6,8,10\\}$, $B=\\{1,2,3,5,7,9\\}$, represent A and B in computer representation (bit string). Using these bit strings, perform the following operations."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$A\\cup B$, $A\\cap B$, and $A-B$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "State the following laws for set with example: De Morgan’s Laws, Distributive Laws and Identity Laws."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the power set for given sets"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$A=\\{x,y,\\{1,2\\}\\}$ $B=\\{a,b,c\\}$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Find the possible five partitions for $P=\\{1,3,5,7,9,11,13,17,19\\}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "Write the following sets in the roster form"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$A=\\{x: x\\text{ is perfect square and }x<50\\}$"
+      },
+      {
+       "type": "text",
+       "md": "$B=\\{x: x\\text{ is natural number and multiple of }5, x^2<400\\}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A large software development company employs 100 computer programmers. Of them, 45 are proficient in Java, 30 in C++, 20 in Python, six in C++ and Java, one in Java and Python, five in C++ and Python, and just one programmer proficient in all three languages above. Determine the number of computer programmers that are not proficient in any of these three languages."
+        },
+        {
+         "label": "(ii)",
+         "md": "Draw the Venn Diagram for: $A\\cap B^c$, $A-B$, $A\\Delta B$, $A^c\\cap B^c$, $A\\cup B^c$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $A=\\{1,2,3,4,5,6\\}$, $B=\\{1,2,3,4,5,6\\}$, Define a relation from A to B by"
+      },
+      {
+       "type": "text",
+       "md": "$R=\\{(x,y): y=x+1,\\ x,y\\in A\\}$,"
+      },
+      {
+       "type": "text",
+       "md": "$S=\\{(x,y): x+y=\\text{even}, x,y\\in A\\}$."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Draw the arrow diagram and find domain, range and Co-domain for each relation R and S."
+        },
+        {
+         "label": "(ii)",
+         "md": "Are R and S reflexive? Symmetric? Transitive? Antisymmetric? Justify."
+        },
+        {
+         "label": "(iii)",
+         "md": "Find the composition on above relations $R\\circ S$ and $S\\circ R$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Let $f(x)=2x+3$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Prove that $f(x)$ is bijective function on $R\\to R$. Find the inverse of $f(x)$ also find $(f\\circ f)(x)$ and $(f\\circ f)(3)$."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Let $A=\\{1,2,3\\}$ and $B=\\{a,b,c,d\\}$. In each case, state whether the given function (if defined) is injective, surjective, bijective."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$f=\\{(1,a),(2,d),(3,b)\\}$ $g=\\{(1,a),(2,a),(3,d)\\}$"
+      },
+      {
+       "type": "text",
+       "md": "$h=\\{(1,a),(1,b),(2,d),(3,c)\\}$ $j=\\{(1,a),(2,b)\\}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "If $f$ and $g$ are two functions such that $f(x)=2x+1$ and $g(x)=x^2+1$. Find $(f\\circ g)(x)$, $(g\\circ f)(x)$, $(f\\circ f)(x)$ and $(g\\circ g)(x)$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Define equivalence relation and partial order relation with suitable examples."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Show that the following statement is a tautology."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$(p\\Rightarrow q)\\lor(r\\Rightarrow p)$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Show that the following statement is a contradiction."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$[(p\\land r)\\lor(q\\land\\sim r)]\\Leftrightarrow[(\\sim p\\land r)\\lor(\\sim q\\land\\sim r)]$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Establish the equivalences:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(p\\lor q)\\lor r\\Leftrightarrow p\\lor(q\\lor r)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\sim(p\\lor q)\\Leftrightarrow(\\sim p)\\land(\\sim q)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following basic logical operations with truth table"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Conjunction ($\\land$) (ii) Disjunction ($\\lor$) (iii) Negation ($\\sim$)"
+        },
+        {
+         "label": "(iv)",
+         "md": "Conditional statement ($\\Rightarrow$) (v) Bi-Conditional ($\\Leftrightarrow$)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A die is rolled and a coin is tossed. Find the probability that the die shows an odd number and the coin shows a head? Write the sample space & elements of this event."
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain the following types of events with suitable examples."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Sure event, Impossible event, Equally likely event, Mutually exclusive event, Exhaustive event."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the following by using the principle of mathematical induction for all $n\\in N$:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$1.2.3+2.3.4+3.4.5+\\ldots+n(n+1)(n+2)=\\frac{n(n+1)(n+2)(n+3)}{4}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$1^3+2^3+3^3+\\ldots+n^3=\\left(\\frac{n(n+1)}{2}\\right)^2$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What do you mean by a recursive algorithm? Give the recursive definition of factorial 5."
+        },
+        {
+         "label": "(ii)",
+         "md": "A sequence is defined recursively by $a_1=3$ and $a_n=2a_{n-1}+1$ find $a_4$, $a_5$, and $a_6$."
+        },
+        {
+         "label": "(iii)",
+         "md": "Two dice are rolled, and the sum of the numbers that come up on the dice is noted. Let us consider the following events associated with this experiment"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "A: “The sum is even”"
+      },
+      {
+       "type": "text",
+       "md": "B: “The sum is a multiple of 3”."
+      },
+      {
+       "type": "text",
+       "md": "C: “The sum is less than 4”"
+      },
+      {
+       "type": "text",
+       "md": "D: “The sum is greater than 11”"
+      },
+      {
+       "type": "text",
+       "md": "Which pair of these events are mutually exclusive?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $A=\\begin{bmatrix}1&2&2\\\\2&1&1\\\\2&2&1\\end{bmatrix}$"
+      },
+      {
+       "type": "text",
+       "md": "Then, prove that $A^2-4A-5I=0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve, the system of linear equation by matrix method"
+      },
+      {
+       "type": "math",
+       "tex": "x-y+2z=7"
+      },
+      {
+       "type": "math",
+       "tex": "3x+4y-5z=-5"
+      },
+      {
+       "type": "math",
+       "tex": "2x-y+3z=12"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $A=\\begin{bmatrix}1&2&3\\\\4&5&6\\\\7&8&9\\end{bmatrix}$ and $B=\\begin{bmatrix}1&1&1\\\\2&1&3\\\\1&2&3\\end{bmatrix}$"
+      },
+      {
+       "type": "text",
+       "md": "Find (i) $A+B$ (ii) $A-B$ (iii) $A\\times B$ (iv) $B\\times A$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Terra did not: p2: To Check?"
+  ],
+  "digest": "45b34ff44def7234f5011d024b156ac1c479bcb537b3af7c01cc6c30d7e8e000"
+ }
+}

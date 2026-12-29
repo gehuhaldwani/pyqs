@@ -1,0 +1,402 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/deep learning/tcs464_endsem_2025_jun.pdf",
+  "sha256": "b3fda6374da4e8bd1f720dc1147718dbc96ee74a7ad225d2c22c21517e3f2bfb",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-464",
+  "subject": "Deep Learning",
+  "course": "B.Tech CSE -AI/ML",
+  "semester": 4,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss components of deep learning. Elaborate each component with architecture diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the total error in the following neural network considering target value $T_1 = 0.67$"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        457,
+        252,
+        660,
+        747
+       ],
+       "alt": "feedforward neural network diagram with two inputs, two hidden nodes, one output node, and labeled weights",
+       "image": "tcs464_endsem_2025_jun-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between loss function and cost function. Discuss squared error loss and absolute error loss with their equation. Also discuss their advantages and disadvantages."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by padding in convolutional neural network. Discuss advantages of padding technique. Apply padding concept on following image to perform convolutional operation with 3x3 horizontal filter"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "1",
+         "1",
+         "1",
+         "1",
+         "1",
+         "1"
+        ],
+        [
+         "1",
+         "1",
+         "1",
+         "1",
+         "1",
+         "1"
+        ],
+        [
+         "1",
+         "1",
+         "1",
+         "1",
+         "1",
+         "1"
+        ],
+        [
+         "0",
+         "0",
+         "0",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "0",
+         "0",
+         "0",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "0",
+         "0",
+         "0",
+         "0",
+         "0",
+         "0"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between sigmoid and SoftMax activation function with their equation/graph. Discuss both with by taking suitable example of neural network."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How overfitting problem in deep neural network can be solved. Justify your answer by taking an example of training of deep neural network where hidden layers are = 4"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the concept of data augmentation. Write down the python script to implement data augmentation on a single image with 5 different transformations and explain the output achieved."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let us consider a Convolutional Neural Network having three different convolutional layers in its architecture as –"
+      },
+      {
+       "type": "text",
+       "md": "Layer-1: Filter Size – 3 X 3, Number of Filters – 10, Stride – 1, Padding – 0"
+      },
+      {
+       "type": "text",
+       "md": "Layer-2: Filter Size – 5 X 5, Number of Filters – 20, Stride – 2, Padding – 0"
+      },
+      {
+       "type": "text",
+       "md": "Layer-3: Filter Size – 5 X 5, Number of Filters – 40, Stride – 2, Padding – 0"
+      },
+      {
+       "type": "text",
+       "md": "If we give the input a 3-D image to the network of dimension 39 X 39, then determine the dimension of the vector after passing through a fully connected layer in the architecture."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the LSTM architecture. Explain all components of LSTM model. Discuss the usefulness of LSTM model for natural language processing applications."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the encoder and decoder architecture for language translation application. What is the disadvantage of encoder decoder architecture. How you can measure the performance of encoder and decoder."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate the preprocessing steps in Natural Language Processing applications. Apply TF-IDF method on following sentences:"
+      },
+      {
+       "type": "text",
+       "md": "Sentence 1: He is a good boy."
+      },
+      {
+       "type": "text",
+       "md": "Sentence 2: She is a good girl."
+      },
+      {
+       "type": "text",
+       "md": "Sentence 3: Boy and girl are good."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate the concept of mini-batch stochastic gradient descent optimizer. What kind of problem does this optimizer suffer from. How can we overcome that problem."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the architecture of Generative Adversarial Network. How you can calculate the cost function for Generative Adversarial Network. Also, explain the drawbacks of Generative Adversarial Network."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by vanishing gradient problem. What is the main cause of this problem. How we can overcome this problem in deep neural network."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe activation function ReLU, Leaky ReLU and Exponentially Linear unit function. Write equation for each case with their derivative function curves."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "no marker for page 3"
+  ],
+  "digest": "65c8f786f3cb4d77f125d8cb91c1d70e9967bda5c3801eb570efbf8aa42947cb"
+ }
+}

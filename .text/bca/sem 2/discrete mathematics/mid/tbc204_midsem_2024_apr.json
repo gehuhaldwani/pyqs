@@ -1,0 +1,317 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/discrete mathematics/mid/tbc204_midsem_2024_apr.pdf",
+  "sha256": "fa9d561e0d9442859d9d38f9cf40d5ae3e395ce656a9d7cc63b634366dc283d3",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBC-204/TBI-204",
+  "subject": "Discrete Mathematics",
+  "course": "B. C. A./B. Sc. (IT)",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find $n$, if :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "${}^nP_4:{}^{(n+1)}P_5=1:9$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$P(n,4)=20\\times P(n,2)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "How many signals can be produced with 6 flags of different column such that :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "atmost three flags can be used for a signal."
+        },
+        {
+         "label": "(ii)",
+         "md": "exactly three flags are to be used for a signal."
+        },
+        {
+         "label": "(iii)",
+         "md": "at least three flags are to be used for a signal."
+        },
+        {
+         "label": "(iv)",
+         "md": "any number of flags may be used for a signal."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "If ${}^{16}C_r={}^{16}C_{(r+2)}$, find ${}^rC_4$."
+        },
+        {
+         "label": "(ii)",
+         "md": "If ${}^{24}C_r={}^{24}C_{(2r+3)}$, find $r$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Binomial theorem to prove that :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$3^n=\\sum_{r=0}^n C(n,r)2^n$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$C(n,1)+2C(n,2)+\\ldots+nC(n,n)=n.2^{n-1}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "There are ten points in a plane, no three of which are in the same straight line, excepting 4 points, which are collinear. Find the (i) number of straight lines obtained from the pairs of these points; (ii) number of triangles that can be formed with the vertices as these points."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain rules of inference with suitable examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Use truth table to prove that distribution law :"
+      },
+      {
+       "type": "math",
+       "tex": "p\\lor(q\\land r)\\equiv(p\\lor q)\\land(p\\lor r)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Check whether the following statement is a tautology or not ?"
+      },
+      {
+       "type": "math",
+       "tex": "((p\\lor q)\\land(p\\to r)\\land(q\\to r))\\to r"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that $\\sim r$ is a valid conclusion from the premises $p\\to\\sim q,r\\to p,q$ :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "with truth table"
+        },
+        {
+         "label": "(ii)",
+         "md": "without truth table"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the following propositions are tautology :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$p\\lor\\sim p$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\sim(p\\land q)\\lor q$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "ea52c2abe58fcc67a5915f5b449d44b7602a52d6d2da2f2b6e436b2c1d1b6156"
+ }
+}

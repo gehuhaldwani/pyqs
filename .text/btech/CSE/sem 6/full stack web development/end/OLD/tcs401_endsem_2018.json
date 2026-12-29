@@ -1,0 +1,442 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/full stack web development/end/OLD/tcs401_endsem_2018.pdf",
+  "sha256": "e2d63d84c98b71a69f09286204d2dc9fca1d14badc9afba2d493db29e18a05e0",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-401",
+  "subject": "Web Technology",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Formaction attribute"
+        },
+        {
+         "label": "(ii)",
+         "md": "Autocomplete attribute"
+        },
+        {
+         "label": "(iii)",
+         "md": "Web Portal"
+        },
+        {
+         "label": "(iv)",
+         "md": "<span> Tag"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a web page using frameset tag as follows :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        167,
+        125,
+        560,
+        875
+       ],
+       "alt": "Web page with frames",
+       "image": "tcs401_endsem_2018-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "Also write a code for above hyperlinks to open either in new tab, new window or right side frame."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write the difference between GET and POST method of submitting form."
+        },
+        {
+         "label": "(ii)",
+         "md": "List the features of HTML5."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a web page of given snapshot using CSS which includes the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Use different font styles"
+        },
+        {
+         "label": "(ii)",
+         "md": "Set background image for both the page and single elements on page,"
+        },
+        {
+         "label": "(iii)",
+         "md": "Control the repetition of image."
+        },
+        {
+         "label": "(iv)",
+         "md": "Define style for links as a:link, a:active, a:hover, a:visited."
+        },
+        {
+         "label": "(v)",
+         "md": "Add customized cursors for links."
+        },
+        {
+         "label": "(vi)",
+         "md": "Work with layers."
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        374,
+        168,
+        703,
+        890
+       ],
+       "alt": "Web page using CSS",
+       "image": "tcs401_endsem_2018-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is CSS Box Model and what are its elements ? Explain each element with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What is CSS ? List and explain the different types of CSS selector that can be used in HTML page."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a web page to validate credit card number according to the above specification. Following tables outlines the major credit cards you might want to validate, along their allowed prefixes and lengths :"
+      },
+      {
+       "type": "text",
+       "md": "Major credit cards, their prefixes and lengths"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Card Type",
+        "Prefixes",
+        "Length"
+       ],
+       "rows": [
+        [
+         "MasterCard",
+         "51–55",
+         "16"
+        ],
+        [
+         "Visa",
+         "4",
+         "13, 16"
+        ],
+        [
+         "American Express",
+         "34, 37",
+         "15"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Sample well-formed credit card numbers"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Card Type",
+        "Sample Number"
+       ],
+       "rows": [
+        [
+         "MasterCard",
+         "5500 0000 0000 0004"
+        ],
+        [
+         "Visa",
+         "4111 1111 1111 1111"
+        ],
+        [
+         "American Express",
+         "3400 0000 0000 009"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a JavaScript code to self-modify itself every five second."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write about the various objects used in JavaScript."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the difference between Well Formed and Valid XML Document ? Explain."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the application area of XML."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss about DTD. Write a DTD to validate student.xml file having student detail including Student Name (first name and last name), Student Rollno, Date of Birth (month, date and year) and Address (city and state)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Session in PHP. Write a PHP program to store page views count after each refresh and show the count on web page."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write a PHP program to store current date-time as a COOKIE and display the “Last visited date-time” on the web page upon reopening of the same page."
+        },
+        {
+         "label": "(ii)",
+         "md": "How can you incorporate one PHP file within another with example ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a PHP script to retrieve data from mysql database and show in tabulated form (assume any database)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "b4f95df08947d94473196aae1e5092cfe0a9dd5a0461412f70e70cd398db062b"
+ }
+}

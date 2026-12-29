@@ -1,0 +1,299 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/c/mid/tbd102_midsem_2024_oct.pdf",
+  "sha256": "4ee2efe2647d8c5c6cb88b66620bccc22f141e4513fd6038df071db7c6677e60",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBD-102",
+  "subject": "Foundation of C Programming",
+  "course": "BCA AI and DS",
+  "semester": null,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5-hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the structure of a C program. Write a C program to swap two numbers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the features of the C programming language? Explain the C program compilation process."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flow chart to check largest among three numbers. Also Write a C code to print largest among three numbers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to input number of mangoes N and generate bill. Bhogilal sells mangoes and bill is generated on following conditions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Number of mangoes >=50, rate =rs 10 per mango"
+        },
+        {
+         "label": "-",
+         "md": "50>Number of mangoes>=25, rate =rs 15 per mango"
+        },
+        {
+         "label": "-",
+         "md": "Number of mangoes <25, rate= rs 20 per mango"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Total bill=N*rate"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between a while and a do-while loop. Write a C code to find factorial of a number using while loop."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the syntax of the switch statement. Write a C program for implementing basic arithmetic operations (+,-,/,*) using switch statements."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is meant by type conversion? Why it is necessary? Explain about implicit and explicit type conversion with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain ternary operator."
+      },
+      {
+       "type": "text",
+       "md": "Write a C program to find largest of two numbers using ternary operator."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to enter the number of rows N and print the following pattern."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "Enter the number of rows: 5\n1\n2 3\n4 5 6\n7 8 9 10\n11 2 13 14 15"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "2.5 each",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Guess the output of the following C code."
+      },
+      {
+       "type": "text",
+       "md": "i."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main() {\nint x = 5, y = 3, z = 2;\nint result = x > y && y <= z;\nprintf(\"%d\\n\", result);\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "ii."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main() {\nint a = 10;\nfloat b = 3.5;\nint result = a / b;\nprintf(\"%d\\n\", result);\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "iii."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main() {\nint a = 10;\nfloat b = 3.5;\nint result = a<b?a:b;\nprintf(\"%d\\n\", result);\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "iv."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main()\n{\n  char ch='A';\n  printf(\"%c-%d\",ch+32,ch+32);\n  return 0;\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "454272439db6d077e9531ad93fc5c08e38654a20250b06cf9422b5d894a3e94a"
+ }
+}

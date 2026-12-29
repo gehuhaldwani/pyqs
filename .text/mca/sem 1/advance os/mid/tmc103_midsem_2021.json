@@ -1,0 +1,331 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/advance os/mid/tmc103_midsem_2021.pdf",
+  "sha256": "daab39a2310c6b149f72b6aaa359b1715dcde392bd6f16652bbc3293f3c29994",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-103",
+  "subject": "Operating System",
+  "course": "M. C. A.",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, 2021-22",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2021,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1 : 30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How is the operating system loaded in the memory ? List the services provided by the operating system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Enlist the various kernel structure designs and describe each one along with the advantages and disadvantages."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following snapshot :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process No.",
+        "AT",
+        "Burst Time: CPU Burst",
+        "Burst Time: I/O Burst",
+        "Burst Time: CPU Burst"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "1",
+         "5",
+         "3"
+        ],
+        [
+         "P2",
+         "2",
+         "3",
+         "3",
+         "1"
+        ],
+        [
+         "P3",
+         "3",
+         "2",
+         "3",
+         "1"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "If the CPU scheduling policy is Priority Scheduling, calculate the average waiting time and average turnaround time. (Lower number means higher priority)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Five batch jobs, A through E, arrive at a computer center at essentially the same time. They have an estimate running time of 11, 6, 2, 4 and 8 minutes, respectively. Their (externally defined) priorities are 3, 5, 2, 1 and 4 respectively, with a 5 being the higher priority."
+      },
+      {
+       "type": "text",
+       "md": "For each of the following scheduling algorithms, determine the turnaround time for each process and the average turnaround time for all jobs. Ignore process switching overhead. Explain how you arrived at your answers. Assume that only one job at a time runs until it finishes and that all jobs are completely processor bound."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Round robin with a time quantum of 1 minute."
+        },
+        {
+         "label": "(ii)",
+         "md": "Priority scheduling."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the features of shell. Also differentiate between the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Internal Command vs. External Command"
+        },
+        {
+         "label": "(ii)",
+         "md": "System Call vs. Library Functions"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a system running I/O bound tasks and CPU bound task. Assume that the I/O bound tasks issue an I/O operation once for every ms of CPU computing and that each I/O operation takes 10 ms to complete. Also assume that the context switch overhead is 1 m and all the processes need 2 ms to complete. Describe the CPU utilisation for a round-robin scheduler when time quantum is 1 m."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define thread. Explain how a process differs from a thread."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Dispatcher"
+        },
+        {
+         "label": "(ii)",
+         "md": "Context Switch"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Multilevel queue scheduling vs. Multilevel feedback queue scheduling."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the functions of Operating System in concern with :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Process Management"
+        },
+        {
+         "label": "(ii)",
+         "md": "Memory Management"
+        },
+        {
+         "label": "(iii)",
+         "md": "File Management"
+        },
+        {
+         "label": "(iv)",
+         "md": "I/O Management"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "5c56bcfa91c0b60930b77fd6d466e89671530f3be314b0a27d50ec5ee8d03a8f"
+ }
+}

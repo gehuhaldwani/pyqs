@@ -1,0 +1,430 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 4/software project management/end/tmc206_endsem_2022_jul.pdf",
+  "sha256": "a8e0f50810852660945d42655b75d333e7489cbab1c039bcab097529bb8cb69e",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TMC-206",
+  "subject": "Software Engineering and Project Management",
+  "course": "M. C. A.",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, July/Aug., 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jul",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Distinguish between a Program and a Software product. Explain SDLC and output of each phase."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the symptoms of present software crisis ? What factors contributed to the making of present software crisis ? Give three examples of failed software."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between iterative and evolutionary model with the help of diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flow chart and DFD for level 0 and 1 for ‘Home automation system’. Assume different types of functions by yourself."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List the five desirable characteristics of a good SRS. Explain the functional and non-functional requirement. Also explain the different types of feasibility study."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Difference between Agile Methodology and waterfall model. Write short notes on KANBAN, SCRUM, Extreme Programming, user Stories and iteration."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of Cohesion and Coupling for designing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe any two software size estimation techniques. Explain the difference between object oriented and traditional approach for designing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A project size of 200 KLOC is to be developed. Software development team has average experience on similar type of projects. The project schedule is not very tight. Calculate the effort, development time, average staff size and productivity of the project."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the pseudocode to print odd and even numbers from range (1-100). Identify the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Draw Control flow graph"
+        },
+        {
+         "label": "(ii)",
+         "md": "Calculate cyclomatic complexity"
+        },
+        {
+         "label": "(iii)",
+         "md": "Calculate the linear independent path"
+        },
+        {
+         "label": "(iv)",
+         "md": "Calculate the bounded areas in the graph"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let us consider an example of grading the students in an academic institution. Generate test cases that will cover 100% of the statements using equivalence class testing technique and Boundary value analysis :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Marks Obtained",
+        "Grade"
+       ],
+       "rows": [
+        [
+         "80—100",
+         "Distinction"
+        ],
+        [
+         "60—79",
+         "First division"
+        ],
+        [
+         "50—59",
+         "Second division"
+        ],
+        [
+         "40—49",
+         "Third division"
+        ],
+        [
+         "0—39",
+         "Fail"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Stress testing"
+        },
+        {
+         "label": "(ii)",
+         "md": "Mutation testing"
+        },
+        {
+         "label": "(iii)",
+         "md": "Unit testing"
+        },
+        {
+         "label": "(iv)",
+         "md": "Integration testing"
+        },
+        {
+         "label": "(v)",
+         "md": "White box"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of Re-Engineering and Reverse Engineering. Differentiate between Software Engineering and Re-Engineering."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are PERT CHART and Gantt Chart with the help of following example ?"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Activity",
+        "Predecessor",
+        "Optimistic (B)",
+        "Normal (m)",
+        "Pessimistic (P)"
+       ],
+       "rows": [
+        [
+         "A",
+         "—",
+         "2",
+         "4",
+         "6"
+        ],
+        [
+         "B",
+         "—",
+         "3",
+         "5",
+         "9"
+        ],
+        [
+         "C",
+         "A",
+         "4",
+         "5",
+         "7"
+        ],
+        [
+         "D",
+         "A",
+         "4",
+         "6",
+         "10"
+        ],
+        [
+         "E",
+         "B, C",
+         "4",
+         "5",
+         "7"
+        ],
+        [
+         "F",
+         "D",
+         "3",
+         "4",
+         "8"
+        ],
+        [
+         "G",
+         "E",
+         "3",
+         "5",
+         "8"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Software Configuration Management ? What is the importance of Software Maintenance ? Explain the difference types of maintenance."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "251c66dd94f01b7d7bff35ec7e48d35587b92d8bf429ce046c6ea4bd7ef616bb"
+ }
+}

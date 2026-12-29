@@ -1,0 +1,349 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/computer network/tmd205_midsem_2026_mar.pdf",
+  "sha256": "f4098d9a2177d63febb75a96ed3fc18f7e4e1bae1a1bb0bab007bf5f9498e563",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMD-205",
+  "subject": "Computer Network",
+  "course": "MCA AI&DS",
+  "semester": 2,
+  "title": "Term Evaluation Theory (Even) Semester Regular Examination February 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of hosts and end systems in the context of computer networks. Provide a comprehensive list of different types of end systems (e.g., PCs, laptops, smartphones, servers) and discuss their roles in network communication. Is a Web server an end system? Justify your answer with appropriate reasoning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast the OSI Reference Model with the TCP/IP Protocol Stack. Create a detailed mapping table showing the correspondence between OSI layers and TCP/IP layers. For each layer in both models, identify the key protocols and functionalities. Discuss the advantages and limitations of each model in practical network design."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a network scenario where a data transmission occurs between two hosts connected by a single link with the following parameters:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Link transmission rate: $R = 1,000\\text{ Mbps}$"
+        },
+        {
+         "label": "-",
+         "md": "Distance between hosts: $m = 5,000\\text{ km}$"
+        },
+        {
+         "label": "-",
+         "md": "Propagation speed: $s = 2.5 \\times 10^8\\text{ m/sec}$"
+        },
+        {
+         "label": "-",
+         "md": "Packet size: $L = 2,500\\text{ bytes}$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "**Answer the following:**"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Calculate the transmission delay ($d\\_{trans}$) for the packet."
+        },
+        {
+         "label": "ii.",
+         "md": "Determine the total end-to-end delay ($d\\_{end-to-end}$) $= d\\_{trans} + d\\_{prop}$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze the four components of end-to-end delay in packet transmission: processing delay, queuing delay, transmission delay, and propagation delay. For each component, explain:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "What causes this delay?"
+        },
+        {
+         "label": "ii.",
+         "md": "Is it constant or variable?"
+        },
+        {
+         "label": "iii.",
+         "md": "How does it affect real-time applications such as video conferencing and VoIP?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Hypertext Transfer Protocol (HTTP) with emphasis on persistent and non-persistent connections. For a web page containing one HTML file and four embedded images, calculate the total time required to retrieve the page using:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Non-persistent HTTP (assume $\\text{RTT} = 50\\text{ ms}$, server processing time $= 10\\text{ ms}$)"
+        },
+        {
+         "label": "ii.",
+         "md": "Persistent HTTP with pipelining (assume $\\text{RTT} = 50\\text{ ms}$, server processing time $= 10\\text{ ms}$)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Discuss the role of cookies in HTTP communication. How do cookies maintain state information for stateless HTTP protocol? What are privacy concerns associated with cookies?"
+        },
+        {
+         "label": "ii.",
+         "md": "Discuss the benefits of DNS caching and how it reduces query response times and network traffic."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the role of proxy servers in web architecture and their benefits for reducing bandwidth consumption. Discuss conditional GET requests and the use of the \"If-Modified-Since\" header in HTTP. How does this mechanism reduce unnecessary data transmission? What are the implications for web server performance and client experience?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an application-layer message? A transport-layer segment? A network layer datagram? A link-layer frame? Which layers in the Internet protocol stack does a router process? Which layers do a link-layer switch process? Which layers does a host process?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze the Email system architecture involving SMTP (Simple Mail Transfer Protocol) for sending messages and POP3/IMAP for retrieving messages. Answer the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Explain the complete sequence of operations when a user sends an email from one mail server to another using SMTP."
+        },
+        {
+         "label": "ii.",
+         "md": "Compare POP3 and IMAP protocols in terms of email storage location, message management, and support for multiple devices."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A media company plans to distribute a high-definition movie file to customers using different distribution architectures. Consider the following parameters:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "File size: $F = 8\\text{ GB}$ (gigabytes)"
+        },
+        {
+         "label": "-",
+         "md": "Server upload capacity: $u\\_s = 50\\text{ Mbps}$"
+        },
+        {
+         "label": "-",
+         "md": "Number of customers (peers): $N = 25$"
+        },
+        {
+         "label": "-",
+         "md": "Minimum download rate per customer: $d\\_{min} = 15\\text{ Mbps}$"
+        },
+        {
+         "label": "-",
+         "md": "Average upload rate per customer: $u = 6\\text{ Mbps}$"
+        },
+        {
+         "label": "i.",
+         "md": "For client-server distribution, calculate the minimum time $D\\_{cs}$ required to distribute the file to all $N$ customers. Consider both server upload constraint and client download constraint."
+        },
+        {
+         "label": "ii.",
+         "md": "For P2P distribution (BitTorrent model), calculate the minimum distribution time $D\\_{P2P}$ using the formula approach:"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "D\\_{P2P} = \\max \\{ NF/u\\_s, F/d\\_{min}, NF/(u\\_s + \\Sigma u\\_i) \\}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "126851bb47b1e83ad44d2af9f3660643caec27c5c783ed709353c6638e2e126d"
+ }
+}

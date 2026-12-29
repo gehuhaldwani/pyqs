@@ -1,0 +1,439 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/end/OLD/tec101_201_endsem_back_2017.pdf",
+  "sha256": "7321f453701966ea0e37734928c78a38a379f52f80c1e87db9fa9d31f1a0f4f6",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TEC-101/201",
+  "subject": "Basic Electronics Engineering",
+  "course": "B.Tech.",
+  "semester": 1,
+  "title": "Back Paper Examination, 2017",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory",
+  "Each question carries three parts a, b and c. Attempt any two parts of your choice in each question.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform following arithmetic operations:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Convert $(\\text{ECE})_{16}$ to its equivalent binary number."
+        },
+        {
+         "label": "(ii)",
+         "md": "$(1110011)_2 - (0100101)_2$ using 2's complement."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform following Boolean operations:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "State the De-morgan principle with expression."
+        },
+        {
+         "label": "(ii)",
+         "md": "Draw logic gate diagram of the *simplified* Boolean expression of $\\overline{\\overline{(A \\cdot \\overline{B})} \\cdot \\overline{(\\overline{A} \\cdot B)}}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Realize the following with basic logic gates: $\\text{ABCD} + \\text{BCD} + \\text{ACD} + \\text{ABD}$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Realize the Ex-Or gate using NOR gate."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the reasons for the following effects:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "An intrinsic semiconductor behaves like an insulator at 0-deg Kelvin."
+        },
+        {
+         "label": "(ii)",
+         "md": "Temperature co-efficient of resistance for a semiconductor is negative."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "In an extrinsic semiconductor, concentrations of the holes and the electrons are $4.52 \\times 10^{24}/\\text{m}^3$ and $1.25 \\times 10^{14}/\\text{m}^3$, respectively. If the mobility of an electron is $0.38\\text{ m}^2/\\text{Vs}$ and that of a hole is $0.18\\text{ m}^2/\\text{Vs}$, then determine the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "*What type* of extrinsic semiconductor (*p*-type or *n*-type) is this material and *why*?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Carrier concentration in an undoped (*i.e.*, pure) specimen of this semiconductor,"
+        },
+        {
+         "label": "(iii)",
+         "md": "Conductivity of the intrinsic semiconductor, and"
+        },
+        {
+         "label": "(iv)",
+         "md": "Conductivity of the doped semiconductor."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Avalanche breakdown. State *two* of its differences with the Zener breakdown mechanisms."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the effect of change in temperature on the I-V characteristics of a diode with the help of a neat diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the circuit of a full-wave bridge rectifier circuit and derive following parameters:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Average Current,"
+        },
+        {
+         "label": "(ii)",
+         "md": "R. M. S. Current, and"
+        },
+        {
+         "label": "(iii)",
+         "md": "Ripple Factor."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the circuit of a common emitter (CE) configuration using NPN transistor. Draw its output characteristics, clearly indicating the active, the saturation and the cut-off regions."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Name the below-mentioned circuit. Assuming diode to be ideal, draw waveform of its output voltage, $V_{out}$, for the given sinusoidal input:"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        501,
+        63,
+        689,
+        747
+       ],
+       "alt": "sinusoidal input waveform and a diode clipper circuit with a resistor and DC voltage source",
+       "image": "tec101_201_endsem_back_2017-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following in detail."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain the working principle of an LED"
+        },
+        {
+         "label": "(ii)",
+         "md": "Working of integrator using IC-741."
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        669,
+        732,
+        856,
+        916
+       ],
+       "alt": "NPN transistor biasing circuit with resistors",
+       "image": "tec101_201_endsem_back_2017-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Various parameters in a CE silicon transistor ($V_{BE} = 0.7\\text{V}$) amplifier are given as follows: $V_{CC} = 22\\text{V}$, $R_{B1} = 39\\text{k}\\Omega$, $R_{B2} = 3.9\\text{k}\\Omega$, $R_C = 10\\text{k}\\Omega$, $R_E = 1.5\\text{ k}\\Omega$ and $\\beta = 140$. Answer the following for the adjacent circuit:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Name the type of biasing configuration used in the circuit,"
+        },
+        {
+         "label": "ii.",
+         "md": "Determine the collector current, $I_C$, and"
+        },
+        {
+         "label": "iii.",
+         "md": "Determine the collector-emitter voltage, $V_{CE}$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw circuit diagrams and derive their input-output relations to show how an OPAMP works as:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Inverting Amplifier, and"
+        },
+        {
+         "label": "(ii)",
+         "md": "Differentiator."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the output voltage of an OPAMP based *adder* (as shown in the figure below) for the following input voltages and resistances: $V_1 = 1\\text{V}$, $V_2 = 2\\text{V}$, $V_3 = 3\\text{V}$, $R_1 = 500\\text{k}\\Omega$, $R_2 = 1\\text{M}\\Omega$, $R_3 = 1\\text{M}\\Omega$, and $R_F = 1\\text{M}\\Omega$."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        488,
+        317,
+        737,
+        766
+       ],
+       "alt": "OPAMP inverting adder circuit with three input resistors and a feedback resistor",
+       "image": "tec101_201_endsem_back_2017-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on any *four* of the following questions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Explain the working of a diode based clamper, with its neat circuit diagram."
+        },
+        {
+         "label": "ii.",
+         "md": "Represent EX-NOR gate using NAND gates only."
+        },
+        {
+         "label": "iii.",
+         "md": "Explain working principles of the C and the Pi filters with help of their circuit diagrams."
+        },
+        {
+         "label": "iv.",
+         "md": "List any *four* characteristics of an ideal OPAMP."
+        },
+        {
+         "label": "v.",
+         "md": "Provide any two differences between FET (Field Effect Transistor) and BJT. Also, indicate one advantage and one disadvantage of FET over BJT."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "42c93435645bc85065eb67dbfa4c8c323cc20dc466f389f461acf879f9dc7618"
+ }
+}

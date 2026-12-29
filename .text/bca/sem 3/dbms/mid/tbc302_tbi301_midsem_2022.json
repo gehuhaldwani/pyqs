@@ -1,0 +1,344 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/dbms/mid/tbc302_tbi301_midsem_2022.pdf",
+  "sha256": "77420f86f8f2fedf6085042bfa9b1ca24d73fe6fca9fc3b65511f4b0a2a41d6f",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-302/TBI-301",
+  "subject": "Database Management System",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare DBMS and early file systems bringing out the major advantages of the database approach."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the overall architecture of a typical DBMS with a neat block diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the three levels of data abstraction. What is the role of Database Administrator ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define data independence. What are the different database end users ? How do they interact with the system ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write SQL queries for the following :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "salesman_id",
+        "name",
+        "city",
+        "commission"
+       ],
+       "rows": [
+        [
+         "5001",
+         "James Hoog",
+         "New York",
+         "0.15"
+        ],
+        [
+         "5002",
+         "Nail Knite",
+         "Paris",
+         "0.13"
+        ],
+        [
+         "5005",
+         "Pit Alex",
+         "London",
+         "0.11"
+        ],
+        [
+         "5006",
+         "Mc Lyon",
+         "Paris",
+         "0.14"
+        ],
+        [
+         "5003",
+         "Lauson Hense",
+         "Rome",
+         "0.12"
+        ],
+        [
+         "5007",
+         "Paul Adam",
+         "Rome",
+         "0.13"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Display name and commission for all the salesmen."
+        },
+        {
+         "label": "(ii)",
+         "md": "Retrieve salesman id of all salesmen from orders table without any repeats."
+        },
+        {
+         "label": "(iii)",
+         "md": "Display names and city of salesman, who belongs to the city of Paris."
+        },
+        {
+         "label": "(iv)",
+         "md": "Display all the information for those customers with a grade of 200."
+        },
+        {
+         "label": "(v)",
+         "md": "Display the order number, order date and the purchase amount for order(s) which will be delivered by the salesman with ID 5001."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw an E-R diagram for HOSPITAL Management system with the following :"
+      },
+      {
+       "type": "text",
+       "md": "PATIENTS(Pssn, Lastname, Firstname, PhoneNo, Sex, DOB, Address)"
+      },
+      {
+       "type": "text",
+       "md": "DOCTORS(Dssn, Lastname, Firstname, PhoneNo, Sex, DOB, Address)"
+      },
+      {
+       "type": "text",
+       "md": "BEDS(RoomNo, BedNo, Type, Status, Price)"
+      },
+      {
+       "type": "text",
+       "md": "ACCOUNTS(DateIn, DateOut, Amount)"
+      },
+      {
+       "type": "text",
+       "md": "Show all the types of Entities and Attributes. Assume your own Relationships, Participation constraints and Cardinality ratios with explanation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Constraints ? Discuss the entity integrity and referential integrity constraints. Why is each considered important ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with an example :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Weak entity type"
+        },
+        {
+         "label": "(ii)",
+         "md": "Participation constraint"
+        },
+        {
+         "label": "(iii)",
+         "md": "Cardinality ratio"
+        },
+        {
+         "label": "(iv)",
+         "md": "Recursive relationship"
+        },
+        {
+         "label": "(v)",
+         "md": "Specialization"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Relational Keys ? Why are they required in a table ? Explain Foreign Key and its properties using SQL examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define RDBMS. Explain its distinctive features. Also list various properties of a relational table."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "2a7de7c44b6c27ab8ef288553bd63709279a43e98b6fd1468ba5a70e75d093c4"
+ }
+}

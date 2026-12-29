@@ -1,0 +1,408 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/oop using cpp/end/tbc203_endsem_2023_jun.pdf",
+  "sha256": "55ee3ee8b2aec7df4066916163a69741fa88e7353af08ce750c0b784f9ee3bd9",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TBC-203/TBI-203/TBS-203",
+  "subject": "Object Oriented Programming using C++",
+  "course": "B. C. A./B. Sc. (IT)/B. Sc. (CS)",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the important features of object-oriented programming. Compare the object-oriented programming with procedure-oriented programming."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following with example :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Message passing"
+        },
+        {
+         "label": "(ii)",
+         "md": "Access specifiers"
+        },
+        {
+         "label": "(iii)",
+         "md": "Encapsulation"
+        },
+        {
+         "label": "(iv)",
+         "md": "Scope resolution operator"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the role of abstraction in object languages. Compare the features of Classes and Structure in C++."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe, what do you mean by nesting of classes. Also explain briefly how Friend Function is important in C++."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What happens if we have the following two functions ?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "Int Area (int width, int length = 1);\nInt Area (int Size);"
+      },
+      {
+       "type": "text",
+       "md": "Will these overloads? There are a different number of parameters, but the first one has a default value."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define inline functions. Mention the situations where declaration of a function as inline is not recommended. Write a C++ program with an inline function to add 3 numbers."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A shopkeeper wants to maintain the stock database category wise (electronics appliances, food items, clothing, milk product, kitchen product). Specify all the classes and functions as per the relation between different products."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        439,
+        203,
+        803,
+        839
+       ],
+       "alt": "inheritance class diagram",
+       "image": "tbc203_endsem_2023_jun-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "Does this type inheritance lead to ambiguity? If yes, discuss by putting up a suitable scenario how it can be removed."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following C++ declaration and answer the questions given below :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "class Alpha\n{\n    protected:\nint x, y;\n public:\nvoid PutValA();\n void GetValA();\n};\nclass Beta: private Alpha\n{\n int m, n;\nvoid PutValB();\npublic:\n void GetValB();\nclass Gamma: protected Beta\n{\n   int a:\n   public:\n     void GetData();\n     void ShowData();\n};"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write names of member functions, which are accessible from the objects of class Gamma."
+        },
+        {
+         "label": "(ii)",
+         "md": "Write the name of the data members, which are accessible from the member function of class Beta."
+        },
+        {
+         "label": "(iii)",
+         "md": "Name the base class and the derived class of class Beta."
+        },
+        {
+         "label": "(iv)",
+         "md": "Name the base class and derived class of class Gamma."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a class named complex with two members real and imaginary of float data type. Show how we can perform the following operation :"
+      },
+      {
+       "type": "math",
+       "tex": "C_3 = C_1 + C_2"
+      },
+      {
+       "type": "text",
+       "md": "using operator overloading."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Justify the following statement as a suitable example :"
+      },
+      {
+       "type": "text",
+       "md": "“In a class hierarchy of several levels, if we want a function at any level to be called through a base class pointer, then the function must be declared as virtual in the base class.”"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is Abstract Class ? What is the significance of pure virtual function in a class ? How are they different from normal functions ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a program to illustrate runtime polymorphism using virtual function."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of an example program, differentiate between the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Overloading vs. Overriding"
+        },
+        {
+         "label": "(ii)",
+         "md": "Early binding vs. Late binding"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Template ? Differentiate between function template and class template. Write a function template for finding the maximum value in an array."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Stream ? Explain the hierarchy of C++ Stream classes. Write a C++ program to get employee id and salary of an employee of a Water Treatment Chemical Company from the user and store these details into a file called ‘employee.dat’. Also read the details from the file and display the data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are exceptions ? How is an exception handled in C++ ? What is the need of exception handling ? Write a program that throws an arithmetic exception as and when a number input is a negative number."
+      },
+      {
+       "type": "text",
+       "md": "OR"
+      },
+      {
+       "type": "text",
+       "md": "What is STL? What are its components ? Differentiate between Map and Vector."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "641926ce49c202f0c258e3939fffdd945185256c746409709478ddb520d4aeaa"
+ }
+}

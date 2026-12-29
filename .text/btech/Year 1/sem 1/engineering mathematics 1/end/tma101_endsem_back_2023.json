@@ -1,0 +1,285 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/engineering mathematics 1/end/tma101_endsem_back_2023.pdf",
+  "sha256": "4d2a158e99ee849182f08891128711ee3fc2a1ba37ada931fb9b7f00a275cead",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-101",
+  "subject": "Engineering Mathematics-I",
+  "course": "B.Tech",
+  "semester": 1,
+  "title": "End Semester Back Examination 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2023,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub part carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using elementary transformations find the inverse of $A = \\begin{bmatrix} 1 & 1 & 3 \\\\ 1 & 3 & -3 \\\\ -2 & -4 & -4 \\end{bmatrix}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Verify Cayley – Hamilton theorem for the matrix,"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 2 & -1 & 1 \\\\ -1 & 2 & -1 \\\\ 1 & -1 & 2 \\end{bmatrix}"
+      },
+      {
+       "type": "text",
+       "md": "Hence find $A^{-1}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the eigen values and eigen vectors of the following matrix."
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} -2 & 2 & -3 \\\\ 2 & 1 & -6 \\\\ -1 & -2 & 0 \\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y = \\sin(m \\sin^{-1} x)$, prove that $(1 - x^2) y_{n+2} - (2n + 1) x y_{n+1} + (m^2 - n^2) y_n = 0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u = \\log_e(x^3 + y^3 + z^3 - 3xyz)$, show that $\\left(\\frac{\\partial}{\\partial x} + \\frac{\\partial}{\\partial y} + \\frac{\\partial}{\\partial z}\\right)^2 u = -\\frac{9}{(x + y + z)^2}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the convergence of the series"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{1^2 \\cdot 2^2}{1!} + \\frac{2^2 \\cdot 3^2}{2!} + \\frac{3^2 \\cdot 4^2}{3!} + \\dots"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the point upon the plane $ax + by + cz = p$ at which the function $f = x^2 + y^2 + z^2$ has a maximum value and find this maximum $f$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The temperature $T$ at any point $(x, y, z)$ in space is $T = 400 xyz^2$. Find the highest temperature on the surface of the unit sphere $x^2 + y^2 + z^2 = 1$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u = xy + yz + zx$, $v = x^2 + y^2 + z^2$ and $w = x + y + z$, determine whether there is a functional relationship between $u, v, w$ and if so, find it."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Change the order of integration $\\int_0^1 \\int_{x^2}^{2-x} xy\\,dx\\,dy$ and hence evaluate the same."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the volume of tetrahedron bounded by the planes $x = 0$, $y = 0$, $z = 0$ and $x + y + z = a$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate (i) $\\int_0^\\infty \\sqrt[4]{x}\\,e^{-\\sqrt{x}}\\,dx$, (ii) $\\int_0^1 x^4 (1 - \\sqrt{x})^5\\,dx$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that $\\nabla^2 f(r) = f''(r) + \\frac{2}{r} f'(r)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\iint_S (yz\\hat{i} + zx\\hat{j} + xy\\hat{k})\\cdot \\overrightarrow{ds}$ where $S$ is the surface of the sphere $x^2 + y^2 + z^2 = a^2$ in the first octant."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Stoke's theorem to find the value of $\\int_C (y\\,dx + z\\,dy + x\\,dz)$, where $C$ is the curve of intersection of $x^2 + y^2 + z^2 = a^2$ and $x + z = a$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "7c0024553410507fbe2b136e975bf38622e9a0c5f5fbfe84aa21b0ed6477d53c"
+ }
+}

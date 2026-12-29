@@ -1,0 +1,242 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/engineering mathematics 2/end/OLD/tma201_endsem_back_2017.pdf",
+  "sha256": "7a28c8b7e1ffc5476134631d359a3549c4ffb0a158a5047a6f59520cde5e0e80",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-201",
+  "subject": "Engineering Mathematics-II",
+  "course": "B.Tech",
+  "semester": 2,
+  "title": "Back End Semester Examination",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the differential equation $(D^4 + 2D^2 + 1)y = x^2 \\sin x$"
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the Partial differential equation $(D^2 - DD' - 2D'^2 + 2D + 2D')z = x^2y$"
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the differential equation $(4x + y)^2 \\frac{dx}{dy} = 1$"
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using convolution theorem, evaluate $L^{-1}\\left\\{\\frac{1}{(s+1)(s^2+1)^2}\\right\\}$"
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Laplace transform, solve the differential equation"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^2y}{dx^2} - 3\\frac{dy}{dx} + 2y = 4e^{2x}, \\text{ where } y(0) = -3, y'(0) = 5, \\text{ at } x = 0."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find Laplace Transform of $\\frac{1}{t}\\sinh 2t$ ."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that $J_{\\frac{5}{2}}(x) = \\sqrt{\\frac{2}{\\pi x}}\\left(\\frac{3-x^2}{x^2}\\sin x - \\frac{3\\cos x}{x}\\right)$"
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that $\\int_{-1}^{1} x P_n(x) P_{n-1}(x)\\,dx = \\frac{2n}{4n^2 - 1}$"
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that $J_n(x)$ is the coefficient of $h^n$ in the expansion of $e^{\\frac{x}{2}\\left\\{h - \\frac{1}{h}\\right\\}}$ ."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find half range sine series for $f(x) = x^2 \\quad 0 < x < \\pi$ ."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier series to represent $f(x) = \\left(\\frac{\\pi - x}{2}\\right)^2$, When $0 \\le x \\le 2\\pi$ ."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop $\\sin\\left(\\frac{\\pi x}{l}\\right)$ in half – range cosine series in the range $0 < x < l$ ."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use the method of separation of variables, solve $\\frac{\\partial^2 u}{\\partial x \\partial t} = e^{-t}\\cos x$ ."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use the method of separation of variables, solve $u_{xy} - 4xyu = 0$."
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the method of separation of variables, solve"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{\\partial^2 u}{\\partial x^2} = 2\\frac{\\partial u}{\\partial t} \\quad \\text{Where } u(x,0) = x(4 - x)."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "47c5f0169ed7d0089ab6f070e8de494706e1280ebfbf2883b46e8bf43c3c66ca"
+ }
+}

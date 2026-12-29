@@ -1,0 +1,697 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/optimization techniques/end/tbc503_endsem_2024_dec_24.pdf",
+  "sha256": "cab563fe03c2b3037a24b5fcaedd1f33c0562936dc79e661e343e7c408537da8",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-503",
+  "subject": "Optimization techniques",
+  "course": "BCA",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": 24,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Operations Research. Discuss its scope and the areas where it is applied."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the advantages and limitations of Operations Research?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How does Operations Research contribute to effective decision-making in an organization?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following L.P.P. by graphical method"
+      },
+      {
+       "type": "math",
+       "tex": "\\operatorname{Min}\\ Z = 20x_1 + 10x_2"
+      },
+      {
+       "type": "text",
+       "md": "Subject to constraints"
+      },
+      {
+       "type": "math",
+       "tex": "x_1+2x_2\\leq 40,"
+      },
+      {
+       "type": "math",
+       "tex": "3x_1+x_2\\geq 30,"
+      },
+      {
+       "type": "math",
+       "tex": "4x_1+3x_2\\geq 60,"
+      },
+      {
+       "type": "math",
+       "tex": "x_1,x_2\\geq 0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain initial feasible solution for the following Transportation table using (i) North West Corner rule. (ii) Least Cost Method. (iii) VAM Method."
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "$D_1$",
+        "$D_2$",
+        "$D_3$",
+        "$D_4$",
+        "Supply"
+       ],
+       "rows": [
+        [
+         "$S_1$",
+         "19",
+         "30",
+         "50",
+         "10",
+         "7"
+        ],
+        [
+         "$S_2$",
+         "70",
+         "30",
+         "40",
+         "60",
+         "9"
+        ],
+        [
+         "$S_3$",
+         "40",
+         "8",
+         "70",
+         "20",
+         "18"
+        ],
+        [
+         "Demand",
+         "5",
+         "8",
+         "7",
+         "14",
+         "34"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A travelling salesman has planned to visit 4 cities. He would like to start from a particular city ,visit each city once and return to the starting city. The travel cost in rupees is given in table. Find the least cost route."
+      },
+      {
+       "type": "table",
+       "head": [
+        "From city",
+        "To city: A",
+        "To city: B",
+        "To city: C",
+        "To city: D"
+       ],
+       "rows": [
+        [
+         "A",
+         "$\\infty$",
+         "25",
+         "75",
+         "45"
+        ],
+        [
+         "B",
+         "35",
+         "$\\infty$",
+         "150",
+         "25"
+        ],
+        [
+         "C",
+         "35",
+         "40",
+         "$\\infty$",
+         "15"
+        ],
+        [
+         "D",
+         "65",
+         "75",
+         "130",
+         "$\\infty$"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The following table represent the payoff matrix with respect to player A . Solve it optimally using dominance property."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Player A",
+        "Player B: 1",
+        "Player B: 3",
+        "Player B: 2",
+        "Player B: 4",
+        "Player B: 5"
+       ],
+       "rows": [
+        [
+         "1",
+         "4",
+         "6",
+         "5",
+         "10",
+         "6"
+        ],
+        [
+         "2",
+         "7",
+         "8",
+         "5",
+         "9",
+         "10"
+        ],
+        [
+         "3",
+         "8",
+         "9",
+         "11",
+         "19",
+         "9"
+        ],
+        [
+         "4",
+         "6",
+         "4",
+         "10",
+         "6",
+         "4"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Use the dominance rule to reduce the following game either $2\\times M$ Or $N\\times 2$ game and then solve by graphical method."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Player A",
+        "Player B: I",
+        "Player B: II",
+        "Player B: III",
+        "Player B: IV"
+       ],
+       "rows": [
+        [
+         "I",
+         "19",
+         "6",
+         "7",
+         "5"
+        ],
+        [
+         "II",
+         "7",
+         "3",
+         "14",
+         "6"
+        ],
+        [
+         "III",
+         "12",
+         "8",
+         "18",
+         "4"
+        ],
+        [
+         "IV",
+         "8",
+         "7",
+         "13",
+         "-1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In a game of matching coins with two players ,suppose A wins one unit of value when there are two heads, wins nothing when there are two tails and losses $1/2$ units of values when there is one head and one tail . Determine the payoff matrix ,the best strategies for each player and value of the game to A."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In a factory, there are six jobs to perform, each of which should go through two machines A and B ,in the order A, B .The processing timings (in hours) for the jobs are given here .you are required to determine the sequence for performing the jobs that would minimize the total elapsed time ,T. What is the value of T?"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Job:",
+        "$J_1$",
+        "$J_2$",
+        "$J_3$",
+        "$J_4$",
+        "$J_5$",
+        "$J_6$"
+       ],
+       "rows": [
+        [
+         "Machine A:",
+         "1",
+         "3",
+         "8",
+         "5",
+         "6",
+         "3"
+        ],
+        [
+         "Machine B:",
+         "5",
+         "6",
+         "3",
+         "2",
+         "2",
+         "10"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "We have 4 jobs each of which has to go through the machines $M_j (j=1,2,3,4,5,6)$ in the order $M_1, M_2, ... M_6$. Processing time (in hours) is given below:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Machines: $M_1$",
+        "Machines: $M_2$",
+        "Machines: $M_3$",
+        "Machines: $M_4$",
+        "Machines: $M_5$",
+        "Machines: $M_6$"
+       ],
+       "rows": [
+        [
+         "Job A:",
+         "18",
+         "8",
+         "7",
+         "2",
+         "10",
+         "25"
+        ],
+        [
+         "Job B:",
+         "17",
+         "6",
+         "9",
+         "6",
+         "8",
+         "19"
+        ],
+        [
+         "Job C:",
+         "11",
+         "5",
+         "8",
+         "5",
+         "7",
+         "15"
+        ],
+        [
+         "Job D:",
+         "20",
+         "4",
+         "3",
+         "4",
+         "8",
+         "12"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Determine the sequence that will minimize the total elapsed time. Also find the idle time of all machines"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the sequence that minimizes the total elapsed time required to complete the following jobs on the machine A-B-Find also the minimum total elapsed time (hours) and the idle times on the machines."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Job",
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V",
+        "VI"
+       ],
+       "rows": [
+        [
+         "Machine A",
+         "3",
+         "12",
+         "5",
+         "2",
+         "9",
+         "11"
+        ],
+        [
+         "Machine B",
+         "8",
+         "6",
+         "4",
+         "6",
+         "3",
+         "1"
+        ],
+        [
+         "Machine C",
+         "13",
+         "14",
+         "9",
+         "12",
+         "8",
+         "13"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is PERT and CPM? What are the uses of PERT and CPM?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a network for the project whose activities and precedence relationships are as give below"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Activity",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K"
+       ],
+       "rows": [
+        [
+         "Predecessor",
+         "-",
+         "-",
+         "-",
+         "A",
+         "B",
+         "B",
+         "C",
+         "D",
+         "E",
+         "H, I",
+         "F, G"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The following details are available regarding a project"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Activity",
+        "Predecessor Activity",
+        "Duration (weeks)"
+       ],
+       "rows": [
+        [
+         "A",
+         "-",
+         "3"
+        ],
+        [
+         "B",
+         "A",
+         "5"
+        ],
+        [
+         "C",
+         "A",
+         "7"
+        ],
+        [
+         "D",
+         "B",
+         "10"
+        ],
+        [
+         "E",
+         "C",
+         "5"
+        ],
+        [
+         "F",
+         "D,E",
+         "4"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Determine the critical path ,the critical activities and the project completion time."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "0055f87d395f13950bf3a88ea6b9fd07f53399df99b2d2207cf8aacb8be889b6"
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 4/operation research/hsmc401_midsem_2025_mar.pdf",
+  "sha256": "f444d7b0092e596808370951bcc3827a2820ce7fa510fbf34f7e3175be364531",
+  "pages": 3
+ },
+ "paper": {
+  "code": "HSMC-401",
+  "subject": "Operation Research",
+  "course": "B.Tech. (Electronics & Communication Engineering)",
+  "semester": null,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1. 5 Hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the historical background of Operations Research. Also, describe the need of Operations research in manufacturing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the given Linear Programming Problem by Graphical method"
+      },
+      {
+       "type": "math",
+       "tex": "\\text{Min } Z=1.5x_1+2.5x_2"
+      },
+      {
+       "type": "text",
+       "md": "Subject to constraints, $x_1+3x_2 \\geq 3$,"
+      },
+      {
+       "type": "math",
+       "tex": "x_1+x_2 \\geq 2,"
+      },
+      {
+       "type": "text",
+       "md": "and $x_1, x_2 \\geq 0$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following basic terms with the help of an example:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Solution of a Linear Programming Problem."
+        },
+        {
+         "label": "(ii)",
+         "md": "Initial basic feasible solution of a Linear Programming Problem."
+        },
+        {
+         "label": "(iii)",
+         "md": "Basic feasible solution in a Linear Programming Problem."
+        },
+        {
+         "label": "(iv)",
+         "md": "Write down the standard form of a Linear Programming Problem."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the non-degenerate and degenerate feasible solutions. Also, find all the basic feasible solutions of the following equations:"
+      },
+      {
+       "type": "math",
+       "tex": "2x_1 + 6x_2 + 2x_3 + x_4 = 3,"
+      },
+      {
+       "type": "math",
+       "tex": "6x_1 + 4x_2 + 4x_3 + 6x_4 = 2."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the optimal solution of linear programming problems (LPP) with the help of one example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct the dual of the primal problem:"
+      },
+      {
+       "type": "math",
+       "tex": "\\text{Max } Z = 2x_1 + x_2 + x_3,"
+      },
+      {
+       "type": "text",
+       "md": "Subject to conditions: $x_1+x_2+x_3 \\geq 6$"
+      },
+      {
+       "type": "math",
+       "tex": "3x_1-2x_2+3x_3=3"
+      },
+      {
+       "type": "math",
+       "tex": "-4x_1+3x_2-6x_3=1"
+      },
+      {
+       "type": "text",
+       "md": "and non-negative condition $x_1, x_2, x_3 \\geq 0$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "State the common and distinguishing features of the assignment and the transportation models."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the basic feasible solution by VAM to the following transportation problem."
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "A",
+        "B",
+        "C",
+        "Available"
+       ],
+       "rows": [
+        [
+         "I",
+         "50",
+         "30",
+         "220",
+         "1"
+        ],
+        [
+         "II",
+         "90",
+         "45",
+         "170",
+         "3"
+        ],
+        [
+         "III",
+         "250",
+         "200",
+         "50",
+         "4"
+        ],
+        [
+         "Requirements",
+         "4",
+         "2",
+         "2",
+         ""
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "A certain piece of equipment needs five repair jobs, which have been assigned to five machines. The estimated time (in hours) that each mechanic requires to complete the repair jobs is given in the following table. Determine the minimum time assignment."
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "$J_1$",
+        "$J_2$",
+        "$J_3$",
+        "$J_4$"
+       ],
+       "rows": [
+        [
+         "$M_1$",
+         "12",
+         "30",
+         "21",
+         "15"
+        ],
+        [
+         "$M_2$",
+         "18",
+         "33",
+         "9",
+         "31"
+        ],
+        [
+         "$M_3$",
+         "44",
+         "25",
+         "24",
+         "21"
+        ],
+        [
+         "$M_4$",
+         "23",
+         "30",
+         "28",
+         "14"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Can you solve the assignment problem by the linear programming approach? If yes, explain the method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "f8ec1bdae4c3e183c0c36c45b729cae31965c27010251677d1135562e3582cf5"
+ }
+}

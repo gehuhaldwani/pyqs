@@ -1,0 +1,346 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/computer networks/end/tbc301_endsem_2023_dec.pdf",
+  "sha256": "9ea24467b9aa9ff4073352a0addd1004e21c2d8c9f17f21a692c09c3c45f5d6c",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-301/TBI-301/TBS-301",
+  "subject": "Data Communication and Computer Networks",
+  "course": "B. C. A./B. SC. (IT)/B.SC. (H) (CS)",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Data Communication ? Explain various modes of communication and types of network in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the architecture of Internet Model. Give the detailed comparison between ISO-OSI and Internet Model."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are errors ? Explain various error detection and correction techniques."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the role and significance of the Physical Layer in the OSI model. Discuss the functions and services provided by the Physical Layer in the context of data communication."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply checksum for the following data at sender and receiver side."
+      },
+      {
+       "type": "text",
+       "md": "10011001, 11100010, 00100100, 10000100"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Menchester and Differential Manchester Encoding"
+        },
+        {
+         "label": "(ii)",
+         "md": "Circuit switching and Packet Switching"
+        },
+        {
+         "label": "(iii)",
+         "md": "Twisted pair cable and fibre optic cable"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A sender is transmitting a dataword 10011010101 using CRC with a polynomial divisor 1011. Calculate the CRC bits to be appended to the dataword. Also, calculate the transmitted codeword."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Stop-and-Wait protocol for flow control in the Data Link Layer. Discuss its operation, advantages, and limitations. Provide a step-by-step explanation of how it prevents data overflow."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe in detail the functions performed by the Data Link Layer. Discuss the method of bit-stuffing framing with example. Discuss the services it provides to the Network Layer."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the structure of an IPv4 frame format. Explain the various fields present in an IPv4 packet and their roles in the data transmission process."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an IP address ? Explain the classful IP addressing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Hub"
+        },
+        {
+         "label": "(ii)",
+         "md": "Switch"
+        },
+        {
+         "label": "(iii)",
+         "md": "Bridge"
+        },
+        {
+         "label": "(iv)",
+         "md": "Gateway"
+        },
+        {
+         "label": "(v)",
+         "md": "Router"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast TCP and UDP (User Datagram Protocol). Discuss the key differences between these two transport layer protocols. In what scenarios is UDP preferred over TCP ? Provide examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Domain Name System (DNS) and its role in translating domain names to IP addresses. Discuss the hierarchy of DNS servers and the process involved in resolving a domain name."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Electronic mail architecture in detail. Explain the use of protocols in sending and receiving an email."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "e6cd257569dc60604c5c2f415c25852aa014f44b74fce56a7f93fb70f01752da"
+ }
+}

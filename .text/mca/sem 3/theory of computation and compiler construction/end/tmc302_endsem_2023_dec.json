@@ -1,0 +1,347 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/theory of computation and compiler construction/end/tmc302_endsem_2023_dec.pdf",
+  "sha256": "c9da3228c20674ff167ccbb1efe05f86a92eb8446dae0c1baff21732e564ea07",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-302",
+  "subject": "Automata Theory and Compiler Construction",
+  "course": "M. C. A.",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Regular Expressions for the following languages of all strings in $\\{a,b\\}*$:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "For all the strings of even length over the $\\{a,b\\}$."
+        },
+        {
+         "label": "(ii)",
+         "md": "For all the strings that does not start and end with the same double symbol."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Mealy and Moore Machines and differentiate between them with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a DFA for the language over $\\{0,1\\}*$ such that it contains “101” as a substring."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the Pumping Lemma for Regular languages with criteria. For:"
+      },
+      {
+       "type": "math",
+       "tex": "L=\\{wcw^r|w\\in(a,b)*\\}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Chomsky Hierarchy of the Automata Theory. Differentiate between all the types of Finite Automata each with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define PDA. Construct the PDA for Language $L=\\{a^n b^m|m=2n,n>0\\}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is parsing? Describe the classification of the Parsing. Differentiate between the LR and LL parsers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct the First and Follow with appropriate steps using the following Production Rules:"
+      },
+      {
+       "type": "math",
+       "tex": "S\\to ABC\\mid CbB\\mid Ba"
+      },
+      {
+       "type": "math",
+       "tex": "A\\to da\\mid BC"
+      },
+      {
+       "type": "math",
+       "tex": "B\\to g\\mid\\epsilon"
+      },
+      {
+       "type": "math",
+       "tex": "C\\to h\\mid\\epsilon"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following grammer:"
+      },
+      {
+       "type": "math",
+       "tex": "E\\to E-E"
+      },
+      {
+       "type": "math",
+       "tex": "E\\to E\\times E"
+      },
+      {
+       "type": "math",
+       "tex": "E\\to id"
+      },
+      {
+       "type": "text",
+       "md": "Parse the input string $id-id\\times id$ using a shift-reduce parser."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the semantic analysis phase of the compiler construction. Define type checking and different types of attributes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between syntax tree and parse tree, each with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the need of the Three Address code and explain the steps of three address code for the following example:"
+      },
+      {
+       "type": "math",
+       "tex": "X=(a\\times b)+(c+d)-(a+b+c+d)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the different techniques of the code optimization. Give an example for the common sub expression optimization techniques."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a TM for the language $L=\\{0^n1^n2^n\\}$ where $n\\geq 1$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the storage allocations in the compiler?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "8598e1eb4f4ae75c77b23537c6cf4b7acb6688031d121a98fbc75849eb8ad273"
+ }
+}

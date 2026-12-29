@@ -1,0 +1,292 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 6/computer graphics/mid/tbc601_midsem_2023_apr.pdf",
+  "sha256": "501771404d980f06fa5a8c1a8430408e057c769f2cb0891c2d210501a2e922c8",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBC-601/TBI-602",
+  "subject": "Computer Graphics",
+  "course": "B. C. A./B. SC. (IT)",
+  "semester": 6,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Consider two matrices $A$ and $B$:"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix}1&2&3\\\\4&5&6\\end{bmatrix} \\text{ and } B = \\begin{bmatrix}6&3\\\\5&2\\\\4&1\\end{bmatrix}"
+      },
+      {
+       "type": "text",
+       "md": "Find $A \\times B$."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Prove that matrix multiplication is non-commutative."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write an algorithm to check if a point lies on a line or not."
+        },
+        {
+         "label": "(ii)",
+         "md": "Does $(3, -2)$ lie on the line with equation $5x - 2y = 20$ ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is frame buffer ? How long would it take to load a 640 by 480 frame buffer with 12 bits per pixel if transfer rate is 1Mbps ? What is the size of frame buffer ? How many colors does it support ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Bresenham circle drawing algorithm. Why is circle divided in octants in circle drawing algorithms ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Digitize the pixel points using bresenham line drawing algorithm for a line segment $A(10, 12), B(21, 24)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider two raster systems with the resolutions of $640 \\times 480$, $1280 \\times 1024$. What size frame buffer (in KB) is needed for each of these systems to store 12 bits/pixel for 10 seconds video of 30 frame per second."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive DDA line algorithm. What are the limitations of DDA algorithm ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of CRT with a diagram. What were the limitations of CRT ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "AMOLED"
+        },
+        {
+         "label": "(ii)",
+         "md": "CMYK color model"
+        },
+        {
+         "label": "(iii)",
+         "md": "4K resolution"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Raster scan vs. Random scan"
+        },
+        {
+         "label": "(ii)",
+         "md": "horizontal retrace vs. Vertical retrace"
+        },
+        {
+         "label": "(iii)",
+         "md": "Shadow mask vs. Beam penetration technique"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "26d37cf970005962ede799ec35899ff1912e1aba341485e7dbb27a139096d594"
+ }
+}

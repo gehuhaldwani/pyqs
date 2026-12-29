@@ -1,0 +1,302 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/java/end/tmc202_endsem_2024_jun.pdf",
+  "sha256": "f8eafcb470b71b397c8787791c87eba3e39d77a7f49989d1966e859980124f05",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TMC-202",
+  "subject": "Advance JAVA Programming",
+  "course": "MCA",
+  "semester": 2,
+  "title": "End Term Examination 2023-24",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory",
+  "Answer any two sub-questions among a, b, and c in each main question.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain following term with example"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1)",
+         "md": "Static method and static variable.."
+        },
+        {
+         "label": "2)",
+         "md": "Inner class and garbage collection"
+        },
+        {
+         "label": "3)",
+         "md": "parameterized constructor and default constructor."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the use of String, StringBuilder and StringBuffer class with their merits and demerits. Write a program to count the number of words and character in a string."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain \"this\" keyword in java with suitable example. Also Explain Garbage Collection in java."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain overloading and overriding in java with suitable example. Also explain use final keyword using example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain interface with suitable example. How it is differ from abstract class? Create an abstract class \"Employee\" with abstract methods \"calculateSalary()\" and \"displayEmployeeDetails()\". Implement two subclasses \"Manager\" and \"Worker\" which extend \"Employee\" and implement the abstract methods."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is package in java? Explain with example. Also explain static import in package. What is JAR file?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an exception? What are the methods of handling exception in java? Write a program in Java socket programming where client sends a text message and server receives and prints it and send acknowledge to client."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain thread with its lifecycle. What is the use of synchronized block and method in multithreading programing in java?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define stream in java and also explain the object serialization. Write java code to read and write operation in the file using FileInputStream and FileOutputStream classes."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is servlet in java? Show the life cycle of servlet. Design a web application in servlet that handle form data using doGet () or doPost() method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the some merits of servlet over the CGI (common gateway interface) and explain the some commonly used method of servlet."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define following term:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a)",
+         "md": "Single thread Model interface."
+        },
+        {
+         "label": "b)",
+         "md": "Http status code"
+        },
+        {
+         "label": "c)",
+         "md": "Web server and application server"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10*2=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is JDBC? Explain the various type of driver used in data base connectivity. And create a java program to illustrate the database connectivity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain cookies in java with its advantage? Write a program to create cookies and delete cookies."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define JSP with its life cycle. Explain JSP architecture. Write a program to check given number is palindrome or not in jsp."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "d12d03ab45f09ecc392289622512c7202cf6d4aed445804d9827839257530341"
+ }
+}

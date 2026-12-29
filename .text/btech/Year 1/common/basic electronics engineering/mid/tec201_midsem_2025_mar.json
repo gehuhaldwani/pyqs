@@ -1,0 +1,305 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/mid/tec201_midsem_2025_mar.pdf",
+  "sha256": "fdf2ce6423f1f56476fbe2be92cb650ab6d28273afdd0cba37debcac484e1521",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-201",
+  "subject": "Basic Electronics Engineering",
+  "course": "B Tech",
+  "semester": 2,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(11001010.1001)_2=(?)_{16}=(?)_8$"
+        },
+        {
+         "label": "(ii)",
+         "md": "The solution of the quadratic equation $x^2 - 11x + 22 = 0$ is $x = 3$ or $x = 6$. What is the base of the numbers?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following expressions with the help of Boolean algebra:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$Z= A[B+C(AB+AC)]$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$Z= A'B'C+(A+B+C)'+A'B'C'D$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$F= A'BC+AB'C'+A'B'C'+AB'C+ABC$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$F= AB+(AC)'+AB'C(AB+C)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following function to its canonical form and find the min-terms and max-terms:"
+      },
+      {
+       "type": "math",
+       "tex": "F(A,B,C,D)=AD'+BD+B'C"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using K-Map, realize the following expression using a minimum number of gates"
+      },
+      {
+       "type": "math",
+       "tex": "F(A,B,C,D)=A'B'C'+B'CD'+A'BCD'+AB'C'"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the following Boolean functions:"
+      },
+      {
+       "type": "math",
+       "tex": "F=A'BCD+A'BCD'+AB'C'D'+ABC'D'"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Obtain the truth table of the function."
+        },
+        {
+         "label": "(ii)",
+         "md": "Draw the logic diagram using basic gates only."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the following Boolean identity"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A+B.C=(A+B)(A+C)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$B'+A.B=B'+A$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(A+B)(A+B')(A'+C)=AC$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of truth tables, prove De Morgan’s theorem for three variables. What is meant by don’t care condition."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A truth table has output 1s for these inputs: $ABCD = 1011$, $ABCD = 1110$, $ABCD = 1001$ and $ABCD = 1111$, and 0s for the other inputs. Draw the K-Map and find the simplified Boolean expression for the truth table."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why NAND and NOR gates are called universal gates? Realize AND and Ex-NOR gates using NOR gates only."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the output ‘Q’ of the logic circuit given below and write the truth table for the same. Also, find the min-terms and max-terms."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        396,
+        254,
+        685,
+        775
+       ],
+       "alt": "logic gate circuit",
+       "image": "tec201_midsem_2025_mar-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "3864efe4d9d31c503ec9180afaf3b0c8b47e653eb9f8df4dd0b8d64fca048a51"
+ }
+}

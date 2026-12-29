@@ -1,0 +1,265 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/dbms/mid/tmc204_midsem_2022.pdf",
+  "sha256": "0b1e51efb1b45d545282f4aad6a1c6525d4b94f1859ec49cef631d2bd66f1223",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMC-204",
+  "subject": "Database Management System",
+  "course": "M. C. A.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, 2021-22",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define DBMS. Explain different types of DBMS. Also explain advantages of DBMS. List some Popular DBMS."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Three-Layer Architecture of DBMS in detail with Proper SQL Examples. What is Database Interface ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List and explain various limitations of Legacy File Systems. Give DBMS comparative examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Data Independence"
+        },
+        {
+         "label": "(ii)",
+         "md": "Schema"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define RDBMS. Explain its distinctive features. Also list various properties of a Relational Table."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an ER Diagram ? Draw an ER diagram for a typical “Library Management System”. Also convert it into set of tables. Show sample values and make required assumptions."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Relational Keys ? Why are they required ? Explain Primary key and its properties using SQL examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assuming a “Patient” Table, write SQL queries for the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Creation of “Patient” table with “RegNo, Pname and Address” Columns."
+        },
+        {
+         "label": "-",
+         "md": "Input Records of 3 different Patients."
+        },
+        {
+         "label": "-",
+         "md": "Add A Column “Disease” of Varchar Type."
+        },
+        {
+         "label": "-",
+         "md": "Increase The Size of “Pname” Column."
+        },
+        {
+         "label": "-",
+         "md": "Assign Different Diseases to All Existing Patients."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are DDL and DML Commands ? Write at least ten different DDL and DML SQL Statements."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define SQL. List and give SQL examples of various SQL functions category wise."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "564faf6a2faa4382cf7db272b6e5d46c79b46b8b906213408f504d1bdb2b8b48"
+ }
+}

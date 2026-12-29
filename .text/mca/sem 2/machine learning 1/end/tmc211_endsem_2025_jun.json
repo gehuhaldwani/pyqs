@@ -1,0 +1,485 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/machine learning 1/end/tmc211_endsem_2025_jun.pdf",
+  "sha256": "a65c221baa80bc87a85c71c53e8c1b08fea060c2d34ddef20be3a59dde98c78f",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-211",
+  "subject": "Machine Learning-I",
+  "course": "MCA",
+  "semester": 2,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3-hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "“Machine learning is an integral part of Artificial Intelligence.” Comment on the above statement. Explain various applications of machine learning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the role of NumPy and Pandas libraries in the Machine Learning workflow. Describe with examples how NumPy assists in numerical computations and how Pandas simplifies data analysis and manipulation tasks."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the bias-variance tradeoff in machine learning and what is overfitting in machine learning? How can it be addressed?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the term Decision Tree in Machine Learning. How it is different from Random Forest. Explain the challenges that occurs in the implementation of Decision Trees, also give the solution to overcome these challenges."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The height details of the boys and girls are given in table:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Height of the Boys ($x_i$)",
+        "65",
+        "70",
+        "75",
+        "78"
+       ],
+       "rows": [
+        [
+         "Height of the Girls ($y_i$)",
+         "63",
+         "67",
+         "70",
+         "73"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Fit a suitable line of best fit for the above data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss different evaluation metrics used to assess the performance of regression models. Explain Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE), and R-squared score with suitable examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Apriori Algorithm on the grocery store example with support threshold s=33.34% and confidence threshold c=60%, where H, B, K, C, and P are different items purchased by customers."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Show all final frequent itemsets."
+        },
+        {
+         "label": "(ii)",
+         "md": "Specify the association rule that rare generated"
+        },
+        {
+         "label": "(iii)",
+         "md": "Show final association rules sorted by the confidence"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Transaction ID",
+        "Items"
+       ],
+       "rows": [
+        [
+         "T1",
+         "H,B,K"
+        ],
+        [
+         "T2",
+         "H,B"
+        ],
+        [
+         "T3",
+         "H,C,P"
+        ],
+        [
+         "T4",
+         "P,C"
+        ],
+        [
+         "T5",
+         "P,K"
+        ],
+        [
+         "T6",
+         "H,C,P"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Cluster the following 8 points into three clusters:"
+      },
+      {
+       "type": "text",
+       "md": "A1(2,10), A2(2,5), A3(8,4), A4(5,8), A5(7,5), A6(6,4), A7(1,2), A8(4,9)."
+      },
+      {
+       "type": "text",
+       "md": "Initial cluster centres are A1(2,10), A4(5,8), A7(1,2). Use k-means to find the three cluster centres after $2^{nd}$ iteration. Use Manhattan distance to calculate the distances."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Why do we use hierarchical clustering? Explain linkage criteria. Consider the similarity matrix given below:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+       ],
+       "rows": [
+        [
+         "P1",
+         "1.00",
+         "0.70",
+         "0.65",
+         "0.40",
+         "0.20",
+         "0.05"
+        ],
+        [
+         "P2",
+         "0.70",
+         "1.00",
+         "0.95",
+         "0.70",
+         "0.50",
+         "0.35"
+        ],
+        [
+         "P3",
+         "0.65",
+         "0.95",
+         "1.00",
+         "0.75",
+         "0.55",
+         "0.40"
+        ],
+        [
+         "P4",
+         "0.40",
+         "0.70",
+         "0.75",
+         "1.00",
+         "0.80",
+         "0.65"
+        ],
+        [
+         "P5",
+         "0.20",
+         "0.50",
+         "0.55",
+         "0.80",
+         "1.00",
+         "0.85"
+        ],
+        [
+         "P6",
+         "0.05",
+         "0.35",
+         "0.40",
+         "0.65",
+         "0.85",
+         "1.00"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Show the hierarchy of clustering created by single-link technique."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a feed-forward neural network with the following details:"
+      },
+      {
+       "type": "text",
+       "md": "Input layer: 2 neurons (x1, x2). Hidden layer: 3 neurons (h1, h2, h3). Output layer: 1 neuron (o1)"
+      },
+      {
+       "type": "text",
+       "md": "Given the following input and biases:"
+      },
+      {
+       "type": "text",
+       "md": "Inputs: x1=0.3, x2=0.7"
+      },
+      {
+       "type": "text",
+       "md": "Biases: Bias_h1= -0.2, Bias_h2= 0.4, Bias_h3= 0.1, Bias_o1= 0.5"
+      },
+      {
+       "type": "text",
+       "md": "Assume the following weights:"
+      },
+      {
+       "type": "text",
+       "md": "w1_h1= 0.6, w1_h2= 0.3, w1_h3= 0.8"
+      },
+      {
+       "type": "text",
+       "md": "w2_h1= -0.2, w2_h2= 0.7, w2_h3= 0.9"
+      },
+      {
+       "type": "text",
+       "md": "w1_o1= 0.3, w2_o1= -0.1, w3_o1= 0.7"
+      },
+      {
+       "type": "text",
+       "md": "Calculate the output values (o1) for the given inputs using Sigmoid activation function."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain RELU, Sigmoid and Softmax activation functions with the help of their working suitability and equations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by CNN? Explain all the layers of CNN architecture with its working suitability."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "An ML model trained on an imbalanced dataset (80% male, 20% female) showed poor performance on female users. Explain how data imbalance affects fairness and model accuracy. Describe two techniques (such as SMOTE, re-sampling, fairness constraints) to address data imbalance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe how random search differs from grid search for hyperparameter tuning. Why is random search often preferred when the search space is large?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different ways to handle missing values in a dataset?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "33378fcf2a0ce976433862837f6db1bb6c18711e94f8fd05738f4426842e508d"
+ }
+}

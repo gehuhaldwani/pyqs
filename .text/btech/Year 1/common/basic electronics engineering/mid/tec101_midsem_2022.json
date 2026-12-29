@@ -1,0 +1,376 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/mid/tec101_midsem_2022.pdf",
+  "sha256": "9a1d051e4bfca96224eb76748e83aac24338f6b313149a00bcdcc8d577b8b7be",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TEC-101",
+  "subject": "Basic Electronics Engineering",
+  "course": "B. TECH.",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain formation of energy bands in a solid crystal. Differentiate conductor, semiconductor and insulator based on energy band diagram."
+      },
+      {
+       "type": "text",
+       "md": "Calculate the drift current produced in anintrinsic Ge semiconductor having area of cross section $2\\ \\mathrm{cm}^2$ and length $0.4\\ \\mathrm{mm}$, if concentration of free electron is $2 \\times 10^{19}/\\mathrm{m}^3$ and a battery of 2 volts is applied across its length. Given that mobility of free electrons and holes are $0.36\\ \\mathrm{m}^2/\\mathrm{V}$-sec and $0.17\\ \\mathrm{m}^2/\\mathrm{V}$-sec respectively."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly explain drift current and diffusion current in semiconductors. An intrinsic semiconductor (Si) is doped with a donor type impurity such that there is one impurity atom on $10^6$ atoms of semiconductor. The total concentration of semiconductor is $5 \\times 10^{22}/\\mathrm{m}^3$ and intrinsic concentration in $2.5 \\times 10^{12}/\\mathrm{m}^3$. Calculate :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Resulting donor atom concentration"
+        },
+        {
+         "label": "(ii)",
+         "md": "Resulting electron concentration"
+        },
+        {
+         "label": "(iii)",
+         "md": "Resulting hole concentration"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define mobility and drift velocity. Prove that conductivity of a conductor is given by $\\sigma' = \\mu ne$. A small concentration of minority carries is injected into a homogeneous semiconductor crystal at one point. An electric field of $10\\ \\mathrm{V/cm}$ is applied across the crystal and this moves the minority carries a distance of $1\\ \\mathrm{cm}$ in $20\\ \\mu$ sec. Determine mobility (in $\\mathrm{cm}^2/\\mathrm{v}$-sec). (CO2)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of circuit diagram and suitable graph, explain the working of pn-junction diode in reverse bias mode."
+      },
+      {
+       "type": "text",
+       "md": "A Si diode has reverse saturation current of $2.5\\ \\mu\\mathrm{A}$ at room temperature. Determine forward voltage to obtain a forward current of $10\\ \\mathrm{mA}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(7653.21)_8 = (?)_2 = (?)_{16} = (?)_{10}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(56543)_7 + (53214)_7 - (3264)_8 = (?)_7$"
+        },
+        {
+         "label": "(iii)",
+         "md": "If $(211)_x = (152)_8$, find the value of base $x$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Express $F\\ (A,\\ B,\\ C) = (A'C) + (ABC') + (A'B')$ in canonical SOP form."
+        },
+        {
+         "label": "(ii)",
+         "md": "Simplify the following functions using Boolean rules :\n$\\overline{A+\\bar A B+\\bar A\\bar B} + \\overline{A+\\bar B}$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "$F = (A+C)(AD+AD)+AC+C$"
+      },
+      {
+       "type": "text",
+       "md": "$A+AB+AB'C$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Subtract $(FBD9.E3)_{16} - (A2C.A)_{16}$ by 1’s and 2’s complement method."
+        },
+        {
+         "label": "(ii)",
+         "md": "$(111.101)_2 \\times (111)_2 = (?)_2$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Realize EX-NOR gate by NAND gate only."
+        },
+        {
+         "label": "(ii)",
+         "md": "Derive the minimized Boolean expression for output X for given digital circuit."
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        724,
+        191,
+        955,
+        865
+       ],
+       "alt": "digital logic circuit",
+       "image": "tec101_midsem_2022-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the following by K map and realize the minimized function by (i) Basic gates (ii) NAND gate only (iii) NOR gate only."
+      },
+      {
+       "type": "text",
+       "md": "$F (A, B, C, D) = \\pi(0, 1, 3, 5, 7, 8, 9, 11, 13, 14, 15)$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the given truth table, express output Y in minimized SOP and minimized POS form :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "A",
+        "B",
+        "C",
+        "Y"
+       ],
+       "rows": [
+        [
+         "0",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "0",
+         "0",
+         "1",
+         "0"
+        ],
+        [
+         "0",
+         "1",
+         "0",
+         "0"
+        ],
+        [
+         "0",
+         "1",
+         "1",
+         "1"
+        ],
+        [
+         "1",
+         "0",
+         "0",
+         "1"
+        ],
+        [
+         "1",
+         "0",
+         "1",
+         "0"
+        ],
+        [
+         "1",
+         "1",
+         "0",
+         "0"
+        ],
+        [
+         "1",
+         "1",
+         "1",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "eba9b21eba27dec691549c2d6467a0481a8e3dc03fdf4a7867d45c36c70a0262"
+ }
+}

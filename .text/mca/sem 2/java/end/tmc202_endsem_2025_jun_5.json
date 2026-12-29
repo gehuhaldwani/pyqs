@@ -1,0 +1,299 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/java/end/tmc202_endsem_2025_jun_5.pdf",
+  "sha256": "529b70bbfad8fc69397959e441911e738e4d143ac5cb5a17afa7abb56c59ef27",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-202",
+  "subject": "Advanced Java Programming",
+  "course": "MCA",
+  "semester": 2,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": 5,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between String class over StringBuffer? Write a program to find sum of numeric digits of a string input by user at run time."
+      },
+      {
+       "type": "text",
+       "md": "Example: Input String :he12llo34 Output : 10"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is method-overriding? Write a program to show the use of super keyword. What are various collection framework classes?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the use of protected keyword? Explain by the help of example where we can use a subpackage class. Write a program to show the working of static import?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a java program to handle any two unchecked exceptions. where do we use the user-defined exception?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a java program to implement MouseEvent and MouseListener interface?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Servlet. Explain the basic servlet structure and its life cycle methods."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the basic steps to create a JDBC connection? Write a JDBC program to store and retrieve records from the database."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Servlet program to read data from a HTML form (Languages(known) data from check boxes and Result data from radio buttons) and display."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the role of InetAddress class in java? Write a code to send a string from machine1 to machine2, modify it by converting the small alphabet into capital and send back the string to machine1 and display edited string there."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a java program to accept and print the details of an Employee during runtime. The details will include name, department, Designation, Age and salary. The program should raise an exception if user inputs incorrect data. The entered value should meet the following conditions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": ". The first letter of Employee’s name should be in uppercase."
+        },
+        {
+         "label": "(ii)",
+         "md": ". Employee’s age must be between 25 and 60."
+        },
+        {
+         "label": "(iii)",
+         "md": ". Salary must not exceed Rs. 150000."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "If the above conditions are not met, then the application should raise an exception and execute."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the needs, benefits and advantages of JSP?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the use of implicit objects in jsp? How can we use bean class in a jsp page? What is web.xml file?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different types of JSP tags with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a code in Java displaying the usage of get and post method in a user registration form."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to add any data on cookies and, also access these data from cookies."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "9ce10a134ac4f3773f620fc3f62755eccfa27a1fe4fe4db9addeb3c6fb2b9854"
+ }
+}

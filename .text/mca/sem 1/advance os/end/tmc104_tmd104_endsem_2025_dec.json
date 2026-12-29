@@ -1,0 +1,300 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/advance os/end/tmc104_tmd104_endsem_2025_dec.pdf",
+  "sha256": "745689bfef005deaada5c59a3ae36482b31daab1774e1bafa950c1bf5c5d1269",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC 104 /TMD 105",
+  "subject": "Advanced Operating Systems",
+  "course": "MCA/MCA (AI&DS)",
+  "semester": 1,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "An operating system is often described as a resource manager. Analyze this statement by discussing how an OS manages CPU, memory, and process when multiple applications are running simultaneously. Use a real-world analogy to strengthen your explanation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The kernel is the “core” of the Operating System. Explain its role in process management, memory allocation, and file management."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "UNIX System V Release 3 (SVR3) employs a multilevel feedback queue (MLFQ) scheduling algorithm. Explain how this algorithm operates and discuss the reasons it is considered effective."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the importance of a file system in an operating system. How does a file system manage the storage, retrieval, and organization of files? Illustrate your answer with suitable examples from Windows, UNIX, or Linux operating systems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Access Control Lists (ACLs) and Capability Lists are two widely used mechanisms derived from the Access Control Matrix. Critically examine their comparative advantages and disadvantages."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Modern operating systems often aim to balance *functionality* and *security*. Discuss the essential requirements of a protection mechanism in OS design, and analyze how the absence of one or more of these requirements can impact system reliability."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how the concepts of deadline and response time influence the design and performance of a Real-Time Operating System (RTOS). Analyze how missing a deadline affects system behavior in Hard, and Soft, RTOS with suitable real-life examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the working of the Rate Monotonic Scheduling (RMS) algorithm used in real-time systems. Explain how task priorities are assigned, and how the algorithm ensures schedulability of periodic tasks. Support your answer with a suitable example showing the order of task execution."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider an automated airbag control system in a modern vehicle. The system continuously monitors crash sensors and must trigger airbag deployment within a few milliseconds when a collision is detected. Analyze the scenario and identify which tasks in this system can be classified as real-time tasks. Explain whether this system represents a hard or soft real-time system, justifying your answer with reasoning related to deadline and response time."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the structure of a file system as used in Windows, UNIX, or Linux operating systems. Explain and highlight the main components or layers involved in managing data within the file system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between contiguous and non-contiguous (linked or indexed) file allocation methods. Suppose a large file is frequently modified and grows in size, which allocation method would be more efficient and why? Justify your answer with proper reasoning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the UNIX/Linux directory structure in detail, explaining the role of important directories such as /bin, /etc, /home, and /usr. In your answer, also define absolute and relative pathnames and illustrate their differences with suitable examples. You may use a neat labeled diagram to support your explanation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand about parallel systems and distributed systems? Explain the key differences between the two in terms of architecture, communication mechanism, degree of coupling, and performance objectives."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define virtualization. Explain in detail how virtualization allows multiple operating systems to run on a single physical machine."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the role of a hypervisor in cloud computing. Also describe Type-1 and Type-2 hypervisors."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "0ebc56306ff2c0ad35e613cfe6899c8a5f6d49d33c79a5e447d5641a5dd5a9cc"
+ }
+}

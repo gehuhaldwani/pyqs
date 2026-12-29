@@ -1,0 +1,385 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/dbms/mid/tcs503_midsem_2022.pdf",
+  "sha256": "7dc0a931e59e67f53e20999b1c05cc9a40045fcdd5b1441d3125a2c9f7e2d2f5",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-503",
+  "subject": "Database Management System",
+  "course": "B. TECH. (CSE)",
+  "semester": 5,
+  "title": "MID SEMESTER EXAMINATION, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any *one* of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How would you define the term DBMS ? What are the advantages of DBMS over file based approach ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the three schema architecture and explain the need of mapping between schema levels."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the purpose of E-R diagram ? Explain the different E-R modeling styles and the symbols used in each style."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct an E-R diagram for a flight database that stores details about an airline's fleet, flights and seat bookings. Consider the following requirements list :"
+      },
+      {
+       "type": "text",
+       "md": "The airline has one or more airplanes."
+      },
+      {
+       "type": "text",
+       "md": "An airplane has a model number, a unique registration number, and the capacity to take one or more passengers."
+      },
+      {
+       "type": "text",
+       "md": "An airplane flight has a unique flight number, a departure airport, a destination airport, a departure date and time, and an arrival date and time."
+      },
+      {
+       "type": "text",
+       "md": "Each flight is carried out by a single airplane."
+      },
+      {
+       "type": "text",
+       "md": "A passenger has given names, a surname, and a unique e-mail address."
+      },
+      {
+       "type": "text",
+       "md": "A passenger can book a seat on a flight."
+      },
+      {
+       "type": "text",
+       "md": "Make assumption if necessary."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the term constraint. Explain the following constraints with syntax :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Primary key"
+        },
+        {
+         "label": "(ii)",
+         "md": "Foreign Key"
+        },
+        {
+         "label": "(iii)",
+         "md": "Check"
+        },
+        {
+         "label": "(iv)",
+         "md": "Null"
+        },
+        {
+         "label": "(v)",
+         "md": "Not Null"
+        },
+        {
+         "label": "(vi)",
+         "md": "Unique"
+        },
+        {
+         "label": "(vii)",
+         "md": "Default"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following with their advantages and disadvantages :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Hierarchical database model"
+        },
+        {
+         "label": "(ii)",
+         "md": "Network database model"
+        },
+        {
+         "label": "(iii)",
+         "md": "Relational database model"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the terms generalization, specialization and aggregation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define data independence and classification of data independence."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Domain"
+        },
+        {
+         "label": "(ii)",
+         "md": "Composite Attribute"
+        },
+        {
+         "label": "(iii)",
+         "md": "Degree of a table"
+        },
+        {
+         "label": "(iv)",
+         "md": "Schema"
+        },
+        {
+         "label": "(v)",
+         "md": "Data dictionary"
+        },
+        {
+         "label": "(vi)",
+         "md": "Tuple"
+        },
+        {
+         "label": "(vii)",
+         "md": "Weak entity"
+        },
+        {
+         "label": "(viii)",
+         "md": "Super key"
+        },
+        {
+         "label": "(ix)",
+         "md": "Primary key"
+        },
+        {
+         "label": "(x)",
+         "md": "Candidate key"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a relation EMPLOYEE(emp,_no, ename, job, mgr, hiredate, sal, comm., deptno) and DEPT(deptno, dname, location). Write the SQL queries for the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "List the number of employees working with the company."
+        },
+        {
+         "label": "(ii)",
+         "md": "List the employee name, job, department no. of all employees whose name starts with 'A'."
+        },
+        {
+         "label": "(iii)",
+         "md": "List the name of employees whose salary is greater than ₹ 50,000 but less than ₹ 1,00,000."
+        },
+        {
+         "label": "(iv)",
+         "md": "List the name of employees who are not manager."
+        },
+        {
+         "label": "(v)",
+         "md": "List the name of employees who have joined the company before October 2021."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "2c9aca6fb8da686ad16ac0fd59148ccc1634750f8970c6988dde060bf53f9c93"
+ }
+}

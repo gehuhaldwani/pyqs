@@ -1,0 +1,561 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/computational thinking/mid/tcs104_midsem_2026_sep.pdf",
+  "sha256": "fee1a7ea5a4329b7cb467e01bad7a3fbd7b70d158d5a0a71d396018388e04f0c",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-104",
+  "subject": "Computational Thinking",
+  "course": "B.Tech.",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ’s. Attempt any 5. Each question carries 1 mark."
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 sub-questions out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What will be the output of the following Python code?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "x= 10, y=30\nprint(x%y)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "3"
+        },
+        {
+         "label": "ii.",
+         "md": "5"
+        },
+        {
+         "label": "iii.",
+         "md": "0"
+        },
+        {
+         "label": "iv.",
+         "md": "10"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following is a valid Python identifier?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "2value"
+        },
+        {
+         "label": "ii.",
+         "md": "for"
+        },
+        {
+         "label": "iii.",
+         "md": "total_marks"
+        },
+        {
+         "label": "iv.",
+         "md": "total-marks"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What will be the output of the following Python code?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "x = 10\nif x > 5:\n    print(\"A\")\nelse:\n    print(\"B\")"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "A"
+        },
+        {
+         "label": "ii.",
+         "md": "B"
+        },
+        {
+         "label": "iii.",
+         "md": "AB"
+        },
+        {
+         "label": "iv.",
+         "md": "No output"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which statement correctly describes the continue statement?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "It terminates the entire program"
+        },
+        {
+         "label": "ii.",
+         "md": "It terminates the loop permanently"
+        },
+        {
+         "label": "iii.",
+         "md": "It skips the current iteration and proceeds to the next iteration"
+        },
+        {
+         "label": "iv.",
+         "md": "It repeats the previous iteration"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following Python data structures does not allow duplicate elements?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "List"
+        },
+        {
+         "label": "ii.",
+         "md": "Tuple"
+        },
+        {
+         "label": "iii.",
+         "md": "Set"
+        },
+        {
+         "label": "iv.",
+         "md": "String"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the output of the following code?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "L = [10, 20, 30, 40]\nprint(L[1:3])"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "[10, 20]"
+        },
+        {
+         "label": "ii.",
+         "md": "[20, 30]"
+        },
+        {
+         "label": "iii.",
+         "md": "[20, 30, 40]"
+        },
+        {
+         "label": "iv.",
+         "md": "[10, 20, 30]"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "g",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following statements about tuples is correct?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Tuples are mutable"
+        },
+        {
+         "label": "ii.",
+         "md": "Tuples cannot contain duplicate elements"
+        },
+        {
+         "label": "iii.",
+         "md": "Tuples are immutable"
+        },
+        {
+         "label": "iv.",
+         "md": "Tuples can contain only numerical values"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "h",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the output of the following expression?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "f = lambda x: x * 2\nprint(f(5))"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "5"
+        },
+        {
+         "label": "ii.",
+         "md": "7"
+        },
+        {
+         "label": "iii.",
+         "md": "25"
+        },
+        {
+         "label": "iv.",
+         "md": "10"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [],
+   "attempt": 5,
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List and explain any four characteristics of a good algorithm. Write an algorithm to find the largest of three numbers."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different Python data types: number, boolean, and string, with suitable examples. Also illustrate any three string operations using Python statements."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python script to accept the length of three sides of a triangle from the user and check whether it is equilateral, isosceles or scalene triangle."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between for and while loops in Python with suitable examples. Also explain the role of the break and continue statements."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "section": "C",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following list:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "numbers = [10, 20, 30, 40, 50]"
+      },
+      {
+       "type": "text",
+       "md": "Write Python program to:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Add 60 to the list."
+        },
+        {
+         "label": "ii.",
+         "md": "Remove 20 from the list."
+        },
+        {
+         "label": "iii.",
+         "md": "Find the maximum value."
+        },
+        {
+         "label": "iv.",
+         "md": "Find the length of the list."
+        },
+        {
+         "label": "v.",
+         "md": "Calculate the sum of all elements."
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define sets in Python. Explain its important characteristics and demonstrate any three set operations with suitable examples."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate the differences/similarities between lists and tuples in Python based on mutability, syntax, and performance with suitable examples of both."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define higher-order functions in Python? Explain the concept with a suitable example. Also explain how a lambda function can be passed as an argument to a higher-order function such as map() or filter()."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "a35d3fafe49365c0ba02545025e9db75e18420aba878fb1caf4040c7046ebc7a"
+ }
+}

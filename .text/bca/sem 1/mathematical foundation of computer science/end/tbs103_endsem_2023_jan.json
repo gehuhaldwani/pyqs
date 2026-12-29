@@ -1,0 +1,421 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/mathematical foundation of computer science/end/tbs103_endsem_2023_jan.pdf",
+  "sha256": "07bf0e35e3b8cbae27801d8435ebc49b98b1337ec4d8aae4428df86ec1dc04ec",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TBS-103",
+  "subject": "Mathematical Foundation of Computer Science",
+  "course": "B. SC. (CS)",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that if R is an equivalence relation on set A, then $R^{-1}$ is also an equivalence relation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the matrix representation of the relation :\n$R = \\{(1, a), (3, c) (5, d) (1, b)\\}$ which is defined from $X = \\{1, 2, 3, 4, 5\\}$ to $Y = \\{a, b, c, d, e\\}$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Draw the directed graph representing relation :\n$R = \\{(1, 2), (1, 3), (1, 4), (2, 3), (2, 4), (3, 4)\\}$ on set $A = \\{1, 2, 3, 4\\}$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider $A = \\{0, 1, 2, 3\\}$ and $R = \\{(0, 0), (1, 1), (1, 2), (1, 3), (2, 2), (2, 3), (3, 3)\\}$. Show that R is a partially ordered relation on A."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the function"
+      },
+      {
+       "type": "math",
+       "tex": "f : R \\to R,"
+      },
+      {
+       "type": "text",
+       "md": "defined by $f(x) = 3x^3 + 5$ for all $x \\in R$ is a bijection."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider $f : R \\to R, g : R \\to R$, defined as $f(x) = x + 1, g(x) = \\sin x$, then find $g \\circ f, f \\circ f, f \\circ g, g \\circ g$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain the relationship between exponential and logarithmic functions."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the inverse of function $f : R \\to R$ which is defined as"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "f(x) = \\frac{3x + 2}{4x - 1}."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the number of arrangements of the letters of the word PERMUTATIONS. In how many of these arrangements,"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "do the words start with P and end with S,"
+        },
+        {
+         "label": "(ii)",
+         "md": "do all the vowels occur together."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Expand each of the expression using binomial theorem :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(2x - 3)^6$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(102)^5$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A group consists of 4 girls and 7 boys. In how many ways can a team of 5 members be selected if the team has :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "at least one boy and one girl"
+        },
+        {
+         "label": "(ii)",
+         "md": "no girls"
+        },
+        {
+         "label": "(iii)",
+         "md": "at least 3 girls ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the recurrence relation using generating functions :"
+      },
+      {
+       "type": "math",
+       "tex": "a_{n+2} - 5a_{n+1} + 6a_n = 2"
+      },
+      {
+       "type": "text",
+       "md": "where initial conditions are $a_0 = 1, a_1 = 2$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the recurrence relation $a_n = 4(a_{n-1} - a_{n-2})$ with initial conditions $a_0 = 1, a_1 = 1$ using characteristic roots."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the non-homogenous recurrence relation using the method of undetermined coefficient :"
+      },
+      {
+       "type": "math",
+       "tex": "a_n - 6a_{n-1} - 8a_{n-2} = 3"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Check the validity of the argument :"
+      },
+      {
+       "type": "math",
+       "tex": "p \\vee q"
+      },
+      {
+       "type": "math",
+       "tex": "p \\Rightarrow \\sim q"
+      },
+      {
+       "type": "math",
+       "tex": "p \\Rightarrow r"
+      },
+      {
+       "type": "math",
+       "tex": "\\overline{\\therefore r}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Obtain the Conjunctive Normal Form (CNF) :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "[q \\vee (p \\wedge r)] \\wedge \\sim [(p \\vee r) \\wedge q]"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Obtain Disjunctive Normal Form (DNF)."
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "p \\vee (\\sim p \\to (q \\vee (q \\to \\sim r)))"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct the truth table for the following :"
+      },
+      {
+       "type": "math",
+       "tex": "p \\Rightarrow [(q \\vee r) \\wedge \\sim (p \\Leftrightarrow \\sim r)]"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "cd47d69467652bb8f076e3154cf40c49b07b3dc2bc569a024e2ed2f990c27738"
+ }
+}

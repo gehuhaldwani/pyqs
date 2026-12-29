@@ -1,0 +1,431 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/c/end/tbc102_tbd102_endsem_2023_dec.pdf",
+  "sha256": "c5901a4780dc7cca3c86461a393d1ca7c4be81648aad0ed901c4c9aa741269d1",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TBC-102/ TBD-102",
+  "subject": "Foundations of Computer Programming",
+  "course": "B. C. A./B. C. A. (AI & DS)",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by structured programming ? What is its approach in programming ? Explain its merits and demerits."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What do you mean by operator precedence and associatively of the operator ? Explain with example."
+        },
+        {
+         "label": "(ii)",
+         "md": "What will be the output of the following snippet be and why ?"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{\nchar* p= “Hello\\n”;\nprintf(p);\nprintf(“Hello” “Reader!”);\nreturn 0;\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an operator ? What is the use of bitwise operators ?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "5!=10 && 2 ||365"
+        },
+        {
+         "label": "(ii)",
+         "md": "2<<2>2"
+        },
+        {
+         "label": "(iii)",
+         "md": "num <<(2<<2), num=3"
+        },
+        {
+         "label": "(iv)",
+         "md": "int i=0,j=1;k=2,m;"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "m=i&&j++ && k++;"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "WAP to find the sum of series $1^2 + 2^2 + 3^3 + \\ldots\\ldots\\ldots\\ldots n$ ."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Syntax error and logical error"
+        },
+        {
+         "label": "(ii)",
+         "md": "Compiler and interpreter"
+        },
+        {
+         "label": "(iii)",
+         "md": "Loop in C"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program in ‘C’ to draw the following pattern :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "      *\n    * * *\n  * * * * *\n* * * * * * *"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is a function ? Explain function definition, function prototype. What is the advantages of using function ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "WAP in C to find the area of the circle using function with return type and passing argument. Assume function name circle_area ( )."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write in detail about storage classes in C mentioning their place of storage, default and initial value, scope and life of each of them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is pointer in C ? Explain call by value and call by reference with example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is an array in C ? What are the advantages and limitations of an array ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "WAP to find the sum of array elements."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program in C to find out the addition of 3*3 matrices."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following functions with example :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "strcat( )"
+        },
+        {
+         "label": "(ii)",
+         "md": "strcmp( )"
+        },
+        {
+         "label": "(iii)",
+         "md": "stecpy( )"
+        },
+        {
+         "label": "(iv)",
+         "md": "gets( ) and puts( )"
+        },
+        {
+         "label": "(v)",
+         "md": "getche( )"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain structure in C. What is the difference between structure and union ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a program to create an array of structure to hold records of three students. Each record contains rollno, name, and array of marks of 3 subjects."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "List the various file operation in ‘C’. Write a C program to copy the content of one file to another file."
+        },
+        {
+         "label": "(ii)",
+         "md": "Write short note on any two of the following with example :"
+        },
+        {
+         "label": "(1)",
+         "md": "Macros"
+        },
+        {
+         "label": "(2)",
+         "md": "File inclusion"
+        },
+        {
+         "label": "(3)",
+         "md": "Conditional compilation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is recursive function ? Write a program in C to print the factorial of number N using recursion."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "40a2c2e4a7039ef4bb4537ab9fbfeeff730192fdd99876d92f3a6b6d2cc662df"
+ }
+}

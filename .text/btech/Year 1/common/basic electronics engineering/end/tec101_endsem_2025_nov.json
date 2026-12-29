@@ -1,0 +1,395 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/end/tec101_endsem_2025_nov.pdf",
+  "sha256": "5ef68802914158c3ef6c8b9766b39666ee87c937171cf936c32bef070b616ab4",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-101",
+  "subject": "Basic Electronics Engineering",
+  "course": "BTech",
+  "semester": 1,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(211)_x = (152)_8$, find the value of 'x'."
+        },
+        {
+         "label": "(ii)",
+         "md": "If $AB'+A'B = C$; then show that $AC'+A'C = B$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following with the help of K-Map and realize the simplified equation usingNAND gate only and NOR gate only:"
+      },
+      {
+       "type": "math",
+       "tex": "F(A,B,C,D)=\\pi M(0,1,3,5,7,8,9,11,13,14,15)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following function into canonical SOP form and find the min terms and max terms:"
+      },
+      {
+       "type": "math",
+       "tex": "F(A,B,C,D) = (A'.C)+(A.B.C')+(A'.C'.D)+(A.B.D')"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Explain formation of energy bands in a solid crystal. Differentiate conductor, semiconductor and insulator based on energy band diagram."
+        },
+        {
+         "label": "(ii)",
+         "md": "In a doped semiconductor, there are $4.52 \\times 10^{24}$ holes/$\\text{m}^3$ and $1.25 \\times 10^{14}$ electrons/$\\text{m}^3$. What will be the carrier density of undoped specimen?"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "If electron and hole mobilities are $0.38\\text{ m}^2/\\text{V-sec}$ and $0.18\\text{ m}^2/\\text{V-sec}$ respectively, determine conductivity of intrinsic and doped semiconductor."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Define mobility and drift velocity. Prove that conductivity of a conductor is given by $\\sigma = \\mu ne$."
+        },
+        {
+         "label": "(ii)",
+         "md": "The voltage across silicon diode at room temperature is 0.71 V when 2.5 mAmp current flows through it. If the voltage increases to 0.8 V, then calculate the new diode current."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is $\\alpha$ and $\\beta$? Derive the relationship between $\\alpha$ and $\\beta$."
+        },
+        {
+         "label": "(ii)",
+         "md": "In a transistor if $\\alpha = 0.975$ and emitter current is 8 mA, $I_{CBO}$ is $0.36\\ \\mu\\text{A}$. Then determine $I_C$, $I_B$, $\\beta$ and $I_{CEO}$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Fig. (i) and Fig. (ii) show the centre-tap and bridge type circuits having the same load resistance (100 $\\Omega$) and transformer turn ratio (5:1). The primary of each is connected to 230V, 50 Hz supply. Find peak, avg. and rms current in each case. Assume the diodes to be ideal with forward resistance of 10 $\\Omega$."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        147,
+        252,
+        272,
+        731
+       ],
+       "alt": "centre-tap and bridge rectifier circuits",
+       "image": "tec101_endsem_2025_nov-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive an expression for ripple factor ($\\gamma$) rectifier efficiency ($\\eta$) of fullwave rectifier."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Derive an expression for the output voltage of summing amplifier."
+        },
+        {
+         "label": "(ii)",
+         "md": "Design an adder circuit using op-amp. to get $V_o = -(V_1 + 10V_2 + 100V_3)$; if $R_f = 100\\text{k}\\Omega$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive Boolean expression for output X for given digital circuit and sketch truth table. Also find the min terms and max terms."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        405,
+        228,
+        546,
+        742
+       ],
+       "alt": "logic gate circuit diagram with inputs A, B, C and output X",
+       "image": "tec101_endsem_2025_nov-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify following expressions with the help of Boolean algebra:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$F=(A+B)(A+B')(A'+C)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$F=[(AB)'(C+BD)+A'B']C$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$F=(C+D)'+A'CD'+AB'C+ACD'$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$F=(A'B+AB')'(A+B)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A bar of pure Si has a cross sectional area $1.5\\text{ mm}^2$. If the intrinsic concentration is $1.5 \\times 10^{16}/\\text{m}^3$."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Determine conductivity if electrons and holes mobility are $0.14\\text{ m}^2/\\text{V-sec}$ and $0.06\\text{ m}^2/\\text{V-sec}$ respectively."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the length of the bar if it's resistance is $40\\text{ k}\\Omega$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Draw the common base configuration circuit and explain its current gain, input and output characteristics."
+        },
+        {
+         "label": "(ii)",
+         "md": "Derive relationship between $I_{CBO}$ and $I_{CEO}$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of halfwave rectifier with appropriate circuit diagram as well as input/output waveforms. Derive the avg. and rms current for half wave rectifier as well."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the inverting and non-inverting amplifier circuit. Also, derive an expression for their close loop gain as well."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "f9b64b3bb48cb42822ca84d11af54245683230946f826c2c06173a718d1afa6c"
+ }
+}

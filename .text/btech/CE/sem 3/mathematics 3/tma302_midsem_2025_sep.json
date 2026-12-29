@@ -1,0 +1,240 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CE/sem 3/mathematics 3/tma302_midsem_2025_sep.pdf",
+  "sha256": "8804794d45ca21ea404c8a971b5f6a5509f30c5277309caabe368c8d92755770",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TMA-302",
+  "subject": "Mathematics III",
+  "course": "B.Tech. in Civil Engineering",
+  "semester": 3,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Fourier sine integral show that $\\int_0^\\infty \\frac{1-\\cos\\lambda\\pi}{\\lambda}\\sin\\lambda x\\,d\\lambda=\\begin{cases}\\frac{\\pi}{2},&\\text{if }0<x<\\pi\\\\0,&\\text{if }x>\\pi\\end{cases}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier transform of $f(x)=\\begin{cases}1-x^2,&\\text{if }|x|\\leq 1\\\\0,&\\text{if }|x|>1\\end{cases}$ and hence deduce that"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_0^\\infty \\frac{x\\cos x-\\sin x}{x^3}\\cos(x/2)\\,dx=-\\frac{3}{16}\\pi."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier sine transform of $f(x)=\\frac{e^{-ax}}{x}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier cosine transform of $f(x)=\\frac{1}{1+x^2}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If $\\int_0^\\infty f(x)\\cos px\\,dx=\\begin{cases}1-p,&0\\leq p\\leq 1\\\\0,&p>1\\end{cases}$ then prove that $\\int_0^\\infty \\frac{\\sin^2 x}{x^2}\\,dx=\\frac{\\pi}{2}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier Inverse transform for $\\frac{1}{8-6ip-p^2}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that $u=x^2-y^2-2xy-2x+3y$ is harmonic and find a function $v$ such that $f(z)=u+iv$ is analytic."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u=x^2-y^2$, find the corresponding analytic function $f(z)=u+iv$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the following integral using the Cauchy integral formula"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_C \\frac{4-3z}{z(z-1)(z-2)}\\,dz,\\quad C:|z|=\\frac{3}{2}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the value of the integral $\\int_C \\frac{z^2-2z}{(z+1)^2(z^2+4)}\\,dz,\\quad C:|z|=10$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "58f5335d877f7e1b1213e4d930b8475fa162e7360c8cecea6a6cc50986b4bac9"
+ }
+}

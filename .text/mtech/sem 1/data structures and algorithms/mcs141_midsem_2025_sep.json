@@ -1,0 +1,284 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mtech/sem 1/data structures and algorithms/mcs141_midsem_2025_sep.pdf",
+  "sha256": "0a73f1b38da91446a02ddec269380e99bfd069c4f970ab529d3c4384eab6c1cb",
+  "pages": 2
+ },
+ "paper": {
+  "code": "MCS-141",
+  "subject": "Data Structures and Algorithms",
+  "course": "MTech.",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1:30 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any of the two sub questions (a or b)",
+  "Total marks for each question is 10 (ten).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Solve the following recurrence relation using the recursion tree method."
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "T(n) = 2T(n/2) + n"
+      },
+      {
+       "type": "text",
+       "md": "and find the complexity."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "ii.",
+         "md": "Solve the following recurrence relation using Master Theorem."
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "T(n) = 3T(n/4) + n \\log n"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Big-O, Big-$\\Omega$, and Big-$\\Theta$ notations. Explain with suitable examples how these notations help in analyzing algorithm performance."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the recursive algorithm for solving the Towers of Hanoi problem. Also, derive the recurrence relation for the number of moves required to transfer n disks."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the procedure for deletion from a Max Heap. Illustrate with an example how the heap property is maintained after deletion of the root element."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a recursive algorithm to implement quick sort. Also derive the recurrence relation and compute the complexity of the algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following infix expression to postfix expression"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "$A + ((B * C) - (D / E \\wedge F)) + G$"
+        },
+        {
+         "label": "ii.",
+         "md": "$((A + B) * (C - D)) / (E + F * G)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a circularly linked list? Compare circular linked lists vs doubly linked lists in terms of traversal and memory usage."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Insert the following sequence into an empty Binary Search Tree (BST):"
+      },
+      {
+       "type": "text",
+       "md": "50, 30, 70, 20, 40, 60, 80"
+      },
+      {
+       "type": "text",
+       "md": "Draw the final BST and show the inorder, preorder, and postorder traversals of the tree."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between stack and queue in terms of:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Data access order"
+        },
+        {
+         "label": "-",
+         "md": "Implementation methods (array vs linked list)"
+        },
+        {
+         "label": "-",
+         "md": "Applications"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm to delete a node from a linked list. Consider all cases, i.e., deletion from beginning, deletion from between, deletion from end."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "a15bc84f9902216017890b58557c3049bc6b335f0557ed3a49e78f544384a900"
+ }
+}

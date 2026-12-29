@@ -1,0 +1,308 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/introduction to cryptography/end/tcs392_endsem_2024_dec.pdf",
+  "sha256": "9d4ba3a004ee55f178e6d4e06750152c6c291bea7d1fc8db1cc9a5212ab0b8ea",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-392",
+  "subject": "Introduction to Cryptography",
+  "course": "Bachelor of Technology",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the OSI security architecture? List and briefly define categories of passive and active security attacks."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the differences between diffusion and confusion with examples. State its role in increasing the cryptographic strength of an algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with the help of suitable block diagram how Confidentiality, Authentication and Integrity is achieved in Message Authentication using Message Encryption"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show the result of 3-bit circular left shift and circular right shift on word $(10011011)_2$."
+      },
+      {
+       "type": "text",
+       "md": "Explain, with the help of neat and clean diagram, the working of a single round of DES with key generation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the round keys(sub keys) K1, K2 from the key K= 1010101011 using S-DES algorithm. Given the values of P10= {3,5,2,7,4,10, 1,9,8,6} and P8={6,3,7,4,8,5,10, 9}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the steps of Key scheduling, stream generation, Encryption and Decryption of RC4."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In Symmetric Key Cryptography, How a KDC can create a session key $K_{AB}$ between Alice and Bob (Simple protocol)."
+      },
+      {
+       "type": "text",
+       "md": "Find the Euler's totient function ($\\varphi$) of $\\varphi(21)$ and $\\varphi(35)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the facts of Euclidean algorithm. Find the greatest common divisor of $(3486, 10292)$ and $(2740, 1760)$ using Euclidean algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the multiplicative inverse of $(3 \\bmod 5)$ and $(11 \\bmod 26)$ using extended Euclidean algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Key generation, Encryption and decryption steps of RSA. In RSA, Given $p = 19$, $q = 23$, and $e = 3$, find $n$, $\\varphi(n)$, and $d$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is message authentication? Explain the four possible ways in which a hash code is used to provide message authentication."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain, with the help of diagram, the working of MD5 with compression function."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between statistical anomaly detection and rule-based intrusion detection? What is a honeypot?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a DDoS? List four techniques used by firewalls to control access and enforce a security policy."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define three types of intellectual property. Describe a classification of computer crime based on the role that the computer plays in the criminal activity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "d3fa856b982aaa7f747ebc027c8f1ef20af0a8240512ffa01303795dbbf868cb"
+ }
+}

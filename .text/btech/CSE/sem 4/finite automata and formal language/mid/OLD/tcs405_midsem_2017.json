@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/finite automata and formal language/mid/OLD/tcs405_midsem_2017.pdf",
+  "sha256": "84d191d552323f188803ace91258d95427762237f2ba47f8541ba7689af07cda",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS/TIT-405",
+  "subject": "Theory of Computation",
+  "course": "B. Tech. (CS & IT)",
+  "semester": 4,
+  "title": "Mid Semester EXAMINATION, 2017",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the language $L1 = \\{\\phi\\}$ and $L2 = \\{a\\}$. Value of $L1\\ L2^* \\cup L1^*$ is .........."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The complement of the language accepted by the NFA shown below is .........."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        649,
+        115,
+        905,
+        885
+       ],
+       "alt": "state diagram of an NFA",
+       "image": "tcs405_midsem_2017-fig1.webp"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the language $L = \\{ab, aa, baa\\}$. The valid string of length 9 is ........"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "$L = \\{a^{nk}/ k > 0 \\text{ and } n \\text{ is a positive integer constant}\\}$. The minimum number of states needed in DFA to rcognize L is ........"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let w be any string of length n is $\\{0, 1\\}^*$. Let L be the set of all substring of w. The minimum number of states is NFA that accepts L in terms of n is ........."
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Fill in the blanks/True-False :"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Finite automata and its types with examples."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Mealy and Moore machines with examples."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define pumping lemma for regular languages."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove Arden's theorem."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write regular expression for the language L over $\\Sigma = \\{0, 1\\}$ such that all the strings are of even length."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write regular expression for the language L over $\\Sigma = \\{0, 1\\}$ such that all the strings are of odd length."
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts :"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct an equivalent DFA for the given NFA :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$Q/\\Sigma$",
+        "0",
+        "1"
+       ],
+       "rows": [
+        [
+         "A",
+         "A, B",
+         "B"
+        ],
+        [
+         "B",
+         "C",
+         "C"
+        ],
+        [
+         "C",
+         "D",
+         "D"
+        ],
+        [
+         "D",
+         "–",
+         "B"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "where $M = (\\{A, B, C, D\\}, \\{0, 1\\}, A, \\{c\\}, \\delta)$."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Minimize the following DFA :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$Q/\\Sigma$",
+        "a",
+        "b"
+       ],
+       "rows": [
+        [
+         "q0",
+         "q1",
+         "q2"
+        ],
+        [
+         "q1",
+         "q3",
+         "q4"
+        ],
+        [
+         "q2",
+         "q4",
+         "q3"
+        ],
+        [
+         "q3",
+         "q5",
+         "q5"
+        ],
+        [
+         "q4",
+         "q5",
+         "q5"
+        ],
+        [
+         "q5",
+         "q5",
+         "q5"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "where $M = (\\{q0, q1, q2, q3, q4, q5\\}, \\{a, b\\}, q0, \\{q1, q2, q5\\}, \\delta)$."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write regular expression for the following languages over $\\Sigma = \\{0, 1\\}$ :"
+      },
+      {
+       "type": "text",
+       "md": "$L1 =$ set of all strings having at least two 0's."
+      },
+      {
+       "type": "text",
+       "md": "$L2 =$ set of all strings having at least two consecutive 1's."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following Moore machine to Mealy machine :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Present State",
+        "Next State: a = 0",
+        "Next State: a = 1",
+        "Output"
+       ],
+       "rows": [
+        [
+         "$\\rightarrow$ a",
+         "d",
+         "b",
+         "1"
+        ],
+        [
+         "b",
+         "a",
+         "d",
+         "0"
+        ],
+        [
+         "c",
+         "c",
+         "c",
+         "0"
+        ],
+        [
+         "d",
+         "b",
+         "a",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following Mealy machine to Moore machine :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Present State",
+        "Next State: a = 0: Next State",
+        "Next State: a = 0: Output",
+        "Next State: a = 1: Next State",
+        "Next State: a = 1: Output"
+       ],
+       "rows": [
+        [
+         "$\\rightarrow$ a",
+         "d",
+         "0",
+         "b",
+         "1"
+        ],
+        [
+         "b",
+         "a",
+         "1",
+         "d",
+         "0"
+        ],
+        [
+         "c",
+         "c",
+         "1",
+         "c",
+         "0"
+        ],
+        [
+         "d",
+         "b",
+         "0",
+         "a",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare Moore and Mealy machine. Design Moore machine to recognize 2's complement of a given binary number."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct equivalent DFA for the following regular expression :"
+      },
+      {
+       "type": "math",
+       "tex": "101 + 0^*1^* + (0 + 1)^*0110"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the regular expression of the following DFA :"
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        313,
+        229,
+        561,
+        799
+       ],
+       "alt": "hand-drawn state diagram of a DFA",
+       "image": "tcs405_midsem_2017-fig2.webp"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the language $L = \\{z^{n\\wedge 2}/n >= 0\\}$ is not regular."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "f611a64efbdd7b7263a1a9917262687e4f01a5f79157f9a65faa6f0b650c263d"
+ }
+}

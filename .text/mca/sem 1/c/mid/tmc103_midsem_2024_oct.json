@@ -1,0 +1,326 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/c/mid/tmc103_midsem_2024_oct.pdf",
+  "sha256": "285b5acfdab99c692d0bbaa5b319fe3eda0f21bffda5422c1295ff80c3075757",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-103",
+  "subject": "PROGRAMMING and PROBLEM SOLVING",
+  "course": "MCA",
+  "semester": null,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is computational thinking, and what are the key approaches used to apply it effectively in problem-solving?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the characteristics of the C programming language? Explain the difference between procedure-oriented and object-oriented programming."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a flow chart?"
+      },
+      {
+       "type": "text",
+       "md": "Draw a flow chart for the following scenario."
+      },
+      {
+       "type": "text",
+       "md": "Bhogilal sells mangoes, bill is generated on the following basis"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Number of mangoes >=50, rate =rs 10 per mango"
+        },
+        {
+         "label": "-",
+         "md": "50>Number of mangoes>=25, rate =rs 15 per mango"
+        },
+        {
+         "label": "-",
+         "md": "Number of mango<25, rate= rs 20 per mango"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain bitwise operators. Write a C program to find even or odd numbers using bitwise operator."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is meant by type conversion? Why it is necessary? Explain about implicit and explicit type conversion with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the structure of a C program. Explain the difference between Syntax error and semantic errors."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to print the number of trailing zeroes in $n!$, for a given integer $n$. Note that $n! = n * (n - 1) * (n - 2) * ... * 3 * 2 * 1$."
+      },
+      {
+       "type": "text",
+       "md": "Example 1: Input: $n = 3$, Output: 0, Explanation: $3! = 6$, no trailing zero"
+      },
+      {
+       "type": "text",
+       "md": "Example 2: Input: $n = 5$, Output: 1, Explanation: $5! = 120$, one trailing zero"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given an integer N, Write a C program to print the number of digits in N that divide N."
+      },
+      {
+       "type": "text",
+       "md": "An integer val divides N if N % val == 0."
+      },
+      {
+       "type": "text",
+       "md": "Example :"
+      },
+      {
+       "type": "text",
+       "md": "Input: num = 1248"
+      },
+      {
+       "type": "text",
+       "md": "Output: 4"
+      },
+      {
+       "type": "text",
+       "md": "Explanation: 1248 is divisible by 1,2,4 and 8. So total digits are 4. So answer is 4"
+      },
+      {
+       "type": "text",
+       "md": "26 is divisible by 2. So total digits are 1. So answer is 1"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to input basic salary of an employee and calculate gross salary according to given conditions."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Basic Salary <= 10000 : HRA = 20%, DA = 80%"
+        },
+        {
+         "label": "-",
+         "md": "Basic Salary is between 10001 to 20000 : HRA = 25%, DA = 90%"
+        },
+        {
+         "label": "-",
+         "md": "Basic Salary >= 20001 : HRA = 30%, DA = 95%"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Guess the output:"
+      },
+      {
+       "type": "text",
+       "md": "i."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nint main () {\n    int m = 10;\n    int n, n1;\n    n = ++m;\n    n1 = m++;\n    n--;\n    --n1;\n    n-= n1;\n    printf (\"%d\",n);\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "ii."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main(){\nint sum;\nfloat j = 1.0, i = 2.0;\nwhile (i/j > 0.0625)\n{\nj = j + j;\nsum = sum+1;\n}\nprintf(\"%d\",sum);\nreturn 0;\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "fd02bb3463b5a855a24116251fd78b1e6aaf10ed049ebc377c34a68591b4b3de"
+ }
+}

@@ -1,0 +1,375 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/data structures with c/end/tcs302_endsem_2025_dec.pdf",
+  "sha256": "c517a98a03403d4401bcc00785ca4418191aa5f84d2d8cd156c55881c3481b42",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-302",
+  "subject": "Data Structure with 'C' language",
+  "course": "B.Tech (CSE)",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO2",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the following postfix expression using stack (show all the steps)."
+      },
+      {
+       "type": "text",
+       "md": "$4,3,*,6,4,-,*,5,/,3,2,\\mathbin{\\hat{}},+$ (Here comma is used as separator only)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give name and apply the graph traversal technique on the given graph, to find a path from A to J with minimum number of nodes in between. (Show all steps)"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        477,
+        250,
+        682,
+        722
+       ],
+       "alt": "directed graph",
+       "image": "tcs302_endsem_2025_dec-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a single linked list with pointer P pointing to the first node of the linked list. Write a C function to rearrange the list so that all even-positioned nodes are stored first and then all odd position nodes. (Maintain relative order)"
+      },
+      {
+       "type": "text",
+       "md": "Example: $1\\to2\\to3\\to4\\to5$"
+      },
+      {
+       "type": "text",
+       "md": "Output: $1\\to3\\to5\\to2\\to4$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a single linked list with a pointer pointing to its head. Write a 'C' function to insert two nodes, one before the first node and one before the last node of the linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain hash collision with an example. Consider a hash table of size (m) 12. Using linear probing technique with remainder division method ($h(key) = key\\ \\mathrm{mod}\\ table\\ size$), insert following keys: 24,17,19,12,81,29,92,15, and 41 into the hash table."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Consider following height balance tree. Insert 18 and redraw the tree."
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        170,
+        226,
+        378,
+        583
+       ],
+       "alt": "height balance tree",
+       "image": "tcs302_endsem_2025_dec-fig2.webp"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "ii)",
+         "md": "Consider following binary search tree and delete 80 and redraw the tree."
+        }
+       ]
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        295,
+        195,
+        576,
+        700
+       ],
+       "alt": "binary search tree",
+       "image": "tcs302_endsem_2025_dec-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have two sorted singly linked lists. Pointers P and Q are pointing to the first nodes of these linked lists respectively. Write a C function to merge the given linked lists by creating third linked list."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a balanced multi-way search tree of order 3. Insert the following keys in the given order: 20,10,30,5,40,50,15,18,2,60,70."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function to split a circular linked list into two halves as per user's choice (User choice is data of a node). Ensure both resulting lists are circular."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Which algorithm would you use to compress following data."
+      },
+      {
+       "type": "text",
+       "md": "eacdefefeabbcdbdd."
+      },
+      {
+       "type": "text",
+       "md": "Generate binary code for each character."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Name and apply the algorithm on the following connected weighted graph to find the shortest path from source vertex A to all vertices in the (Show all steps)."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        243,
+        331,
+        442,
+        693
+       ],
+       "alt": "connected weighted graph",
+       "image": "tcs302_endsem_2025_dec-fig4.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function to create a min heap with one key at time. Also give its worst case complexity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to create a weighted graph with the help of node pointers and linked list of edges."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "You have a weighted graph for the following situation: A telecommunications company needs to lay fiber optic cables to connect multiple offices in a region. The cost of laying a cable between any two offices is assigned as weight of the edge. Name and apply an algorithm to find a network that connects all offices with the minimum total cable cost."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        616,
+        306,
+        819,
+        668
+       ],
+       "alt": "weighted graph",
+       "image": "tcs302_endsem_2025_dec-fig5.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "The following list is to be sorted using Merge sort: 5, 10, 15, 28, 32, 46, 17, 40, 44, Show the sorting process by indicating how the data would appear in intermediate steps (do not write code)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q3: parts are not in order: a, b, b"
+  ],
+  "digest": "30e033cf6d11cc9b01ed488b802ee532bf6932be593481af5239ba8fccd95004"
+ }
+}

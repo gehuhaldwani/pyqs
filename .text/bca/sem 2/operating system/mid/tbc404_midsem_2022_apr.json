@@ -1,0 +1,392 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/operating system/mid/tbc404_midsem_2022_apr.pdf",
+  "sha256": "21c5980450ae27e31fdbdb9b90daa9f310ff6b5eefc2b080cc8906318b9bd71d",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-404",
+  "subject": "Operating System",
+  "course": "B. C. A.",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, April/May, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the following functions of operating system :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Process Management"
+        },
+        {
+         "label": "(ii)",
+         "md": "Memory Management"
+        },
+        {
+         "label": "(iii)",
+         "md": "File Management"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following types of Operating System :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Batch OS"
+        },
+        {
+         "label": "(ii)",
+         "md": "Multiprocessing system"
+        },
+        {
+         "label": "(iii)",
+         "md": "Distributed System"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List the different services provided by the operating system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the structure of the operating system. Also describe kernel, shell and system call in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain process scheduling queues in details."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes in the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Job Scheduler"
+        },
+        {
+         "label": "(ii)",
+         "md": "CPU Scheduler"
+        },
+        {
+         "label": "(iii)",
+         "md": "Medium Term Scheduler"
+        },
+        {
+         "label": "(iv)",
+         "md": "Dispatcher"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List the different CPU scheduling criterias. Also differentiate between Preemptive and Non-preemptive CPU scheduling."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Multilevel Queue Scheduling and Multilevel Feedback Queue Scheduling algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "AT",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "8 ms"
+        ],
+        [
+         "P2",
+         "1",
+         "10 ms"
+        ],
+        [
+         "P3",
+         "2",
+         "4 ms"
+        ],
+        [
+         "P4",
+         "3",
+         "7 ms"
+        ],
+        [
+         "P5",
+         "4",
+         "11 ms"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Draw Gantt chart and evaluate the following parameters using FCFS and SJF :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Throughput"
+        },
+        {
+         "label": "(ii)",
+         "md": "CPU scheduling"
+        },
+        {
+         "label": "(iii)",
+         "md": "Response time"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "AT",
+        "Burst Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0",
+         "6 ms"
+        ],
+        [
+         "P2",
+         "1",
+         "2 ms"
+        ],
+        [
+         "P3",
+         "2",
+         "7 ms"
+        ],
+        [
+         "P4",
+         "3",
+         "9 ms"
+        ],
+        [
+         "P5",
+         "4",
+         "4 ms"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Draw Gantt chart and evaluate the following parameters using SRTN and Round Robin (2 ms) :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Average Turn Around Time"
+        },
+        {
+         "label": "(ii)",
+         "md": "Average Waiting Time"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "28f233fbaa6bd97a71b1513ae186c91aeec76141227e2f07e0c43fe9bf5355f9"
+ }
+}

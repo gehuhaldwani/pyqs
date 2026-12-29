@@ -1,0 +1,336 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/mid/tec201_midsem_2023_apr_21.pdf",
+  "sha256": "7f0aafd112933bda30d9a7139f53b8b982fbd39c462ff50406cbf6493879a42a",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TEC-201",
+  "subject": "Basic Electronics Engineering",
+  "course": "B. TECH.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": 21,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are universal logic gates ? Why are they called universal ? Realize the following functions using NAND gates only :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$AC + A'B'C' + CD'$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(A' + C').(B + D')$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the following number system conversions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(58.45)_{10} = (?)_2$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(\\text{AC}.9)_{16} = (?)_2$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(1010.101)_2 = (?)_{10}$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(634)_{10} = (?)_8$"
+        },
+        {
+         "label": "(v)",
+         "md": "$(1101.1)_2 = (?)_8$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Discuss the duality principle of Boolean algebra with examples."
+        },
+        {
+         "label": "(ii)",
+         "md": "State De Morgan's theorem. Verify it using truth table."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following functions using K-map :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$f(A, B, C) = \\Sigma m(0, 1, 5, 6, 7)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$f(A, B, C, D) = \\Sigma m(0, 2, 5, 7) + d(8, 10, 13, 15)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Express $f(A, B, C) = A'B' + BC + AC'$ in canonical SOP form."
+        },
+        {
+         "label": "(ii)",
+         "md": "Express $f(A, B, C) = A'(B' + C)$ in canonical POS form."
+        },
+        {
+         "label": "(iii)",
+         "md": "Express $f(A, B, C) = A'B'C' + A'B'C + A'BC'$ in simplified form. (CO1)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Perform the following in binary :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(39)_{10} - (19)_{10}$ using 1's complement"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(52)_{10} - (27)_{10}$ using 2's complement"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Distinguish between the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Conductors and Semiconductors"
+        },
+        {
+         "label": "(ii)",
+         "md": "N type and P type semiconductors"
+        },
+        {
+         "label": "(iii)",
+         "md": "Drift current and Diffusion current"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A silicon diode has a reverse saturation current of $2.5\\ \\mu\\text{A}$ at room temperature. Calculate the value of forward current when a forward bias of 2 V is applied across it."
+        },
+        {
+         "label": "(ii)",
+         "md": "If the drift velocity of holes is 100 m/s when an electric field of 200 V/m is applied, calculate the mobility of holes."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by the depletion layer of a P-N junction diode ? Explain the V-I characteristics of a P-N junction diode."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A semiconductor is doped with aluminium atom concentration of $10^{14}/\\text{cm}^3$. If mobility of electron is $800\\ \\text{cm}^2/\\text{V-s}$ and that of hole is $200\\ \\text{cm}^2/\\text{V-s}$, calculate the majority and minority carrier concentrations, and the final conductivity. (Given : intrinsic carrier concentration $= 1.5 \\times 10^{10}/\\text{cm}^3$)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "f327f2c025b580259936afdf8d00934e7246553617bb0fcf282fe49937c97249"
+ }
+}

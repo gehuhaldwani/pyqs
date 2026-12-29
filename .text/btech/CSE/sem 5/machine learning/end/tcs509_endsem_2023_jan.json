@@ -1,0 +1,500 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/machine learning/end/tcs509_endsem_2023_jan.pdf",
+  "sha256": "3b0eab9da74bd23a7a689eb9f3eee555d9425068216e13c9e953aec0a4bd5068",
+  "pages": 7
+ },
+ "paper": {
+  "code": "TCS-509",
+  "subject": "Machine Learning",
+  "course": "B. TECH. (CSE)",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of Learning Systems in detail. How the usage of Machine"
+      },
+      {
+       "type": "text",
+       "md": "Learning methodology helps in the development of various learning systems ? Explain with the help of an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "\"Machine Learning is an integral part of Artificial Intelligence.\" Comment on the above statement. Explain various applications of Machine Learning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "How can we identify outliers in a dataset using SVM ? Explain the following figures."
+      },
+      {
+       "type": "text",
+       "md": "Figure A : Define the best fit in line Figure A, and justify the reason."
+      },
+      {
+       "type": "text",
+       "md": "Figure B : Define, why we cannot choose Line A and Line B as the best fit line in figure B."
+      },
+      {
+       "type": "text",
+       "md": "Figure C : Define the best fit line in Figure C, and justify the reason."
+      },
+      {
+       "type": "text",
+       "md": "Figure D : Draw and define the best fit line in Figure D, and justify the reason."
+      },
+      {
+       "type": "text",
+       "md": "Figure E : Draw and define the best fit line in Figure E, and justify the reason."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        78,
+        194,
+        263,
+        623
+       ],
+       "alt": "scatter plot with stars, circles, and three lines labeled A, B, and C (Figure : A)",
+       "image": "tcs509_endsem_2023_jan-fig1.webp"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        281,
+        194,
+        493,
+        633
+       ],
+       "alt": "scatter plot with stars, circles, and three parallel lines labeled A, B, and C (Figure : B)",
+       "image": "tcs509_endsem_2023_jan-fig2.webp"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        515,
+        194,
+        707,
+        633
+       ],
+       "alt": "scatter plot with stars, circles, and two lines labeled A and B (Figure : C)",
+       "image": "tcs509_endsem_2023_jan-fig3.webp"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        709,
+        190,
+        955,
+        604
+       ],
+       "alt": "scatter plot with stars and circles (Figure : D)",
+       "image": "tcs509_endsem_2023_jan-fig4.webp"
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        90,
+        324,
+        350,
+        762
+       ],
+       "alt": "scatter plot with stars and circles on four-quadrant axes (Figure : E)",
+       "image": "tcs509_endsem_2023_jan-fig5.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With respect to splitting of data explain Information Gain and Entropy by giving the formula to calculate them. Using Entropy find out the attribute according to which the data can be divided in the below example :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Day",
+        "Company_perf",
+        "Exchange_rate",
+        "Gold_price",
+        "Action"
+       ],
+       "rows": [
+        [
+         "1",
+         "High",
+         "Increase",
+         "Stable",
+         "Sale"
+        ],
+        [
+         "2",
+         "Medium",
+         "Increase",
+         "Unstable",
+         "Purchase"
+        ],
+        [
+         "3",
+         "High",
+         "Increase",
+         "Unstable",
+         "Purchase"
+        ],
+        [
+         "4",
+         "Medium",
+         "Decrease",
+         "Stable",
+         "Purchase"
+        ],
+        [
+         "5",
+         "Low",
+         "Decrease",
+         "Unstable",
+         "Purchase"
+        ],
+        [
+         "6",
+         "Medium",
+         "Increase",
+         "Stable",
+         "Sale"
+        ],
+        [
+         "7",
+         "High",
+         "Decrease",
+         "Stable",
+         "Purchase"
+        ],
+        [
+         "8",
+         "Medium",
+         "Increase",
+         "Stable",
+         "Sale"
+        ],
+        [
+         "9",
+         "High",
+         "Increase",
+         "Stable",
+         "Sale"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "| 10 | Medium | Decrease | Unstable | Purchase |"
+      },
+      {
+       "type": "text",
+       "md": "| 11 | High | Decrease | Stable | Purchase |"
+      },
+      {
+       "type": "text",
+       "md": "| 12 | Medium | Increase | Stable | Sale |"
+      },
+      {
+       "type": "text",
+       "md": "| 13 | Medium | Decrease | Unstable | Purchase |"
+      },
+      {
+       "type": "text",
+       "md": "| 14 | Low | Increase | Stable | Purchase |"
+      },
+      {
+       "type": "text",
+       "md": "| 15 | Low | Increase | Stable | Purchase |"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Information gain and Gini Index with help of mathematical equations and examples."
+        },
+        {
+         "label": "(ii)",
+         "md": "Concept of K-fold cross validation with the figure."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the term Decision Tree in Machine Learning. How is it different from Random Forest ? Explain the challenges that occur in the implementation of Decision Trees, and also give the solution to overcome these challenges."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain RELU, Sigmoid and Softmax activation functions with help of their working suitability and equations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short note on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Naïve Bayes with example and mathematical equation."
+        },
+        {
+         "label": "(ii)",
+         "md": "Backpropagation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of K-Nearest Neighbor in Machine Learning. Explain with the help of an algorithm and example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the working methodology for the program \"Social distancing using YOLO V3\". Explain the different python libraries involved in its implementation with the help of its mathematical suitability."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Difference between YOLO, ALEXNET, VGG-16, VGG-19 and MOBILE NET in terms of CNN layers and working criteria."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the working methodology (mathematical representation) for the program \"face detection using python libraries\" with help of pseudo code."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 7,
+   "parts": [
+    {
+     "no": "a",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume A.png and B.png are two images. Write python code for pattern matching on these images with the help of Open CV."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by CNN ? Explain all the layers of CNN architecture with its working suitability."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the significance of Tensor flow and Keras in Deep Learning with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "eee416800a59853cdcc0e187590e7479a402bbaf4d88956a3ac9af1fcd5671db"
+ }
+}

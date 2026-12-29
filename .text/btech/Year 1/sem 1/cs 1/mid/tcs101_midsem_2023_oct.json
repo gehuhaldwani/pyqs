@@ -1,0 +1,424 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/mid/tcs101_midsem_2023_oct.pdf",
+  "sha256": "5daa3e192d83572492d1ec049ae888e633eb15bd7349cfcc1737afb061f759bc",
+  "pages": 8
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamentals of Computers and Introduction to Programming",
+  "course": "B. TECH.",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "“This computer generation used million & billions of transistors integrated on a its single chip”. Discuss the generation of computers being referred to in the statement. Also, discuss the types of applications possible & compare its advantages/disadvantages to the generations prior to it. In which of the generations the term PC was used for the first time to refer a Computer System ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a neat diagram of memory hierarchy highlighting the significant memories and discuss by considering the parameters capacity, access time, performance, and cost per bit."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "“He was the pioneer in introducing the idea of stored programming model to the world.” Explain the model being referred to with appropriate illustrations. Briefly explain the working of any three input and output devices used in a computer system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "“The peripheral devices of a computer system requires a software to be functional.” Elaborate on the category of software been referred to in this statement with an example. BIOS uses which type of Software ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Amar wants to record an event of 5 hours as MP4 video files. Calculate the amount of data expressed in PB ? Assuming the gadget can record 0.5 TB per minute of data."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "List at least five functions of an operating system."
+        },
+        {
+         "label": "(ii)",
+         "md": "Briefly discuss types of Computer Networks with an example for each."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "How does C compiler perform the explicit and implicit conversion in C ? Discuss with an example for each."
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain AND, OR and Complement operation using bitwise operators in C with an illustration for each."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Design an algorithm to read time in Seconds and convert it into Hours, Minutes, and Seconds. Read the Seconds from the keyboard."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Sample Input :"
+      },
+      {
+       "type": "text",
+       "md": "Enter time in Seconds-7267"
+      },
+      {
+       "type": "text",
+       "md": "Sample Output :"
+      },
+      {
+       "type": "text",
+       "md": "Hour-2"
+      },
+      {
+       "type": "text",
+       "md": "Minute-1"
+      },
+      {
+       "type": "text",
+       "md": "Seconds-7"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Draw a flowchart to find and display whether the year accepted from the user is a leap year or not. Ensure constraint on the year i.e. year $>= 1900$ and less than $<=9999$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Draw a flowchart to generate the bill based on the following assumptions."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Boghilal is a fruit seller he sells mangoes @rate of ₹ 60 per K.G. He gives discount to the known customers as follows :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(1)",
+         "md": "If the customer is known to him for more than 5 years and less than 10 years then he gives a discount of 10% on the final amount."
+        },
+        {
+         "label": "(2)",
+         "md": "If the customer is known to him for more than 10 years and less than 15 years then he gives a discount of 15% on the final amount."
+        },
+        {
+         "label": "(3)",
+         "md": "If the customer is known to him for more than 15 years than he gives a discount of 20% on the final amount."
+        },
+        {
+         "label": "(4)",
+         "md": "Otherwise no discount to the customer known to him for 0 to 5 years."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Read the quantities of mangoes and number of years the customer is known as input."
+      },
+      {
+       "type": "text",
+       "md": "Sample I/P & O/P :"
+      },
+      {
+       "type": "text",
+       "md": "Assume the customer buys 20 kgs of mangoes then the following bill is generated based on the number of years the customer is known to him :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(1)",
+         "md": "If customer is known for $>5$ and $<10$ years :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "60 * 20\\ 1200-120 = 1080"
+      },
+      {
+       "type": "text",
+       "md": "Final Bill Amount : ₹ 1080/-"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(2)",
+         "md": "If customer is known for $>10$ and $<15$ years :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "60 * 20 = 1200 - 180 = 1020"
+      },
+      {
+       "type": "text",
+       "md": "Final Bill Amount : ₹ 1020/-"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(3)",
+         "md": "If customer is known for $>15$ years :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "60 * 20 = 1200-240 = 960"
+      },
+      {
+       "type": "text",
+       "md": "Final Bill Amount : ₹ 960/-"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(4)",
+         "md": "If customer is known for 0 to 5 years :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "60 * 20 = 1200-0 = 1200"
+      },
+      {
+       "type": "text",
+       "md": "Final Bill Amount : ₹ 1200/-"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Write a C program to find the biggest of three integers accepted from the user using ternary operator and display the same to the output screen."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 7,
+   "parts": [
+    {
+     "no": "a",
+     "page": 7,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With a neat sketch illustrate and explain the life cycle of a C program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "List the rules to declare an identifier. Identify which of the following are valid identifiers :\nABC_, ABc9_, _ab*&_, 656_ABC90, \\$\\$ABC77"
+        },
+        {
+         "label": "(ii)",
+         "md": "Predict the final value of x and y from the snippet of the following C code :"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int x= 10, y 5;\n(i)  y (x==10) && (x>y || (x++) -y)\n     >=5) ;\n     printf(“x=%d y=%d”, x, y) ;\n(ii) x (x < 10) ? x : (y>=5) ? x++ :--y;\n     printf(“x=%d y=%d”, x, y) ;\n(iii) x (++x) - (y++) - (x- -) ;\n      printf(“x=%d y=%d”, x, y) ;"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "(iv) x= x>>1 | (y<<2) ;\n     y y & x;\n     printf(“x=%d y=%d”, x, y) ;\n(v) x= x^y;\n    y=x^y;\n    x= x^y;\n    printf(“x=%d y=%d”, x, y);"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "6c9b97ce063dd00cb1e7dc27fe34cf51aa99bb85e18c961d8f50a75deb0a6f8f"
+ }
+}

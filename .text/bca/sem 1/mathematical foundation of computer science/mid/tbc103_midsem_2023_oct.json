@@ -1,0 +1,341 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/mathematical foundation of computer science/mid/tbc103_midsem_2023_oct.pdf",
+  "sha256": "aa8db1b660045bc387bf18efb345d7b276f2551e5cfd8a465df3050e0148c386",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBC-103/TBD-103",
+  "subject": "Mathematical Foundation of Computer Sciences",
+  "course": "B. C. A./B. C. A. (DS & AI)",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the both distributive laws of algebra on the basis of set theory."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $A, B, C \\subseteq R^2$, where :"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\{(x, y)/y = 2x + 1\\},"
+      },
+      {
+       "type": "math",
+       "tex": "B = \\{(x, y)/y = 3x\\} \\text{ and}"
+      },
+      {
+       "type": "math",
+       "tex": "C = \\{(x, y)/x - y = 7\\}."
+      },
+      {
+       "type": "text",
+       "md": "Determine :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A \\cap B$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(A^c \\cup B^c)^c$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A - (B - C) = (A - B) \\cup (A \\cap C)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\{x : |x - 1| > 0.5\\} = \\{x : x > 1.5\\} \\cup \\{x : x < 0.5\\}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Out of 80 students in a class, 60 play football, 53 play hockey, and 35 both the games. How many students :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "do not play these games,"
+        },
+        {
+         "label": "(ii)",
+         "md": "play only hockey but not football ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If $A \\subseteq B$, then prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "(A \\times B) \\cap (B \\times A) = A^2."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $A = \\{2, 3, 5\\}$ and $B = \\{6, 8, 10\\}$ and define a binary relation $R$ from $A$ to $B$ as $R = \\{(a, b) : a \\in A, b \\in B \\text{ and } a \\text{ divides } b\\}$. Write each $R$ and $R^{-1}$ as a set of ordered pairs. Then find the domain and range for each $R$ and $R^{-1}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with proper examples :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Irreflexive Relation"
+        },
+        {
+         "label": "(ii)",
+         "md": "Antisymmetric Relation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If the function $f : R \\to R$ defined by :"
+      },
+      {
+       "type": "math",
+       "tex": "f(x) = \\begin{cases} 3x - 4, & \\text{where } x > 0 \\\\ -3x + 2, & \\text{where } x \\le 0 \\end{cases}"
+      },
+      {
+       "type": "text",
+       "md": "Determine :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$f(0), f(2/3)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$f^{-1}(0), f^{-1}(-7)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $R = \\{(1, 2), (2, 3), (3, 1)\\}$ and $A = \\{1, 2, 3\\}$, find the reflexive, symmetric and transitive closure of $R$, using :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Composition of relation $R$"
+        },
+        {
+         "label": "(ii)",
+         "md": "Graphical representation of $R$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $f$ and $g$ be functions from the positive integers to the positive integers defined by"
+      },
+      {
+       "type": "math",
+       "tex": "f(n) = n^2, g(n) = 2^n."
+      },
+      {
+       "type": "text",
+       "md": "Find $f \\circ f, g \\circ g, f \\circ g, g \\circ f$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "74ed82ab3933d35005a576b5d18dc4277b46fa83e80ae0b977f661fe0c9469f7"
+ }
+}

@@ -1,0 +1,562 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/probability and statistics/mid/tmd101_midsem_2026_sep.pdf",
+  "sha256": "0a092930fe666a4296f835f9c56dec514a28d4d3ebb9c78bd46acd17d79e2869",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMD-101",
+  "subject": "Probability and Statistics",
+  "course": "MCA AI & DS",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ's. Attempt any 5. Each question carries 1 mark."
+    }
+   ],
+   "attempt": 5
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "The set of all possible outcomes of a random experiment is called:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "Event"
+      },
+      {
+       "label": "b)",
+       "md": "Sample space"
+      },
+      {
+       "label": "c)",
+       "md": "Probability"
+      },
+      {
+       "label": "d)",
+       "md": "Random variable"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Two events A and B are mutually exclusive if:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "$P(A) = P(B)$"
+      },
+      {
+       "label": "b)",
+       "md": "$A \\cap B = \\emptyset$"
+      },
+      {
+       "label": "c)",
+       "md": "$A \\cup B = \\emptyset$"
+      },
+      {
+       "label": "d)",
+       "md": "$P(A \\cap B) = 1$"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "If two events A and B are independent, then:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "$P(A \\cap B) = P(A) + P(B)$"
+      },
+      {
+       "label": "b)",
+       "md": "$P(A \\cap B) = P(A)P(B)$"
+      },
+      {
+       "label": "c)",
+       "md": "$P(A \\cap B) = P(A) - P(B)$"
+      },
+      {
+       "label": "d)",
+       "md": "$P(A \\cap B) = 0$"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "If X and Y are independent random variables, then:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "$Var(X + Y) = Var(X) - Var(Y)$"
+      },
+      {
+       "label": "b)",
+       "md": "$Var(X + Y) = Var(X) + Var(Y)$"
+      },
+      {
+       "label": "c)",
+       "md": "$Var(X + Y) = Var(X)Var(Y)$"
+      },
+      {
+       "label": "d)",
+       "md": "$Var(X + Y) = 0$"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A discrete random variable can take:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "Only continuous values"
+      },
+      {
+       "label": "b)",
+       "md": "Countable values"
+      },
+      {
+       "label": "c)",
+       "md": "Only negative values"
+      },
+      {
+       "label": "d)",
+       "md": "Any real value"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "6",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A sequence of independent trials, each having two possible outcomes, is called:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "Poisson trial"
+      },
+      {
+       "label": "b)",
+       "md": "Bernoulli trials"
+      },
+      {
+       "label": "c)",
+       "md": "Normal trials"
+      },
+      {
+       "label": "d)",
+       "md": "Gamma trials"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "7",
+   "page": 2,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "The mean of a Binomial distribution with parameters $n$ and $p$ is:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "$np$"
+      },
+      {
+       "label": "b)",
+       "md": "$(n + p)$"
+      },
+      {
+       "label": "c)",
+       "md": "$np(1 - p)$"
+      },
+      {
+       "label": "d)",
+       "md": "$p/n$"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "8",
+   "page": 2,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "The Poisson distribution can be used as an approximation to the Binomial distribution when:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "a)",
+       "md": "$n$ is small and $p$ is large"
+      },
+      {
+       "label": "b)",
+       "md": "$n$ is large and $p$ is small"
+      },
+      {
+       "label": "c)",
+       "md": "$n$ and $p$ are both large"
+      },
+      {
+       "label": "d)",
+       "md": "$n$ is small and $p = 1$"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Define a random variable. Explain the difference between discrete and continuous random variables with one suitable example of each."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "State and explain the law of expectation. If and are random variables, state the relationship between $E(X+Y)$, $E(X)$ and $E(Y)$."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Define the following:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(i)",
+       "md": "Independent Events,"
+      },
+      {
+       "label": "(ii)",
+       "md": "Sample Space,"
+      },
+      {
+       "label": "(iii)",
+       "md": "Random Experiment,"
+      },
+      {
+       "label": "(iv)",
+       "md": "Moment."
+      }
+     ]
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A box contains 6 red balls, 5 blue balls and 4 green balls. Two balls are drawn at random without replacement. Find the probability that:"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(i)",
+       "md": "Both balls are of the same colour."
+      },
+      {
+       "label": "(ii)",
+       "md": "The two balls are of different colours."
+      },
+      {
+       "label": "(iii)",
+       "md": "At least one ball is red."
+      },
+      {
+       "label": "(iv)",
+       "md": "Both balls are not blue."
+      }
+     ]
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A coin is tossed 6 times. Find the probability of getting exactly 4 heads. Also find the probability of getting at least 4 heads."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A continuous random variable X has probability density function"
+    },
+    {
+     "type": "math",
+     "tex": "f(X) = \\left\\{\\begin{matrix} kx & 0 < x < 2 \\\\ 0 & otherwise \\end{matrix}\\right\\}"
+    },
+    {
+     "type": "text",
+     "md": "Find the value of k and the $P(1 < x < 2)$."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "The marks of students in an examination are normally distributed with mean and standard deviation . Find the percentage of students scoring between 50 and 70 marks. (Given $P(0<Z<1)=0.3413$)."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the Binomial distribution. State its assumptions and write its probability mass function. Also derive its mean and variance."
+    }
+   ],
+   "marks": 5
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "aa53c0e9bd6163193a3737ee095382ade9a8db8c92ca55124162c6eb528ab29c"
+ }
+}

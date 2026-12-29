@@ -1,0 +1,339 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/dbms/end/tcs503_endsem_2025_dec_1.pdf",
+  "sha256": "9c322d11d4d72566dcd59679a21ad9cb820218d887fa9a2131500ebd1562047a",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-503",
+  "subject": "Database Management System",
+  "course": "BTech",
+  "semester": 5,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": 1,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "what is an ER diagram? Explain all its components with the help of suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Database normalization? Why is it used? Define BCNF. Is it stricter than 3rd Normal form, if yes then how?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the differences between: candidate key, primary key, super key."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "In schedule s1 there are 4 transactions t1,t2,t3,t4. How many serial and concurrent and total schedules are possible?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider relation R(ABCDEFGH) with below given FD's:"
+      },
+      {
+       "type": "text",
+       "md": "AB--->CD"
+      },
+      {
+       "type": "text",
+       "md": "E---->FG"
+      },
+      {
+       "type": "text",
+       "md": "F--->H"
+      },
+      {
+       "type": "text",
+       "md": "B--->G"
+      },
+      {
+       "type": "text",
+       "md": "Find out the highest normal form for the relation R."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a schedule S(r1(a) w1(a) r2(a) w2(a) r1(b) w1(b) r2(b) w2(b))"
+      },
+      {
+       "type": "text",
+       "md": "find out if schedule S is conflict serializable or not. If so then find out the equivalent serial schedule."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following relational schemas:"
+      },
+      {
+       "type": "text",
+       "md": "EMPLOYEE (Ename , Street, City)"
+      },
+      {
+       "type": "text",
+       "md": "WORKS _FOR ( Ename , company name, salary)"
+      },
+      {
+       "type": "text",
+       "md": "COMPANY (Company_name, City)"
+      },
+      {
+       "type": "text",
+       "md": "MANAGES (Ename, Manager _name)"
+      },
+      {
+       "type": "text",
+       "md": "Write the following queries in SQL and Relational Algebra (RA):"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Find names of employees who work in IBM."
+        },
+        {
+         "label": "ii.",
+         "md": "Find the total and average salary paid by each company."
+        },
+        {
+         "label": "iii.",
+         "md": "Find the names and cities of residence of employees working in HCL and earning more than 40000."
+        },
+        {
+         "label": "iv.",
+         "md": "Find the names of employees who are not working in WIPRO."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find out if {AB--->C, D--->E, E---->C} is the minimal cover of {AB---->C, D--->E, AB--->E, E--->C}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the lost update problem? Explain with the help of a working example. Which conflict is involved in this problem?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are ACID properties in transactions? Explain each element with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is view serializability? Find out if the schedules below are view equivalent or not."
+      },
+      {
+       "type": "text",
+       "md": "S1(r1(a) w1(a) r2(a) w2(a) r1(b) w1(b) r2(b) w2(b))"
+      },
+      {
+       "type": "text",
+       "md": "S2(r2(a) w2(a) r2(b) w2(b) r1(a) w1(a) r1(b) w1(b))"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is 2PL? Why is it used? Which problems it is solving? Explain in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is lossless and dependency preserving decomposition? Explain with the help of an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A given Relation R(ABCD) is with FD's given below is decomposed into (AB, BC, CD) find out the decomposition is lossless and dependency preserving or not?"
+      },
+      {
+       "type": "text",
+       "md": "FD's"
+      },
+      {
+       "type": "text",
+       "md": "{A--->B, B---->C, C--->D, D--->A}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a relation R(ABCDEF) and FD's {A---->FC, C--->D , B--->E}"
+      },
+      {
+       "type": "text",
+       "md": "check for the highest normal form of the relation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "920fbbe0afe6677b39d2f7d0c52364a63df7fc65137546fa454544d2a5abc7d6"
+ }
+}

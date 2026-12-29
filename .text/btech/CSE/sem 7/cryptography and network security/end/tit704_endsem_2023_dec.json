@@ -1,0 +1,332 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/cryptography and network security/end/tit704_endsem_2023_dec.pdf",
+  "sha256": "7b9bd506f480785cd0cfef685510a2199897ab9373ee60e02ca23a4737e444b5",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TIT-704",
+  "subject": "Cryptography and Network Security",
+  "course": "B. TECH. (CSE/IT)",
+  "semester": 7,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any *two* sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are **twenty**.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the advantages and disadvantages of symmetric and asymmetric key cryptography."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the Chinese Remainder Theorem and find $X$ for the given set of congruent Equations :"
+      },
+      {
+       "type": "text",
+       "md": "$X = 1 \\bmod 3$"
+      },
+      {
+       "type": "text",
+       "md": "$X = 4 \\bmod 5$"
+      },
+      {
+       "type": "text",
+       "md": "$X = 6 \\bmod 7$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Encrypt “LEETCODE” by VIGENERE Cipher where $\\text{key} = 3$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $q = 353$ and $\\alpha = 3$, $X_a = 97$, $X_b = 233$. Use the Diffie Hellman Key exchange algorithm to find $Y_a$, $Y_b$ and Secret key $K$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Demonstrate the encryption of the message “GRAPHIC ERA” using Playfair Cipher with the following key “PLACEMENT”."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the AES algorithm, its steps and various modes with help of a suitable figure."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What do you mean by message authentication function ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Differentiate between SHA-1 and MD-5 algorithm."
+        },
+        {
+         "label": "(iii)",
+         "md": "Explain the MD-5 algorithm with the help of block diagram."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Diffie Hellman Key Exchange Algorithm with an example. State its uses, advantages and disadvantages."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss RSA with computations for public key cryptography. Also perform the encryption and decryption for $p = 7$, $q = 11$, $e = 17$ and $m = 8$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate on the architecture of IP Security (IPsec) and its key components, and enhance your explanation with a suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following concepts :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Zombie program and Worm malware."
+        },
+        {
+         "label": "(ii)",
+         "md": "Steps involved in SET Transaction."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a Firewall and discuss its importance in network security. Give a basic overview of how a firewall works."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Provide a comprehensive explanation of the Advanced Encryption Standard (AES) algorithm, its steps, and various modes of operation, along with a suitable diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define wireless Network Security. Define different network security threats and their solutions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain SSL version 3 and TLS along with the differences."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "fae5fe9bad6487188a50a77153ef8b8dcb352327aef46805c2239c678d2e44c1"
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/end/tcs101_endsem_2023_jan.pdf",
+  "sha256": "f21e2e1fe9638ed20af4a3b8a3818ba452d559223eadc5851c2b800ff50eca3a",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamentals of Computers and Introduction to Programming",
+  "course": "B. TECH.",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Computer system memory hierarchy with a neat diagram. Why cache memory is significant to a computer programmer or user ? Why can it be made as large as the device for which it is caching ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "List advantages of Computer Network. Briefly elaborate on the importance of LAN, MAN and WAN types of networks."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the meaning of symbols used in a flowchart. Write a flowchart to find whether a number accepted from the user is prime or not."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe primary datatypes in C with their format specifiers. List the Formatted and Unformatted input-output functions with appropriate examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain signed and unsigned integer types with an example for each. Assume a one byte integer (short) and justify how the size of data type is significant to its range (Positive and Negative)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "2½×4=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Features of C languages"
+        },
+        {
+         "label": "(ii)",
+         "md": "Postfix and Prefix increment/decrement operators"
+        },
+        {
+         "label": "(iii)",
+         "md": "Type Conversion"
+        },
+        {
+         "label": "(iv)",
+         "md": "Ternary Operator"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an algorithm and develop a C program to compute and print the sum of following series :"
+      },
+      {
+       "type": "math",
+       "tex": "1^2 - 2^2 + 3^2 - 4^2 + 5^2 - 6^2 \\ldots \\ldots N^2"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Entry controlled and Exit controlled loops with appropriate examples. Also, demonstrate the use of break and continue with a snippet of C code."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "2½×4=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output of the following code :"
+      },
+      {
+       "type": "text",
+       "md": "Note : If your answer is Error then mention the reason for the same."
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main( )\n{   char ch = '5';\n    ch=ch-'0';\n    printf(\"%d\",ch);\n  return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main( )\n{   int n1 = 55, n2 = 3;\n    if (n1 < n2);\n        printf(\"%d\", n1%n2);\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main( )\n{   int True = 0;\n    while (True)\n    {\n      printf (\"Welcome to the C\n                World.\");\n    }\n    prinft(\"C is wonderful.\");\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iv)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "# include <studio.h>\nint main( )\n{   int x = 10;\n    for (;x;)\n    }   x = x-2;\n        printf(\"%d\\n\", x);\n    }\nreturn 0;\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate with examples the compile time and run time initialization of 1-D and 2-D arrays."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart and write a C program accept N elements of an array from the user and then sort the elements using any sorting technique. Display the sorted array to the output screen."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a C program to find the sum of principal and secondary diagonal elements of a square matrix accepted from the user. Finally compare the two sums and print the greatest of the sum to the output screen."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the elements of a user defined function (UDF), Write a program to demonstrate an UDF that returns 1 if the number is an Armstrong number else returns 0 to the main program. Display appropriate message in the calling program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "List and discuss four types of storage classes used in C program with an appropriate example for each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a memory layout of a C program block diagram and elaborate on different sections of the segments. Also, indicate in which segment of the C memory block the static variables are stored."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "facf6c42e6a506f37be9132f15b2306a53835641b0b77a85544293ec7cdfee49"
+ }
+}

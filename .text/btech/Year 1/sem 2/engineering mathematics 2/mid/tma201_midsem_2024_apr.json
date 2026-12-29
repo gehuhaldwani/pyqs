@@ -1,0 +1,283 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/engineering mathematics 2/mid/tma201_midsem_2024_apr.pdf",
+  "sha256": "16215f3a39c7189331a75545c6485e661f3c1bbab09fb1b3f2a418fb992b5124",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMA-201",
+  "subject": "Engineering Mathematics-II",
+  "course": "B. TECH.",
+  "semester": 2,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\left(\\frac{y}{x}\\sec y-\\tan y\\right)dx+(\\sec y\\log x-x)dy=0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "(D^4+2a^2D^2+a^4)y=8\\cos ax"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "(D^4+1)y=e^x\\cos x"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^2y}{dx^2}-2\\frac{dy}{dx}+y=xe^x\\sin x"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "x^2\\frac{d^2y}{dx^2}-x\\frac{dy}{dx}+y=\\log x"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "x^2\\frac{d^2y}{dx^2}-3\\frac{dy}{dx}+2y=\\frac{e^x}{1+e^x}"
+      },
+      {
+       "type": "text",
+       "md": "by using variation of parameters method."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the graph of the following periodic function and find its Laplace Transform :"
+      },
+      {
+       "type": "math",
+       "tex": "f(t)=\\begin{cases}t & \\text{for }0<t\\leq a\\\\2a-t & \\text{for }a<t<2a\\end{cases}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If :"
+      },
+      {
+       "type": "math",
+       "tex": "f(t)=\\frac{1-\\cos t}{t^2}"
+      },
+      {
+       "type": "text",
+       "md": "find the Laplace transform of $f(t)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Laplace transform, find the solution of the initial value problem :"
+      },
+      {
+       "type": "math",
+       "tex": "y''-4y'+4y=64\\sin 2t"
+      },
+      {
+       "type": "math",
+       "tex": "y(0)=0"
+      },
+      {
+       "type": "math",
+       "tex": "y'(0)=1."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Convolution Theorem find :"
+      },
+      {
+       "type": "math",
+       "tex": "L^{-1}\\left\\{\\frac{s}{(s^2+1)(s^2+4)}\\right\\}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "c1032b1ad675767a5646c604963cda65b425e1ce6f9ab2f095612f93b7271c69"
+ }
+}

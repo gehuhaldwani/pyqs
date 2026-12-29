@@ -1,0 +1,474 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/fundamentals of ai and ml/mid/tcs203_midsem_2026_mar.pdf",
+  "sha256": "734b9f7a68cd3822cf0cb0c4ce7e49ab2426471727517dbf2ea7973f51a5f657",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-203",
+  "subject": "Fundamentals of Artificial Intelligence and Machine Learning",
+  "course": "B. Tech (AIML and AIDS)",
+  "semester": 2,
+  "title": "Term Evaluation Theory (Even) Semester Regular Examination February 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define PEAS description and explain its components with an example (e.g., autonomous car or vacuum cleaner)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the impact of Artificial Intelligence on society and industry. Discuss both positive and negative implications."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of Depth-First Search (DFS) algorithm with the help of an example and analyse the algorithm based on the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Completeness"
+        },
+        {
+         "label": "ii.",
+         "md": "Optimality"
+        },
+        {
+         "label": "iii.",
+         "md": "Time Complexity"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following state space graph consisting of five nodes:"
+      },
+      {
+       "type": "text",
+       "md": "Nodes: S (Start), A, B, C, G (Goal)"
+      },
+      {
+       "type": "text",
+       "md": "Edges:"
+      },
+      {
+       "type": "text",
+       "md": "$S \\rightarrow A$"
+      },
+      {
+       "type": "text",
+       "md": "$S \\rightarrow B$"
+      },
+      {
+       "type": "text",
+       "md": "$A \\rightarrow C$"
+      },
+      {
+       "type": "text",
+       "md": "$B \\rightarrow E$"
+      },
+      {
+       "type": "text",
+       "md": "$E \\rightarrow D$"
+      },
+      {
+       "type": "text",
+       "md": "$D \\rightarrow G$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Apply the Breadth-First Search (BFS) algorithm to find a path from S to G."
+        },
+        {
+         "label": "ii.",
+         "md": "Identify the final path obtained."
+        },
+        {
+         "label": "iii.",
+         "md": "Comment on whether BFS guarantees the optimal solution in this case."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Intelligent Agents and their types and describe how they interact with environment."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following weighted graph with six nodes node A as start and node F as goal:"
+      },
+      {
+       "type": "text",
+       "md": "Nodes: A, B, C, D, E, F"
+      },
+      {
+       "type": "text",
+       "md": "Edge Costs:"
+      },
+      {
+       "type": "text",
+       "md": "$A \\rightarrow B = 2$"
+      },
+      {
+       "type": "text",
+       "md": "$A \\rightarrow C = 3$"
+      },
+      {
+       "type": "text",
+       "md": "$B \\rightarrow D = 4$"
+      },
+      {
+       "type": "text",
+       "md": "$C \\rightarrow D = 1$"
+      },
+      {
+       "type": "text",
+       "md": "$C \\rightarrow E = 5$"
+      },
+      {
+       "type": "text",
+       "md": "$D \\rightarrow F = 2$"
+      },
+      {
+       "type": "text",
+       "md": "$E \\rightarrow F = 2$"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Node",
+        "$h(n)$"
+       ],
+       "rows": [
+        [
+         "A",
+         "6"
+        ],
+        [
+         "B",
+         "5"
+        ],
+        [
+         "C",
+         "3"
+        ],
+        [
+         "D",
+         "2"
+        ],
+        [
+         "E",
+         "2"
+        ],
+        [
+         "F",
+         "0"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Apply the A* algorithm to find the optimal path from A to F."
+        },
+        {
+         "label": "ii.",
+         "md": "Compute the values of $g(n)$, $h(n)$, and $f(n)=g(n)+h(n)$ at each step."
+        },
+        {
+         "label": "iii.",
+         "md": "Identify the final optimal path and total path cost."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Discuss what data cleaning is and the need of cleaning the data before applying machine learning."
+        },
+        {
+         "label": "ii.",
+         "md": "Mention any 3 different types of impurities present in the dataset and how to remove them."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Agent Architecture in detail. Discuss different types of environments with real-life examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A retail company wants to predict customer purchase behaviour using the following dataset and perform the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Identify and handle the missing values."
+        },
+        {
+         "label": "ii.",
+         "md": "Detect and remove outliers in monthly spend using the z-score technique."
+        },
+        {
+         "label": "iii.",
+         "md": "After cleaning the workout hours column, assume workout hours = [5, 6, 4, 5], apply min-max normalization on workout hours column."
+        },
+        {
+         "label": "iv.",
+         "md": "Given standard deviation as 1.48, calculate the standardized value for age = 19 by applying standard scalar after removing inconsistency in age column."
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Customer ID",
+        "Age",
+        "Monthly Spend",
+        "Workout Hours",
+        "Membership Type"
+       ],
+       "rows": [
+        [
+         "1",
+         "21",
+         "1500",
+         "5",
+         "Basic"
+        ],
+        [
+         "2",
+         "-5",
+         "1800",
+         "6",
+         "Premium"
+        ],
+        [
+         "3",
+         "20",
+         "12000",
+         "4",
+         "Basic"
+        ],
+        [
+         "4",
+         "18",
+         "1600",
+         "NULL",
+         "Premium"
+        ],
+        [
+         "5",
+         "26",
+         "1550",
+         "5",
+         "Basic"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between the following with the help of examples:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "AI, ML, Deep Learning"
+        },
+        {
+         "label": "ii.",
+         "md": "Supervised and Unsupervised Learning"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "df0d4253c40798d4bba2ffa8701196f0dcd33134ceadef108a2b5054a82991d3"
+ }
+}

@@ -1,0 +1,342 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electrical engineering/mid/tee101_midsem_2025_sep.pdf",
+  "sha256": "f2e74af403238d20308745569edff4ea1f920d16fae5383d7cdb0198feb5cf09",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TEE-101",
+  "subject": "Basic Electrical Engineering",
+  "course": "B.Tech",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following terms along with suitable examples:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Unilateral and Bilateral Elements"
+        },
+        {
+         "label": "(ii)",
+         "md": "Active and Passive Elements"
+        },
+        {
+         "label": "(iii)",
+         "md": "Linear and Non-linear elements"
+        },
+        {
+         "label": "(iv)",
+         "md": "KCL & KVL"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the total resistance between the terminals \"a\" and \"b\" of the circuit shown in fig. 1"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        468,
+        228,
+        667,
+        762
+       ],
+       "alt": "resistor ladder network between terminals a and b with six resistors",
+       "image": "tee101_midsem_2025_sep-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find out Nodal voltages and current flowing from $V_1$ to $V_2$ in the circuit shown in fig 2 (a) with the help of Nodal analysis."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        714,
+        110,
+        956,
+        782
+       ],
+       "alt": "circuit with a voltage source, a current source, and four resistors",
+       "image": "tee101_midsem_2025_sep-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find out mesh currents and current in $R_2$ resistance for the given electrical circuit shown in fig. 2 (b) using mesh analysis."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        203,
+        213,
+        368,
+        731
+       ],
+       "alt": "two-mesh circuit with two voltage sources and three resistors",
+       "image": "tee101_midsem_2025_sep-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Thevenin's Theorem. Describe the steps to solve an electric network using Thevenin theorem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the current through $4\\Omega$ resistance in the given network shown in fig. 3 using Thevenin's Theorem."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        433,
+        241,
+        677,
+        752
+       ],
+       "alt": "two-mesh circuit with two voltage sources and three resistors",
+       "image": "tee101_midsem_2025_sep-fig4.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the current in the branches of the network shown in fig 4(a) using Superposition Theorem."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        707,
+        226,
+        956,
+        717
+       ],
+       "alt": "two-mesh circuit with two voltage sources and three resistors",
+       "image": "tee101_midsem_2025_sep-fig5.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find out current in $5\\Omega$ resistor with the help of Norton's Theorem in the circuit shown in fig 4(b)."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        193,
+        280,
+        357,
+        757
+       ],
+       "alt": "circuit with a voltage source, a current source, and four resistors",
+       "image": "tee101_midsem_2025_sep-fig6.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Fig. 5(a) shows one node of an electric circuit. Find $v_2$."
+      },
+      {
+       "type": "text",
+       "md": "Given $i_1 = 4\\text{A}$, $v_3 = 3\\text{V}$, $v_4 = 8\\text{V}$"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        438,
+        325,
+        610,
+        696
+       ],
+       "alt": "circuit node with resistors and a dependent current source",
+       "image": "tee101_midsem_2025_sep-fig7.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the loop in fig. 5 (b) which forms part of an electric circuit. Find $i_4$."
+      },
+      {
+       "type": "text",
+       "md": "Given $v_1 = 6\\text{V}$, $i_2 = 2\\text{A}$, $i_3 = 4\\text{A}$"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        691,
+        319,
+        875,
+        707
+       ],
+       "alt": "circuit loop with voltage sources, resistors, and a dependent source",
+       "image": "tee101_midsem_2025_sep-fig8.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "d51ea0112b75cdea61d1781a464f44ad74ba1746a113e1c840ee0bff91bd760a"
+ }
+}

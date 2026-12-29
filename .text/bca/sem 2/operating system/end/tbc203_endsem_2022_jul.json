@@ -1,0 +1,410 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/operating system/end/tbc203_endsem_2022_jul.pdf",
+  "sha256": "9fc1aea0c87928e1bedf2563cff750424f51077189de6aec12510bc06db014a9",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-203/TBI-205",
+  "subject": "Operating System",
+  "course": "B. C. A./B. Sc. (IT)",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, July/Aug., 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jul",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Multiuser OS,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Multiprogramming OS and"
+        },
+        {
+         "label": "(iii)",
+         "md": "Real Time System."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by user and system calls? Illustrate it with the help of mode bit."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the services of operating system in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider four process $P_1, P_2, P_3$ and $P_4$ with arrival time (0, 2, 4 5) and burst time (7, 4, 1, 4) respectively, what is the average waiting time and turnaround time in SJF and Round Robin scheduling algorithm (with time quantum of 2 ns) respectively?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the process state diagram and explain functionality of each state in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Multithreading"
+        },
+        {
+         "label": "(ii)",
+         "md": "Context Switching"
+        },
+        {
+         "label": "(iii)",
+         "md": "Schedulers"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by critical section? Discuss Whether Peterson’s solution satisfies the requirement of a mechanism to control access to critical section?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Short notes on the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Deadlock"
+        },
+        {
+         "label": "(ii)",
+         "md": "Starvation"
+        },
+        {
+         "label": "(iii)",
+         "md": "Semaphores"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find all the safe sequence possible in the below resource allocation scenario: {Total available resources are $(R_1,R_2,R_3)=(3,3,4)$}"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Max Need: $R_1$",
+        "Max Need: $R_2$",
+        "Max Need: $R_3$",
+        "Allocated: $R_1$",
+        "Allocated: $R_2$",
+        "Allocated: $R_3$",
+        "Available: $R_1$",
+        "Available: $R_2$",
+        "Available: $R_3$"
+       ],
+       "rows": [
+        [
+         "$P_1$",
+         "7",
+         "5",
+         "3",
+         "0",
+         "1",
+         "0",
+         "3",
+         "3",
+         "4"
+        ],
+        [
+         "$P_2$",
+         "3",
+         "2",
+         "2",
+         "2",
+         "0",
+         "2",
+         "",
+         "",
+         ""
+        ],
+        [
+         "$P_3$",
+         "9",
+         "0",
+         "2",
+         "3",
+         "0",
+         "2",
+         "",
+         "",
+         ""
+        ],
+        [
+         "$P_4$",
+         "2",
+         "2",
+         "2",
+         "2",
+         "1",
+         "1",
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the contiguous and non-contiguous memory allocation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How many page faults occur for FIFO, LRU and Optimal page replacement algorithm with following reference string for four-page frames:"
+      },
+      {
+       "type": "text",
+       "md": "1, 2, 3, 4, 5, 3, 4, 1, 6, 7, 8, 7, 8, 9, 7, 8, 9, 5, 4, 5, 4, 2"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose the moving head disk with 200 tracks is currently serving a request for track 143 and has just finished a request for track 125.If the requests are kept in the Order"
+      },
+      {
+       "type": "text",
+       "md": "86, 147, 91, 177, 94, 150, 17, 49, 193, 34, 16, 74."
+      },
+      {
+       "type": "text",
+       "md": "What is total head movement for the FCFS, Shortest Seek Time First, and C-SCAN scheduling?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various file types in LINUX."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss file handling commands with proper syntax and suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the file permissions in LINUX and how can you change the permission for a particular file?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "ab166caa197eea53eda20ff3276916d0867cab1ec25c4ff21d1c550c6c0af99e"
+ }
+}

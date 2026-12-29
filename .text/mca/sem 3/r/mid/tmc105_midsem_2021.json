@@ -1,0 +1,360 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/r/mid/tmc105_midsem_2021.pdf",
+  "sha256": "0adac841968be1247ea40ef11a14ec43b0c0e92984fc973d206f3fdf258c872c",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-105",
+  "subject": "Statistical Data Analytics with R",
+  "course": "M. C. A.",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, 2021-22",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2021,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1 : 30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the term Statistics. Explain Descriptive Statistics and Inferential Statistics with examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Summary Statistics ? Create a histogram for the following test scores :"
+      },
+      {
+       "type": "text",
+       "md": "89, 87, 84, 77, 74, 71, 70, 66, 21, 25."
+      },
+      {
+       "type": "text",
+       "md": "Discuss the steps also to create a histogram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is IQR ? The height of 20 students is given as :"
+      },
+      {
+       "type": "text",
+       "md": "1.7, 2.4, 4.9, 5.1, 5.2, 5.4, 5.5, 5.5, 5.6, 5.6, 5.8, 5.9, 6, 6.1, 6.2, 6.5, 7.1, 14.5, 25.2, 41.2"
+      },
+      {
+       "type": "text",
+       "md": "Find out the outliers from the above data using IQR."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "How can sampling techniques classified ? Explain various sampling techniques with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the following terms with example :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Random Experiment"
+        },
+        {
+         "label": "(ii)",
+         "md": "Sample Space"
+        },
+        {
+         "label": "(iii)",
+         "md": "Event"
+        },
+        {
+         "label": "(iv)",
+         "md": "Theorems of Probability"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A bag contains 8 white and 3 red balls. If two balls are drawn at random, find the probability that :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Both are white."
+        },
+        {
+         "label": "(ii)",
+         "md": "Both are red."
+        },
+        {
+         "label": "(iii)",
+         "md": "One is of each color."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Binomial Distribution. Point out its chief characteristics and uses. Under what conditions does it tend to a Poisson ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "The number of customers appear at the ticket counter of Railway station at a rate ₹ 180 per hour. Find the probability that during a given minute :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "No customer appears"
+        },
+        {
+         "label": "(ii)",
+         "md": "Only two customers appear"
+        },
+        {
+         "label": "(iii)",
+         "md": "At least two customers appear"
+        },
+        {
+         "label": "(iv)",
+         "md": "At most two customers appear"
+        },
+        {
+         "label": "(v)",
+         "md": "Less than three customers appear"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Assume Poisson distribution."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Bayes’ Theorem"
+        },
+        {
+         "label": "(ii)",
+         "md": "Regression"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate coefficient of correlation from the following data :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X",
+        "Y"
+       ],
+       "rows": [
+        [
+         "12",
+         "14"
+        ],
+        [
+         "9",
+         "8"
+        ],
+        [
+         "8",
+         "6"
+        ],
+        [
+         "10",
+         "9"
+        ],
+        [
+         "11",
+         "11"
+        ],
+        [
+         "13",
+         "12"
+        ],
+        [
+         "7",
+         "3"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "70109de09acec7571ef1c22f5ac7bdb1d125fba2c95f52ae372efcbec39785c3"
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/daa/mid/tmc301_midsem_2023_oct.pdf",
+  "sha256": "64f5f19e18b33f2e29d4d08b24678ee1a269eeca0e03aaa8349ed280894b1bc7",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-301",
+  "subject": "Design and analysis of algorithms",
+  "course": null,
+  "semester": null,
+  "title": null,
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Each question has two parts (a and b) . Attempt any one part of each question."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various criteria used for analysing algorithms. List the properties of various asymptotic notations."
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the significance of the pivot element in quick sort algorithm? Write an algorithm for RANDOMIZED quick sort and analyse its time complexity."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by degree of a node in binary tree?"
+      },
+      {
+       "type": "text",
+       "md": "In a binary tree, the number of internal nodes of degree 1 is 5 and the number of internal nodes of degree 2 is 10. Find the number of leaf nodes in the binary tree."
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that the height of a balanced binary search tree is $O(\\log n \\text{ base } 2)$. While inserting the elements 71,61,84,69,67,66,83,63 in an empty binary search tree in the sequence shown, what will be the element in the lowest level?"
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are recurrence relation? Solve the following recurrence using recurrence tree method. $T(n) = 2 T(n/2) + n$"
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following recurrence using master method:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "$T(n) = 3T(n/2) + n^2$"
+        },
+        {
+         "label": "2.",
+         "md": "$T(n) = 4T(n/2) + n^2$"
+        },
+        {
+         "label": "3.",
+         "md": "$T(n) = T(n/2) + 2^n$"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "A",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the limitations of counting sort."
+      },
+      {
+       "type": "text",
+       "md": "Demonstrate the counting sort algorithm steps to sort the following set of elements:"
+      },
+      {
+       "type": "text",
+       "md": "0,2,4,2,5,6,7,5,7,8,9,3,4,1"
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose we do merge sort with a three-way split: divide the array into 3 equal parts, sort each part and do a 3 way merge. Write an algorithm for 3 way merge sort. Analyze its time complexity"
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "A",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the properties of red Black tree? What is the advantage of using a red-black tree over a standard binary search tree?"
+      },
+      {
+       "type": "text",
+       "md": "Create a RB tree for following elements 10, 18, 7, 15, 16, 30, 25, 40, 60"
+      }
+     ]
+    },
+    {
+     "no": "B",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms with examples"
+      },
+      {
+       "type": "text",
+       "md": "1: Stable sorting"
+      },
+      {
+       "type": "text",
+       "md": "2: In-place sorting"
+      },
+      {
+       "type": "text",
+       "md": "3: External sorting"
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Helium did not: p1: Paper Name Design and analysis of algorithms"
+  ],
+  "digest": "8a0ebb5c99da7bc8d83fb463cd36fd181873010705efd98b96b90cd838046c69"
+ }
+}

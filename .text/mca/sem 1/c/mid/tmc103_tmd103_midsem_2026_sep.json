@@ -1,0 +1,505 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/c/mid/tmc103_tmd103_midsem_2026_sep.pdf",
+  "sha256": "8ae1b63fb3a8bc45c169d310e9c6cc0c5c3710300aa5bc383f1474ac4d0e3e51",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC103/TMD 103",
+  "subject": "Programming And Problem Solving",
+  "course": "MCA/MCA AI/DS",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ’s. Attempt any 5. Each question carries 1 mark."
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A programmer divides a large problem into smaller sub problems and solves each subproblem independently. Which computational thinking approach is primarily being used?"
+      },
+      {
+       "type": "text",
+       "md": "I. Abstraction"
+      },
+      {
+       "type": "text",
+       "md": "II. Decomposition"
+      },
+      {
+       "type": "text",
+       "md": "III. Pattern Recognition"
+      },
+      {
+       "type": "text",
+       "md": "IV. Algorithm Optimization"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A university wants to automate the process of identifying students who are eligible for a scholarship. The system must consider attendance, academic performance, family income, and category-specific criteria. A developer first divides the problem into smaller independent components, identifies common patterns among eligibility rules, removes irrelevant personal information, and then develops a generalized procedure.Which sequence of computational thinking approaches is most appropriately represented?"
+      },
+      {
+       "type": "text",
+       "md": "I. Abstraction → Decomposition → Pattern Recognition → Algorithm Design"
+      },
+      {
+       "type": "text",
+       "md": "II. Decomposition → Pattern Recognition → Abstraction → Algorithm Design"
+      },
+      {
+       "type": "text",
+       "md": "III. Pattern Recognition → Abstraction → Decomposition → Algorithm Design"
+      },
+      {
+       "type": "text",
+       "md": "IV. Algorithm Design → Decomposition → Abstraction → Pattern Recognition"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the output?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main(){\n    int a = 10, b = 20, c = 30;\n    printf(\"%d\", a < b & b < c && a + b > c);\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "I. 0"
+      },
+      {
+       "type": "text",
+       "md": "II. 1"
+      },
+      {
+       "type": "text",
+       "md": "III. 20"
+      },
+      {
+       "type": "text",
+       "md": "IV. Compilation Error"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What will be displayed?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main()\n{\n    int x = 17;\n    printf(\"%d\", x / 5 + x % 5);\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "I. 5"
+      },
+      {
+       "type": "text",
+       "md": "II. 6"
+      },
+      {
+       "type": "text",
+       "md": "III. 7"
+      },
+      {
+       "type": "text",
+       "md": "IV. 8"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which statement is correct about the following code?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int a = 5;\n\n    if (a = 10)\n    printf(\"Yes\");\n    else\n    printf(\"No\");"
+      },
+      {
+       "type": "text",
+       "md": "I. Prints No because a is not equal to 10"
+      },
+      {
+       "type": "text",
+       "md": "II. Prints Yes because assignment produces a non-zero value"
+      },
+      {
+       "type": "text",
+       "md": "III. Compilation error"
+      },
+      {
+       "type": "text",
+       "md": "IV. Runtime error"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the value of $x$."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int a = 4, b = 3, c = 2;\nint x = a + b * c > 10;"
+      },
+      {
+       "type": "text",
+       "md": "I. 10"
+      },
+      {
+       "type": "text",
+       "md": "II. 11"
+      },
+      {
+       "type": "text",
+       "md": "III. 1"
+      },
+      {
+       "type": "text",
+       "md": "IV. 0"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "g",
+     "page": 3,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the final value of $x$?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int x = 10;\nx += 5 * 2;\nx /= 5;"
+      },
+      {
+       "type": "text",
+       "md": "I. 3"
+      },
+      {
+       "type": "text",
+       "md": "II. 4"
+      },
+      {
+       "type": "text",
+       "md": "III. 6"
+      },
+      {
+       "type": "text",
+       "md": "IV. 20"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "h",
+     "page": 3,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "While designing an online examination system, a developer ignores details such as the student's screen resolution and keyboard model and focuses only on information relevant to examination processing, such as student ID, questions, answers, and marks.Which computational thinking concept is being demonstrated?"
+      },
+      {
+       "type": "text",
+       "md": "I. Decomposition"
+      },
+      {
+       "type": "text",
+       "md": "II. Pattern Recognition"
+      },
+      {
+       "type": "text",
+       "md": "III. Abstraction"
+      },
+      {
+       "type": "text",
+       "md": "IV. Algorithmic Iteration"
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [],
+   "attempt": 5,
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain computational thinking and its four core approaches (decomposition, pattern recognition, abstraction, and algorithmic thinking). For the problem \"finding the largest of three numbers,\" illustrate how each approach applies."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm and draw a flowchart to check whether a given year is a leap year"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between procedure-oriented programming and object-oriented programming paradigms with respect to data security, code reusability, and real-world modelling. Justify, with reasoning, why C is classified as a procedure-oriented language."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm ,flowchart for finding maximum of 4 numbers ."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "section": "C",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to read two integers and perform the following operations without using any additional variables:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Swap the two numbers using arithmetic operators."
+        },
+        {
+         "label": "-",
+         "md": "Swap them again using the XOR operator."
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between syntax, semantic, logical, and runtime errors in C, giving one code snippet for each error type. ."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the complete life cycle of a C program with the help of diagram."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 4,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm ,flowchart and program to convert temperature from celcius to farahenite"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "ac1c4c3eea8490c59196e2f7dbf4f8068da7fe7883c93c74717bdea9ae479b68"
+ }
+}

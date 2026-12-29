@@ -1,0 +1,644 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/dbms/end/tcs503_endsem_2026_dec_5.pdf",
+  "sha256": "88828d317ee275a78fe5019896791bf2c235ee370e211677434647e47545026b",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-503",
+  "subject": "Database Management Systems",
+  "course": "B. Tech.",
+  "semester": 5,
+  "title": "End Term (Odd Semester) Regular/Back Examination November 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "dec",
+  "day": 5,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A college maintains student records, examination results, and fee details through independent file-based systems. As the volume of data increases, problems such as data redundancy, data inconsistency, data isolation, and difficulties in retrieving information arise. Examine the drawbacks of the traditional file system by considering this situation and explain how a database management system overcomes these limitations. Also, discuss the responsibilities and significance of a database administrator."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define data model. How does the concept of data independence help in modifying the database structure without affecting application programs? Illustrate your explanation with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly compare centralized, distributed, and client-server database architectures. A bank operates branches in multiple cities and requires seamless data sharing and real-time transaction processing. Which database architecture would you recommend and why?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by entity integrity constraint and referential integrity constraint? Consider a relation $R(A,B)$, where $A$ is the primary key and $B$ is a foreign key referencing $A$ in the same relation, with the ON DELETE CASCADE constraint."
+      },
+      {
+       "type": "text",
+       "md": "Consider the following instance of relation $R$:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "A",
+        "B"
+       ],
+       "rows": [
+        [
+         "2",
+         "4"
+        ],
+        [
+         "3",
+         "4"
+        ],
+        [
+         "4",
+         "3"
+        ],
+        [
+         "5",
+         "2"
+        ],
+        [
+         "7",
+         "2"
+        ],
+        [
+         "9",
+         "5"
+        ],
+        [
+         "6",
+         "4"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "If the tuple $(2,4)$ is deleted from relation $R$, which additional tuples must also be deleted to maintain referential integrity? Justify your answer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A hospital database maintains information about Doctors, Patients, and Departments. A doctor may treat multiple patients, while a patient may be treated by multiple doctors. Each doctor belongs to exactly one department, whereas a department may have several doctors. Based on the given requirements:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Determine the cardinality ratios and participation constraints."
+        },
+        {
+         "label": "ii.",
+         "md": "Draw the complete E-R diagram using appropriate symbols."
+        },
+        {
+         "label": "iii.",
+         "md": "Convert the designed E-R model into relational tables with suitable primary and foreign keys."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the various types of attributes in the E-R model with suitable examples. Based on the given E-R diagram, identify the entities, attributes, and relationships, and map the model into relational tables. Also determine the minimum number of tables required for the given model."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        230,
+        89,
+        390,
+        621
+       ],
+       "alt": "entity relationship diagram",
+       "image": "tcs503_endsem_2026_dec_5-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following relational schema for a hospital management system:"
+      },
+      {
+       "type": "text",
+       "md": "Doctor (Doctor_Id, FirstName, LastName, Specialty, YearsOfExperience, PhoneNum)"
+      },
+      {
+       "type": "text",
+       "md": "Patient (Patient_Id, FirstName, LastName, Address, DOB, PrimaryDoctor_Id)"
+      },
+      {
+       "type": "text",
+       "md": "Medicine (TradeName, UnitPrice, GenericFlag) [GenericFlag = 'Y' represents generic medicine.]"
+      },
+      {
+       "type": "text",
+       "md": "Prescription (Prescription_Id, Date, Doctor_Id, Patient_Id)"
+      },
+      {
+       "type": "text",
+       "md": "Prescription_Medicine (Prescription_Id, TradeName, NumOfUnits)"
+      },
+      {
+       "type": "text",
+       "md": "Write relational algebra for the following queries:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Retrieve the trade names of all generic medicines whose unit price is less than Rs.50."
+        },
+        {
+         "label": "(ii)",
+         "md": "Retrieve the first and last names of patients whose primary doctor is named 'John Smith'."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Write SQL queries for the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Retrieve the trade names of medicines prescribed in more than 15 prescriptions, along with the total number of units prescribed."
+        },
+        {
+         "label": "(ii)",
+         "md": "Retrieve the names of medicines whose unit price is greater than the average price of all medicines."
+        },
+        {
+         "label": "(iii)",
+         "md": "Display the first and last names of surgeon who have more than 20 years of professional experience."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a join in relational algebra? Given the relations $A$, $B$, and $C$, determine the result of the following relational algebra expression. Assume that $A\\cup B$ has the same schema as $A$."
+      },
+      {
+       "type": "text",
+       "md": "RA expression: $(A\\cup B)\\bowtie_{A.Id>40\\wedge C.Id<15} C$"
+      },
+      {
+       "type": "text",
+       "md": "Table A"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Id",
+        "Name",
+        "Age"
+       ],
+       "rows": [
+        [
+         "12",
+         "Arun",
+         "60"
+        ],
+        [
+         "15",
+         "Shreya",
+         "24"
+        ],
+        [
+         "99",
+         "Rohit",
+         "11"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Table B"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Id",
+        "Name",
+        "Age"
+       ],
+       "rows": [
+        [
+         "15",
+         "Shreya",
+         "24"
+        ],
+        [
+         "25",
+         "Hari",
+         "40"
+        ],
+        [
+         "98",
+         "Rohit",
+         "20"
+        ],
+        [
+         "99",
+         "Rohit",
+         "11"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Table C"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Id",
+        "Phone",
+        "Area"
+       ],
+       "rows": [
+        [
+         "10",
+         "2200",
+         "02"
+        ],
+        [
+         "99",
+         "2100",
+         "01"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "With proper syntax, explain the different SQL clauses along with their order of execution. Also, identify the SQL commands that are auto-committed, with their appropriate syntax."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short note on the following with examples:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Composite primary key"
+        },
+        {
+         "label": "ii.",
+         "md": "Super key"
+        },
+        {
+         "label": "iii.",
+         "md": "Alternate key"
+        },
+        {
+         "label": "iv.",
+         "md": "Candidate key"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the relational schema $R(A,B,C)$ with the following functional dependencies:"
+      },
+      {
+       "type": "math",
+       "tex": "FD’s=\\{AB\\to C,C\\to A\\}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Show that the relational schema $R$ is in 3NF but not in Boyce-Codd Normal Form. Justify your answer with appropriate explanation."
+        },
+        {
+         "label": "ii)",
+         "md": "Determine all the possible candidate keys of relation $R$ and also find out the total number of super keys."
+        },
+        {
+         "label": "iii)",
+         "md": "Find out the closure set of attribute $A$, $B$, and $C$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the concept of normalization in DBMS with suitable example. Consider a relation $R(A,B,C,D)$ with the following functional dependencies:"
+      },
+      {
+       "type": "math",
+       "tex": "FD’s=\\{A\\to B,B\\to C,C\\to D\\}"
+      },
+      {
+       "type": "text",
+       "md": "The relation is decomposed into three sub relations:"
+      },
+      {
+       "type": "text",
+       "md": "$R1(A,B)$"
+      },
+      {
+       "type": "text",
+       "md": "$R2(B,C)$"
+      },
+      {
+       "type": "text",
+       "md": "$R3(C,D)$"
+      },
+      {
+       "type": "text",
+       "md": "Determine whether the given decomposition is lossless and dependency preserving. Justify your answer with appropriate conditions and examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define schedule in transaction. A transaction transfers ₹1,000 from account A to account B. The system crashes after deducting the amount from account A but before adding it to account B. Identify which ACID property is violated and explain how the DBMS can recover the database to a consistent state. Justify your answer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by serializability? Consider the following schedule $S$ involving two transactions T1 and T2 executing concurrently. Assume the initial values of data items $X$ and $Y$ are 100 and 150, respectively."
+      },
+      {
+       "type": "table",
+       "head": [
+        "S: T1",
+        "S: T2"
+       ],
+       "rows": [
+        [
+         "Read(X)",
+         ""
+        ],
+        [
+         "X=X+5",
+         ""
+        ],
+        [
+         "Write(X)",
+         ""
+        ],
+        [
+         "",
+         "Read(X)"
+        ],
+        [
+         "",
+         "X=X+10"
+        ],
+        [
+         "",
+         "Write(X)"
+        ],
+        [
+         "Read(Y)",
+         ""
+        ],
+        [
+         "Y=Y-5",
+         ""
+        ],
+        [
+         "Write(Y)",
+         ""
+        ],
+        [
+         "",
+         "Read(Y)"
+        ],
+        [
+         "",
+         "Y=Y-3"
+        ],
+        [
+         "",
+         "Write(Y)"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Answer the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Determine whether the given schedule is serializable. Justify your answer."
+        },
+        {
+         "label": "ii.",
+         "md": "If the schedule is serializable, identify all possible equivalent serial execution orders."
+        },
+        {
+         "label": "iii.",
+         "md": "Calculate the final values of $X$ and $Y$ for each equivalent serial schedule."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly explain the role of locking protocols in maintaining database consistency during concurrent transaction execution. Consider the given schedules S1 and S2 and analyze whether they are view equivalent or not."
+      },
+      {
+       "type": "text",
+       "md": "S1: R1(A), W1(A), R2(A), W2(A), R1(B), W1(B), R2(B), W2(B)"
+      },
+      {
+       "type": "text",
+       "md": "S2: R1(A), W1(A), R1(B), W1(B), R2(A), W2(A), R2(B), W2(B)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "10d53c58837686c4ee85afa1965ca8d410725c14365d101606f4324382314506"
+ }
+}

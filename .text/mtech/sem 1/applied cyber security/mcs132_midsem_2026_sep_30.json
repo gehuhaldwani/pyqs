@@ -1,0 +1,538 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mtech/sem 1/applied cyber security/mcs132_midsem_2026_sep_30.pdf",
+  "sha256": "d726f13c8885bf5feafa613df85f5db0b962c5c148e6d55383421af9975a08a9",
+  "pages": 3
+ },
+ "paper": {
+  "code": "MCS-132",
+  "subject": "Applied Cyber Security",
+  "course": "MTech CSE",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": 30,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ’s. Attempt any 5. Each question carries 1 mark."
+    }
+   ],
+   "attempt": 5
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Under the Indian Information Technology (IT) Act, 2000, which section specifically addresses punishment for identity theft?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(A)",
+       "md": "Section 65"
+      },
+      {
+       "label": "(B)",
+       "md": "Section 66C"
+      },
+      {
+       "label": "(C)",
+       "md": "Section 66E"
+      },
+      {
+       "label": "(D)",
+       "md": "Section 67"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "In digital forensics, what is the primary purpose of calculating a cryptographic hash (e.g., SHA-256) of a drive image immediately after acquisition?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(A)",
+       "md": "To encrypt the image to prevent unauthorized viewing"
+      },
+      {
+       "label": "(B)",
+       "md": "To verify data integrity and prove non-tampering during chain of custody"
+      },
+      {
+       "label": "(C)",
+       "md": "To compress the disk image for easier storage"
+      },
+      {
+       "label": "(D)",
+       "md": "To decrypt system passwords stored on the physical disk"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "During a search and seizure operation involving a live computer system with running volatile memory, which order of data collection strictly adheres to RFC 3227 (Order of Volatility)?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(A)",
+       "md": "HDD -> RAM -> Swap Space -> Network Caches"
+      },
+      {
+       "label": "(B)",
+       "md": "RAM -> Routing table/ARP Cache -> Swap Space -> Hard Disk Drive"
+      },
+      {
+       "label": "(C)",
+       "md": "Registers/Cache -> Physical RAM -> Network State -> Swap Space -> Disk Drive"
+      },
+      {
+       "label": "(D)",
+       "md": "Hard Disk Drive -> RAID Volume -> Physical RAM -> CPU Registers"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "What parameter added during password hashing specifically mitigates precomputed Rainbow Table lookup attacks?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(A)",
+       "md": "High entropy RSA Keys"
+      },
+      {
+       "label": "(B)",
+       "md": "Cryptographic Salt"
+      },
+      {
+       "label": "(C)",
+       "md": "Symmetric Initialization Vectors"
+      },
+      {
+       "label": "(D)",
+       "md": "HMAC Digests"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "According to RFC 3227, which of the following digital artifacts possesses the HIGHEST order of volatility during live incident acquisition?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(A)",
+       "md": "Main System Memory (RAM) and Swap Space"
+      },
+      {
+       "label": "(B)",
+       "md": "Network Routing Tables, ARP Cache, and Process Tables"
+      },
+      {
+       "label": "(C)",
+       "md": "CPU Registers and Cache Data"
+      },
+      {
+       "label": "(D)",
+       "md": "Temporary Files and System Event Logs"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "6",
+   "page": 2,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "What phenomenon on modern Solid-State Drives (SSDs) significantly hinders deleted file recovery and raw data carving shortly after file deletion?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(A)",
+       "md": "Wear Leveling algorithms shifting physical blocks"
+      },
+      {
+       "label": "(B)",
+       "md": "Automated background TRIM commands and Garbage Collection zeroing blocks"
+      },
+      {
+       "label": "(C)",
+       "md": "NAND Flash ECC error correction over-writing parity"
+      },
+      {
+       "label": "(D)",
+       "md": "Host Controller Interface encryption key regeneration"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "7",
+   "page": 2,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "When verifying the integrity of a forensic image file (e.g., E01 or RAW), what condition MUST be met to guarantee that the evidence is legally admissible and untampered?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(A)",
+       "md": "Hash(Original Drive) == Hash(Destination Image) calculated before and after acquisition"
+      },
+      {
+       "label": "(B)",
+       "md": "The target system BIOS clock matches UTC time within 5 seconds"
+      },
+      {
+       "label": "(C)",
+       "md": "The write-blocker firmware revision matches the acquisition software version"
+      },
+      {
+       "label": "(D)",
+       "md": "The image file size equals the total advertised capacity of the host computer RAM"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "8",
+   "page": 2,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which data carving technique relies on detecting structural patterns, file headers (magic bytes), and footers without referencing file system metadata?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(A)",
+       "md": "MFT Parsing Carving"
+      },
+      {
+       "label": "(B)",
+       "md": "File Header/Footer Signature-based Carving"
+      },
+      {
+       "label": "(C)",
+       "md": "Index Node Reconstruction"
+      },
+      {
+       "label": "(D)",
+       "md": "Partition Table Re-indexing"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Write the steps required to establish and maintain a Chain of Custody starting from the crime scene to producing in the court of law."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain in detail what is Cyber Forensics Investigation. Write about the Standard Investigation Lifecycle phases involved in cyber forensics investigation."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain in detail about the following"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A.",
+       "md": "Data carving"
+      },
+      {
+       "label": "B.",
+       "md": "Timeline Analysis"
+      }
+     ]
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain how cryptographic public keys, DNS TXT records, and domain signatures interact to validate email authenticity."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "1",
+   "page": 3,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Differentiate between physical memory acquisition and logical process memory dumping"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 3,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Detail the physical structure of an NTFS Master File Table (MFT) record"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain in detail about the following"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A.",
+       "md": "DKIM (DomainKeys Identified Mail)"
+      },
+      {
+       "label": "B.",
+       "md": "SPF (Sender Policy Framework)."
+      }
+     ]
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain the operational steps required to recover data from a formatted ext4 file system partition versus a formatted NTFS partition."
+    }
+   ],
+   "marks": 5
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "9763106d8d4581e99e54b4ed8e637f8a4f0d1f9085f7f775c8abe9de1b41bf7b"
+ }
+}

@@ -1,0 +1,343 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/data structures with c/end/OLD/tcs301_endsem_2019.pdf",
+  "sha256": "d42aa14d5cca1f208a71583f5a5a361cbf6db5e03f02837ff917f7c4d83c644e",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-301",
+  "subject": "Data Structure using 'C' language",
+  "course": "B.Tech (CSE))",
+  "semester": 3,
+  "title": "End Semester Examination 2019",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2019,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assuming that we have a stack made up linked list having a pointer top.Write a C function to print element from bottom to top."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do mean by an AVL tree? Write a advantages of an AVL tree . Draw an AVL tree with following keys: A, V, L, T, R, E."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If in order traversal and preorder traversal of a binary tree are given as"
+      },
+      {
+       "type": "text",
+       "md": "In-order : D, B, E, A, F, C, H, G."
+      },
+      {
+       "type": "text",
+       "md": "Pre-order : A, B, D, E, C, F, G, H."
+      },
+      {
+       "type": "text",
+       "md": "Draw a binary tree from these tree traversals."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply a graph traversal algorithm to find one of the possible paths to reach to all reachable nodes from node A, on following graph."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        620,
+        250,
+        816,
+        646
+       ],
+       "alt": "directed graph with nodes A through H",
+       "image": "tcs301_endsem_2019-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write applications of Huffman's algorithm? Using Huffman's algorithm encode following signal."
+      },
+      {
+       "type": "text",
+       "md": "`aaddcececadaecdecaecadeacdeacdee`"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain hash collision with a example. Explain any two hash collision resolving techniques with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a 'C' function to create a binary search tree also write a function to count total number of leaf nodes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do mean by B and B+ Tree? Draw a B tree of order 4 with following keys"
+      },
+      {
+       "type": "text",
+       "md": "4, 6, 7, 18, 9, 11, 12, 3, 20, 14, 17."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by asymptotic notations? Write an algorithm to find the sum of terms of Fibonacci series then count total steps required by the algorithm also predict the nature of the algorithm in terms of big oh notions."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm to convert an infix expression into postfix expression using stack. Show all step to convert the following infix expression into postfix expression using stack."
+      },
+      {
+       "type": "text",
+       "md": "Expression: $7 + 5 + (3 \\% (5 + 6) / 3) - 6 * 4$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by spanning tree. Find minimum spanning tree of the following graph."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        433,
+        260,
+        570,
+        659
+       ],
+       "alt": "weighted undirected graph with nodes D through K",
+       "image": "tcs301_endsem_2019-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a 'C' function to sort an array using Merge sort technique. Apply Merge sort to arrange the given numbers in ascending order. Show all steps."
+      },
+      {
+       "type": "text",
+       "md": "189, 160, 290, 380, 164, 199, 531,111, 101, 909"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give linked and memory representation of following graph."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        661,
+        286,
+        800,
+        583
+       ],
+       "alt": "directed graph with nodes A through G",
+       "image": "tcs301_endsem_2019-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain index sequential file organization and relative file organization."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write C function to create a circular linked list using double pointers. Then count total no of nodes."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "3336ac56e9f00ffd55d7980f4f4b43419f9d8359ce4007399a00ecc47730007d"
+ }
+}

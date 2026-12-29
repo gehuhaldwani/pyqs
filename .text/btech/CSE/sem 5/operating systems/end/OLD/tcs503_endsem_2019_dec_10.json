@@ -1,0 +1,601 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/operating systems/end/OLD/tcs503_endsem_2019_dec_10.pdf",
+  "sha256": "5e18d39f4418a2b4ea15c62e0ee375a45691433102d6991cd19a8589348c7972",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-503",
+  "subject": "Operating System",
+  "course": "B. TECH. (CSE)",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, 2019",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2019,
+  "month": "dec",
+  "day": 10,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks for each main question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Answer the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the basic goal of operating system ? Give various criteria and state how they help in getting best performance out of operating system.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Discuss the various types of operating systems. List at least two specifications of each type.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "An operating system uses the Shortest Remaining Time First (SRTF) process scheduling algorithm. Consider the arrival times and execution times for the following processes :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Burst Time",
+        "Arrival Time"
+       ],
+       "rows": [
+        [
+         "P1",
+         "20",
+         "0"
+        ],
+        [
+         "P2",
+         "25",
+         "15"
+        ],
+        [
+         "P3",
+         "10",
+         "30"
+        ],
+        [
+         "P4",
+         "15",
+         "45"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Calculate following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Draw a Gantt chart for SRTF.",
+         "marks": 3
+        },
+        {
+         "label": "(ii)",
+         "md": "What is the total waiting time for process P2 ?",
+         "marks": 2
+        },
+        {
+         "label": "(iii)",
+         "md": "Calculate the average turn-around time.",
+         "marks": 3
+        },
+        {
+         "label": "(iv)",
+         "md": "Calculate CPU utilization and throughput.",
+         "marks": 2
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Discuss Kernels and System calls.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "What is Virtual Machine ? Give some advantages of virtual machines. Also draw appropriate diagram in support of your answer.",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Process state",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Context switch",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand from the term “Operating System Structure” ? Elaborate its different approaches along with suitable neat, clean and labelled diagrams."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following set of processes, with the length of CPU given in milliseconds :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Process",
+        "Burst Time",
+        "Priority"
+       ],
+       "rows": [
+        [
+         "P1",
+         "8",
+         "4"
+        ],
+        [
+         "P2",
+         "6",
+         "1"
+        ],
+        [
+         "P3",
+         "1",
+         "2"
+        ],
+        [
+         "P4",
+         "9",
+         "2"
+        ],
+        [
+         "P5",
+         "3",
+         "3"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "The processes are assumed to have arrived in the order P1, P2, P3, P4, P5 all at time 0."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Draw Gantt charts for the Priority (Non-preemptive) and R-R scheduling algorithms.",
+         "marks": 4
+        },
+        {
+         "label": "(ii)",
+         "md": "What is the waiting time of each process and average waiting time for each of these scheduling algorithms ?",
+         "marks": 3
+        },
+        {
+         "label": "(iii)",
+         "md": "What is the average turn-around time of each scheduling algorithms ?",
+         "marks": 3
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Answer the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Differentiate between Cooperative and Independent processes.",
+         "marks": 5
+        },
+        {
+         "label": "(ii)",
+         "md": "Race condition (Explain with the help of an example).",
+         "marks": 5
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Critical Section problem ? State Readers-Writers problem and give a solution. Also show that given solution satisfies all the requirements of a solution for critical section problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following snapshot of a system :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Allocation: A",
+        "Allocation: B",
+        "Allocation: C",
+        "Allocation: D",
+        "Max: A",
+        "Max: B",
+        "Max: C",
+        "Max: D",
+        "Available: A",
+        "Available: B",
+        "Available: C",
+        "Available: D"
+       ],
+       "rows": [
+        [
+         "P1",
+         "1",
+         "2",
+         "2",
+         "1",
+         "3",
+         "3",
+         "2",
+         "2",
+         "3",
+         "1",
+         "1",
+         "2"
+        ],
+        [
+         "P2",
+         "1",
+         "0",
+         "3",
+         "3",
+         "1",
+         "2",
+         "3",
+         "4",
+         "",
+         "",
+         "",
+         ""
+        ],
+        [
+         "P3",
+         "1",
+         "2",
+         "1",
+         "0",
+         "1",
+         "3",
+         "5",
+         "0",
+         "",
+         "",
+         "",
+         ""
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Answer the following questions using Banker’s algorithm :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the content of matrix need ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "Is the system in safe state ? If no, explain the reason. If yes, give the safe sequence."
+        },
+        {
+         "label": "(iii)",
+         "md": "If a process from P1 arrives for (1, 1, 0, 2), can the request be granted immediately."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Logical and Physical Address Space",
+         "marks": 3
+        },
+        {
+         "label": "(ii)",
+         "md": "Swapping",
+         "marks": 3
+        },
+        {
+         "label": "(iii)",
+         "md": "Thrashing",
+         "marks": 2
+        },
+        {
+         "label": "(iv)",
+         "md": "Demand segmentation",
+         "marks": 2
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following page reference string :"
+      },
+      {
+       "type": "text",
+       "md": "7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1"
+      },
+      {
+       "type": "text",
+       "md": "How many page faults will occur, if there are three frames and initially all are empty, using LRU, Optimal and FIFO Page replacement ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given five memory partitions of 100 Kb, 500 Kb, 200 Kb, 300 Kb, 600 Kb (in order), how would the first-fit, best-fit and worst-fit algorithms place processes of 222 Kb, 419 Kb, 110 Kb and 420 Kb (in order) ? Which algorithm makes the most efficient use of memory ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "10×2=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain all types of directory structures using neat and labelled diagrams."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that a disk drive has 5000 cylinders, numbered 0 to 4999. The drive is currently serving a request at cylinder 135 and the previous request was at cylinder 125. The queue of pending requests, in FIFO order is :"
+      },
+      {
+       "type": "text",
+       "md": "86, 1470, 913, 1774, 948, 1509, 1022, 1730, 130"
+      },
+      {
+       "type": "text",
+       "md": "Calculating from initial request, what is the total distance (in cylinders) that the disk arm moves to satisfy all the pending requests for each of the following disk-scheduling algorithms ?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "LOOK"
+        },
+        {
+         "label": "(ii)",
+         "md": "SCAN"
+        },
+        {
+         "label": "(iii)",
+         "md": "FCFS"
+        },
+        {
+         "label": "(iv)",
+         "md": "C-LOOK"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why do we need to Allocation methods ? Explain the various types of allocation methods with proper diagrams. Also state which method is better and why ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "3155c2f3c126f13ed4a5296753a68c8cd1bb8ac4240b8fe9740a3e5f8062bff6"
+ }
+}

@@ -1,0 +1,296 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/artificial intelligence/mid/tcs706_midsem_2022.pdf",
+  "sha256": "41d0eaf4bb6ebea6ea6e4adf95b2ef434873d47f1af2e1fc304048bcec23e897",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-706",
+  "subject": "Artificial Intelligence",
+  "course": "B. TECH. (CSE)",
+  "semester": 7,
+  "title": "MID SEMESTER EXAMINATION, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any *one* of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the prominent research areas of Artificial Intelligence ? Justify your answer with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Strong AI"
+        },
+        {
+         "label": "(ii)",
+         "md": "Turing test"
+        },
+        {
+         "label": "(iii)",
+         "md": "MIN-MAX search procedure"
+        },
+        {
+         "label": "(iv)",
+         "md": "Computer vision"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are intelligent agents ? Write the characteristics of intelligent agents. Also dray the diagram for utility-based agents and explain its working."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the facts involved in designing of rule-based agents. What are the limitations of rule-based expert agents ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given branching factor $b$, maximum search tree depth $m$, and least cost solution depth $d$, write down the (worst-case) time and space complexity using Big-O notation for the (i) Depth-First Search (DFS), (ii) Breadth-First Search (BFS) and (iii) Iterative Deepening Search (IDS)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a full 5-gallon jug and an empty 2-gallon jug, the goal is to fill the 2-gallon jug with exactly one gallon of water. You may use the following state space formulation : State = $(x, y)$, where $x$ is the number of gallons of water in the 5-gallon jug and $y$ is # of gallons in the 2-gallon jug. Initial state = $(5, 0)$, Goal state = $(*, 1)$, where $*$ means any amount. Draw state transition diagram to reach goal state. Discuss which search strategy is appropriate for this problem."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following graph :"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        343,
+        239,
+        587,
+        872
+       ],
+       "alt": "undirected graph with labeled nodes A to H",
+       "image": "tcs706_midsem_2022-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "Starting from state A, execute DFS and BFS. The goal node is G. Show the order in which the nodes are expanded. Assume that the alphabetically smaller node is expanded first to-break ties."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose you have to design a machine to pass the Turing test. What are the capabilities such a machine must have ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the given graph using A* searching method and list out the possible solutions, where S is starting node and G is goal node."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        233,
+        249,
+        611,
+        841
+       ],
+       "alt": "weighted graph with labeled nodes S, A, B, C, D, E, F, G",
+       "image": "tcs706_midsem_2022-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Parsing techniques"
+        },
+        {
+         "label": "(ii)",
+         "md": "Context free"
+        },
+        {
+         "label": "(iii)",
+         "md": "Fillmore’s grammar"
+        },
+        {
+         "label": "(iv)",
+         "md": "Transformational grammar"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "d6b2cf7bcc862a26439f1b159e9922b8728469bd259b4c2487e91fc9e3147229"
+ }
+}

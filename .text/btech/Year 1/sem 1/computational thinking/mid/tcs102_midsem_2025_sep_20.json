@@ -1,0 +1,338 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/computational thinking/mid/tcs102_midsem_2025_sep_20.pdf",
+  "sha256": "76fbb6cc7577b098b0e7be217237f68ddac692631e8bf25ea9a06348ceb3104e",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-102",
+  "subject": "Introduction to Python Programming",
+  "course": "B.Tech",
+  "semester": 1,
+  "title": null,
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": 20,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions.",
+  "Each question carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare and contrast between hardware and software. Discuss system software and application software with the help of an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate the block diagram of a computer system and explain how its key components—Input Unit, Output Unit, Memory Unit, and the Central Processing Unit function."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe different types of operating system. Mention different functions of an operating system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart and develop a python program to input two integers (no_of_years, current_salary) from the user and calculate the new salary based on the following conditions:"
+      },
+      {
+       "type": "text",
+       "md": "if no_of_years >= 10 then increment of 5%"
+      },
+      {
+       "type": "text",
+       "md": "if no_of_years >= 5 then increment of 10%"
+      },
+      {
+       "type": "text",
+       "md": "if no_of_years >= 2 then increment of 20%"
+      },
+      {
+       "type": "text",
+       "md": "if no_of_years < 2 then no increment"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss keywords and identifiers in python with the help of suitable examples. Describe the rules of naming an identifier in python with the help of examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a menu driven program to take a sentence and choice as an input from the user and perform the following operations based on user’s choice:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a.",
+         "md": "Convert the sentence into Title case."
+        },
+        {
+         "label": "b.",
+         "md": "Find the count of word “the” in the sentence."
+        },
+        {
+         "label": "c.",
+         "md": "Display the last 5 characters of the sentence."
+        },
+        {
+         "label": "d.",
+         "md": "Check if the word “python” is present in a sentence or not."
+        },
+        {
+         "label": "e.",
+         "md": "Check if the sentence starts with the word “The” or not."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output of the following Python code and justify your answer. Assume below code snippets are free from syntax errors."
+      },
+      {
+       "type": "text",
+       "md": "i)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "def find_sum(x, y=2):\n    return x+y\nprint( find_sum (3))\nprint( find_sum (4, 3))"
+      },
+      {
+       "type": "text",
+       "md": "ii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "s = “I like Python”\nv = “aeiou”\nfor x in s:\n    if x not in v:\n        print(x)"
+      },
+      {
+       "type": "text",
+       "md": "iii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "for i in range(11):\n    if i%2==0:\n        print(2**i)"
+      },
+      {
+       "type": "text",
+       "md": "iv)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "myfunc= lambda a,b: 2*(a+b)\nprint(myfunc(3,2))"
+      },
+      {
+       "type": "text",
+       "md": "v)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "def func(n):\n    if n==0:\n        return 0\n    return n+func(n-2)\nprint(func(5))"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss positional arguments, keyword arguments, variable length positional arguments and variable length keyword arguments with the help of code snippets."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a menu driven program that will take a number and choice as an input from the user and perform the following operations based on user choice:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a.",
+         "md": "A function to check if number is prime or not."
+        },
+        {
+         "label": "b.",
+         "md": "A function to reverse a number."
+        },
+        {
+         "label": "a.",
+         "md": "A function to check if sum of divisors is greater than the number or not."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Rahul has 100 chocolates that he wants to distribute among students. Develop a python program that will ask the user to input the number of students and calculate how many chocolate each student will get. Since students are mischievous they tend to insert invalid inputs handle the scenarios with the help of try except and finally."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "477f9039133d942e89c659e196b0acdd6bd76cf55e674a64990daa4b69fe8c6a"
+ }
+}

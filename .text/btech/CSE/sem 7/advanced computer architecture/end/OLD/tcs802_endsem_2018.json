@@ -1,0 +1,368 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/advanced computer architecture/end/OLD/tcs802_endsem_2018.pdf",
+  "sha256": "c76bc87cb453ca60e093cc193692661ccaba2abc8603d3991a8c50e77356b473",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-802",
+  "subject": "Advanced Computer Architecture",
+  "course": "B. TECH. (CS)",
+  "semester": 8,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "State Amdahl’s Law. Suppose we have a technique of Speeding-Up performance of Fraction of a program by a factor of 4. Then what fraction of the program is chosen such that it results overall Speed-Up gained is = 2."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Feng’s classification in Computers based on serial vs. parallel processing."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Flynn’s Taxonomy in Computer Architecture Concepts."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define dependency and hazard. What is data hazard in instruction pipelining concept ? Mention all types of data hazards and explain them with appropriate examples. 2, 2, 6"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Considering a 4-stage ($S_1$, $S_2$, $S_3$ and $S_4$) instruction pipelining and there are 4 instructions ($I_1$, $I_2$, $I_3$ and $I_4$) to be executed. Values given in the table indicate delay time (in ns) for individual stages :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "$S_1$",
+        "$S_2$",
+        "$S_3$",
+        "$S_4$"
+       ],
+       "rows": [
+        [
+         "$I_1$",
+         "2",
+         "3",
+         "2",
+         "1"
+        ],
+        [
+         "$I_2$",
+         "3",
+         "2",
+         "3",
+         "2"
+        ],
+        [
+         "$I_3$",
+         "3",
+         "3",
+         "4",
+         "3"
+        ],
+        [
+         "$I_4$",
+         "2",
+         "2",
+         "1",
+         "1"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the total time needed to execute all the instructions using pipelining ?",
+         "marks": 4
+        },
+        {
+         "label": "(ii)",
+         "md": "Calculate speed-up, efficiency and throughput achieved.",
+         "marks": 6
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Structural Dependency and Control Dependency with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Associative and Set Associative memory mapping techniques. “N-way set associative mapping is basically fully Associative mapping.”—Justify the statement (where N = Number of cache lines)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose that a direct-mapped cache has $2^{10}$ cache lines, with $2^4$ bytes of data per cache line. If the cache is used to store blocks for a byte addressable memory of size $2^{30}$ bytes, then how many bytes of space will be required for storing the tags ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a direct mapped cache memory with total 4 lines ($0 - 3$) and main memory with 128 blocks. The following block request is mapped by the CPU (if FIFO policy is used for cache block replacement) :"
+      },
+      {
+       "type": "text",
+       "md": "0, 7, 2, 9, 15, 8, 16, 54"
+      },
+      {
+       "type": "text",
+       "md": "Then which blocks will be present at cache finally after completion of all block requests ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Von-Neumann architecture in computer architecture."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Provide a comparative discussion between Reduced Instruction Set Computers (RISC) and Complex Instruction Set Computers (CISC) with respect to their architecture."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Temporal locality and Spatial locality concept. Explain inclusion property of memories. Discuss the basic concepts of Virtual memory."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the benefit of ILP (Instruction Level Parallelism) ? Mention various techniques for increasing ILP."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the issues in memory consistency in : 5, 5"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Centralized-shared memory architecture"
+        },
+        {
+         "label": "(ii)",
+         "md": "Distributed-shared memory architecture"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write notes on the following : 5, 5"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Array and Vector processors"
+        },
+        {
+         "label": "(ii)",
+         "md": "VLIW (Very Large Instruction Word) processor."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "1ba02bd6a167b67b012ec8832949f9e496f723e90be28d42babe2da5ab83264e"
+ }
+}

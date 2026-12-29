@@ -1,0 +1,456 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/advanced probability for ai/end/tcs344_endsem_2025_dec.pdf",
+  "sha256": "7b4cbe720aee3c3c0107e6ca4bef9b55abff6edbd88f77a3614b3fd30ab21029",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-344",
+  "subject": "Probability and Random Processes",
+  "course": "B.Tech. (CSE)",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 Hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define conditional probability and Baye's theorem. Further, from a city population, the probability of selecting (i) a male or a smoker is 7/10, (ii) a male smoker is 2/5, and (iii) a male if a smoker is already selected is 2/3. Find the probability of selecting:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "a non-smoker,"
+        },
+        {
+         "label": "-",
+         "md": "a male,"
+        },
+        {
+         "label": "-",
+         "md": "a smoker if a male is first selected."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following events with suitable examples:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Equally likely events"
+        },
+        {
+         "label": "(ii)",
+         "md": "Mutually exclusive events"
+        },
+        {
+         "label": "(iii)",
+         "md": "Independent events"
+        },
+        {
+         "label": "(iv)",
+         "md": "Dependent events"
+        },
+        {
+         "label": "(v)",
+         "md": "Exhaustive events."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A room has three electric lamps. From a collection of 10 electric bulbs, of which 6 are good, 3 are selected at random and put in the lamp. Find the probability that the room is lighted."
+        },
+        {
+         "label": "(ii)",
+         "md": "A sample space contains three sample points with associated probabilities given by $2p$, $p^2$ and $4p - 1$. Find the value of $p$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define random variable and its types with suitable examples. Let $X$ be a continuous random variable with probability density function:"
+      },
+      {
+       "type": "math",
+       "tex": "f(x) = \\begin{cases} ax, & 0 \\le x \\le 1 \\\\ a, & 1 \\le x \\le 2 \\\\ -ax + 3a, & 2 \\le x \\le 3 \\\\ 0, & \\text{elsewhere} \\end{cases}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Determine the constant $a$ and (ii) compute $P(X \\le 1.5)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable $X$ has the following probability function:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$X = x$",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ],
+       "rows": [
+        [
+         "$p(x)$",
+         "0",
+         "$k$",
+         "$2k$",
+         "$2k$",
+         "$3k$",
+         "$k^2$",
+         "$2k^2$",
+         "$7k^2 + k$"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find $k$ (ii) Find $P(X < 6)$, $P(X \\ge 6)$ and $P(0 < X < 5)$ (iii) If $P(X \\le a) > 0.5$, find the minimum value of $a$, and (iv) Determine the distribution function of $X$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define binomial distribution and also, prove that mean of binomial distribution is $np$ and variance of binomial distribution is $npq$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define correlation and its types. Also, check that the two variables $x$ and $y$ are correlated or not in the following table:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "65",
+        "66",
+        "67",
+        "67",
+        "68",
+        "69",
+        "70",
+        "72"
+       ],
+       "rows": [
+        [
+         "$y$",
+         "67",
+         "68",
+         "65",
+         "68",
+         "72",
+         "72",
+         "69",
+         "71"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write some applications for regression analysis and obtain regression coefficients from the following data:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$x$",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+       ],
+       "rows": [
+        [
+         "$y$",
+         "3",
+         "7",
+         "10",
+         "12",
+         "14",
+         "17",
+         "20",
+         "24"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Hence, find regression lines."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe exponential distribution with real life application. Also, derive mean and variance of exponential distribution."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain random process with examples and its classification. Also, compare between random variable and random process."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that random process $X(t) = A \\operatorname{Sin}(\\omega t + \\theta)$, where $A$ and $\\omega$ are constants; $\\theta$ is random variable uniformly distributed in interval $(0, 2\\pi)$ is stationary random process."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define wide-sense stationary random process. Also, show that stationary first order-random process has constant a mean and a constant variance."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define autocorrelation function and cross correlation function with properties. Also, show that random process $X(t) = A \\cos(\\omega t + \\emptyset)$, where $A$ and $\\omega$ are constants; $\\emptyset$ is a random variable uniformly distributed in interval $[0, 2\\pi]$ is wide-sense stationary process."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe power density spectrum and its properties. Prove that average power of the random process $X(t) = A_0 \\cos(\\omega_0 t + \\theta)$ is $A_0^2 / 2$, where $A_0$ and $\\omega_0$ are real constants, and $\\theta$ is a random variable uniformly distributed on the interval $(0, \\pi/2)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Linear system with example"
+        },
+        {
+         "label": "(ii)",
+         "md": "Stable linear system"
+        },
+        {
+         "label": "(iii)",
+         "md": "Linear time-invariant system"
+        },
+        {
+         "label": "(iv)",
+         "md": "Autocorrelation function of response"
+        },
+        {
+         "label": "(v)",
+         "md": "Cross-correlation function of input and output."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Also, prove that mean value of system response $Y(t)$ is equal to the mean value of $X(t)$ times the area under network's impulse response."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "13ad1bfa2ffa36ab66c81e83e35bc3038e5193012ff5fa080b81a90911d903ed"
+ }
+}

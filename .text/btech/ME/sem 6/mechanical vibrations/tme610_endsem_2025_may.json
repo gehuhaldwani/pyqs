@@ -1,0 +1,411 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ME/sem 6/mechanical vibrations/tme610_endsem_2025_may.pdf",
+  "sha256": "02b65b19c708657a27952b869a6d475be039f73cd3f4eb24073cef2a85a21140",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TME-610",
+  "subject": "Mechanical Vibrations",
+  "course": "B.Tech Mechanical",
+  "semester": 6,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Add the following two motions analytically and check the solution graphically."
+      },
+      {
+       "type": "math",
+       "tex": "x_1 = 8\\sin(\\omega t+30°)"
+      },
+      {
+       "type": "math",
+       "tex": "x_2 = 10\\cos(\\omega t-60°))"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Express the complex number $3+j4$ in exponential form."
+        },
+        {
+         "label": "ii.",
+         "md": "Express the exponential number $9e^{j0.3}$ in complex form."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Represent the periodic motion shown in figure by Harmonic series"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        469,
+        130,
+        599,
+        474
+       ],
+       "alt": "graph of periodic motion",
+       "image": "tme610_endsem_2025_may-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give Examples of following by a neat sketch"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Longitudinal undamped free vibrations"
+        },
+        {
+         "label": "ii.",
+         "md": "Transverse undamped free vibrations"
+        },
+        {
+         "label": "iii.",
+         "md": "Torsional damped free vibrations"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following terms related to vibrations"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Natural frequency"
+        },
+        {
+         "label": "ii.",
+         "md": "Period"
+        },
+        {
+         "label": "iii.",
+         "md": "Resonance"
+        },
+        {
+         "label": "iv.",
+         "md": "Degree of freedom"
+        },
+        {
+         "label": "v.",
+         "md": "Simple Harmonic Motion"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine the equations of the motions and natural frequency of the Simple pendulum shown in Figure mass $m$, length $l$, spring of stiffness $k$ attached at distance $a$, from hanging point."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        729,
+        156,
+        858,
+        447
+       ],
+       "alt": "spring-attached pendulum diagram",
+       "image": "tme610_endsem_2025_may-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Define Logarithmic decrement with a mathematical expression."
+        },
+        {
+         "label": "ii.",
+         "md": "Describe Eddy current damping with Figure."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A body vibrating with viscous damping makes five complete oscillations per second, and in 50 cycles its amplitude diminishes to 10 percent. Determine the logarithmic decrement and damping ratio. What will be the effect on period of vibration if damping is removed?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A machine has 200 kg mass. It is placed on an isolator and vibration record obtained is shown in the figure. Determine the suspension characteristics of the system i.e. $k$, $c$ and $\\zeta$."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        286,
+        110,
+        391,
+        536
+       ],
+       "alt": "damped vibration graph",
+       "image": "tme610_endsem_2025_may-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following terms."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Force transmissibility (with mathematical expressions)."
+        },
+        {
+         "label": "ii.",
+         "md": "Frahms reed tachometer"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A radio set of 20 kg mass must be isolated from a machine vibrating with an amplitude of 0.05 mm at 500 RPM. The set is mounted on four isolators, each having a spring scale of 31400 N/m and damping factor of 392 N-sec/m. What is the amplitude of vibration of the radio? What is the dynamic load on each isolator due to vibrations?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the expression of magnification factor and phase difference for spring, mass, damper system subjected to harmonic excitation as shown in the figure."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        552,
+        326,
+        685,
+        515
+       ],
+       "alt": "spring mass damper system",
+       "image": "tme610_endsem_2025_may-fig4.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5",
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Two uniform rods AB and CD are pivoted at their upper end as shown in Figure. Their lower ends are at the same level and are connected by a spring. Each rod weighs 5 kg/m and is vertical in equilibrium position with the spring unstrained. The spring has a stiffness of 3 kg/cm. Determine the natural frequencies and amplitude ratio of the system."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        761,
+        159,
+        879,
+        310
+       ],
+       "alt": "two pivoted rods connected by a spring",
+       "image": "tme610_endsem_2025_may-fig5.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the theory of dynamic vibration absorber with neat sketch and suitable expressions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the principle mode of vibrations with a suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "9d0bbd3af4df52d3f463bba6449c143422a28fc18bc5f3f6525b699ba7289484"
+ }
+}

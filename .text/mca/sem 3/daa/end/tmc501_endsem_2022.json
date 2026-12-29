@@ -1,0 +1,331 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/daa/end/tmc501_endsem_2022.pdf",
+  "sha256": "2b27ce7f6f5f9b1beab7d939749b0bf4add406a81bd8b2f3e71499a1e2618f6f",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-501",
+  "subject": "Design and Analysis of Algorithms",
+  "course": "M. C. A.",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, 2021-22",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any *two* sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are **twenty**.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various criteria used for analyzing algorithms. List the properties of various asymptotic notations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an algorithm for merge sort and analyze its time complexity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following recurrence relation using Master’s theorem :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$T(n) = 2T(n/2) + n \\log n$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$T(n) = 3T(n/2) + n^2$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Binomial Heap ? How to merge two binomial heap ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Binary Search Tree ? Discuss the search, insert and delete operation on BST with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm to find the minimum element in a max. heap. Also find the time and space complexity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss dynamic programming with a simple example. Find shortest path tree for the given graph :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        683,
+        140,
+        955,
+        860
+       ],
+       "alt": "directed weighted graph with vertices S, A, B, C, D, t",
+       "image": "tmc501_endsem_2022-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a Minimum Cost Spanning tree ? Explain Kruskal’s minimum cost spanning tree algorithm with a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm to find negative cycle in a weighted graph. Analyze its time complexity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is meant by Divide and Conquer technique ? Write a sorting algorithm which uses divide and conquer technique."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the Dynamic 0/1 Knapsack Problem. Find an optimal solution for the dynamic programming 0/1 knapsack instance for $n = 3$, $m = 6$, profits are $(p_1, p_2, p_3) = (1, 2, 5)$, weights are $(w_2, w_2, w_3) = (2, 3, 4)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an algorithm for DFS and analyze its time complexity. Find the d.f.s. of the given graph :"
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        211,
+        133,
+        477,
+        906
+       ],
+       "alt": "undirected graph with vertices 0 to 6",
+       "image": "tmc501_endsem_2022-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "You are given the sequence $\\{4, 10, 3, 12, 20 \\text{ and } 7\\}$. The 5 matrices have size $4 \\times 10, 10 \\times 3, 3 \\times 12, 12 \\times 20, 20 \\times 7$. Use chain matrix multiplication to find the maximum multiplications required."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the relationship between the class P, NP, NP-complex and NP-hard problems with suitable example of each class."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Rabin-Karp algorithm and analyze its time complexity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "ab73320b7683a16dc3b6b3880516bb4ac6e9b4a80f97634841e5c16bdabc1909"
+ }
+}

@@ -1,0 +1,387 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/engineering mathematics 2/end/tma201_endsem_2023_jun_19.pdf",
+  "sha256": "0d31915381416b8d4f83a49b1881b70bcf70af6fd6c170960bc42715d2527564",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TMA-201",
+  "subject": "Engineering Mathematics–ii",
+  "course": "B. TECH.",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": 19,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the differential equation :"
+      },
+      {
+       "type": "math",
+       "tex": "(2xy^4e^y+2xy^3+y)dx+(x^2y^4e^y-x^2y^2-3x)dy=0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the differential equation :"
+      },
+      {
+       "type": "math",
+       "tex": "x^2\\frac{d^2y}{dx^2}+4x\\frac{dy}{dx}+2y=x+\\sin x."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using Method of Variation of Parameters solve the differential equation :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^2y}{dx^2}-2x\\frac{dy}{dx}+y=xe^x\\log x."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A periodic square-wave function $f(t)$, in terms of unit step function is written as :"
+      },
+      {
+       "type": "math",
+       "tex": "f(t)=k[u_0(t)-2u_a(t)+2u_{2a}(t)-3u_{3a}(t)+\\ldots]."
+      },
+      {
+       "type": "text",
+       "md": "Show that the Laplace Transform of $f(t)$ is given by $L\\{f(t)\\}=\\frac{k}{s}\\tanh\\left(\\frac{as}{2}\\right)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the Integral $\\int_0^\\infty \\frac{e^{-t}-e^{-3t}}{t}dt$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Convolution Theorem, solve the initial value problem :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{d^2y}{dt^2}+2\\frac{dy}{dt}+2y=5\\sin t,"
+      },
+      {
+       "type": "math",
+       "tex": "y(0)=\\left(\\frac{dy}{dt}\\right)_{t=0}=0."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the Fourier series for the function :"
+      },
+      {
+       "type": "math",
+       "tex": "f(x)=\\begin{cases}-\\pi,&-\\pi<x<0,\\\\x,&0<x<\\pi.\\end{cases}"
+      },
+      {
+       "type": "text",
+       "md": "Deduce that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac1{1^2}+\\frac1{3^2}+\\frac1{5^2}+\\frac1{7^2}+\\ldots=\\frac{\\pi^2}{8}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Expand the function $f(x)=x\\sin x$, as a Fourier Series in the interval $-\\pi\\leq x\\leq\\pi$. Hence deduce that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac1{1.3}-\\frac1{3.5}-\\frac1{5.7}-\\frac1{7.9}+\\ldots=\\frac{\\pi-2}{4}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let"
+      },
+      {
+       "type": "math",
+       "tex": "f(x)=\\begin{cases}wx,&0<x<l/2,\\\\w(l-x),&l/2<x<l.\\end{cases}"
+      },
+      {
+       "type": "text",
+       "md": "Show that :"
+      },
+      {
+       "type": "math",
+       "tex": "f(x)=\\frac{4wl}{\\pi^2}\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{(2n+1)^2}\\sin\\frac{(2n+1)\\pi x}{l}."
+      },
+      {
+       "type": "text",
+       "md": "Hence obtain the sum of the series :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac1{1^2}+\\frac1{3^2}+\\frac1{5^2}+\\frac1{7^2}+\\ldots"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "r-s-2t=(2x^2+xy-y^2)\\sin xy-\\cos xy."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show how the wave equation :"
+      },
+      {
+       "type": "math",
+       "tex": "c^2\\frac{\\partial^2y}{\\partial y^2}=\\frac{\\partial^2y}{\\partial t^2}"
+      },
+      {
+       "type": "text",
+       "md": "can be solved by the method of separation of variables. If the initial displacement and velocity of a string stretched between $x=0$ and $x=l$ are given by $y=f(x)$ and $\\frac{\\partial y}{\\partial t}$, determine the constants in the series solution. (CO4)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A bar with insulated sides is initially at temperature 0°C thoroughly. The end $x=0$ is kept at 0°C, and heat is suddenly applied at the end $x=l$ so that $\\frac{\\partial u}{\\partial x}=A$ for $x=l$, where A is constant. Find the temperature function $u(x,t)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve in series the differential equation"
+      },
+      {
+       "type": "math",
+       "tex": "x^2\\frac{d^2y}{dx^2}+5x\\frac{dy}{dx}+x^2y=0."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_{-1}^1 P_m(x)P_n(x)dx=\\begin{cases}0,&\\text{if }m\\ne n,\\\\\\frac{2}{2n+1},&\\text{if }m=n.\\end{cases}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that :"
+      },
+      {
+       "type": "math",
+       "tex": "xJ'_n=-nJ_n+xJ_{n-1}"
+      },
+      {
+       "type": "text",
+       "md": "and"
+      },
+      {
+       "type": "math",
+       "tex": "J_{3/2}(x)=\\sqrt{\\frac{2}{\\pi x}}\\left(\\frac{\\sin x}{x}-\\cos x\\right)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "f4bbcb351098f2b430715ff221a933d1f01e35fee8fe0954952e5e8ae1fd62d6"
+ }
+}

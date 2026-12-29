@@ -1,0 +1,447 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/introduction to ml/end/tbc603_endsem_2024_jun.pdf",
+  "sha256": "099905843fe2782ab367a258cb6fd8a91e38a26da8872459161490cf146f5aa9",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-603",
+  "subject": "Fundamentals of Machine Learning",
+  "course": "BCA",
+  "semester": 6,
+  "title": "End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory.",
+  "Answer any two sub questions among a,b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is machine learning? Explain its various approaches. What are the differences between machine learning and traditional programming?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain properties of matrix multiplication. Find out the inverse of the given matrix:"
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{bmatrix} 1 & -1 & 2 \\\\ 4 & 0 & 6 \\\\ 0 & 1 & -1 \\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute mean, median, mode, range, average deviation, absolute deviation, squared deviation, standard deviation, total sum of squares for the following dataset:"
+      },
+      {
+       "type": "text",
+       "md": "{8, 25, 20, 10, 8, 3} (ii) {18,22,33,11,9,4}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the various mutable and immutable data types in python? Explain in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write any 15 built in functions in python with suitable examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe various operators used in python with their precedence."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following dataset with five data points: (2,4), (3,6), (4,8), (7,3), (8,5). Perform k-means clustering with k=2. Initialize the cluster centroids randomly. Iterate until convergence and assign each data point to its closest centroid. Calculate the final cluster centroids."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Principle component analysis"
+        },
+        {
+         "label": "(ii)",
+         "md": "High correlation filter"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss hierarchical clustering. Find the clusters using single link technique. Use Euclidean distance and draw the dendrogram:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "X",
+        "Y"
+       ],
+       "rows": [
+        [
+         "P1",
+         "0.40",
+         "0.53"
+        ],
+        [
+         "P2",
+         "0.22",
+         "0.38"
+        ],
+        [
+         "P3",
+         "0.35",
+         "0.32"
+        ],
+        [
+         "P4",
+         "0.26",
+         "0.19"
+        ],
+        [
+         "P5",
+         "0.08",
+         "0.41"
+        ],
+        [
+         "P6",
+         "0.45",
+         "0.30"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to load csv file (10 rows and 5 columns), then perform data normalization and print top 5 rows."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write various methods to deal with missing data in our dataset."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Data Visualization? How it is helpful in decision making?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "K-fold cross validation"
+        },
+        {
+         "label": "(ii)",
+         "md": "Decision trees"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following data set of experience and salary of five employees. Compute the y-intersect and slope of the best-fitting line for linear regression:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Experience",
+        "Salary"
+       ],
+       "rows": [
+        [
+         "10",
+         "21"
+        ],
+        [
+         "14",
+         "33"
+        ],
+        [
+         "12",
+         "27"
+        ],
+        [
+         "10",
+         "22"
+        ],
+        [
+         "8",
+         "23"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following training dataset of 10 instances shown in the table, which describes the award performance of the individual students based on the GPA and no. of projects done. The target variable is “Award” which is a discrete valued variable that takes 2 values ‘Yes’ or ‘No’."
+      },
+      {
+       "type": "table",
+       "head": [
+        "S.No.",
+        "GPA",
+        "No. of projects done",
+        "Award"
+       ],
+       "rows": [
+        [
+         "1",
+         "9.5",
+         "5",
+         "Yes"
+        ],
+        [
+         "2",
+         "8.0",
+         "4",
+         "Yes"
+        ],
+        [
+         "3",
+         "7.2",
+         "1",
+         "No"
+        ],
+        [
+         "4",
+         "6.5",
+         "5",
+         "Yes"
+        ],
+        [
+         "5",
+         "9.5",
+         "4",
+         "Yes"
+        ],
+        [
+         "6",
+         "3.2",
+         "1",
+         "No"
+        ],
+        [
+         "7",
+         "6.6",
+         "1",
+         "No"
+        ],
+        [
+         "8",
+         "5.4",
+         "1",
+         "No"
+        ],
+        [
+         "9",
+         "8.9",
+         "3",
+         "Yes"
+        ],
+        [
+         "10",
+         "7.2",
+         "4",
+         "Yes"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Given a test instance (GPA=7.8, No. of projects done=4). Use the training set to classify the test instance. Use k-NN; Choose k=3."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "b20456d6f2514170f2bb9c1bb89d387031c2cb107ea8fad3bd4e58043eae4b98"
+ }
+}

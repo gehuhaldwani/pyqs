@@ -1,0 +1,398 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/design and analysis of algorithms/end/tcs409_endsem_2026_may_22.pdf",
+  "sha256": "b9db3afc602d69dc6eb427125a922370009674484da9bfe35e151eb08fe53454",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-409",
+  "subject": "Design and Analysis of Algorithms",
+  "course": "B. Tech",
+  "semester": null,
+  "title": "End Term (Even) Semester Regular/Back Examination May 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "may",
+  "day": 22,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following recurrence relation"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$T(n) = 4T(n/2) + n^2 \\log n$.   - using master theorem"
+        },
+        {
+         "label": "(ii)",
+         "md": "$T(n) = T(n - 1) + \\log n$   -using substitution method"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "In algorithm design, the Tower of Hanoi problem is a classic example used to illustrate recursion, where a set of disks must be moved from a source peg to a destination peg specific rules."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Derive a recursive algorithm to solve the Tower of Hanoi problem for $n$ disks."
+        },
+        {
+         "label": "(ii)",
+         "md": "Determine the total number of function calls (or moves) required to solve the problem using the recursive approach. Also, analyze the time and space complexity of the recursive solution."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm for Exponential Search. Analyze their time complexities (best, average, and worst cases), and analyze under what conditions Linear, Binary and Exponential search techniques are most efficient."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the pseudocode for Insertion Sort and explain its working for the given array:"
+      },
+      {
+       "type": "text",
+       "md": "$A = \\{6, 4, 2, 2, 8, 3, 5, 1\\}$ also justify insertion sort holds the online, stable and in-place properties."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a Backtracking algorithm for the Subset Sum problem. Given a set $\\{4, 7, 9, 11, 13, 17\\}$ and a target sum = 26, trace the execution of the algorithm and list all possible subsets that satisfy the condition."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the pseudocode for the Quick Sort algorithm and explain its working for the array $A = \\{8, 2, 4, 3, 9, 6, 10$. Also, explain how Randomized Quick Sort modifies the pivot selection process and discusses how it helps in improving performance compared to standard Quick Sort."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the pseudocode for Breadth-First Search (BFS) and analyze its time and space complexity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a pseudocode for topological sort and analyze its time and space complexity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the pseudocode for the Floyd–Warshall algorithm to compute the shortest paths between all pairs of vertices in a given below weighted graph and Compute the shortest distance and path matrix step-by-step."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        259,
+        331,
+        420,
+        623
+       ],
+       "alt": "directed weighted graph with four vertices",
+       "image": "tcs409_endsem_2026_may_22-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm (pseudocode) to compute the Longest Common Subsequence (LCS) of two given strings and analyze its time complexity. Given the strings: X = \"AGGTAB\" and Y = \"GXTXAYB\","
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A communication system currently uses 7-bit fixed-length encoding and is being upgraded to Huffman Coding based on symbol probabilities:"
+      },
+      {
+       "type": "text",
+       "md": "M1: 0.45  M2: 0.02  M3: 0.24  M4: 0.18  M5: 0.11"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Construct the Huffman Tree and determine the codes."
+        },
+        {
+         "label": "(ii)",
+         "md": "Decode the message using the generated codes."
+        },
+        {
+         "label": "(iii)",
+         "md": "Calculate the average number of bits per symbol using Huffman coding."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a set of jobs where each job has a deadline and a profit as shown below:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Job",
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6"
+       ],
+       "rows": [
+        [
+         "Profit",
+         "24",
+         "18",
+         "22",
+         "10",
+         "12",
+         "30"
+        ],
+        [
+         "Deadline",
+         "5",
+         "3",
+         "3",
+         "2",
+         "4",
+         "2"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": ". Determine the optimal sequence of jobs to maximize total profit."
+        },
+        {
+         "label": "(ii)",
+         "md": ". Calculate the maximum profit obtained."
+        },
+        {
+         "label": "(iii)",
+         "md": ". Analyze time complexity of the algorithm."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain any three commonly used hash functions with suitable examples for handling string keys. A hash function is defined as: $H(\\text{key})=(\\text{sum of ASCII values of characters in the key}) \\bmod 9$ and linear probing is used for collision resolution. Insert the following string keys into a hash table indexed from 0 to 6:"
+      },
+      {
+       "type": "text",
+       "md": "\"SUN\", \"MOON\", \"STAR\", \"SKY\", \"CLOUD\", \"RAIN\", \"WIND\""
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Determine the final position of the key \"CLOUD\" in the hash table."
+        },
+        {
+         "label": "(ii)",
+         "md": "Count the total number of collisions that occur during the insertion process and justify your answer."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the complexity classes P, NP, and NP-Complete, and explain the relationships among these classes, including how they are interconnected."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute the prefix function $\\pi$ for the pattern $P = \\text{abacab}$ using KNUTH-MORRIS-PRATT algorithm"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "e2ea59d4eead44d38beb4bbf761a477e0d735ab8df90f78e8dde33f247160444"
+ }
+}

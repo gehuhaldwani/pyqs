@@ -1,0 +1,338 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/mid/tcs308_midsem_2023_oct_10.pdf",
+  "sha256": "1f02231b7ae0ed191b0efcb19712098567c229bced87038d22d0929af0c3c267",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-308",
+  "subject": "Logic Design and Computer Organization",
+  "course": "B. TECH. (CSE)",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Oct., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "oct",
+  "day": 10,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify $F (v, w, x, y, z) = \\Sigma m (0, 2, 4, 6, 9, 13, 21, 23, 25, 29, 31)$ using K-map and implement the final output using NAND gates only."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Simplify the following Boolean function $Y (A, B, C, D) = \\Sigma m (0, 5, 7, 8, 9, 10, 11, 14, 15)$ using Quine-McCluskey minimization technique. Find the prime implicants and essential prime implicants."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Realize the $F (A, B, C D) = \\Sigma m (0, 2, 3, 6, 8, 9, 12, 14)$ using $16 : 1$ MUX and also $8 : 1$ MUX with a as control variable."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a 2-bit magnitude comparator and implement its logic circuit."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write any three differences between multiplexer and demultiplexer. Construct $16 \\times 1$ multiplexer with two $8 \\times 1$ multiplexer and one $2 \\times 1$ multiplexer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of decoder and external logic gates, design the combinational circuit defined by the following three Boolean functions :"
+      },
+      {
+       "type": "math",
+       "tex": "F_1 = (\\bar y + x)z"
+      },
+      {
+       "type": "math",
+       "tex": "F_2 = \\bar y\\bar z + x\\bar y + y\\bar z"
+      },
+      {
+       "type": "math",
+       "tex": "F_3 = (\\bar x + y)z"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A sequential circuit with two D flip-flops, A and B; two input $x$ and $y$; and one output $z$, is specified by the following next-state and output equations :"
+      },
+      {
+       "type": "math",
+       "tex": "A(t' + 1) = x'y + xA"
+      },
+      {
+       "type": "math",
+       "tex": "B(t' + 1) = x'B + xA"
+      },
+      {
+       "type": "math",
+       "tex": "z = B"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Draw the logic diagram for the circuit"
+        },
+        {
+         "label": "(ii)",
+         "md": "Derive the state table."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the problems of JK flip-flop. Do the following flip flop conversions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "D flip-flop to SR flip-flop"
+        },
+        {
+         "label": "(ii)",
+         "md": "T flip-flop to J-K flip-flop"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the design procedure for synchronous sequential circuits design with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Reduce the number of states in the following state table and tabulate, the reduced state table and state diagram :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Present State",
+        "Next State: $x=0$",
+        "Next State: $y=0$",
+        "Output: $x=0$",
+        "Output: $y=0$"
+       ],
+       "rows": [
+        [
+         "$a$",
+         "$a$",
+         "$b$",
+         "0",
+         "0"
+        ],
+        [
+         "$b$",
+         "$c$",
+         "$d$",
+         "0",
+         "0"
+        ],
+        [
+         "$c$",
+         "$a$",
+         "$d$",
+         "0",
+         "0"
+        ],
+        [
+         "$d$",
+         "$e$",
+         "$f$",
+         "0",
+         "1"
+        ],
+        [
+         "$e$",
+         "$a$",
+         "$f$",
+         "0",
+         "1"
+        ],
+        [
+         "$f$",
+         "$g$",
+         "$f$",
+         "0",
+         "1"
+        ],
+        [
+         "$g$",
+         "$a$",
+         "$f$",
+         "0",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "6130005252424d208422b9bad8dfcceb572f7ab132f9c2c1a124cbf77dbde1ba"
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/advanced probability for ai/end/tcs368_endsem_2026_dec_8.pdf",
+  "sha256": "0a1d9e1973e31d9577c6c45e464a8ffc1f90b904bb7e61c250e5747ca538674a",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-368",
+  "subject": "Advanced Probability for AI",
+  "course": "B.Tech (CSE)",
+  "semester": 3,
+  "title": "End Term (Odd Semester) Regular/Back Examination November 2026",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "dec",
+  "day": 8,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State Bayes' theorem. A bag has 30% red and 70% blue balls; 20% of red and 10% of blue balls are marked. If a randomly drawn ball is marked, find the probability that it is red."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define prior, likelihood and posterior. A coin has a Beta(1, 1) prior on $P(\\text{heads})$. After 6 heads in 8 tosses, find the posterior distribution and the posterior mean."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Bayesian decision theory with the terms loss function and Bayes risk. Differentiate between a prior and an adaptive prior with one example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define entropy. Calculate the entropy (in bits) of a fair coin, a biased coin with $P(\\text{heads})=0.9$, and a distribution $P = (1/2, 1/4, 1/4)$. Which has the highest uncertainty and why?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define cross-entropy. For the true distribution $P = (1/2, 1/2)$ and a model $Q = (1/4, 3/4)$, compute the cross-entropy $H(P, Q)$ in bits. Explain why minimising cross-entropy is equivalent to maximising the log-likelihood of the data."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define KL divergence. For $P = (1/2, 1/2)$ and $Q = (1/4, 3/4)$, compute $KL(P \\| Q)$ and $KL(Q \\| P)$ in bits and show that KL divergence is not symmetric. Explain how KL divergence is used to align a model distribution with the data distribution."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a Bayesian network. For the network"
+      },
+      {
+       "type": "text",
+       "md": "Rain $\\to$ WetGrass $\\leftarrow$ Sprinkler,"
+      },
+      {
+       "type": "text",
+       "md": "write the joint probability factorisation and explain its conditional independence assumptions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a Hidden Markov Model with its components (states, observations, transition, emission and initial probabilities). Draw a two-state HMM and write the formula for the probability of an observation sequence."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Viterbi algorithm with its steps. A two-state HMM (Healthy, Fever) has $\\pi = (0.6, 0.4)$, transition matrix $A = [[0.7, 0.3], [0.4, 0.6]]$ and emissions Healthy: (normal 0.5, cold 0.4, dizzy 0.1), Fever: (normal 0.1, cold 0.3, dizzy 0.6). Using Viterbi, find the most likely state sequence and its probability for the observations (normal, cold, dizzy)."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Monte Carlo integration with an example of estimating $\\pi$. Why does accuracy improve as the number of samples increases?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Markov Chain Monte Carlo idea. Describe the steps of the Metropolis-Hastings algorithm and define burn-in."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain variational inference and state why it is used. Define the ELBO and explain the reparameterisation trick in brief."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the architecture of a Variational Autoencoder (encoder, latent space, decoder) and write its loss function in terms of reconstruction and KL terms."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how a GAN works with the roles of the generator and discriminator. Write the minimax objective and explain mode collapse."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the basic idea of diffusion models (forward and reverse processes). Compare VAE, GAN and diffusion models in a table on sample quality, training stability and sampling speed."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "798aeec0d442350383fbefcf67e0311d327ed12448776c9ff5ca3fece481c9e7"
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/java/end/tmc202_endsem_2023_jun.pdf",
+  "sha256": "ae309cf58f0c67c0f7cec01101fd4f9ae019a0cfa5473a4b98d965a1055ceddc",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TMC-202",
+  "subject": "Object Oriented Analysis using Java Programming",
+  "course": "M. C. A.",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain static in context of variable, method and block. Differentiate between static and non-static method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the main application of inheritance and also explain its types. Explain the order of constructor calling in multilevel inheritance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain any five methods of String class and five methods of StringBuffer class. Differentiate between mutability and immutability."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain default exception. Differentiate between checked and unchecked exceptions. How can we handle exceptions ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between throw and throws keywords. Define a class OldAge and YoungAge. Write a java program and ask a user to enter age. If age is less then 18, throw YoungAge exception and if age is greater then 65, throw OldAge Exception."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain thread priorities. Explain the default priority of main and child thread. How we can get and set thread priority."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain thread life cycle. Differentiate Runnable interface and Thread class."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate join() and sleep() method. Write a java program in which child thread will wait till main completes its execution. Demonstrate working of joins() and sleep() methods."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain thread synchronization. Write a java program to implement thread synchronization."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a GUI application using swing components to calculate addition, subtraction and multiplication on button click."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a swing application with label, text area and button, on click button calculate the number of words and character in text area."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume “studentdata” table in mysql data base. Create a GUI application for student registration form using swing components. Form should include name, roll number, gender, submit button."
+      },
+      {
+       "type": "text",
+       "md": "On click submit button data should be store in mysql “studentdata” table using JDBC."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume a table employee in mysql/oracle database having ids of int type, name of varchar type and salary of double type. Create a procedure having two IN parameters, named as updateSalary(IN id int ,IN newsalary double) now define procedure to update salary with specified newsalary in first “IN” parameter of given id iii second “IN” parameter Write a JDBC program to call updateSalary(?,?) procedure using CallableStatement interface."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the commit, savepoint, rollback using JDBC program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain batch update. Assume vehicle table in mysql/oracle database having vehicle no of int type, name of varchar type and price of double type. Write a JDBC program to perform the following operations using batch update :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Insert new record"
+        },
+        {
+         "label": "(ii)",
+         "md": "Delete existing record"
+        },
+        {
+         "label": "(iii)",
+         "md": "Update name of vehicle"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "b460214b4801b3cf74b2101bac275b9b00a5b8956689de391e9aca19ba8a4fed"
+ }
+}

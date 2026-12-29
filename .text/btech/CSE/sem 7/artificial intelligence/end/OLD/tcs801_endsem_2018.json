@@ -1,0 +1,455 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/artificial intelligence/end/OLD/tcs801_endsem_2018.pdf",
+  "sha256": "f7878bafe9a8c3cae314f70b2984bea59e70c3a54dced50cac5056c2a6572825",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TCS-801/TIT-801",
+  "subject": "Artificial Intelligence",
+  "course": "B. TECH. (CS/IT)",
+  "semester": 8,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Intelligence"
+        },
+        {
+         "label": "(ii)",
+         "md": "Artificial Intelligence"
+        },
+        {
+         "label": "(iii)",
+         "md": "Rationality"
+        },
+        {
+         "label": "(iv)",
+         "md": "Autonomy"
+        },
+        {
+         "label": "(v)",
+         "md": "Turing Test"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an agent ? Discuss the properties of task environment. Explain with diagram various kinds of agent program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the following search tree, apply the alpha-beta pruning algorithm to it and show the search tree that would be built by this algorithm. Make sure that you show where the alpha and beta cuts are applied and which parts of the search tree are pruned as a result :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        401,
+        162,
+        762,
+        853
+       ],
+       "alt": "game search tree with leaf values",
+       "image": "tcs801_endsem_2018-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Natural Language Processing (NLP) ? Explain various steps involved in NLP and different components of NLP."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Context Free Grammar (CFG) ? Write CFGs for the following languages :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Strings ending with a 0"
+        },
+        {
+         "label": "(ii)",
+         "md": "Strings containing even number of 1's."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Explain why the grammar below is ambiguous :"
+      },
+      {
+       "type": "math",
+       "tex": "S \\to 0A \\mid 1B"
+      },
+      {
+       "type": "math",
+       "tex": "A \\to 0AA \\mid 1S \\mid 1"
+      },
+      {
+       "type": "math",
+       "tex": "B \\to 1BB \\mid 0S \\mid 0"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Fillmore case grammar"
+        },
+        {
+         "label": "(ii)",
+         "md": "Transition networks"
+        },
+        {
+         "label": "(iii)",
+         "md": "Sentence generation and translation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following sentences :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "John likes all kinds of food."
+        },
+        {
+         "label": "(ii)",
+         "md": "Apples are food."
+        },
+        {
+         "label": "(iii)",
+         "md": "Chicken is food."
+        },
+        {
+         "label": "(iv)",
+         "md": "Anything anyone eats and isn't killed by is food."
+        },
+        {
+         "label": "(v)",
+         "md": "Bill eats peanuts and is still alive."
+        },
+        {
+         "label": "(vi)",
+         "md": "Sue eats everything Bill eats :"
+        },
+        {
+         "label": "(I)",
+         "md": "Translate these sentences into formulas in predicate logic."
+        },
+        {
+         "label": "(II)",
+         "md": "Prove that John likes peanuts using backward chaining."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Horn Clause"
+        },
+        {
+         "label": "(ii)",
+         "md": "Minskey Frames"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are Rule Based Systems ? Explain forward and backward chaining techniques. Also discuss methods used for conflict resolution."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Expert System ? Explain various characteristic features of Expert System. Also discuss applications of Expert Systems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe and compare the different types of problems solved by the expert systems : DENDRAL, MYCIN."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Use of Meta-Knowledge in Expert System Inference"
+        },
+        {
+         "label": "(ii)",
+         "md": "Expertise Transfer"
+        },
+        {
+         "label": "(iii)",
+         "md": "Major Problems faced by current expert systems"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the pattern recognition and pattern classification process with diagram. Also discuss various approaches to the recognition problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a function for the following in LISP :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Define the function average, which will take two numbers as arguments and compute their average."
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a function that computes the factorial of a number."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Machine Perception"
+        },
+        {
+         "label": "(ii)",
+         "md": "Speech Recognition"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "649bd2e4895cc9737100c60ed8d6894dc0200089ba0dd24542f9399480710749"
+ }
+}

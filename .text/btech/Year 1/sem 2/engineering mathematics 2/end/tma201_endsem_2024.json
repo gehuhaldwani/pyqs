@@ -1,0 +1,269 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/engineering mathematics 2/end/tma201_endsem_2024.pdf",
+  "sha256": "d442cb5a0a0b970bc30d0f1f5c87773e0688e258d8779efcfcc3ac9424c612f4",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-201",
+  "subject": "Engineering Mathematics II",
+  "course": "B.Tech",
+  "semester": 2,
+  "title": "End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub part carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $(y^4 + 2y)dx + (xy^3 + 2y^4 - 4x)dy = 0.$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve by method of variation of parameters: $\\frac{d^2y}{dx^2} - y = \\frac{2}{1+e^x}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $\\frac{d^2y}{dx^2} + 2\\frac{dy}{dx} + y = x\\cos x$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Express the following function in terms of unit step function and hence evaluate the Laplace transform $f(t) = \\begin{cases} t-1, & 1 < t < 2 \\\\ 3-t, & 2 < t < 3 \\end{cases}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the inverse Laplace transform of $\\frac{2s^2+5s-4}{s^3+s^2-2s}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the differential equation using Laplace transform method $\\frac{d^2x}{dt^2} + 9x = \\cos 2t$, $x(0) = 1$, $x\\left(\\frac{\\pi}{2}\\right) = -1$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the partial differential equation by eliminating arbitrary constants $2z = \\frac{x^2}{a^2} + \\frac{y^2}{b^2}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "By using the Lagrange’s method of multipliers find the general solution of $x(z^2 - y^2)\\frac{\\partial z}{\\partial x} + y(x^2 - z^2)\\frac{\\partial z}{\\partial y} = z(y^2 - x^2)$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "By using Charpit’s method solve the partial differential equation: $px + qy = pq$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following equation by the method of separation of variables $\\frac{\\partial^2 u}{\\partial x \\partial t} = e^{-t}\\cos x$ given that $u = 0$ when $t = 0$ and $\\frac{\\partial u}{\\partial t} = 0$ when $x = 0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If a string of length $l$ is initially at rest in equilibrium position and each of it’s points is given the velocity $\\left(\\frac{\\partial y}{\\partial x}\\right)_{t=0} = b\\sin^3\\frac{\\pi x}{l}$ find the displacement $y(x,t)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the temperature in a bar of length $2$ whose ends kept at zero and lateral surface insulated if initial temperature is $\\sin\\frac{\\pi x}{2} + 3\\sin\\frac{5\\pi x}{2}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Expand the function $f(x) = x\\sin x$, as a Fourier series in the interval $-\\pi \\le x \\le \\pi$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Fourier sine and cosine transforms of $f(x) = e^{-ax}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the Fourier series expansion of $f(x) = \\begin{cases} x, & 0 < x < \\pi \\\\ -x, & -\\pi < x < 0 \\end{cases}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "59e64729f146dcff16a9fbb24b510c4920637a31eb2d50f40245a1f7e43679b1"
+ }
+}

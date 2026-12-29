@@ -1,0 +1,390 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electronics engineering/end/tec201_endsem_2023_jun_28.pdf",
+  "sha256": "5d805bac7f0a91ef02084f118b1dc4e529c94cb1e376e7fe7a1ae0f44b9f235d",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TEC-201",
+  "subject": "Basic Electronics Engineering",
+  "course": "B. TECH.",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, June, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jun",
+  "day": 28,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Realize OR, NOT, AND gates using NOR gates only."
+        },
+        {
+         "label": "(ii)",
+         "md": "Realize EX-OR and EX-NOR gates using NAND gates only."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove the following using laws of Boolean Algebra :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$AB+A'C+BC=AB+A'C$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(A'B'+AB)'=A'B+AB'$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$AC+ABC'=AC+AB$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Perform $(22)_{10}-(14)_{10}$ in binary using 1’s complement."
+        },
+        {
+         "label": "(ii)",
+         "md": "Perform $(15)_{10}\\times(7)_{10}$ in binary."
+        },
+        {
+         "label": "(iii)",
+         "md": "Simplify the following Boolean function using the K- map :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "f(A,B,C,D)=\\sum m(0,2,3,8,9,10,11,12,13,14,15)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Distinguish between insulators, semiconductors, and conductors on the basis of energy band theory."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "How is a semiconductor electrically neutral ? Define the intrinsic carrier concentration of a semiconductor."
+        },
+        {
+         "label": "(ii)",
+         "md": "Discuss the breakdown mechanism of a PN junction diode."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A donor impurity concentration of $8\\times10^{14}/m^3$ is added to a pure silicon semiconductor material. The intrinsic carrier concentration is $10^{10}/m^3$. Determine the concentration of majority and minority carriers. (CO2)"
+        },
+        {
+         "label": "(ii)",
+         "md": "Determine the value of forward voltage across a p-n junction diode if a 3 mA of forward current is flowing through it at room temperature. Assume, the value of reverse saturation current is 1.5 μA and the ideality factor of diode is 1. (CO2)"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the working of a Bridge rectifier. Determine the value of ripple factor and maximum rectification efficiency for it."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a half wave rectifier with ac supply voltage $v(t)=50\\sin(314t)$. The step down transformer has a turn ratio of 5 : 1. Assuming the forward resistance of diode to be 20 ohms and load resistance of 5 kilo ohms, determine the dc voltage and dc power developed at the load. Also find out the rectification efficiency of this rectifier."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a neat circuit diagram of Zener diode based voltage regulator circuit. Discuss its working."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the circuits for CB, CE, and CC configurations of BJT. Also draw the input and output characteristics of CE configuration."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by leakage currents $I_{CBO}$ and $I_{CEO}$ of BJT. Derive a mathematical relation between them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "For the following circuit, determine the collector current $I_C$ and collector to emitter voltage $V_{CE}$. Given, $R_1=100\\mathrm{k}\\Omega$, $R_2=5\\mathrm{k}\\Omega$, $R_C=2\\mathrm{k}\\Omega$, $R_E=100\\Omega$, $V_{BE}=0.3V$, $\\beta=50$ and $V_{CC}=20V$."
+      },
+      {
+       "type": "figure",
+       "page": 4,
+       "box": [
+        629,
+        341,
+        955,
+        700
+       ],
+       "alt": "transistor bias circuit",
+       "image": "tec201_endsem_2023_jun_28-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 5,
+   "parts": [
+    {
+     "no": "a",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the pin diagram of 741 IC of Op-amp; Write the characteristics of an ideal OP-AMP."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the following OP-AMP based circuits and derive the expressions of output for both :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Non-inverting amplifier"
+        },
+        {
+         "label": "(ii)",
+         "md": "Differentiator"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine output voltage $V_O$ in following circuit :"
+      },
+      {
+       "type": "text",
+       "md": "Given $V_1=8V$ and $V_2=15V$"
+      },
+      {
+       "type": "figure",
+       "page": 5,
+       "box": [
+        491,
+        278,
+        830,
+        851
+       ],
+       "alt": "operational amplifier circuit",
+       "image": "tec201_endsem_2023_jun_28-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "7b49db61406372a5a488f7b022443e0e51e55dd25129632abb44758d3d308a3b"
+ }
+}

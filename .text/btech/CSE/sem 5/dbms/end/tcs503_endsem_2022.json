@@ -1,0 +1,344 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 5/dbms/end/tcs503_endsem_2022.pdf",
+  "sha256": "6c53157423b03e3fcff620b06d9a267cc2f346fc7f63c8cf4353178be735db8b",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-503",
+  "subject": "Database Management Systems",
+  "course": "B. TECH. (CSE/IT)",
+  "semester": 5,
+  "title": "END SEMESTER EXAMINATION, 2021-22",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by the term Data Independence ? How many types of data independence are there ? Explain the concept by taking a practical example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How many types of database users are there ? Explain the difference between Database Manager and Database Administrator."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Codd’s rule."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct an E-R diagram for a car insurance company whose customers have one or more car each. Each car has associated with it zero or any number of recorded accidents. Each insurance policy covers one or more car and has one or more premium payments associated with it. Each payment is for a particular period of time and has an associated due date and the date when the payment was received. Make assumption if necessary."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by constraint ? Explain all the types of constraints with a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Structural Constraint"
+        },
+        {
+         "label": "(ii)",
+         "md": "Types of Attribute"
+        },
+        {
+         "label": "(iii)",
+         "md": "Cardinality of relationship"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the characteristics and basic structure of SQL ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the need of join. Explain all the types of join through example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain all the aggregate functions available in SQL."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What problems are caused by data redundancies ? Can data redundancies be completely eliminated and when database approach is used ? Why or why not ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the need of normalization ? How many types of normalization are there ? Explain with their properties. Prove that the following relation is in 2NF but not in 3NF considering the given dependencies :"
+      },
+      {
+       "type": "text",
+       "md": "$R1 (A, B, C, D, E, F)$ and $F = ( A \\to B, A \\to C, C \\to D, D \\to E, D \\to F)$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by relational algebra ? What are the operations of relational algebra ? Consider a relational Train (Train_no, Tname, Destination, Source, Journey_Hrs)."
+      },
+      {
+       "type": "text",
+       "md": "Write the relational algebra statements to answer the following queries :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "To find the number and names of all the trains."
+        },
+        {
+         "label": "(ii)",
+         "md": "To find the details of the trains that start from Hyderabad."
+        },
+        {
+         "label": "(iii)",
+         "md": "To find all destinations, source and journey hours of train number ‘23344’."
+        },
+        {
+         "label": "(iv)",
+         "md": "To find all the train numbers whose source is “New Delhi” and destination is “Chennai”."
+        },
+        {
+         "label": "(v)",
+         "md": "To display all the details of trains whose journey hours are more than 48."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between serializable and conflicting schedule with a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the transaction and transaction states. Explain ACID property through a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by transaction and database failure ? Explain all the types of failure."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "2ddf2c29048ef1e06783e676a70c45608210eb42b454c3c451bf7d674c570917"
+ }
+}

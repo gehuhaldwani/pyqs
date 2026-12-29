@@ -1,0 +1,340 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mtech/sem 3/quantum computing/mcs373_endsem_2025_dec.pdf",
+  "sha256": "7c1ad83ce19ec35f92bd5bec7dca697cda3537e5df40dbf7654bf8ad13a16b66",
+  "pages": 2
+ },
+ "paper": {
+  "code": "MCS-373",
+  "subject": "Quantum Computing",
+  "course": "M.Tech",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the computational complexity limits of classical systems with examples of problems that are intractable for classical computers?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate the Bloch sphere representation of a qubit and explain how rotations on the sphere correspond to quantum gates?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the single-qubit state:"
+      },
+      {
+       "type": "math",
+       "tex": "|\\psi\\rangle=\\cos \\pi/8|0\\rangle+e^{i\\pi/4}\\sin\\pi/8|1\\rangle."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Write $|\\psi\\rangle$ in Dirac column-vector form and find the probabilities of obtaining outcomes 0 and 1 when measuring in the computational (Z) basis?"
+        },
+        {
+         "label": "2.",
+         "md": "Give the Bloch-sphere polar and azimuthal angles $(\\theta,\\phi)$ for $|\\psi\\rangle$?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a unitary operator. Prove that all valid quantum gates correspond to unitary transformations and explain the physical significance of unitarily in quantum computation?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a 4-qubit quantum circuit that implements a conditional SWAP (Fredkin) gate using only:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "CNOT"
+        },
+        {
+         "label": "-",
+         "md": "Hadamard"
+        },
+        {
+         "label": "-",
+         "md": "Phase gates"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Show your decomposition and justify minimality of your design"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a quantum circuit consisting of a Hadamard gate on the first qubit followed by a CNOT gate with the first qubit as the control. Draw the circuit, write the overall unitary matrix, and show how it generates the Bell state $|\\Phi+\\rangle$ ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how classical computation can be performed on quantum computers. Discuss the reversible gate requirement and how classical logic gates (AND, OR, XOR) can be mapped to quantum gates?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Deutsch problem and derive Deutsch’s algorithm using quantum circuits. Show how quantum parallelism helps determine the nature of the function (constant/balanced) with a single query?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe Grover’s quantum search algorithm. Derive the amplitude amplification formula and prove why the algorithm requires $O(\\sqrt{N})$ iterations to find a target item in an unstructured database?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define entropy in the context of information theory. Explain how entropy quantifies uncertainty and information content with suitable examples. Derive the formula for Shannon entropy. Discuss its significance in communication systems?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss different types of quantum noise (bit-flip, phase-flip, depolarizing, amplitude damping). Explain how quantum operations (Kraus operators) are used to model noisy quantum systems?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a classical 2-state Markov chain with transition matrix:"
+      },
+      {
+       "type": "math",
+       "tex": "P=\\begin{pmatrix}0.9&0.1\\\\0.4&0.6\\end{pmatrix},"
+      },
+      {
+       "type": "text",
+       "md": "Here rows = current state 0 then 1, columns = next state 0 then 1. Compute the stationary distribution $\\pi$ ($\\pi=\\pi P,\\sum\\pi i=1$) ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the structure of the Qiskit software framework. Explain its components — Terra, Aer, Ignis, and Aqua — and their role in quantum circuit design, simulation, and algorithm development?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the implementation of basic quantum gates (X, H, Z, CNOT) in Qiskit. Write Qiskit code fragments to demonstrate the application of single-qubit and multi-qubit gates, and explain how unitary operations are represented internally?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define various visualization tools in Qiskit such as:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(1)",
+         "md": "circuit.draw()"
+        },
+        {
+         "label": "(2)",
+         "md": "plot_bloch_multivector"
+        },
+        {
+         "label": "(3)",
+         "md": "plot_histogram"
+        },
+        {
+         "label": "(4)",
+         "md": "plot_state_city"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Explain how each tool helps interpret quantum states."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "79d650449777cf4f496ae073ba83cd4534e671817ac8956642d60503f132cae9"
+ }
+}

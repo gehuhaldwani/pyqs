@@ -1,0 +1,345 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/introduction to ml/mid/tbc603_midsem_2025_mar_26.pdf",
+  "sha256": "0d0208523852d99661f1e771f787a021d72e6af6684c07753bed26244b1d34ee",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-603",
+  "subject": "Fundamentals of Machine Learning",
+  "course": "BCA",
+  "semester": 6,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": 26,
+  "set": null,
+  "time": "1.5-hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define and explain the following concepts with appropriate examples:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Mean, Median, and Mode."
+        },
+        {
+         "label": "ii.",
+         "md": "Outliers and how to detect them in a dataset."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2",
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following Python data types with examples:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Integer"
+        },
+        {
+         "label": "ii.",
+         "md": "Float"
+        },
+        {
+         "label": "iii.",
+         "md": "String"
+        },
+        {
+         "label": "iv.",
+         "md": "List"
+        },
+        {
+         "label": "v.",
+         "md": "Dictionary"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Also, explain how variables are assigned in Python."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given the following two matrices, compute the following:"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{pmatrix} 3 & 2 \\\\ 1 & 4 \\end{pmatrix}, \\quad B = \\begin{pmatrix} 2 & 1 \\\\ 3 & 5 \\end{pmatrix}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Compute the matrix multiplication $A \\times B$."
+        },
+        {
+         "label": "-",
+         "md": "Find the inverse of matrix AAA, if it exists."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is operator precedence in Python? How does it affect the evaluation of expressions? Provide an example. Explain the different types of operators in Python with examples:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Arithmetic Operators"
+        },
+        {
+         "label": "ii.",
+         "md": "Relational Operators"
+        },
+        {
+         "label": "iii.",
+         "md": "Logical Operators"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Machine Learning? Discuss its significance and briefly explain the three main approaches of Machine Learning:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Supervised Learning"
+        },
+        {
+         "label": "ii.",
+         "md": "Unsupervised Learning"
+        },
+        {
+         "label": "iii.",
+         "md": "Reinforcement Learning."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a function in Python. Write a Python function to calculate the factorial of a number using recursion. Explain what a module is in Python. How do you import and use a module in a Python script? Provide an example using the math module."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The ages (in years) of five students are as follows: 16, 17, 17, 18, 19."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Find the Mean, Median, and Mode of the dataset."
+        },
+        {
+         "label": "ii.",
+         "md": "Identify if there are any outliers in this data."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1",
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the process of file handling in Python. Write a Python program that creates a file named 'example.txt', writes some text into it, and then reads the content of the file."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate challenges faced with computer vision and natural language processing. How do these subfields of ML contribute to developing intelligent systems?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A dataset contains the following values for the hours studied and the corresponding scores in an exam:"
+      },
+      {
+       "type": "text",
+       "md": "Hours:1,2,3,4,5,6 Scores: 50, 55, 60, 65, 70, 75"
+      },
+      {
+       "type": "text",
+       "md": "Using linear regression, calculate the coefficients (slope and intercept) of the regression line that predicts the score based on the number of hours studied."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "cfeee26f77380971979f1d114318cfbfcbb47ce8727c5637b9a4fe69a6d9cff2"
+ }
+}

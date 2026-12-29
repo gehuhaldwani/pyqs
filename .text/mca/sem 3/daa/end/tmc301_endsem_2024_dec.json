@@ -1,0 +1,386 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/daa/end/tmc301_endsem_2024_dec.pdf",
+  "sha256": "4620825d996fb5736a120bd6abc884573dddb9e428287c5ee145d7a2720d56df",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-301",
+  "subject": "Design and Analysis of Algorithm",
+  "course": "MCA",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3-hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the tree of recursive calls made by tower of Hanoi for n=3, where n is number of disks. Also find its time and space complexity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the general plan for analyzing the efficiency of a recursive algorithm. Suggest a recursive algorithm to find factorial of number. Derive its efficiency."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State and explain Master Theorem for both dividing and difference algorithm. For $T(n)=7T(n/2)+18n^2$ Solve the recurrence relation and find the time complexity using Master Theorem."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Outline an algorithm with an example to find maximum and minimum of n elements and obtain its time complexity using divide and conquer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design merge sort algorithm. Write a descriptive note on its best case, average case, and worst-case time efficiency."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the concept of Divide and Conquer. Write the recursive algorithm to perform binary search on list of elements and also obtain its time complexity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider five items along with their respective weights and values"
+      },
+      {
+       "type": "text",
+       "md": "$I = < i1, i2, i3, i4, i5 >$"
+      },
+      {
+       "type": "text",
+       "md": "$w = < 5, 10, 20, 30, 40 >$"
+      },
+      {
+       "type": "text",
+       "md": "$v = < 30, 20, 100, 90, 160 >$"
+      },
+      {
+       "type": "text",
+       "md": "The capacity of the knapsack $W = 60$. Find the solution for the fractional knapsack problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the problem statement for job sequencing with deadline? Let n=5, profits (10, 3, 33, 11, 40) and deadlines (3, 1, 1, 2, 2). Find the optimal sequence of execution of job solution using greedy algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design Dijkstra's algorithm and apply the same to find single source shortest path for the given graph by considering 'S' as the source vertex."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        712,
+        314,
+        920,
+        681
+       ],
+       "alt": "weighted directed graph with six vertices",
+       "image": "tmc301_endsem_2024_dec-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Floyd's Warshall algorithm to find all pair shortest path for the graph given below."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        145,
+        397,
+        266,
+        600
+       ],
+       "alt": "weighted directed graph with four vertices",
+       "image": "tmc301_endsem_2024_dec-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct an optimal binary search tree for the following four–key set:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Key",
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "rows": [
+        [
+         "Probability",
+         "0.1",
+         "0.2",
+         "0.4",
+         "0.3"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss multistage graph with their characteristics and apply the same to find shortest path for the given graph by considering 'A' as the source vertex and 'L' as the destination vertex."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        357,
+        161,
+        615,
+        844
+       ],
+       "alt": "weighted directed multistage graph",
+       "image": "tmc301_endsem_2024_dec-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate N Queen's Problem using backtracking to solve 4 Queen's problem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the central principle of backtracking? Apply backtracking to solve the below instance of sum of subset problem $S = \\{5, 10, 12, 13, 15, 18\\}$ and $d = 30$. Construct a state space tree."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the Travelling Salesman Problem for the following graph using branch and bound concept. Graph and adjacency matrix is given below:"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        716,
+        134,
+        955,
+        423
+       ],
+       "alt": "undirected graph with five vertices",
+       "image": "tmc301_endsem_2024_dec-fig4.webp"
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{bmatrix} \\infty & 20 & 30 & 10 & 11 \\\\ 15 & \\infty & 30 & 10 & 11 \\\\ 3 & 5 & \\infty & 2 & 4 \\\\ 19 & 6 & 18 & \\infty & 3 \\\\ 16 & 4 & 7 & 16 & \\infty \\end{bmatrix}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "dee31f4d316728fc30ecc5db11bdd5dfcd79fce7a3423dbd1ce211249e9e0753"
+ }
+}

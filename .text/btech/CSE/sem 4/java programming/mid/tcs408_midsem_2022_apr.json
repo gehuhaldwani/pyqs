@@ -1,0 +1,268 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/java programming/mid/tcs408_midsem_2022_apr.pdf",
+  "sha256": "36af907ca9ed27e1a179123c0a6e2d2267d2982a21762b5b20d83cbe18a224a7",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-408",
+  "subject": "Java Programming",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, April/May, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of JVM, JDK and JRE. Also explain how Java is as platform independent language."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a list of marks ranging from 0 to 150, write a program to compute and print the number of students who have obtained marks :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "in the range 101 to 150"
+        },
+        {
+         "label": "(ii)",
+         "md": "in the range 81 to 100"
+        },
+        {
+         "label": "(iii)",
+         "md": "in the range 51 to 80"
+        },
+        {
+         "label": "(iv)",
+         "md": "in the range 31 to 50 and"
+        },
+        {
+         "label": "(v)",
+         "md": "in the range 0 to 30"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "The program should use a minimum number of if statements."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program which will read a string and rewrite it in alphabetical order. For example the word COLLEGE should be rewritten as CEEGLLO."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write about the differences between String and StringBuffer classes in Java. Explain with suitable code, how append in StringBuffer class outperform simple concatenation in string. Also explain how StringBuffer is more efficient than String in terms of memory."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2",
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write about the differences between Method Overloading and Overriding in Java. Also, explain how overloaded methods for calculating areas of various shapes are different in one child class from overridden methods in Inheritance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2",
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given are two one-dimensional arrays A and B which are sorted in ascending order. Write a program to merge them into single sorted array C that contains every item from arrays A and B, in ascending order. Also, write about the applications of wrapper classes."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss inheritance in Java along with its types. Also discuss, why multiple inheritance is not supported in Java."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss packages in Java. Write a program to create a package (P11) having class (C11). Reuse this class (C11) to some another class (C22) that is place in same package."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose there is a MyBank class having method getInterestRate() that returns the interest rate of the bank. Create various child classes of MyBank class like SbiBank, HdfcBank and PnbBank. Override method getInterestRate() in every child class that returns corresponding bank's interest value that they are offering. Also display this value."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss different ways of abstraction in Java. Also discuss final class, final method and final variable with the help of Java programs."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "1243d804b593d1734e42409f463aba0d2f5d72aca8c849a5853b752d636aa67b"
+ }
+}

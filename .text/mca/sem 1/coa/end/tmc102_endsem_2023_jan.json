@@ -1,0 +1,371 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/coa/end/tmc102_endsem_2023_jan.pdf",
+  "sha256": "95357ef1ea8505fe2353523ebdfff59c8fb40f0912af44f0959ffbca9d482e4c",
+  "pages": 5
+ },
+ "paper": {
+  "code": "TMC-102",
+  "subject": "Computer Organization and Architecture",
+  "course": "M. C. A.",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Recall the 4 types of number systems. Define base of each of them. Explain any three logic gates with the truth table. Underline the properties of computer memory hierarchy."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "List and explain any five addressing modes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State the importance of Handshaking in data transfer between sender and receiver. Underline the working of following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Source initiated handshaking"
+        },
+        {
+         "label": "(ii)",
+         "md": "Destination initiated handshaking"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare combination and sequential circuits. Describe properties of both. Describe race around condition. Describe working of RS Flip-Flop with a neat diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Identify the importance of Direct Memory Access (DMA). Discuss the structure of DMA. Implement following Boolean expression using decoder :"
+      },
+      {
+       "type": "math",
+       "tex": "F(A,B,C)=AB'C'+A'BC'+A'B'C+ABC"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Identify the importance of full adder. Explain in with diagram and truth table. Implement full adder with the help of $3 \\times 8$ line decoder."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between multiplexer and de-multiplexer. Explain $8 \\times 1$ multiplexer and $1 \\times 4$ de-multiplexer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Demonstrate the working of following types of address mapping in relation to cache memory :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Associative mapping"
+        },
+        {
+         "label": "(ii)",
+         "md": "Direct mapping"
+        },
+        {
+         "label": "(iii)",
+         "md": "Set associative mapping"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Interpret the meaning of error detection and correction codes. Demonstrate the working of parity method of error detection and correction. Assume, a receiver receives 10110111 information from a sender using even parity method. Check whether there is any error in the received message or not."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyse the importance of memory interleaving with a neat diagram. Discuss cache coherence. Analyse the structure hard disk."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between shared memory architecture and distributed architecture of parallel processor. Analyze various types of pipeline hazards."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze the importance of RAID with respect to single disk. Categorize different levels of RAID. Explain advantages of each level."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct following Boolean expressions using logic gates :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A'B'C'+A'B'C+A'BC+A(B+C)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(w+x'+y'+z)(w'+x'+y+z)(w+x+y+z)+wxyz$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the Flynns taxonomy of parallel machine models. An instruction is stored at location 300 with its address field at location 301. The address field has the value 400. A processor register R1 contains the number 200. Evaluate the effective address if the addressing mode of the instruction is (a) direct; (b) immediate; (c) relative; (d) register indirect."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$(1101)_2=(?)_8$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$(345.2)_8=(?)_{16}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$(24.4)_{10}=(?)_5$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$(ABC)_{16}=(?)_2$"
+        },
+        {
+         "label": "(v)",
+         "md": "$(1001)_{10}=(?)_8$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "f7e722e9513876ca055fea7934209b0e69cd0ba4e3155ae614cd371a473a897c"
+ }
+}

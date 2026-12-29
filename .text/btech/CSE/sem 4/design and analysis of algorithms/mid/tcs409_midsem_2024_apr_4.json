@@ -1,0 +1,257 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/design and analysis of algorithms/mid/tcs409_midsem_2024_apr_4.pdf",
+  "sha256": "626962977c59a2045dc4d5f2f6c6f72ae56e73d20bcf005b44e89236262a1d8d",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-409",
+  "subject": "Design and Analysis of Algorithms",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, March, 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "apr",
+  "day": 4,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the pseudo code for quick sort. Draw and show how quick sort will sort the following numbers :"
+      },
+      {
+       "type": "text",
+       "md": "2, 6, 1, 0, 7, 9, 4"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze the following place of code and find the space and time complexity."
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "sum = 0;\nfor(int i=1; i<=n; i++){\nfor(int j=1); j<=n; j=j+i){\nsum++;\n }\n}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the pseudo code for bucket sort. In what all cases it is better than counting sort ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write pseudo code for selection sort. Compare between insertion and selection sort on basis of time complexity, number of comparison and number of swaps."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write iterative code to find the nth Fibonacci. Find the time and space complexity of the code."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the pseudo code of bubble sort. What will be the output after 5 iterations of selection sort on the following numbers ?"
+      },
+      {
+       "type": "text",
+       "md": "5, 7, 1, 2, 3, 9, 0, 4, 6"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare between different sorting algorithm on basis of in place, stable, online, external sort. Is merge sort stable or can we make it stable ? If yes write the code for stable merge sort."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the recursive code for linear search. Using recurrence relation find the time complexity of the code."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following recurrence relations using backward substitution. Base case for all is $T(1) = 1$."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$T(n) = 2T(n/2) + n$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$T(n) = T(\\sqrt{n}) + 1$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$T(n) = 4T(n/2) + n^3$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a function to build heap from an array. Prove that the time complexity of building a heap from an array is $O(n)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "71e918ebd6b140aba60bd0e77245ee6ac1094dbeae92b9b0ad4633de6e8a2df8"
+ }
+}

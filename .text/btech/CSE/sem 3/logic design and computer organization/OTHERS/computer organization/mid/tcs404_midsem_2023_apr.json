@@ -1,0 +1,298 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/logic design and computer organization/OTHERS/computer organization/mid/tcs404_midsem_2023_apr.pdf",
+  "sha256": "d6d763d4a3ef578b8d906f54d4480db66122d61e7ce2427c62f158b40902c9ae",
+  "pages": 6
+ },
+ "paper": {
+  "code": "TCS-404",
+  "subject": "Computer Organization",
+  "course": "B. TECH. (CSE)",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, April, 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Von Neumann Architecture and Harvard Architecture. What is meant by Von Neumann bottleneck ? How can it be resolved ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider if P is 16-bit signed integer. The 2’s complement representation of P is $(F87B)_{16}$. Find the 2’s complement representation of $8xP$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Non-Restoring Division Algorithm ? Draw its flowchart. Find 67 divided by 7 using Non-Restoring Division algorithm for unsigned numbers, where dividend will be of 7 bits."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Given the following binary number in 32 bit (single precision) IEEE-754 format :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "1\\ 10000111\\ 11100000000000000000000."
+      },
+      {
+       "type": "text",
+       "md": "Find the decimal value closest to this floating-point number."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Consider three registers R1, R2 and R3 that store number in IEEE-754 single precision floating point format."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Assume that R1 and R2 contain the values (in hexadecimal notation) 0×42200000 and 0×C1200000, respectively. If $R3 = R1/R2$, what is the value stored in R3 in IEEE-754 single precision floating point format. Show the detailed step of calculation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between byte addressable memory and word addressable memory. Suppose you have a main memory which has 1024 locations and each location contains the contents of 2 bytes. A program is loaded from memory address 500 (in decimal). The format of instruction assumed in question is"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Mode bit",
+        "Opcode",
+        "Address part"
+       ],
+       "rows": []
+      },
+      {
+       "type": "text",
+       "md": "The instruction stored at memory address 500 is"
+      },
+      {
+       "type": "table",
+       "head": [
+        "1",
+        "MOV",
+        "R1,900"
+       ],
+       "rows": []
+      },
+      {
+       "type": "text",
+       "md": "Content at memory address 250, 900, 1000 is 450, 1000, 25 respectively. What will be the contents inside PC, MAR, MDR, IR registers after the execution of the instruction at address 500."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is addressing mode ? Explain different types of addressing mode. Solve the following numerical : An instruction is stored at location 700 with its address field at location 701.The address field has the value 800. A processor register R1 contains the number 500. Evaluate the effective address if the address mode of the instruction is (a) direct (b) immediate (c) relative (d) register indirect (e) index with R1 as the index register."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various factors affecting the performance of computer ?"
+      },
+      {
+       "type": "text",
+       "md": "Suppose that when Program A is run, the user CPU time is 3 seconds, the elapsed wall-clock time is 4 seconds, and the system performance is 10 MFLOP/sec. Assume that there are no other processes taking any significant amount of time, and the computer is either doing calculations in the CPU, or doing I/O, but it can’t do both at the same time. We now replace the processor with one that runs six times faster, but doesn’t affect the I/O speed. What will the user CPU time, the wall-clock time, and the MFLOP/sec performance be now ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a sequence of instructions that will compute the value of $y = x^2 + 2x + 3$ for a given $x$ using :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "three-address instructions"
+        },
+        {
+         "label": "(ii)",
+         "md": "two-address instructions"
+        },
+        {
+         "label": "(iii)",
+         "md": "one-address instructions"
+        },
+        {
+         "label": "(iv)",
+         "md": "zero-address instructions"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List different phases for an instruction cycle. Draw and explain the flowchart for an instruction cycle."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are bus in context to computer system ? Explain the working of 16 bit common bus system with diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "e3e5a4a91903ab0885e89188e50d2ae8824ed2c82ce6a40c889c2fedec776486"
+ }
+}

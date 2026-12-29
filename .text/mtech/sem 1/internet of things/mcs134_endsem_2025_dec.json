@@ -1,0 +1,269 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mtech/sem 1/internet of things/mcs134_endsem_2025_dec.pdf",
+  "sha256": "57c81391498f391c0d13605aa0123e792e4f7443010c9102e63252a71f1b1fef",
+  "pages": 2
+ },
+ "paper": {
+  "code": "MCS-134",
+  "subject": "Internet of things",
+  "course": "M.Tech",
+  "semester": 1,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze how IoT evolved from embedded systems, M2M communication, and ubiquitous computing. Identify the technical breakthroughs that enabled the modern IoT ecosystem."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "IoT definitions vary widely between IETF, ISO, ITU-T, and industrial bodies. Analyze the underlying assumptions each institution makes about **connectivity, identity,** and **autonomy**, and explain why a universally accepted definition is difficult to establish"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "IoT nodes must balance sensing, computation, and communication under limited power. Construct a **trade-off analysis** between computation at edge vs. cloud for an industrial IoT system"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze how interoperability challenges arise from **heterogeneous communication stacks**, and propose a layered solution that preserves backward compatibility."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the suitability of RFID, BLE, ZigBee, 6LoWPAN, and NB-IoT technologies in terms of **power consumption, coverage, reliability,** and **device density**. Which combination is optimal for large smart-city deployments?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a **device-power optimization framework** for IoT nodes using adaptive duty-cycling, energy harvesting, and context-aware transmission. Illustrate decision-making rules"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a **cross-layer integrated protocol** for IoT–WSN systems that optimizes routing, power consumption, and security simultaneously. Explain the mathematical basis of your optimization strategy"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare WSN and IoT networks in terms of architecture, routing logic, and power model. Why is traditional WSN architecture insufficient for modern IoT?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a **hybrid IoT–WSN architecture** for disaster response management. Include node connectivity, data aggregation mechanisms, and security considerations across layers."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Propose a **multi-agent IoT resource management framework** that incorporates object representation, context synchronization, and trust scoring. Provide a conceptual diagram illustrating agent interactions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a **unified identity and trust framework** for IoT that integrates blockchain, digital signatures, and AI-driven anomaly detection. Explain how trust propagation occurs across devices"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze the synchronization problem in distributed IoT systems. Is eventual consistency sufficient for safety-critical IoT applications like healthcare and autonomous."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a complete **security model** for a smart city IoT system (covering smart metering, Transportation, waste management, lighting).Your model should address access control, trust, encryption, updates, and availability."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a complete **security model** for an IoT-based healthcare (Body Area Network) system. Include identity establishment, message integrity, non-repudiation, and defense against availability attacks."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate the effectiveness of access control models (RBAC, ABAC, Capability-Based Access) in IoT-specific challenges such as mobility, heterogeneity, and constrained devices."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "f8de2e6cb7c2dbb510ad6504f80528b963cb4c8dccbb1bcf54bb7daca0e11996"
+ }
+}

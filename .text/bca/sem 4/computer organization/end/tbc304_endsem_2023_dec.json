@@ -1,0 +1,363 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 4/computer organization/end/tbc304_endsem_2023_dec.pdf",
+  "sha256": "7972127707b596b01dd901c0c8f93726d9f339a67259812473c4a30c15765ce4",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TBC-304/TBI-304",
+  "subject": "Computer Organization and Architecture",
+  "course": "B. C. A./B. Sc. (IT)",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by Resistor-Transistor Logic (RTL) ? List the characteristics of RTL family. Describe the basic symbols for Register Transfers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a diagram of bus system for four register of 4 bits each. The bus is to be constructed with multiplexer. Also explain the working of common bus system."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Starting from an initial value of $\\text{R}=11011101$, determine the sequence of binary values in R after a logical shift-left, followed by a circular shift-right, followed by a logical shift-right and a circular shift-left."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Address sequencing ? Explain with the help of flow chart."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by micro-programming ? Discuss about micro-programmed control unit, using a block diagram. Compare it with the hardwired control unit."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The 8 bit registers A, B, C and D initially have the following values :"
+      },
+      {
+       "type": "math",
+       "tex": "\\text{A} = 01101100"
+      },
+      {
+       "type": "math",
+       "tex": "\\text{B} = 01010100"
+      },
+      {
+       "type": "math",
+       "tex": "\\text{C} = 01010011"
+      },
+      {
+       "type": "math",
+       "tex": "\\text{D} = 10001100"
+      },
+      {
+       "type": "text",
+       "md": "after the execution of the following sequence of micro operations :"
+      },
+      {
+       "type": "math",
+       "tex": "A \\leftarrow A + D"
+      },
+      {
+       "type": "math",
+       "tex": "A \\leftarrow A - C"
+      },
+      {
+       "type": "math",
+       "tex": "B \\leftarrow B \\wedge C"
+      },
+      {
+       "type": "text",
+       "md": "Determine the new value in each register."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to evaluate the arithmetic statement :"
+      },
+      {
+       "type": "math",
+       "tex": "A * B + C * D"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Using a general register computer with three address instruction."
+        },
+        {
+         "label": "(ii)",
+         "md": "Using a general register computer with two address instruction."
+        },
+        {
+         "label": "(iii)",
+         "md": "Using a stack organized computer with zero address instruction."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain any five Addressing mode with help of suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Pipelining ? Also explain arithmetic pipelining in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Direct Memory Access in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain I/O interface ? What are the functions of an I/O interface ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Strobe control and Handshaking Asynchronous Data Transfer method in detail."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a cache memory ? Explain the various mapping techniques of cache memory."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A digital computer has memory unit a $64\\text{ K} * 16$ and a cache memory of 1 K words. The cache uses direct mapping with a block size of 4 words."
+      },
+      {
+       "type": "text",
+       "md": "How many bits are there in the tab, index, block and word fields ?"
+      },
+      {
+       "type": "text",
+       "md": "How many bits are there in each word of cash and how are they divided into functions ? Include a valid bit ?"
+      },
+      {
+       "type": "text",
+       "md": "How many blocks can be accommodate ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by the term locality of reference ? Show the memory hierarchy with the help of a diagram showing speed, cost, and size variation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "5e9f22a1064b906eb5cfaaf0b9d398683fc842be804737f5dcabbcc5829c6a58"
+ }
+}

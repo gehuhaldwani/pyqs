@@ -1,0 +1,517 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 5/microcontrollers/mid/tbc503_tbl503_midsem_2026_sep_29.pdf",
+  "sha256": "76010702a349820e84e78d08fd8a94888e8953b140e3d10b79cf2e7c3c2e8ca9",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-503 / TBL-503",
+  "subject": "Introduction to Microcontrollers",
+  "course": "BCA / BCA (CS)",
+  "semester": 5,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": 29,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ’s. Attempt any 5. Each question carries 1 mark."
+    }
+   ],
+   "attempt": 5
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 question out of given 4 questions. Each question carries 5 marks."
+    }
+   ],
+   "attempt": 2
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which port provides the multiplexed low-order address/data bus when external memory is interfaced?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "Port 0"
+      },
+      {
+       "label": "B)",
+       "md": "Port 1"
+      },
+      {
+       "label": "C)",
+       "md": "Port 2"
+      },
+      {
+       "label": "D)",
+       "md": "Port 3"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "What is the size of the internal RAM in the standard 8051 microcontroller?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "64 bytes"
+      },
+      {
+       "label": "B)",
+       "md": "128 bytes"
+      },
+      {
+       "label": "C)",
+       "md": "256 bytes"
+      },
+      {
+       "label": "D)",
+       "md": "512 bytes"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "If R0 = 50H, what does MOV A, @R0 accomplish?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "Loads 50H into A"
+      },
+      {
+       "label": "B)",
+       "md": "Loads the contents of memory location 50H into A"
+      },
+      {
+       "label": "C)",
+       "md": "Loads R0 into A"
+      },
+      {
+       "label": "D)",
+       "md": "Stores A at 50H"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO1"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which combination correctly represents important features of the standard 8051 microcontroller?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "8-bit CPU, 4 I/O ports, 2 timers, serial port"
+      },
+      {
+       "label": "B)",
+       "md": "16-bit CPU, 2 I/O ports, 4 timers"
+      },
+      {
+       "label": "C)",
+       "md": "32-bit CPU, 8 I/O ports, no timers"
+      },
+      {
+       "label": "D)",
+       "md": "4-bit CPU, 1 I/O port, 1 timer"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "What will be the final content of accumulator A after execution?"
+    },
+    {
+     "type": "code",
+     "lang": null,
+     "text": "MOV A, #25H\nADD A, #15H"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "10H"
+      },
+      {
+       "label": "B)",
+       "md": "25H"
+      },
+      {
+       "label": "C)",
+       "md": "3AH"
+      },
+      {
+       "label": "D)",
+       "md": "40H"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "6",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "A sensor produces a continuously varying voltage. Which type of I/O operation is most appropriate for acquiring this signal?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "Digital I/O"
+      },
+      {
+       "label": "B)",
+       "md": "Analog I/O"
+      },
+      {
+       "label": "C)",
+       "md": "Serial text I/O"
+      },
+      {
+       "label": "D)",
+       "md": "Boolean-only I/O"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "7",
+   "page": 1,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which sequence represents the most appropriate basic workflow for developing a microcontroller program?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "Debug → Write → Compile → Execute"
+      },
+      {
+       "label": "B)",
+       "md": "Write → Compile → Debug → Execute"
+      },
+      {
+       "label": "C)",
+       "md": "Execute → Compile → Write → Debug"
+      },
+      {
+       "label": "D)",
+       "md": "Compile → Execute → Write → Debug"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "8",
+   "page": 2,
+   "printedMarks": "1",
+   "co": [
+    "CO2"
+   ],
+   "section": "A",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Which tool translates an Assembly Language Program into machine code?"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "A)",
+       "md": "Compiler"
+      },
+      {
+       "label": "B)",
+       "md": "Assembler"
+      },
+      {
+       "label": "C)",
+       "md": "Debugger"
+      },
+      {
+       "label": "D)",
+       "md": "Simulator"
+      }
+     ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Compare microcontroller with microprocessor based on architecture, memory, speed, applications, and cost."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Draw the basic architecture of a microcontroller and describe the function of each component."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Differentiate between microcontroller families (PIC, AVR, ARM). (any 5 Differences)."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO1"
+   ],
+   "section": "B",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain Integrated Development Tools (IDE) used in microcontroller and explain the various features used in IDE."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "1",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Differentiate between assembly, C and embedded C language. (any 5 differences)."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Describe the structure of embedded C used in microcontroller programming. Write a program to blink LED on port 1.5 and delay of 30 milliseconds."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "What are debugging tools used in the debugging process. Describe the types of debugging tools used in debugging."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5",
+   "co": [
+    "CO2"
+   ],
+   "section": "C",
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Explain how microcontroller is interfaced with external devices. Interface temperature sensor as input sensor and display on 7-segment LED with a suitable diagram."
+    }
+   ],
+   "marks": 5
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "b77d8248585d229bb26d4780e53754971f460ec6d83655a0d2910100ff223a81"
+ }
+}

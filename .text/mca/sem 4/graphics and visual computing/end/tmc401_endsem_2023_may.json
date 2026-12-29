@@ -1,0 +1,323 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 4/graphics and visual computing/end/tmc401_endsem_2023_may.pdf",
+  "sha256": "dc9797dbf650548915c248d60707f89b7e6391e57f51e30f1e6c2f6b3e58486a",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-401",
+  "subject": "Graphics and Visual Computing",
+  "course": "M. C. A.",
+  "semester": 4,
+  "title": "END SEMESTER EXAMINATION, May, 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "may",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "Each question has three parts (a, b, c).",
+  "Attempt any two parts of each question.",
+  "All questions carry equal marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Digitize the pixel points using DDA algorithm for a line segment $A\\ (20, 12)$, $B\\ (31, 19)$ using DDA line drawing algorithms."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on any two the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Shearing Transformation"
+        },
+        {
+         "label": "(ii)",
+         "md": "Oblique Projection"
+        },
+        {
+         "label": "(iii)",
+         "md": "Principle of Animation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is inside-outside test ? Explain odd-even parity and winding number rule for checking if a point is inside or outside a given area."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are convex and concave polygons ? Describe the Sutherland-Hodgeman polygon clipping algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider two raster systems with the resolutions of $640 \\times 480$, $1280 \\times 1024$. What size frame buffer (in kB) is needed for each of these systems to store 12 bits/pixel, if 10 seconds video with 30 fps is loaded."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly explain the Cohen-Sutherland line clipping algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain parallel projection. How is perspective projection different from parallel projection ? What is the importance of vanishing point in projection ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the coordinates of a given unit cube having a point A, at center $(0, 0, 0)$ rotated about z-axis by 90 degree anticlockwise. Show the transformation of the rotated cube."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you understand by back face detection ? Explain Z-buffer algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive Bresenham line algorithm ? What are the limitations of Bresenham algorithm ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain 4-connected and 8-connected model for filling. Explain boundary fill algorithm."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of LCD and LED. How is raster scan different from random scan ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is ROTATIONAL transformation ? Rotate a line AB, $A(50, 50)$ and $B\\ (100, 150)$ by an angle 90 degree with respect to mid point of the line."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "For a given triangle of coordinates $A\\ (10, 30)$, $B\\ (30, 30)$. $C\\ (20, 15)$ find the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Reflection about X-axis"
+        },
+        {
+         "label": "(ii)",
+         "md": "Scaling about point A"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Bresenham circle drawing algorithm. Why is circle divided in octants in circle drawing algorithms ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "e22bb0ce8a2796b734dc4c1e05176fde6b25039b035062d601933dd39dec088d"
+ }
+}

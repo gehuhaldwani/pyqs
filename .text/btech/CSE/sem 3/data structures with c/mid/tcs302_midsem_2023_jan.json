@@ -1,0 +1,236 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/data structures with c/mid/tcs302_midsem_2023_jan.pdf",
+  "sha256": "952080fbc16015bd53660d34f660ed0b437ac1368001ea37f039fc2da8c8e8b3",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TCS-302",
+  "subject": "Data Structure with ‘C’ Language",
+  "course": "B.Tech. (CSE)",
+  "semester": 3,
+  "title": "Mid-Semester Examination 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative.",
+  "All questions are compulsory.",
+  "Each question carries two parts a or b. Attempt either parts a or b of eachquestion.",
+  "Total marks assigned to each question are ten."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a singly linked list with a pointer P, at first node. Write a C function to input a number and search it in the linked list if number is found, update the linked list by deleting that node otherwise print number not found."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain tower of Hanoi problem. Draw recursive tree for 3 discs movement."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have a double linked list, first node of the list is pointed by pointer Q, write a C function to insert a node after the $K^{th}$ node of the list."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following infix expression into postfix expression using stack (show all steps)."
+      },
+      {
+       "type": "text",
+       "md": "$A+B*(C/D-E)+F^G$"
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a single circular linked list, where first node is pointed by pointer R, write a C function to insert a new node at the end of the list."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design push () and pop () method to print the reverse of a string input using stack"
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the applications of Queue in Data structures and algorithm. Define any five applications Also, write a function to enqueue 'n' elements in a simple queue."
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a single linked list with a pointer P at first node. Write C function to print all the nodes having multiples of k in the linked list."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that you have two singly linked lists. First node of the first linked list is pointed by Ptr1 and First node of second linked list is pointed by pointer Ptr2. Write a C function to create a new linked list pointed by Ptr3 which is the union of both the linked list. Print the list pointed by Ptr3."
+      },
+      {
+       "type": "text",
+       "md": "Input:"
+      },
+      {
+       "type": "text",
+       "md": "Ptr1-> 1 -> 2 -> 3 -> 4 -> 5"
+      },
+      {
+       "type": "text",
+       "md": "Ptr2-> 9 -> 5 -> 3 -> 6"
+      },
+      {
+       "type": "text",
+       "md": "Output:"
+      },
+      {
+       "type": "text",
+       "md": "Ptr3-> 1 -> 2 -> 3-> 4 -> 5 ->9 ->6"
+      }
+     ]
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function to find the smallest element in a doubly linked list. Display the result"
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "93c5e5f89422fcc75686b21687c182a70ca25e7cd9ff8802b548bf84bab97fb6"
+ }
+}

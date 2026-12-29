@@ -1,0 +1,299 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/mathematics for ai 1/end/tma102_endsem_2025_dec.pdf",
+  "sha256": "293c946c187f98de030dcab8edab8c647b821f4a19215a5cf9e0f12496ddc0f0",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMA-102",
+  "subject": "Engineering Mathematics for Artificial Intelligence-I",
+  "course": "Bachelor of Technology",
+  "semester": 1,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3:00 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using elementary transformations find the inverse of $A = \\begin{bmatrix} 1 & 1 & 3 \\\\ 1 & 3 & -3 \\\\ -2 & -4 & -4 \\end{bmatrix}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Is the system of vector $X_1 = (2, 2, 1)^T$, $X_2 = (1, 3, 1)^T$, $X_3 = (1, 2, 2)^T$ linearly dependent?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find all eigen values and eigen vectors of the matrix $A = \\begin{bmatrix} 2 & -1 & 1 \\\\ -1 & 2 & -1 \\\\ 1 & -1 & 2 \\end{bmatrix}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of truth tables prove that:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$p \\vee q = \\sim(\\sim p \\wedge \\sim q)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\sim(p \\wedge q) = \\sim p \\vee \\sim q$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the functions $f, g : R \\to R$ defined by $f(x) = x^2 + 3x + 1$, $g(x) = 2x - 3$. Find the composition functions (i) $fof$ and (ii) $fog$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is equivalence relation?"
+      },
+      {
+       "type": "text",
+       "md": "Let $A = \\{1, 2, 3, 4\\}$ and $R = \\{(1, 1), (1, 3), (2, 2), (2, 4), (3, 1), (3, 3), (4, 2), (4, 4)\\}$."
+      },
+      {
+       "type": "text",
+       "md": "Show that $R$ is an equivalence relation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $u = e^{xyz}$, find the value of $\\frac{\\partial^3 u}{\\partial x \\partial y \\partial z}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate $\\lim_{x \\to 0} \\left(\\frac{\\tan x}{x}\\right)^{1/x^2}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y = \\sin ax + \\cos ax$, prove that $y_n = a^n \\left[1 + (-1)^n \\sin 2ax\\right]^{1/2}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Examine $f(x, y) = x^3 + y^3 - 3axy$ for maximum and minimum values."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $y_1 = \\frac{x_2 x_3}{x_1}$, $y_2 = \\frac{x_3 x_1}{x_2}$, $y_3 = \\frac{x_1 x_2}{x_3}$, show that the $Jacobian$ of $y_1, y_2, y_3$ with respect $x_1, x_2, x_3$ is 4."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $\\vec{r} = x\\hat{i} + y\\hat{j} + z\\hat{k}$, show that: (i) $grad\\, r = \\frac{\\vec{r}}{r}$ and (ii) $grad \\left(\\frac{1}{r}\\right) = -\\frac{\\vec{r}}{r^3}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10×2=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate: (i) $\\int_0^\\infty \\sqrt{x}\\, e^{-\\sqrt[3]{x}}\\, dx$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "$\\int_0^1 x^4 (1 - \\sqrt{x})^5\\, dx$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Change the order of integration and evaluate $\\int_0^a \\int_y^a \\frac{x}{x^2 + y^2}\\, dx\\, dy$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate: $\\int_0^{\\log 2} \\int_0^x \\int_0^{x+y} e^{x+y+z}\\, dx\\, dy\\, dz$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "97185bf7864b78996a29df17a4ac98e322184da2e42dbca35db873f9015c933e"
+ }
+}

@@ -1,0 +1,398 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/common/basic electrical engineering/end/tee201_endsem_2024_jun.pdf",
+  "sha256": "cfccd334a6175cdeb101a90ca3db9c77c4fdca37e8f2d935e44f15c04abca57e",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TEE-201",
+  "subject": "Basic Electrical Engineering",
+  "course": "B.Tech",
+  "semester": 2,
+  "title": "B.Tech End Semester Examination-2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3:00 Hrs",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10 * 2= 20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using mesh analysis, Find the value of the currents $i_1$, $i_2$ and $i_3$ flowing clockwise in the first, second and third mesh respectively."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        531,
+        227,
+        703,
+        602
+       ],
+       "alt": "circuit with voltage sources and resistors",
+       "image": "tee201_endsem_2024_jun-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate Current in 6 ohm using nodal analysis."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        719,
+        154,
+        955,
+        616
+       ],
+       "alt": "circuit with voltage and current sources and resistors",
+       "image": "tee201_endsem_2024_jun-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate current across 9 ohm using Norton’s theorem."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        57,
+        303,
+        214,
+        690
+       ],
+       "alt": "circuit with current source and resistors",
+       "image": "tee201_endsem_2024_jun-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "10 * 2= 20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the current through the load resistance $(R_4) = 3\\ \\Omega$ using Thevenin’s theorem."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        274,
+        179,
+        475,
+        808
+       ],
+       "alt": "circuit with voltage source and resistors",
+       "image": "tee201_endsem_2024_jun-fig4.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "What is power? Define Active, Reactive and Apparent Power with Power triangle."
+        },
+        {
+         "label": "ii)",
+         "md": "A motor draws 5 A when supplied from a 110 V AC supply. The power factor is 0.8 lagging. What is the power consumed by the motor?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain power factor with its significance in AC."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10 * 2= 20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A capacitor and 50-ohm resistances are connected in series to an alternating current supply. The voltage across the capacitor is 200 V RMS and across the resistor is 150 V RMS. Determine:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "RMS value of supply voltage"
+        },
+        {
+         "label": "ii)",
+         "md": "Peak value of the voltage across capacitor assuming sine wave"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A circuit consists of a coil of resistance 100 ohm and inductance 1H in series with capacitor of 1 μF. calculate"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Resonant frequency"
+        },
+        {
+         "label": "ii)",
+         "md": "Current at resonant frequency"
+        },
+        {
+         "label": "iii)",
+         "md": "Voltage across each element when the supply voltage is 50v."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with the help of diagram what you understand by in phase, lagging and leading as applied to sinusoidal quantities."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10 * 2= 20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the working of MCB in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Earthing"
+        },
+        {
+         "label": "ii)",
+         "md": "SFU"
+        },
+        {
+         "label": "iii)",
+         "md": "DPDT switch"
+        },
+        {
+         "label": "iv)",
+         "md": "Conduit wiring"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Batteries, type and characteristics of batteries, also differentiate between primary and secondary batteries."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "10 * 2= 20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "A 4-pole wave Connected DC generator has 220 coils of 10 turns each. The speed is 400 rpm. If the machine has a useful flux of 0.05 Wb, find the generated EMF."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design and explain a circuit to control single lamp load from two locations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Faraday’s law"
+        },
+        {
+         "label": "ii)",
+         "md": "Slip"
+        },
+        {
+         "label": "iii)",
+         "md": "Fleming’s left-hand rule"
+        },
+        {
+         "label": "iv)",
+         "md": "Rotating magnetic field"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "db22324e76b5c0be7e9d46c1995f0d11e0687971d974edfc93bc6a7e37ca6a6a"
+ }
+}

@@ -1,0 +1,366 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/cs 2/end/tcs201_endsem_2022_jul.pdf",
+  "sha256": "fd95d0ee2b3149ab973411bc4c28e1a7d65f565df89adc325c2211965088e6c3",
+  "pages": 8
+ },
+ "paper": {
+  "code": "TCS-201",
+  "subject": "Programming for Problem Solving",
+  "course": "B. TECH. (COMMON TO ALL)",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, July/Aug. 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "jul",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate on compiler time and run time initialization of 1-D and 2-D arrays with a suitable snippet of C code. Can the size of the array be modified at run time ? Give reason."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart and design a C program that reads a string from the standard input device separated by spaces. Call a UDF that returns the reversed string to the calling program. In the calling program check if it’s a palindrome or not. Display appropriate message."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm and implement a C program to read the names of employees of a certain organization. Store it in an appropriate data type. Then accept a name to be searched from the user in the accepted list, if present display “Search is successful” otherwise display “Search is unsuccessful”."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give the prototype of each of the following functions used during dynamic memory allocation feature available in C and also briefly explain their functionality with their parameters :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "malloc"
+        },
+        {
+         "label": "(ii)",
+         "md": "calloc"
+        },
+        {
+         "label": "(iii)",
+         "md": "realloc"
+        },
+        {
+         "label": "(iv)",
+         "md": "free"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate a pointer declaration in C and explain the meaning of dereferencing a pointer. Assume an array NUM[ ] = {–111, 555, – 333, 222, – 444}. Demonstrate how the values of each of the negative numbers can be changed by adding a value of + 50 using a pointer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart and design a C program to accept a string from the user than call a function ‘**Replace**’ that replaces all the vowels present in the passed string with capital ‘X’ and then print the modified string in the calling program. Implement using a pointer."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Declare item_code, item_name, quantity, and unit_per_rate as the members of a union and a structure. Compare the memory allocated by the structure and union types using a fragment of C code. Which of these needs mor memory ? Justify."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Open a file “File1.txt” present in the current default path. Read the last"
+      },
+      {
+       "type": "text",
+       "md": "200 bytes from the files and transfer it to another file “Chunk.txt” also present in the current path. Display the content of the chunk.txt to the standard output device."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following functions available in C :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "fopen"
+        },
+        {
+         "label": "(ii)",
+         "md": "fscanf"
+        },
+        {
+         "label": "(iii)",
+         "md": "ftell"
+        },
+        {
+         "label": "(iv)",
+         "md": "feof"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output of C and Python code :"
+      },
+      {
+       "type": "text",
+       "md": "(i)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main ()\n{char s [ ] = \"STRINGS ARE STRINGS\";\nint i = 0;\nwhile (i < 4) {\n  printf (\"\\n%c %c %c\", s [i], * (s), i [s]);\n  i++;\n}\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(ii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main ()\n{\n  int x [] = {20, 60, 100, 140};\n  int *p = x;\n  for (int i = 0; i < 4; i ++) {\n    *p = *p + 5;\n    p = p + 1;\n    *p = 100;\n    printf(“%d”, x[i]);\n  }\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "(iii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main ()\n{\nFILE *fp=fopen (“Rhymes.txt”, “w+”);\nchar str[15];\nfprintf(fp, \"Up above the world so high like a diamond in the sky\");\nrewind(fp);\nfseek(fp, 13L, 0);\nfscanf(fp, \"%5s\", str);\nprintf(\"%s\", str);\nfclose(fp);\nreturn 0;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(iv)",
+         "md": "Code in Python"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "words = “Make it happen. Nothing succeeds like success”\nprint(words[0 : 14])\nprint(words[-29 : ])"
+      },
+      {
+       "type": "text",
+       "md": "(v)"
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "dd = {}\n1st = [“aaa”, “bcbd”, “edede”, “aaa”]\nfor w in 1st :\n  if w not in dd;\n    dd[w] = len (w)\nprint (dd)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "body": [
+      {
+       "type": "text",
+       "md": "List the important features of Python programming language. Write a program in Python to read two positive integers as base and exponent from the user. Find the resultant value by evaluating the base to its exponent. (Ex. $2^3 = 8$, 2 is the base and 3 is the exponent)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using snippet of Python code demonstrate the use of the following functions :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "range"
+        },
+        {
+         "label": "(ii)",
+         "md": "append"
+        },
+        {
+         "label": "(iii)",
+         "md": "sort"
+        },
+        {
+         "label": "(iv)",
+         "md": "del"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 7,
+   "parts": [
+    {
+     "no": "a",
+     "page": 7,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a python program to read a sentence from the user and display the same by capitalizing the first letter of each of the words present in it to the console."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 8,
+     "body": [
+      {
+       "type": "text",
+       "md": "“**List are mutable while tuples are immutable.**” Justify the statement with least three similarities and two difference between a list and a tuple with a python code."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 8,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume a file “**Pytnon.py**” present the current drive. Write a python code to display the size of the file in bytes to the output screen."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "bf91019f1f91d915411a3ef722ebd741b43533cb9ee153db26d0db45a5c54374"
+ }
+}

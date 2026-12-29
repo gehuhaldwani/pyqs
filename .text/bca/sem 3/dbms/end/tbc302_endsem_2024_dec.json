@@ -1,0 +1,379 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/dbms/end/tbc302_endsem_2024_dec.pdf",
+  "sha256": "862b85707831ed4c5753a4ced5d211c9ea320a2cf7f63daee7c6e40ebcf7fb2b",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-302",
+  "subject": "Introduction to Database Management Systems",
+  "course": "BCA",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the main characteristics of the database approach and how it differs from traditional file systems.Describe the three schema architecture of database."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define data abstraction and explain its importance in DBMS.Describe the three levels of data abstraction in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw ER diagram for Library Management System .Define the basic concepts of ER model including entity,attributes,composite attributes,multi valued attributes,derived attributes,key attributes."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List the operations of relational algebra and the purpose of each.What is union compatibility?Why do the UNION,INTERSECTION,and DIFFERENCE operations require that the relations on which they are applied be union compatible."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how entity integrity will be maintained within the database schema.Create a table schema with at least three types of constraints and explain their purpose in ensuring data reliability."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following relational schemas:"
+      },
+      {
+       "type": "text",
+       "md": "Sailors (sailorid, sailorname, rating, age)"
+      },
+      {
+       "type": "text",
+       "md": "Reservation (sailorid, boatid, date)"
+      },
+      {
+       "type": "text",
+       "md": "Boats (boatid, bname, color)"
+      },
+      {
+       "type": "text",
+       "md": "Design Relational algebra queries :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Display sailor name and rating of sailors whose age is less than 35 years."
+        },
+        {
+         "label": "ii.",
+         "md": "Display sailorid of sailors who are booked on 13th December 2024 and 16 December 2024."
+        },
+        {
+         "label": "iii.",
+         "md": "Find names of sailors who've reserved boat 103"
+        },
+        {
+         "label": "iv.",
+         "md": "Find names of sailors who've reserved a red boat"
+        },
+        {
+         "label": "v.",
+         "md": "Rename the Sailor relation as S and attributes of relation Sailorid as sid, Sailorname as sname and rating as r and age as a."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define SQL and list its main characteristics. Identify the different types of commands used in SQL."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following relational schemas:"
+      },
+      {
+       "type": "text",
+       "md": "COURSE(CourseCode,CourseName,CourseFees,Department)"
+      },
+      {
+       "type": "text",
+       "md": "STUDENT(RollNo,Name,City)"
+      },
+      {
+       "type": "text",
+       "md": "REGISTER(RollNo,CourseCode)"
+      },
+      {
+       "type": "text",
+       "md": "Write an SQL query to display course codes along with the total number of registrations for each course."
+      },
+      {
+       "type": "text",
+       "md": "Write an SQL query to display the details of courses where the fee is greater than the average fee of all courses."
+      },
+      {
+       "type": "text",
+       "md": "Create a query that includes additional details, such as the registration date or course instructor, while ensuring unregistered students are still listed."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Primary Key and Foreign key"
+        },
+        {
+         "label": "ii.",
+         "md": "Roll back and Commit commands"
+        },
+        {
+         "label": "iii.",
+         "md": "WHERE and HAVING clauses in SQL"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the motivation behind the normalizing the database.Classify different normal forms.Differentiate between 3NF and BCNF"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a relation $\\text{R}(\\text{P}, \\text{Q}, \\text{R}, \\text{S}, \\text{T})$ and Functional Dependency set $\\text{FD} = \\{ \\text{PQ} \\to \\text{R}, \\text{S} \\to \\text{T} \\}$, determine whether the given R is in 2NF? If not, convert it into 2 NF."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the three types of data anomalies caused by data redundancy. Provide an example of a database scenario where data redundancy causes anomalies. Identify the anomalies in the given example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define a transaction system. Discuss ACID properties of transaction?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "List and explain the types of schedules in transaction systems.Define serializability in transaction processing system. Analyze the differences between non-serial and serializable schedules."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the concept of view serializability and discuss how concurrency control mechanisms contribute to maintaining consistency in a database system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "1f07ef48e1d37cc0d183bf9bde08736fd43391763974c75466f4a11bf674e7d4"
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ME/sem 4/mechatronics/tme409_midsem_2025_mar.pdf",
+  "sha256": "9c3a45ea536d72351749c2c4fdc4af4ea47b221945194a023c4ebcff52eeaaad",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TME-409",
+  "subject": "Mechatronics",
+  "course": "B.Tech.(ME)",
+  "semester": 4,
+  "title": "Term Evaluation (Even) Semester Examination March 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Enlist various components of a mechatronic system? Discuss with the help of block diagram."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the circuit of an op-amp inverting amplifier, and derive the expression for its voltage gain."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by CMRR, slew rate and input offset voltage of an op-amp? Write the characteristics of an ideal op-amp."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the expression of output of following circuit:"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        509,
+        118,
+        632,
+        493
+       ],
+       "alt": "op-amp circuit with resistors",
+       "image": "tme409_midsem_2025_mar-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the block diagram of a data acquisition system. Discuss the role and working of multiplexers in it."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the circuit of an instrumentation amplifier. Derive the expression for its output."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw the circuit of an R-C low pass filter. Derive the expression for its frequency response, and plot it."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "An RC high pass filter is formed with $R=5\\,\\mathrm{k}\\Omega$, and $C=15\\,\\mu\\mathrm{F}$. Determine its cut-off frequency in Hertz."
+        },
+        {
+         "label": "(ii)",
+         "md": "Discuss how a bandpass filter can be designed?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the role of A/D converter in a mechatronic system? Discuss how A/D conversion is performed?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider a 4 bit D/A converter with reference voltage of 5 V. Draw its circuit and determine its resolution. Also find its output voltage for input 1001."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "58f92440c89b94b37c44b50d01c84ee96dee10baf4b6b328931ed7870450b5b1"
+ }
+}

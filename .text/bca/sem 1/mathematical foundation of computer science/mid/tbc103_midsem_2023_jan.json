@@ -1,0 +1,268 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 1/mathematical foundation of computer science/mid/tbc103_midsem_2023_jan.pdf",
+  "sha256": "0713b224a6368101a17fc35bd1e7821be84cb72023261d8afd0b72d1f2c4ce64",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBC-103",
+  "subject": "Mathematical Foundation of Computer Science",
+  "course": "B. C. A. (H)",
+  "semester": 1,
+  "title": "MID SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Composition of relation"
+        },
+        {
+         "label": "(ii)",
+         "md": "Equivalence relation"
+        },
+        {
+         "label": "(iii)",
+         "md": "Indegree and outdegree of a graph"
+        },
+        {
+         "label": "(iv)",
+         "md": "Antisymmetric relation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If R is an equivalence relation then show that $R^{-1}$ is also an equivalence relation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If R is a relation defined on the set of natural numbers such that :"
+      },
+      {
+       "type": "math",
+       "tex": "R = \\{(a, b) : a \\text{ is divisible by } b\\}"
+      },
+      {
+       "type": "text",
+       "md": "then show that R is a partial order relation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the inverse of a relation."
+      },
+      {
+       "type": "text",
+       "md": "A relation R is defined from a set A to B such that $a > b$ where $a \\in A$ and $b \\in B$ and"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\{2, 4, 6\\}, B = \\{1, 2, 3\\}"
+      },
+      {
+       "type": "text",
+       "md": "Find the relation R and find $R^{-1}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define poset and draw the Hasse diagram of $(P(x), \\subseteq)$ for $X = \\{a, b, c\\}$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define function and any two types of function with proper example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $f : Z \\to Z$ be function defined as $f(x) = x + 5$. Determine whether the function is invertible or not. If it is invertible, then find its inverse."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $f(x) = x + 3$, $g(x) = x - 4$, $h(x) = 2x$ then find $f \\circ x(x)$, $h \\circ f(x)$ and $g \\circ f \\circ h(x)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are recursively defined functions ? Write the recursive definition of the function $f(x) = 2^x$ defined from the set of natural numbers (including 0) to the set of natural numbers."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "If R is the set of all real numbers, then discuss the type of function defined by $f : R \\to R$ such that $f(x) = x^2\\ \\forall x \\in R$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "175da2a866bf5c524d4a08d50dce506db531a22bd5188a67ba4fb75fe3f350e7"
+ }
+}

@@ -1,0 +1,400 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/r/end/tcs471_endsem_2024_jun.pdf",
+  "sha256": "fd3067d7608ab70d8a3208068d1fa7667ddfee2be102a869b0f75606550737ed",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-471",
+  "subject": "Statistical Data Analysis with R",
+  "course": "B.Tech (CSE)",
+  "semester": 4,
+  "title": "End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-sections among a, b, and c in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each questions carry ten marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10 × 2 = 20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between discrete and continuous random variable?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The probabilities of $X$, $Y$ and $Z$ becoming managers are $4/9$, $2/9$ and $1/3$ respectively. The probabilities that the Bonus Scheme will be introduced if $X$, $Y$ and $Z$ becomes managers are $3/10$, $1/2$ and $4/5$ respectively."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the probability that Bonus Scheme will be introduced and"
+        },
+        {
+         "label": "(ii)",
+         "md": "If the Bonus Scheme has been introduced, what is the probability that the manager appointed was $X$?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Calculate the coefficient of correlation between $X$ and $Y$ for the following :"
+      },
+      {
+       "type": "text",
+       "md": "$X : 1\\ 3\\ 4\\ 5\\ 7\\ 8\\ 10$"
+      },
+      {
+       "type": "text",
+       "md": "$Y : 2\\ 6\\ 8\\ 10\\ 14\\ 16\\ 20$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10 × 2 = 20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find linear regression equation of $Y$ on $X$ for the following two sets of data:"
+      },
+      {
+       "type": "text",
+       "md": "$X : 2\\ 4\\ 6\\ 8$"
+      },
+      {
+       "type": "text",
+       "md": "$Y : 3\\ 7\\ 5\\ 10$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write the pdf/pmf of Normal, Geometric and Poisson distributions."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the probability mass function of Binomial distribution? Ten coins are thrown simultaneously. Find the probability of getting at least seven heads."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10 × 2 = 20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable $X$ has the following probability function:"
+      },
+      {
+       "type": "text",
+       "md": "$x : 0\\ 1\\ 2\\ 3\\ 4\\ 5\\ 6\\ 7$"
+      },
+      {
+       "type": "text",
+       "md": "$Y : 0\\ k\\ 2k\\ 2k\\ 3k\\ k2\\ 2k2\\ 7k2 + k$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find $k$, (ii) Evaluate $P(X < 6)$, $P(X \\ge 6)$ and $P(0 < X < 5)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A variable $X$ has probability distribution function"
+      },
+      {
+       "type": "text",
+       "md": "$f(x) = kx^3(4 - x)^2, 0 < x < 4$"
+      },
+      {
+       "type": "text",
+       "md": "Find the value of $k$, the mean and variance of the distribution."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an R script that:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Creates a 3x3 matrix with the numbers 1 to 9."
+        },
+        {
+         "label": "2.",
+         "md": "Computes the transpose of the matrix."
+        },
+        {
+         "label": "3.",
+         "md": "Computes the determinant of the matrix."
+        },
+        {
+         "label": "4.",
+         "md": "Multiplies the matrix by its transpose."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10 × 2 = 20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A)",
+         "md": "Write a R program to create a $5 \\times 4$ matrix, $3 \\times 3$ matrix with labels and fill the matrix by rows and $2 \\times 2$ matrix with labels and fill the matrix by columns."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A)",
+         "md": "Write a R program to create a Dataframes which contain details of 5 employees and display the details."
+        },
+        {
+         "label": "B)",
+         "md": "Write a R program to create a simple bar plot of five subjects marks."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a R program to extract first 10 english letter in lower case and last 10 letters in upper case and extract letters between 22nd to 24th letters in upper case."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10 × 2 = 20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an R script that:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Creates a data frame with columns Product (character), Category (character), and Sales (numeric)."
+        },
+        {
+         "label": "2.",
+         "md": "Adds six rows of data with at least two different categories."
+        },
+        {
+         "label": "3.",
+         "md": "Calculates the total sales for each category."
+        },
+        {
+         "label": "4.",
+         "md": "Finds the product with the highest sales in each category."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an R script that:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Creates a data frame with columns ID (integer), Group (character), and Value (numeric)."
+        },
+        {
+         "label": "2.",
+         "md": "Adds eight rows of data with at least two different groups."
+        },
+        {
+         "label": "3.",
+         "md": "Applies a custom function to compute the square of each Value."
+        },
+        {
+         "label": "4.",
+         "md": "Adds a new column SquaredValue to the data frame with the computed squared values."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A sample of 100 dry battery cells tested to find the length of life produced the following results. Mean $= \\mu = 12$ hours, standard deviation $= \\sigma = 3$ hours. Assuming that the data are normally distributed, what percentage of battery cells are expressed to have the life a) more than 15 hours, b) less than 6 hours, and c) between 10 hours and 14 hours."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "f04f9d23f367f533d6d6ea761ae529ee475f22913fb38dbf110bbe78a858ea1a"
+ }
+}

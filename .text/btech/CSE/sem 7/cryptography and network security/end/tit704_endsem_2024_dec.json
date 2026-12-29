@@ -1,0 +1,269 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/cryptography and network security/end/tit704_endsem_2024_dec.pdf",
+  "sha256": "37caef28ea4a5ba7af0fb84777bc27632c30dfc1d294328e5d02a617d92fbaa1",
+  "pages": 1
+ },
+ "paper": {
+  "code": "TIT-704",
+  "subject": "Cryptography and Network Security",
+  "course": "B.Tech",
+  "semester": 7,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the role of encryption and decryption in cryptography. How do symmetric and asymmetric encryption differ from one another?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the various types of cryptographic algorithms and categorize them based on their functionality. Provide examples for each category."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain transposition ciphers and their working principle. Compare them to substitution ciphers, highlighting their strengths and weaknesses."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "You are using a substitution cipher with a key that shifts each letter by 4 positions in the alphabet. If the ciphertext is \"XLI PMR XLIEX\", what is the original plaintext? Show the decryption process."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare the different modes of operation of block ciphers: ECB (Electronic Codebook) and CBC (Cipher Block Chaining). Highlight their advantages, disadvantages, and typical use cases. Explain how these modes work and analyze their security implications."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Blum Blum Shub (BBS) algorithm for generating cryptographically secure pseudo-random numbers. How does BBS ensure security compared to other PRNGs? Discuss the mathematical properties that make BBS secure."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given $a=84$ and $b=65$, use Euclid's Algorithm to find $\\text{GCD}(a,b)$. Show all steps."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the Extended Euclidean Algorithm, find the multiplicative inverse of 17 modulo 43."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain why the security of RSA depends on the difficulty of factoring large numbers. How does choosing very large primes for $p$ and $q$ enhance security?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the role of the Key Distribution Center (KDC) in Kerberos authentication. Why are ticket-granting tickets (TGTs) used, and how do they enhance security?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the role of the Internet Key Exchange (IKE) protocol in IPsec. How does IKE Phase 1 and Phase 2 facilitate secure key exchange and negotiation?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how S/MIME ensures confidentiality, authentication, message integrity, and non-repudiation in electronic mail security."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the key components of the IEEE 802.11 network architecture. How does the architectural model support secure communication in a wireless LAN?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how TLS works to provide secure communication over the web. How is it implemented in HTTPS to ensure data integrity and confidentiality?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the role of encryption in protecting data stored in the cloud. What is the significance of \"encryption at rest\" and \"encryption in transit\"?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "0621a9883ec55ba3af0cd8d27f3e6f8aa69842281ccdcc77e5bf6015b942d872"
+ }
+}

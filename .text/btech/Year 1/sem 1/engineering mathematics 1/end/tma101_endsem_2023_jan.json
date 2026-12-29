@@ -1,0 +1,400 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/engineering mathematics 1/end/tma101_endsem_2023_jan.pdf",
+  "sha256": "f8d29f5bb6d637509470eb2df135c1188d1c8def5552a80252702089a35937f8",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMA-101",
+  "subject": "Engineering Mathematics–i",
+  "course": "B. TECH.",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION, Jan., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the rank of the matrix"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 6 & 1 & 3 & 8 \\\\ 4 & 2 & 6 & -1 \\\\ 10 & 3 & 9 & 7 \\\\ 16 & 4 & 12 & 15 \\end{bmatrix}"
+      },
+      {
+       "type": "text",
+       "md": "by reducing it to normal form."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Are the following vectors linearly dependent ? If so, find the relation between them, $X_1 = (1, 1, 2, 3)$, $X_2 = (1, 2, 3, 4)$ and $X_3 = (2, 3, 4, 9)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If"
+      },
+      {
+       "type": "math",
+       "tex": "A = \\begin{bmatrix} 6 & -2 & 2 \\\\ -2 & 3 & -1 \\\\ 2 & -1 & 3 \\end{bmatrix},"
+      },
+      {
+       "type": "text",
+       "md": "then find modal matrix $P$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If"
+      },
+      {
+       "type": "math",
+       "tex": "y^{\\frac{1}{m}} + y^{\\frac{1}{m}} = 2x,"
+      },
+      {
+       "type": "text",
+       "md": "prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "(x^2 - 1)y_{n+2} + (2n + 1)xy_{n+1} + (n^2 - m^2)y_n = 0."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If :"
+      },
+      {
+       "type": "math",
+       "tex": "u = \\log_e(x^3 + y^3 + z^3 - 3xyz),"
+      },
+      {
+       "type": "text",
+       "md": "show that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\left(\\frac{\\partial}{\\partial x} + \\frac{\\partial}{\\partial y} + \\frac{\\partial}{\\partial z}\\right)^2 u = -\\frac{9}{(x + y + z)^2}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the convergence of the series :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{1^2 \\cdot 2^2}{1!} + \\frac{2^2 \\cdot 3^2}{2!} + \\frac{3^2 \\cdot 4^2}{3!} + \\cdots\\cdots"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the volume of the tetrahedron bounded by the surfaces $x = 0, y = 0, z = 0$ and $x + y + z = a$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The temperature $T$ at any point $(x, y, z)$ in space is $T = 400\\,xyz^2$. Find the highest temperature on the surface of the unit sphere $x^2 + y^2 + z^2 = 1$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If :"
+      },
+      {
+       "type": "math",
+       "tex": "u^3 + v^3 + w^3 = x + y + z,"
+      },
+      {
+       "type": "math",
+       "tex": "u^2 + v^2 + w^2 = x^3 + y^3 + z^3,"
+      },
+      {
+       "type": "math",
+       "tex": "u + v + w = x^2 + y^2 + z^2,"
+      },
+      {
+       "type": "text",
+       "md": "then find the value of $\\frac{\\partial(u, v, w)}{\\partial(x, y, z)}$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Change the order of integration and evaluate :"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_0^2 \\int_{2-\\sqrt{4-y^2}}^{2+\\sqrt{4-y^2}} dx\\,dy."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the volume of the ellipsoid $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} + \\frac{z^2}{c^2} = 1$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Evaluate :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "\\int_0^1 \\frac{dx}{\\sqrt{-\\log x}}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(ii)",
+         "md": "Evaluate :"
+        }
+       ]
+      },
+      {
+       "type": "math",
+       "tex": "\\int_0^1 \\frac{x^{m-1} + x^{n-1}}{(1 + x)^{m+n}}\\,dx"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\nabla^2 f(r) = f''(r) + \\frac{2}{r} f'(r)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Evaluate"
+      },
+      {
+       "type": "math",
+       "tex": "\\iint_S (yz\\hat{i} + zx\\hat{j} + xy\\hat{k})\\cdot \\vec{ds}"
+      },
+      {
+       "type": "text",
+       "md": "were $S$ is the surface of the sphere $x^2 + y^2 + z^2 = a^2$ in the first octant."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Stoke’s theorem to find the value of"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_C (ydx + zdy + xdz),"
+      },
+      {
+       "type": "text",
+       "md": "where $C$ is the curve of intersection of $x^2 + y^2 + z^2 = a^2$ and $x + z = a$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "356658c40de4ce5e5e4ea9d84859cfc19f320e03f8fd558c5bf93959327eafd4"
+ }
+}

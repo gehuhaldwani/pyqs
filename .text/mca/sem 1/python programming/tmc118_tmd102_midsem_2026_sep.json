@@ -1,0 +1,619 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/python programming/tmc118_tmd102_midsem_2026_sep.pdf",
+  "sha256": "a26fc0c0c7640528e3b53e5f0b7a4fa9b033f35b8995e0efb8401d96eec67576",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TMC-118/TMD-102",
+  "subject": "Python Programming",
+  "course": "MCA/MCA AIDS",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Regular/Back Examination September 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hours",
+  "marks": 25
+ },
+ "instructions": [
+  "This QP has 3 sections. Attempt questions from each Section.",
+  "Answer the questions as per the instructions in each section."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "This section has MCQ's. Attempt any 5. Each question carries 1 mark."
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 sub-questions out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any 2 questions out of given 4 questions. Each question carries 5 marks."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What will be the output of the following Python code?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "x = 10\ny = 3\nprint(x // y, x % y)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "3 1"
+        },
+        {
+         "label": "ii)",
+         "md": "3 0"
+        },
+        {
+         "label": "iii)",
+         "md": "3.33 1"
+        },
+        {
+         "label": "iv)",
+         "md": "4 1"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A string-processing program executes the following code. What will be the output?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "s = \"Artificial\"\nprint(s[-4:-1])"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "cia"
+        },
+        {
+         "label": "ii)",
+         "md": "ici"
+        },
+        {
+         "label": "iii)",
+         "md": "ial"
+        },
+        {
+         "label": "iv)",
+         "md": "fic"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A function that does not have a name and is generally written using the ________ keyword is called an anonymous or lambda function."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "A.",
+         "md": "def"
+        },
+        {
+         "label": "B.",
+         "md": "lambda"
+        },
+        {
+         "label": "C.",
+         "md": "function"
+        },
+        {
+         "label": "D.",
+         "md": "anonymous"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What will be the output of the following Python code?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "numbers = [10, 20, 30, 40, 50]\nprint(numbers[1:4])"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "[10, 20, 30]"
+        },
+        {
+         "label": "ii)",
+         "md": "[20, 30, 40]"
+        },
+        {
+         "label": "iii)",
+         "md": "[20, 30, 40, 50]"
+        },
+        {
+         "label": "iv)",
+         "md": "[10, 20, 30, 40]"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Which of the following creates a dictionary containing a student's name and marks?"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "student = [\"Name\": \"Amit\", \"Marks\": 85]"
+        },
+        {
+         "label": "ii)",
+         "md": "student = (\"Name\": \"Amit\", \"Marks\": 85)"
+        },
+        {
+         "label": "iii)",
+         "md": "student = {\"Name\": \"Amit\", \"Marks\": 85}"
+        },
+        {
+         "label": "iv)",
+         "md": "student = <\"Name\": \"Amit\", \"Marks\": 85>"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What will be the output of the following Python code?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "s = {1, 2, 2, 3, 3, 4}\nprint(len(s))"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "4"
+        },
+        {
+         "label": "ii)",
+         "md": "5"
+        },
+        {
+         "label": "iii)",
+         "md": "6"
+        },
+        {
+         "label": "iv)",
+         "md": "3"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "g",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What will be the output of the following list comprehension?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "result = [x + 1 for x in [2, 4, 6, 8]]\nprint(result)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "[2, 4, 6, 8]"
+        },
+        {
+         "label": "ii)",
+         "md": "[3, 5, 7, 9]"
+        },
+        {
+         "label": "iii)",
+         "md": "[1, 3, 5, 7]"
+        },
+        {
+         "label": "iv)",
+         "md": "[4, 8, 12, 16]"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "h",
+     "page": 2,
+     "printedMarks": "1",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What will be the output of the following Python code?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "d = {x: x*x for x in range(1, 4)}\nprint(d)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "{1: 1, 2: 4, 3: 9}"
+        },
+        {
+         "label": "ii)",
+         "md": "{1, 2, 3, 4, 9}"
+        },
+        {
+         "label": "iii)",
+         "md": "{1: 2, 2: 4, 3: 6}"
+        },
+        {
+         "label": "iv)",
+         "md": "[1, 4, 9]"
+        }
+       ]
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [],
+   "attempt": 5,
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A university registration system generates student IDs in the format \"MCA2026AIDS045\". Write a Python program to extract the course code (MCA), admission year (2026), specialization code (AIDS), and roll number (045) using string indexing and slicing. Also convert the ID to uppercase and determine its length. Explain the string operations used in the program."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A student result-processing system calculates the average marks by dividing the total marks by the number of subjects. If the user enters 0 as the number of subjects, the program may generate a runtime exception. Write a Python program using try and except to handle this situation and display a suitable message without terminating the program. Also explain the role of exception handling and the try and except blocks used in the program."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A university result-processing system receives the marks of five subjects for each student. The system requires reusable functions to calculate the total marks and average marks. Write a Python program using user-defined functions with parameters and return values to perform these operations. Explain how parameters and return values make the program reusable for different students."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "printedMarks": "5",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A data-processing application repeatedly accepts numbers from the user until the user enters 0. It must then display the sum and average of all the numbers entered. Write a Python program using an appropriate iterative statement to implement this requirement. Explain why the selected loop is suitable for the problem and show the output for a suitable sample input."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 3,
+   "section": "C",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A college maintains the following student marks:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "marks = [78, 65, 89, 92, 65, 74, 89, 81]"
+      },
+      {
+       "type": "text",
+       "md": "Write a Python program to perform the following operations:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Find the highest and lowest marks."
+        },
+        {
+         "label": "-",
+         "md": "Count the number of students who scored 89."
+        },
+        {
+         "label": "-",
+         "md": "Sort the marks in ascending order."
+        },
+        {
+         "label": "-",
+         "md": "Display the marks from index 2 to index 6 (inclusive) using slicing."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Also explain the list methods used in the program."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A company stores employee information using the following dictionary:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "employee = {\n  \"Name\": \"Rahul\",\n  \"Department\": \"IT\",\n  \"Salary\": 45000\n}"
+      },
+      {
+       "type": "text",
+       "md": "Write a Python program to access the employee's details, update the salary, add an \"Experience\" key, and display all key-value pairs using a loop. Also write a statement to check whether the key \"Department\" exists in the dictionary. Explain the difference between accessing, updating, and adding a key-value pair."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following tuple:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "student = (\"Rahul\", 21, \"MCA\", 85)"
+      },
+      {
+       "type": "text",
+       "md": "Write a Python program to unpack the tuple into separate variables and display the student's name, age, program, and marks. Create a new tuple containing only the student's name and marks. Also explain tuple unpacking, tuple assignment, and how tuples differ from lists with respect to mutability."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "d",
+     "page": 3,
+     "printedMarks": "5",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A college has two sets containing the students enrolled in two different courses:"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "python_students = {\"Amit\", \"Neha\", \"Rahul\", \"Priya\", \"Karan\"}\ndata_students = {\"Neha\", \"Rahul\", \"Karan\", \"Simran\"}"
+      },
+      {
+       "type": "text",
+       "md": "Write a Python program to find:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Students enrolled in both courses."
+        },
+        {
+         "label": "-",
+         "md": "Students enrolled only in Python."
+        },
+        {
+         "label": "-",
+         "md": "Students enrolled in either course."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Also identify the set operations used for each result."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "attempt": 2,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "15eb1f9dab70fd1998df6a24881dd5e9c6575d39fb1a79ab8be5f9b35e4bece1"
+ }
+}

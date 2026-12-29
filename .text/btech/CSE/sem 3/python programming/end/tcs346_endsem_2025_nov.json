@@ -1,0 +1,556 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/python programming/end/tcs346_endsem_2025_nov.pdf",
+  "sha256": "96c867e70392bf78bdd1391e1d9e0d9c45c83a88e4b0a49f56041541b93aa047",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-346",
+  "subject": "Python Programming",
+  "course": "B.Tech CSE",
+  "semester": 3,
+  "title": "End (Odd) Semester Theory Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question are 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a Python module named mathops.py containing functions for:"
+      },
+      {
+       "type": "text",
+       "md": "*isprime()* - which can check whether given number is prime or not."
+      },
+      {
+       "type": "text",
+       "md": "*generate_fib()* - for generating Fibonacci series"
+      },
+      {
+       "type": "text",
+       "md": "Import this module in another Python file and call all functions. Also include exception handling for invalid inputs."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain different types of function parameters (positional, keyword, default, variable-length) with examples. Also describe the concept of return values."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "*i)* Explain different primitive data-types supported in Python."
+      },
+      {
+       "type": "text",
+       "md": "*ii)* Write a Python program that reads a sentence from the user and performs the following operations:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Count the number of vowels"
+        },
+        {
+         "label": "-",
+         "md": "Count digits and special characters"
+        },
+        {
+         "label": "-",
+         "md": "Convert sentence into title case"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain lists, tuples, and dictionaries in Python with suitable examples. Compare their mutability, performance, and common use cases. Also, provide two built-in methods for each data type."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program to read a text file and:"
+      },
+      {
+       "type": "text",
+       "md": "*(i)* Count the frequency of each word and store them using a dictionary."
+      },
+      {
+       "type": "text",
+       "md": "*(ii)* Write the result to another text file"
+      },
+      {
+       "type": "text",
+       "md": "Also explain file handling functions such as open, read, write and close."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python program that:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a)",
+         "md": "Takes a list of integers from the user"
+        },
+        {
+         "label": "b)",
+         "md": "Removes duplicates"
+        },
+        {
+         "label": "c)",
+         "md": "Sorts the list in descending order"
+        },
+        {
+         "label": "d)",
+         "md": "Prints even and odd numbers in separate lists"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain encapsulation in Python. How are private and public members declared and accessed? Write a suitable example demonstrating accessibility of private attributes."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Create a program for a vehicle rental company. Implement a base class *Vehicle* with attributes:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "*brand* – Name of the vehicle company"
+        },
+        {
+         "label": "-",
+         "md": "*model* – Model name"
+        },
+        {
+         "label": "-",
+         "md": "*rent_per_day* – Base rental cost per day"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Define a method *calculate_rent(days)* that returns the rental amount for the given number of days."
+      },
+      {
+       "type": "text",
+       "md": "Create subclasses *Car* and *Truck*, each overriding *calculate_rent(days)* to apply different pricing formulas as follows:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Cars have an additional insurance charge of ₹300 per day."
+        },
+        {
+         "label": "2.",
+         "md": "Trucks include a load tax of ₹500 per day."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Demonstrate polymorphism by calling *calculate_rent()* using different vehicle objects."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A bank wants to create a program to manage different customer accounts using inheritance."
+      },
+      {
+       "type": "text",
+       "md": "Base Class – *Account*"
+      },
+      {
+       "type": "text",
+       "md": "Attributes: *account_number*, *holder_name*, *balance*"
+      },
+      {
+       "type": "text",
+       "md": "Methods:"
+      },
+      {
+       "type": "text",
+       "md": "*deposit(amount)* – Add money to the account"
+      },
+      {
+       "type": "text",
+       "md": "*withdraw(amount)* – Deduct money if balance is sufficient"
+      },
+      {
+       "type": "text",
+       "md": "*show_balance()* – Display current account balance"
+      },
+      {
+       "type": "text",
+       "md": "Derived Class – *SavingsAccount*"
+      },
+      {
+       "type": "text",
+       "md": "Additional Attribute: *interest_rate*"
+      },
+      {
+       "type": "text",
+       "md": "Method:"
+      },
+      {
+       "type": "text",
+       "md": "*add_interest()* – Calculate interest using interest_rate and add it to the balance"
+      },
+      {
+       "type": "text",
+       "md": "Write a Python program that:"
+      },
+      {
+       "type": "text",
+       "md": "*(i)* Creates an object of SavingsAccount."
+      },
+      {
+       "type": "text",
+       "md": "*(ii)* Performs deposit and withdrawal operations."
+      },
+      {
+       "type": "text",
+       "md": "*(iii)* Adds interest using the method in SavingsAccount."
+      },
+      {
+       "type": "text",
+       "md": "*(iv)* Displays the updated balance after each operation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Using NumPy, develop a python program that:"
+      },
+      {
+       "type": "text",
+       "md": "*(i).* Creates a 2-D array"
+      },
+      {
+       "type": "text",
+       "md": "*(ii)* Prints its shape, size and dimension"
+      },
+      {
+       "type": "text",
+       "md": "*(iii)* Performs slicing"
+      },
+      {
+       "type": "text",
+       "md": "*(iv)* Computes row-wise and column-wise sum and mean."
+      },
+      {
+       "type": "text",
+       "md": "*(v)* Reshapes the array into a 1-D array"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write Python program using Pandas to:"
+      },
+      {
+       "type": "text",
+       "md": "*(i)* Create a dataset have details of four employees with columns EmployeeID, Department and Salary."
+      },
+      {
+       "type": "text",
+       "md": "*(ii)* Find the total number of employees."
+      },
+      {
+       "type": "text",
+       "md": "*(iii)* Find the average salary of employees in each department."
+      },
+      {
+       "type": "text",
+       "md": "*(iv)* Merge this DataFrame with another DataFrame containing EmployeeID and PerformanceScore."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict output of the code snippets given below."
+      },
+      {
+       "type": "text",
+       "md": "*(i)*"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "nums = [5, 4, 9]\nnums.append([-1, -2])\nnums.extend([8, 0])\nprint(nums)"
+      },
+      {
+       "type": "text",
+       "md": "*(ii)*"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "data = (50, 60, 70, 80, 90, 100)\nprint(data[1:4])\nprint(data[-5:-2])\nprint(data[::-2])"
+      },
+      {
+       "type": "text",
+       "md": "*(iii)*"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "import numpy as np\narr = np.array([5, 15, 25, 35, 45])\nprint(arr * 2)\nprint(arr[2:5])"
+      },
+      {
+       "type": "text",
+       "md": "*(iv)*"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "import pandas as pd\ndf=pd.DataFrame([5,7,1,2,3])\nfun= lambda x: x+2\nprint(fun(df))"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Exploratory Data Analysis? Explain its need and steps in detail. Describe how histograms and scatter plots help in identifying distribution and correlation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "With the help of a diagram, explain the key parts of a boxplot. How does a boxplot help in identifying outliers?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume you are working with a customer dataset containing CustomerID, Age, AnnualIncome, and SpendingScore. Some values are missing or duplicated. Write Python program to:"
+      },
+      {
+       "type": "text",
+       "md": "*(i)* Handle missing values (mean imputation for Age)."
+      },
+      {
+       "type": "text",
+       "md": "*(ii)* Remove duplicate rows."
+      },
+      {
+       "type": "text",
+       "md": "*(iii)* Perform correlation analysis between AnnualIncome and SpendingScore and interpret the result."
+      },
+      {
+       "type": "text",
+       "md": "*(iv)* Print data records where Age is greater than 25."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "5236c186c36dd856d2e3fdfd06baa63023d6f3e50387e82af1d078112af6aef5"
+ }
+}

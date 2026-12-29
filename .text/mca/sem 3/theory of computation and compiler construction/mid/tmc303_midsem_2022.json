@@ -1,0 +1,321 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/theory of computation and compiler construction/mid/tmc303_midsem_2022.pdf",
+  "sha256": "3019799ba15ac8fb7f5186eb914a1c596138e60676a732c137dc5b9dd1c5c502",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-303",
+  "subject": "Automata Theory and Compiler Construction",
+  "course": "M. C. A.",
+  "semester": 3,
+  "title": "MID SEMESTER EXAMINATION, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the term Automaton with an example. Distinguish between DFA and NFA with suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a DFA machine for the following languages :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The language $L = \\{w \\in \\Sigma^* \\mid w\\text{ ends with }00\\}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "The language $L = \\{w \\in \\Sigma^* \\mid w\\text{ contains the substring }1010\\}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "The language $L = \\{w \\in \\Sigma^* \\mid w\\text{ is a string of }0\\text{ and }1\\text{ ending with }00\\}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Design an NFA machine for the following languages :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$L = \\{a^n : n >= 0\\} \\cup \\{b^n a : n >= 1\\}$ with only four states."
+        },
+        {
+         "label": "(ii)",
+         "md": "$L = (ab \\cup aba)^*$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a DFA equivalent to the following NFA :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        569,
+        82,
+        757,
+        910
+       ],
+       "alt": "state diagram of an NFA",
+       "image": "tmc303_midsem_2022-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Moore machine. Construct a Moore machine to determine the residue mod 3 for a binary number."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct a Mealy machine which is equivalent to the following Moore machine :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Current State",
+        "Next State: Input 0",
+        "Next State: Input 1",
+        "Output"
+       ],
+       "rows": [
+        [
+         "q0 (start state)",
+         "q1",
+         "q2",
+         "1"
+        ],
+        [
+         "q1",
+         "q3",
+         "q2",
+         "0"
+        ],
+        [
+         "q2",
+         "q2",
+         "q1",
+         "1"
+        ],
+        [
+         "q3",
+         "q0",
+         "q3",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Chomsky classification of language with a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the regular expression for the following languages :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$L = \\{a^{2n} b^{2m+1} \\mid n >= 0, m >= 0\\}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\{a^{2n+1} \\mid n > 0\\}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$L = \\{a^n b^n > n > 0\\}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the use of pumping lemma. Show that the language $L = \\{a^n b^n c^n : n >= 0\\}$ is not a context free language."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Push down automata. How many types of representation of PDA ? In how many ways does PDA accept a string ? Explain with a suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "aaebe9355b40d939e010b2fc30cd568ce1660a154044f0ed9049eafbd7182ed4"
+ }
+}

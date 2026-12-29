@@ -1,0 +1,346 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/computer network 2/mid/OLD/tcs505_midsem_2017.pdf",
+  "sha256": "d25a2c72a26b9ade03b8efee38c1185f3ac809f0ae841a0bcb17a7507965bfc4",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-505/ TIT - 505",
+  "subject": "Computer Network-II",
+  "course": "B.Tech. (CS/IT)",
+  "semester": 5,
+  "title": "Mid Semester Examination 2017",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two sections.",
+  "Both sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": [
+    {
+     "type": "text",
+     "md": "Each question contains three parts a, b & c. Attempt any two parts of choice from each question."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1 X 5 = 5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "The relationship between Baud rate and Bit rate is ____________."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "How big is the MAC address space?"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If the bandwidth of a signal is 5 KHz and the lowest frequency is 52 KHz. The highest frequency is ______."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Physical addressing is a function of the __________ layer."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If two or more bits in the data unit have changed from 1 to 0 or 0 to 1 is known as error."
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Fill in the Blank / True-False"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "3 X 5 = 15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is error detection? Why it is needed?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A digital signal has a bit rate of 5kbps, the duration of each bit will be ______."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Why is an ARP query sent within a broadcast frame?"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Difference between pure ALOHA and slotted ALOHA."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose a signal travels through an amplifier and its power is increased 10 times. Calculate the attenuation."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that a voice channel occupies a bandwidth of 4 kHz. We need to multiplex 10 voice channels with guard bands of 500 Hz using FDM. Calculate the required bandwidth."
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts."
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "5 X 2 = 10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the various services provided by Data Link Layer to Network Layer."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume the CRC generator polynomial of $x^5 + x^4 + x^2 + 1$ is used to provide error checking. Use CRC algorithm to compute the bit stream that will be transmitted if a message 111000111000 is sent."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "It is desired to send a sequence of computer screen images over an optical fiber. The screen is $740\\times480$ pixels, each pixel being 24 bits. There are 30 screen images per second. How much data rate is needed?"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "5 X 2 = 10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose the information content of a packet is the bit pattern 1110 0011 1010 1011 and an odd parity scheme is being used. What would the value of the field containing the parity bits be for the case of a two-dimensional parity scheme? Your answer should be such that a minimum length redundant bits field is used."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "In CSMA/CD, after the fourth collusion, what is the probability that a node chooses slot $K = 4$? The result $K = 4$ corresponds to a delay of how many seconds on a 10 Mbps Ethernet?"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the checksum for the following bit sequence. Assume 8-bit segment size?"
+      },
+      {
+       "type": "text",
+       "md": "11010011 10010011 10011010 01001001"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "5 X 2 = 10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the any one method of Analog to Digital conversion."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the Transmission Impairments in data communication and network."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain and Sketch the Manchester and Differential Manchester encoding for the following bit stream: (take necessary assumptions if any)"
+      },
+      {
+       "type": "text",
+       "md": "01100110100101"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "59882f2d547578625b8bd28cdece995a6a66e2430be0095ae1497426d997e0f8"
+ }
+}

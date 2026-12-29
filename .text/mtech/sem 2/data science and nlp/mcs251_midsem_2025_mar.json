@@ -1,0 +1,265 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mtech/sem 2/data science and nlp/mcs251_midsem_2025_mar.pdf",
+  "sha256": "1355c7f36c500ee235d3b8f59e75fe924ad14665f0d62677a9e8c8f852eb8a6e",
+  "pages": 2
+ },
+ "paper": {
+  "code": "MCS-251",
+  "subject": "Data Science & NLP",
+  "course": "MTECH",
+  "semester": 2,
+  "title": "Mid Semester Examination 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "mar",
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions.",
+  "Each question carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Define **Data Science** and explain its significance in today's world."
+        },
+        {
+         "label": "2.",
+         "md": "Differentiate between **structured** and **unstructured** data with examples."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between **quantitative** and **categorical** variables. Provide two real-world examples of each."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "List the **five steps of a Data Science project** and briefly describe the role of each step."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program in python to compute, Mean, Median, Mode, Range, Average Deviation, Absolute Deviation, Squared Deviation, Standard Deviation, Total Sum of Squares for the following dataset."
+      },
+      {
+       "type": "text",
+       "md": "$\\{18, 22, 33, 11, 9, 4\\}$"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is **data preprocessing**, and why is it essential before performing analysis or modeling?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the difference between **supervised** and **unsupervised** machine learning with examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are **Precision** and **Recall** in classification models? Why are they important in evaluating model performance?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the difference between **population** and **sample** in data science? Why do we use sampling instead of analyzing the entire population?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of **probability** in Data Science. How is probability useful in machine learning models?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the given data frame."
+      },
+      {
+       "type": "code",
+       "lang": "python",
+       "text": "# Sample data\ndata = {\n    'Name': ['Alice', 'Bob', 'Charlie', 'David', 'Emily'],\n    'Age': [25, 30, 22, 28, 24],\n    'Gender': ['Female', 'Male', 'Male', 'Male', 'Female']\n}"
+      },
+      {
+       "type": "text",
+       "md": "1: Create a DataFrame from the data"
+      },
+      {
+       "type": "text",
+       "md": "2: Summary statistics"
+      },
+      {
+       "type": "text",
+       "md": "3: Filtering rows based on a condition (Age>25)"
+      },
+      {
+       "type": "text",
+       "md": "4: Adding a new column('Age_Group' =age: 'Young' if age <= 25 else 'Old')"
+      },
+      {
+       "type": "text",
+       "md": "5: Grouping and aggregation"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "6: Sorting by Age in descending order"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "4e98206c1659a99f4f3c85dae91c60b77f8b9769e59e911b90e91ebd091dfe4d"
+ }
+}

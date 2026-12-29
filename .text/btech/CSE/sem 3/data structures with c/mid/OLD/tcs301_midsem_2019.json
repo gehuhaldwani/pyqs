@@ -1,0 +1,296 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 3/data structures with c/mid/OLD/tcs301_midsem_2019.pdf",
+  "sha256": "d6a49d8c265a30482ab385efba0696560cf03cbc5d633d72f7753516297172b5",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-301",
+  "subject": "Data Structure using ‘C’ language",
+  "course": "B.Tech (CSE)",
+  "semester": 3,
+  "title": "Mid Semester Examination 2019",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2019,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hrs",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains five questions.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Total marks assigned to each question are ten."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X5=10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "We have a singly linked list, first node of the linked list is pointed by a pointer S. Write a C function to insert a node between first node and last node of the singly linked list."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let the following circular queue can accommodate maximum six elements with the following data front = 3, rear = 4 and queue = _ _ _ L P _. What will happen after Inserting A, B and C and then serving two elements from that queue? _ indicates a blank space."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "We have a singly linked list with a pointer S at first node. Write a C function to delete first node of the linked list."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X5=10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "We have two linked lists pointed, First linked list is pointed by a pointer P and the second list is pointed by pointer Q. Write c function to create third linked list from two given linked lists such that, first node of the first linked list will be the first node of third linked list and first node of the second linked list will be the second node of the third linked list and so on."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        669,
+        218,
+        840,
+        937
+       ],
+       "alt": "linked list diagrams",
+       "image": "tcs301_midsem_2019-fig1.webp"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write C function to count total number of nodes in a singly circular linked list."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function to create a singly linked list by inserting node at right hand side ( using double pointer)."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X5=10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What will be the output of the following program?"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "int main()\n{\n  int x=50, *p=NULL, y=3, z=2;\n  p = &x;\n  *p = y + 3 + z;\n  x=x+y;\n  z = *p;\n  printf(\"%d %d %d\", x, y, z);\n}"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "We have a singly linked list with a pointer Q at first node .Write a C function to search a node’s information given by user, in that linked list if found delete that node otherwise print appropriate message"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function to create a singly linked list by inserting node at left hand side (using double pointer)."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X5=10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "We have a singly linked list with a pointer Q at first node .Write a C function to count the nodes having information multiple of three from that linked list."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C function to create a dynamic array and then swap the elements of the array ,finally display the content of the array(Do not use duplicate array)."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "We have a singly linked list; first node of the linked list is pointed by a pointer X. Write a C function to print information of alternate nodes of the linked list."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X5=10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "We have a singly linked list with a pointer Q at first node .Write a C function to print the nodes having odd information."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write C function to serve an element from a circular queue."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "We have a singly linked list, first node of the linked list is pointed by a pointer S. Write a C function to print the node having largest information in that singly linked list."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "(Attempt any two questions of choice from a, b and c)"
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "2d66b1fa62c772990158c3bbbaf782dc4a39b3b966fd9646fefbebe61bcd3916"
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 2/data structures/end/tmc201_endsem_2022.pdf",
+  "sha256": "fdc5e124f5017724717340d1ae6b616aa54675c1f3a44b1bd7380a8fe4a4e01d",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-201",
+  "subject": "Data Structure and File organization using 'C' language",
+  "course": "MCA II",
+  "semester": null,
+  "title": "END SEMESTER Examination 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b & c in each main question."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO3",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the tree given below:"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        439,
+        215,
+        651,
+        677
+       ],
+       "alt": "binary search tree with numbered circular nodes",
+       "image": "tmc201_endsem_2022-fig1.webp"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Draw the tree after insertion of node 76 showing each step."
+        },
+        {
+         "label": "ii)",
+         "md": "Draw the tree after deletion of node 30 showing each step."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have a singly circular linked list. Write a C function print that circular linked list in such a way that last node will display first then first node and so on till second last node."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain big oh notation.Write an algorithm to find the sum of elements stored in two 2-D arrays, then count total numbers of steps required by the algorithm also predict the nature of the algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO3",
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write application of B + tree. Draw a B - tree of order with following keys : 92, 24, 6, 7, 11, 8, 100, 4, 5, 16, 19."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give linked representation and memory representation of following graph"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        265,
+        311,
+        603,
+        692
+       ],
+       "alt": "directed graph with nodes A through G",
+       "image": "tmc201_endsem_2022-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume that we have single linked list , First node of the linked list is pointed by a pointerptr. Write a c function to print the linked list in reverse order."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO2",
+    "CO4",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Huffman's algorithm.Apply Huffman's algorithm to encode the following signal."
+      },
+      {
+       "type": "text",
+       "md": "acebccabadedcffeabedfecbf"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain minimal spanning tree. Find minimal spanning tree of following graph, using Kurskal's algorithm."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        116,
+        99,
+        456,
+        635
+       ],
+       "alt": "weighted undirected graph with vertices V1 through V6",
+       "image": "tmc201_endsem_2022-fig3.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain hash collision with an example. Consider a hash table of size (m) 8. Using linear probing technique, insert following keys 1,22,47,66,54,32, and 121 into the table."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "co": [
+    "CO1",
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the binary search tree given below:"
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        592,
+        104,
+        912,
+        802
+       ],
+       "alt": "binary search tree with numbered circular nodes",
+       "image": "tmc201_endsem_2022-fig4.webp"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "Write preorder of the tree"
+        },
+        {
+         "label": "ii)",
+         "md": "Write post-order of the tree"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [
+   "no marker for page 4",
+   "Q4: asks for any 2 but only 1 found",
+   "question marks add up to 80, paper says 100",
+   "Q4: has 1 parts, every other question has 3",
+   "Oracle read this but Helium did not: p1: NSTRUCTIONS TO STUDENTS"
+  ],
+  "digest": "a5e306d2dd191323f88d8b91916feb90bfe4953f6c0e4a3ce7c6c572de80df9d"
+ }
+}

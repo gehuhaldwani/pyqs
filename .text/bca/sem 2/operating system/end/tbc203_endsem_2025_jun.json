@@ -1,0 +1,336 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/operating system/end/tbc203_endsem_2025_jun.pdf",
+  "sha256": "aa41b02221898f3e877ff176ca15112d29c1e1f60b2f03f74376eb5d9944d812",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBC-203",
+  "subject": "Introduction to Operating Systems",
+  "course": "BCA",
+  "semester": 2,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is process scheduling? Why it is needed? Define any two types of preemptive scheduling algorithms in short."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the Bakery Algorithm for the critical section with its working for critical section."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the situation of Deadlock? Define the necessary conditions of deadlock with the help of an example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following page reference string: 2,3,1,2,5,6,7,7,1,0,5,4,6,2,3,0,1."
+      },
+      {
+       "type": "text",
+       "md": "Assuming demand paging with three frames, how many page faults would occur for the **FCFS page replacement algorithm**."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the need of \"Multi-Level Feedback Queue Algorithm\". Define in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is Page Fault? Explain the process with the help of a diagram. Also, define swapping, define with the help of a diagram."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following in short :"
+      },
+      {
+       "type": "text",
+       "md": "I. Multi level queue scheduling algorithm"
+      },
+      {
+       "type": "text",
+       "md": "II. Critical Section"
+      },
+      {
+       "type": "text",
+       "md": "III. Hypervisor"
+      },
+      {
+       "type": "text",
+       "md": "IV. Paging"
+      },
+      {
+       "type": "text",
+       "md": "V. Thrashing"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the need of disk scheduling algorithm? Define C-SCAN disk scheduling algorithm with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate \"kernel\" and Shell\" in at least 10 points."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the average waiting time and average turn around time of all processes for FCFS, SJF algorithm?"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Processes",
+        "Burst Time",
+        "Arrival"
+       ],
+       "rows": [
+        [
+         "P1",
+         "10",
+         "3"
+        ],
+        [
+         "P2",
+         "1",
+         "1"
+        ],
+        [
+         "P3",
+         "2",
+         "0"
+        ],
+        [
+         "P4",
+         "1",
+         "4"
+        ],
+        [
+         "P5",
+         "5",
+         "2"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define How 'UNIX\" operating system works. Define in detail."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Starvation. Which algorithm works with minimum starvation in OS Process Scheduling Algorithms."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are threads? Discuss different types of threads. What resources are used when a thread is created? How do they differ from those used when a process is created?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following :"
+      },
+      {
+       "type": "text",
+       "md": "I. Process Control Block"
+      },
+      {
+       "type": "text",
+       "md": "II. Dual Mode Operating"
+      },
+      {
+       "type": "text",
+       "md": "III. System Call"
+      },
+      {
+       "type": "text",
+       "md": "IV. Semaphore"
+      },
+      {
+       "type": "text",
+       "md": "V. UNIX"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define how memory management works in an operating system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "40ba702439efc017f0eec6fc1ccc071800439e1c2bb47b925264dcaa25edf15f"
+ }
+}

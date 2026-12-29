@@ -1,0 +1,332 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 3/signal and systems/tec304_midsem_2025_sep.pdf",
+  "sha256": "4271533f408881fe9b0e2ccfc6e50416dbd2e66baaf60b7fd940f9efcfaa71a8",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-304",
+  "subject": "Signal and Systems",
+  "course": "B.Tech",
+  "semester": 3,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Figure shows a signal $f(t)$. Sketch and describe mathematically this signal time compressed by a factor 3. Repeat the problem for the same signal time expanded by factor 2."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        405,
+        151,
+        593,
+        777
+       ],
+       "alt": "graph of a signal",
+       "image": "tec304_midsem_2025_sep-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine whether the following signals are energy signals, power signals, or neither"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$x(t)=e^{-at}u(t); a>0$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$x(t)=tu(t)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$x(t)=u(t)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that"
+      },
+      {
+       "type": "math",
+       "tex": "t\\times\\delta'(t)=-\\delta(t)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Analog and Digital signals"
+        },
+        {
+         "label": "(ii)",
+         "md": "Deterministic and random signals"
+        },
+        {
+         "label": "(iii)",
+         "md": "Causal, Anti-Causal and non-Causal signals."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine whether or not each of the following signals is periodic. If a signal is periodic, determine its fundamental period."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$x[n]=\\cos(\\frac{\\pi}{3}n)+\\sin(\\frac{\\pi}{4}n)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$x[n]=e^{j\\pi n/4}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$x(t)=\\cos(\\frac{\\pi t}{3})+\\sin(\\frac{\\pi t}{4})$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "For each of the following systems, find out if they are causal and/or stable:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$y[n]=x[-n]$,"
+        },
+        {
+         "label": "(ii)",
+         "md": "$y(t)=e^{x(t)}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute $y[n]=x[n]*h[n]$, where $x[n]=\\alpha^n u[n]$, $h[n]=\\beta^n u[n]$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Check whether the given system $y(t)=x(t)\\cos(\\omega_c t)$"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Linear or nonlinear"
+        },
+        {
+         "label": "(ii)",
+         "md": "Time invariant or time variant."
+        },
+        {
+         "label": "(iii)",
+         "md": "Causal and non-Causal."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Determine whether or not each of the following systems is invertible. If the System is invertible, give the inverse system."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(a)",
+         "md": "$y(t)=x^2(t)$"
+        },
+        {
+         "label": "(b)",
+         "md": "$y[n]=x[n]\\times x[n-2]$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Verify the associative property, that is,"
+      },
+      {
+       "type": "math",
+       "tex": "\\{x[n]*h_1[n]\\}*h_2[n]=x[n]*\\{h_1[n]*h_2[n]\\}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "c93ad5cdd2084e6f0cd744ffa73541c5f2f11db35e5b5acebe26ece524fda526"
+ }
+}

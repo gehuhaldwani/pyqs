@@ -1,0 +1,345 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/advance os/mid/tmc104_tmd104_midsem_2026_sep_28.pdf",
+  "sha256": "44ff88d1deafd6f398b3d86f3c8cad3babe40b1c79153d9bc1cd5561e21f612d",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMD-104",
+  "subject": "Advance Database Management System",
+  "course": "MCA AIDS",
+  "semester": 1,
+  "title": "Mid Semester Examination 2026",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2026,
+  "month": "sep",
+  "day": 28,
+  "set": null,
+  "time": "1½ Hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions.",
+  "Each question carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define three- schema architecture of database system. A hospital stores patient information in a database. The database administrator changes the storage device and indexing method to improve query performance. Doctors and nurses continue using the same applications."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a)",
+         "md": "Which level of architecture changed?"
+        },
+        {
+         "label": "b)",
+         "md": "Which type of data independence is demonstrated?"
+        },
+        {
+         "label": "c)",
+         "md": "Why are the applications unaffected?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A university currently maintains separate files for admission, fees, attendance, examination, and library management. The university is facing problems such as data redundancy, inconsistent records, difficulty in sharing data, security issues, and difficulty in generating integrated reports. Analyze the limitations of the file-processing system in this scenario and explain how a database management system can overcome each limitation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Construct an E-R diagram for a car insurance company whose customers own one or more cars each. Each car has associated with it zero to any number of recorded accidents. Each insurance policy covers one or more cars and has one or more premium payments associated with it. Each payment is for a particular period of time and has an associated due date, and the date when the payment was received"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a)",
+         "md": "Identify entities, attributes and relationships giving functionalities and draw E-R diagram for the system."
+        },
+        {
+         "label": "b)",
+         "md": "Convert this to relational tables explaining logic involved"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Explain specialization and generalization with diagrams."
+        },
+        {
+         "label": "ii.",
+         "md": "Suppose an EMPLOYEE entity is specialized into MANAGER, DEVELOPER, and TESTER. An employee can be both a developer and a tester. Which specialization constraint should be used? Explain your reasoning."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A company stores employee information and their dependents. An employee has Employee_ID, while a dependent has Name, Age, and Relationship. A dependent cannot exist in the database unless the corresponding employee exists."
+      },
+      {
+       "type": "text",
+       "md": "Design the ER representation and identify the strong entity, weak entity, primary key, partial key, and identifying relationship and explain each of them."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "STUDENT(Student_ID, Name, Course, Age, City)"
+      },
+      {
+       "type": "text",
+       "md": "COURSE(Course_ID, Course_Name, Credits, Department)"
+      },
+      {
+       "type": "text",
+       "md": "ENROLLMENT(Student_ID, Course_ID, Semester, Grade)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Write a relational algebra expression to retrieve the names of all students enrolled in the BCA course."
+        },
+        {
+         "label": "2.",
+         "md": "Write a relational algebra expression to find the names and cities of students who belong to Dehradun."
+        },
+        {
+         "label": "3.",
+         "md": "Write a relational algebra expression to retrieve the details of students whose age is greater than 20."
+        },
+        {
+         "label": "4.",
+         "md": "Find the names of students who are enrolled in a course with more than 3 credits. Use appropriate relational algebra operations."
+        },
+        {
+         "label": "5.",
+         "md": "Write a relational algebra expression to find the Student_IDs of students enrolled in the course with Course_ID = 'C101'."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the different steps briefly that are involved in processing a high-level query."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Q1 Consider the relational algebra expression:"
+      },
+      {
+       "type": "math",
+       "tex": "\\sigma_{\\text{Dept}=\"CSE\"}(\\text{Employee}\\bowtie\\text{Department})"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(a)",
+         "md": "Explain how the query is evaluated."
+        },
+        {
+         "label": "(b)",
+         "md": "Apply query transformation rules to optimize it."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of keys in relational databases. Differentiate between primary key, candidate key, foreign key, and super key with suitable examples. What are integrity constraints in a relational model? Describe domain, entity integrity, and referential integrity constraints and explain their importance in maintaining database consistency."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Functional Dependency. Explain its role in relational database design. How do functional dependencies help in identifying redundancy in relations"
+      },
+      {
+       "type": "text",
+       "md": "Consider the following relation:"
+      },
+      {
+       "type": "text",
+       "md": "STUDENT(CourseID, StudentID, StudentName, CourseName, Instructor)"
+      },
+      {
+       "type": "text",
+       "md": "Given functional dependencies:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "$\\text{CourseID}\\to\\text{CourseName, Instructor}$"
+        },
+        {
+         "label": "-",
+         "md": "$\\text{StudentID}\\to\\text{StudentName}$"
+        },
+        {
+         "label": "i)",
+         "md": "Identify the candidate key(s) for the relation."
+        },
+        {
+         "label": "ii)",
+         "md": "Is the relation in 2NF? Justify your answer."
+        },
+        {
+         "label": "iii)",
+         "md": "Decompose the relation into 2NF if necessary."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "0a260c28e1443c6b276dfa4d945c6bd1462f42578adc7c89819128f7b4735cdc"
+ }
+}

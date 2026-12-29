@@ -1,0 +1,439 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/cs 2/end/tcs201_endsem_back_2025.pdf",
+  "sha256": "39fdaa4ff4b01d3c1317f5f6d89e40a3e16da1679dee8bdb0f4ffd48cdd11f15",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-201",
+  "subject": "Programming For Problem Solving",
+  "course": "B. Tech (Common to all)",
+  "semester": 2,
+  "title": "End Semester Even/Debarred Backlog Examinations 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": true,
+  "year": 2025,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub-questions among a, b and c in each of the main questions.",
+  "Each main question carries 20 Marks.",
+  "Each sub-question carries 10 Marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate with a fragment of C code and explain the compile time and run time initialization of 1-D and 2-D character arrays."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart and write a C program that reads a sentence from the standard input device separated by single space between the words. Design a UDF 'SubStr' that returns a sub-string through its argument to the calling program by taking the starting position and ending position as arguments to the function. Display the sub-string in the calling program."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an algorithm and implement a C program to read an entire string in lowercase or uppercase from the keyboard then replace the character at the middle of the string by the character 'X'. If the string read is of even length, then ignore it. Display the modified string to the screen. Implement without using any in-built function."
+      },
+      {
+       "type": "text",
+       "md": "For Ex."
+      },
+      {
+       "type": "text",
+       "md": "Sample Input: PROGRAMMING"
+      },
+      {
+       "type": "text",
+       "md": "Sample Output: PROGRXMMING"
+      },
+      {
+       "type": "text",
+       "md": "Sample Input: merchandise"
+      },
+      {
+       "type": "text",
+       "md": "Sample Output: merchXndise"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO3",
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume a pointer pointing to a floating-point number. Elaborate the meaning of pointing to an address and dereferencing of its value with a snippet of C code. Implement a C program to read N numbers from the keyboard into an array. Using a pointer display their sum and average to the screen."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume a character array STR[ ]={\"CALENDAR YEAR2023\"}. Develop a C program using a pointer to segregate the string and the number into two different variables without using any built-in function. Display the string and the number to the output. Draw a flowchart for the same."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Design a C program that reads the details of N items such as ItemCode, Name, Qty and Price into a structure. Display the Total Amount in Rupees worth of inventory of N items to the console."
+      },
+      {
+       "type": "text",
+       "md": "Sample Input: N=3"
+      },
+      {
+       "type": "text",
+       "md": "101 ITEM1 100 55.00"
+      },
+      {
+       "type": "text",
+       "md": "102 ITEM2 50 10.50"
+      },
+      {
+       "type": "text",
+       "md": "103 ITEM3 30 20.10"
+      },
+      {
+       "type": "text",
+       "md": "Total amount worth of 3 Items in Rs. is 6628"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO4",
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "How structure is different from union in C. Illustrate with an example. Implement a C program to read the details of a device such as Device ID (Assume it as an integer type), Device Name (Assume character string of not more than 50 characters) and Device Number (assume an integer type) into a union. Display the amount of memory allocated in bytes by the union to the console. Justify your answer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Open a file \"Data.txt\" present in the current default path with file pointer set at 50 bytes offset from the beginning of the file. Read the next 100 characters from the position of the current file pointer and display the same to the standard output device by converting all the alphabets into uppercase."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "printedMarks": "2.5 x 4=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain in brief the meaning of the following functions with a fragment of C code:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "fprintf"
+        },
+        {
+         "label": "ii)",
+         "md": "fseek"
+        },
+        {
+         "label": "iii)",
+         "md": "ftell"
+        },
+        {
+         "label": "iv)",
+         "md": "rewind"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10X2=20",
+   "co": [
+    "CO1",
+    "CO3",
+    "CO5",
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "2 x 5=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output of C and Python code:"
+      },
+      {
+       "type": "text",
+       "md": "i)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include<stdio.h>\nint main()\n{\n    char str[ ] = \"Mindful\";\n    printf (\"%c\", str[3] - 3 );\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "ii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main()\n{\n    int x[ ]={10,15,20,25,30};\n    int i,*p=x;\n    for(i=0;i<4;i++){\n      *p=*p+5;\n      p=p+1;\n      *p=20;\n      printf(\"%d \",x[i]);\n     }\nreturn 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "iii)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "#include <stdio.h>\nint main()\n{\nchar str[50];\nFILE *fp=fopen(\"Para.txt\",\"w+\");\nfprintf(fp,\"Stitch in time saves nine\");\nfseek(fp,-10L,2);\nfscanf(fp,\"%5s\",str);\nprintf(\"%s\",str);\nfclose(fp);\nreturn 0;\n}"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "iv)",
+         "md": "Code in Python"
+        }
+       ]
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "words= \"Tic Tac Toe\"\nprint(words[ : : -1] )\nprint(words[-3: ] )"
+      },
+      {
+       "type": "text",
+       "md": "v)"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "dt={}\ncollection=[\"A\",\"BB\",\"CCC\",\"DDDD\"]\nfor w in collection[ : : - 1]:\n    if w not in dt:\n        dt[w] = len(w)*2\nprint(dt)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Enumerate the important features of Python programming language. Demonstrate with a Python code the usage of the exponential operator, integer division and short-circuit operator."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "2.5 x 4=10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Using snippet of Python code demonstrate the use of the following functions:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i)",
+         "md": "range"
+        },
+        {
+         "label": "ii)",
+         "md": "extend"
+        },
+        {
+         "label": "iii)",
+         "md": "sort"
+        },
+        {
+         "label": "iv)",
+         "md": "remove"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "10 X 2 = 20",
+   "co": [
+    "CO5",
+    "CO6"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a python script to read a string from the user and display it by capitalizing the alternate letter present in it to the console."
+      },
+      {
+       "type": "text",
+       "md": "Sample Input:"
+      },
+      {
+       "type": "text",
+       "md": "\"mountaineering\""
+      },
+      {
+       "type": "text",
+       "md": "Sample Output:"
+      },
+      {
+       "type": "text",
+       "md": "\"MoUnTaInEeRiNg\""
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "\"List is mutable while tuple is immutable\" Justify the statement with similarities and differences between a list and a tuple with a python code. Write a python script to append N city names and their population to a list and display the same."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "printedMarks": "10",
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate the concept of file handling in Python. Assume a file \"sample.txt\" present in the current drive. Write a python code to display the count of lines present in it to the output screen. Assume each line is terminated by a newline character."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "4601f56713f6e6828d13fa140f0ef42ac48d9c128112b2a6950fedf5b36df71b"
+ }
+}

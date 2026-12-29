@@ -1,0 +1,479 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 6/full stack web development/end/tcs693_endsem_2022.pdf",
+  "sha256": "c1c47e81d46b29bb53508dc75821a0eb852509cff28b74c281ef6f58602e7702",
+  "pages": 8
+ },
+ "paper": {
+  "code": "TCS-693",
+  "subject": "Fullstack Web Development",
+  "course": "B. TECH.",
+  "semester": 6,
+  "title": "END SEMESTER EXAMINATION, 2022",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is an image map in HTML ? Take an Indian map as an image and make three states clickable as follows :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Uttarakhand (shape-circle, onclick of the state https://uk.gov.in/ should open, title displayed on the state-UK)"
+        },
+        {
+         "label": "(ii)",
+         "md": "Uttar Pradesh (shape-polygon, onclick of the state https://up.gov.in/en should open, title displayed on the state-UP)"
+        },
+        {
+         "label": "(iii)",
+         "md": "Rajasthan (shape-rectangle, onclick of the state https://rajasthan.gov.in/ should open, title displayed on the state-RJ)"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Assume dummy coordinates of the states."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Divide the browser window using FRAMES as follows :"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        481,
+        167,
+        647,
+        874
+       ],
+       "alt": "grid layout diagram for browser window frames",
+       "image": "tcs693_endsem_2022-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "Assume dummy name of files to opened in each frame."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write short notes on text area, placeholder attribute, radio buttons and checkboxes with suitable examples."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop and demonstrate the usage of inline, internal and external style sheet using CSS :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Use different font styles"
+        },
+        {
+         "label": "(ii)",
+         "md": "Control the repetition of image with background-repeat and no-repeat property"
+        },
+        {
+         "label": "(iii)",
+         "md": "Define style for links as a : link, a : active, a : hover, a : visited"
+        },
+        {
+         "label": "(iv)",
+         "md": "Add customized cursors for links."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain different types of CSS with example. Write an HTML page that contains a selection box with a list of 5 countries. When the user selects a country, its capital should be printed on the web page. Add CSS to style the capital using following properties : text color, bold, font size, italics, underline."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3",
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Write a program to create a Box Shadow and a text Shadow using CSS3. Also create Rounded Corners using css3."
+        },
+        {
+         "label": "(ii)",
+         "md": "Create a web page to show fixed background image (this image will not scroll with the rest of the page). Take some dummy large text (after writing some text, you can show the rest of the text using dashes in the program) and a background image of height : 500px and width : 500px. The image will not scroll when we will scroll down through the text in the browser."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop and demonstrate JavaScript with POP-UP boxes and functions for the following problems :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(a)",
+         "md": "input : Click on Display Date button using onclick( ) function"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Output : Display date in the textbox"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(b)",
+         "md": "Input : A number \"n\" taken using prompt"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Output : Factorial of number \"n\" using alert"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(c)",
+         "md": "input : A number \"n\" taken using prompt"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Output : A multiplication table of numbers from 1 to 10 of number \"n\" using alert"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(d)",
+         "md": "Input : A number \"n\" taken using prompt and add another number using confirm"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Output : Sum of the numbers using alert"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write JavaScript to validate the following fields of the Registration page :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "First Name (Name should contains alphabets only and the length should not be less than 6 characters)."
+        },
+        {
+         "label": "(ii)",
+         "md": "Password (The first letter of the password should be capital. It should contain at least one number and one special character. Password should not be less than 6 characters length)."
+        },
+        {
+         "label": "(iii)",
+         "md": "E-mail id (should not contain any invalid email id and must follow the standard pattern : name@domain.com)"
+        },
+        {
+         "label": "(iv)",
+         "md": "Mobile Number (Phone number should contain 10 digits only)."
+        },
+        {
+         "label": "(v)",
+         "md": "A pdf file and Address (should not be Empty)."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Document Object Model (DOM) with example. Write code for a web application, which accepts the birth date from the user in a textbox and displays the day of the week in a message box on the click of a button."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 6,
+   "parts": [
+    {
+     "no": "a",
+     "page": 6,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a PHP program to accept values from a form (name, residential address, email address, and mobile number). Apply server-side validations on it and insert the data into appropriate table or show error to user (if validation fails)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 7,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is PHP and explain the advantages and disadvantages of PHP."
+        },
+        {
+         "label": "(ii)",
+         "md": "Explain what is an array and string in PHP ? Write a PHP program to accept the user's firstname and user's lastname, combine them together and output the result in an alert box to the user."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 7,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What are cookies and session in PHP ? Explain both with the help of a program."
+        },
+        {
+         "label": "(ii)",
+         "md": "Write a PHP program to query a database and check if a table is empty or not. If it is empty, print \"Table is empty\", else print all the row values from the table."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 7,
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "b",
+     "page": 8,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is JSON ? How is it different from XML ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What is Ajax ? Write a small program to make an Ajax call to a server and insert the response web page."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 8,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is CMS ? What are its advantages and disadvantages ?"
+        },
+        {
+         "label": "(ii)",
+         "md": "What is a sitemap and its use ? How to make a website look good on all resolutions ?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(i)",
+       "md": "Explain what is HTTP Protocol and what is HTTP Request and HTTP Response with a diagram."
+      },
+      {
+       "label": "(ii)",
+       "md": "Explain the history of WWW. Also explain how WWW is different from Internet."
+      }
+     ]
+    }
+   ],
+   "marks": 20
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q5: has 2 parts, every other question has 3",
+   "Q5: parts are not in order: b, c"
+  ],
+  "digest": "40d4cc7aa9aee8300d0830159e1b323cb197dd04290a987d18b70bffa3230e5a"
+ }
+}

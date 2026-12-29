@@ -1,0 +1,5 @@
+# Store and check out text files with LF, so Windows checkouts don't show every file as changed.
+* text=auto eol=lf
+
+*.pdf binary
+*.webp binary

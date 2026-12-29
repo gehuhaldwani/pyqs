@@ -1,0 +1,281 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/daa/end/tmc301_tmd311_endsem_2025_dec.pdf",
+  "sha256": "02b4683a05feaa310c3b151c8c8f78e3f3bb6859eb5f2d45a0a0490fc64c2eb9",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC 301 AND TMD 311",
+  "subject": "Design and Analysis of Algorithm",
+  "course": "MCA",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination Nov 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3-hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question are 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10X 2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is time complexity and space complexity of an algorithm? Explain big O and notation with example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give Quick Sort algorithm; Discuss its time complexity in its worst case."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Use Give Kruskal’s algorithm to find minimal spanning tree of the given graph."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        499,
+        124,
+        696,
+        626
+       ],
+       "alt": "weighted graph",
+       "image": "tmc301_tmd311_endsem_2025_dec-fig1.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10X 2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "which function is fastest growing function out of these $n\\log n$, $n$ and $5^n$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the recurrence relation $T(n)=3T(n/4)+cn^2$, $T(1)=A$ with help of recursion tree."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on Branch and Bound technique."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10X 2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss Back tracking approach. Explain how it can be used to find a Hamiltonian cycle in a given graph with help of a suitable example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "How 0/1 knapsack problem can be solved by using Dynamic Programming approach? Explain."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Dijkastra’s algorithm to solved given single source shortest path problem, node A is the source node. Show all steps of calculations"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        332,
+        89,
+        591,
+        739
+       ],
+       "alt": "weighted graph",
+       "image": "tmc301_tmd311_endsem_2025_dec-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10X 2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give the algorithm to solve Tower of Hanoi problem and discuss its time complexity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on Job sequencing with Deadlines, how this problem can be solved with Greedy approach."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give Floyd-Warshall algorithm to find solution of all pair shortest path problem for a given graph, Discuss its time complexity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10X 2 = 20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain BFS with a suitable example, Give all steps of traversal."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give a recursive algorithm to generate all permutation of a finite string."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the Merge Sort algorithm, set Recurrence relation for time Complexity function of Merge sort and compute its time complexity."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q3a: mentions a figure but none was marked",
+   "Q4c: mentions a figure but none was marked"
+  ],
+  "digest": "4d81fafcc7704b5c016d72be4a7f8377b5241193627df9147d9f502b52d87840"
+ }
+}

@@ -1,0 +1,321 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/probability and statistics/mid/tmd101_midsem_2025_nov.pdf",
+  "sha256": "a1be270e69bb81648d935ca2a2e476f64c2e6c0824651c4e66bf0c3f0247835d",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMD-101",
+  "subject": "Probability and Statistics",
+  "course": "MCA AI & DS",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Examination November 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "nov",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is data cleaning? Why is it important?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Two coins are tossed together. Find the probability of getting"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "two heads"
+        },
+        {
+         "label": "(ii)",
+         "md": "one head"
+        },
+        {
+         "label": "(iii)",
+         "md": "no head"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Sample space"
+        },
+        {
+         "label": "(ii)",
+         "md": "Independent events"
+        },
+        {
+         "label": "(iii)",
+         "md": "Variance"
+        },
+        {
+         "label": "(iv)",
+         "md": "Expectation"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Binomial distribution with its probability density function. If a fair coin is tossed 8 times, find the mean and variance of the number of heads obtained."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable has following PMF"
+      },
+      {
+       "type": "table",
+       "head": [
+        "X",
+        "0",
+        "1",
+        "2",
+        "3"
+       ],
+       "rows": [
+        [
+         "P(X)",
+         "0.1",
+         "0.3",
+         "0.4",
+         "0.2"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Find first four moments."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define mathematical expectation. Derive and prove the following two properties in case of discrete random variable"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$E(X+Y)=E(X)+E(Y)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "If $X$ and $Y$ are independent, then $E(XY)=E(X)E(Y)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define normal distribution with its probability density function. For a normal distribution with mean $\\mu=100$ and standard deviation 10, find the probability that a value lies between 90 and 110."
+      },
+      {
+       "type": "text",
+       "md": "($Z=-1.00 \\Rightarrow P(Z)=0.1587, \\ Z=1 \\Rightarrow P(Z)=0.8413$)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable $X$ takes the values 1, 2, 3 with probabilities $k$, $2k$ and $1-3k$ respectively. Find"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "the value of $k$,"
+        },
+        {
+         "label": "(ii)",
+         "md": "the mean and variance of $X$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define outlier and find the outlier for the following data set of test scores of 10 students."
+      },
+      {
+       "type": "text",
+       "md": "Scores = $\\{75, 80, 82, 85, 78, 125, 83, 79, 81, 77\\}$"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let the random variable $X$ has the distribution:"
+      },
+      {
+       "type": "text",
+       "md": "$P(X=0) = P(X=2) = p; \\qquad P(X=1) = 1-2p \\qquad \\text{for } 0 \\le p \\le \\frac{1}{2}$"
+      },
+      {
+       "type": "text",
+       "md": "For what values of $p$ is the $\\text{Var}(X)$ a maximum."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "38a966379ba2ff9e931c3b15d36df5a48650fbed842ed545ab415fd747ede4a7"
+ }
+}

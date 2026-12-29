@@ -1,0 +1,332 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 2/foundations of ai/end/tbd203_endsem_2025_jun.pdf",
+  "sha256": "a2a8652a8e6f3f5ddf8a0177563ef1f960c2c16890e7ae21e5a75b290186842b",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TBD-203",
+  "subject": "Foundations of Artificial Intelligence",
+  "course": "BCA AI DS",
+  "semester": null,
+  "title": "End Term (Even) Semester Examination May-June 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Artificial Intelligence (AI). Compare and contrast the four approaches to AI with real-world examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the structure of an intelligent agent. Differentiate between a model-based reflex agent and a utility-based agent."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following statement into predicate logic and apply backward chaining: \"If it is raining, then the ground is wet. The ground is wet. Prove it is raining.\""
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following statement into First-Order Logic (FOL):"
+      },
+      {
+       "type": "text",
+       "md": "\"All humans are mortal. Socrates is a human. Therefore, Socrates is mortal.\""
+      },
+      {
+       "type": "text",
+       "md": "Explain forward chaining and backward chaining in knowledge representation."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the hill-climbing algorithm with its advantages and limitations. Solve the 8-Queens problem using hill-climbing (show at least 2 iterations)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare Breadth-First Search (BFS) and Depth-First Search (DFS) in terms of time complexity, space complexity, and completeness."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Min-Max algorithm with Alpha-Beta pruning on the following game tree. Which move should MAX choose?"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        757,
+        94,
+        956,
+        626
+       ],
+       "alt": "game tree",
+       "image": "tbd203_endsem_2025_jun-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the structure of an intelligent agent with a block diagram. Differentiate between goal-based and utility-based agents."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the history of AI and its applications in e-commerce. How do learning agents improve performance?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the history of AI and its industrial applications. How do learning agents improve over time?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO5",
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Particle Swarm Optimization (PSO). Minimize $f(x)=x^2$ using PSO (initial particles: $x1=2, x2=-1, w=0.5, c1=c2=1$)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain Genetic Algorithm (GA) with steps."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Artificial Intelligence (AI). Compare and contrast Strong AI and Weak AI with real-world examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply A search* to find the shortest path from A to Z in the following graph:"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        464,
+        155,
+        642,
+        459
+       ],
+       "alt": "weighted graph",
+       "image": "tbd203_endsem_2025_jun-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain simulated annealing and how it avoids local optima. Compare it with hill-climbing."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "afbde2b5978e0701ca141f9e89c3224f598554912ae325aa7e9c22b568e9b101"
+ }
+}

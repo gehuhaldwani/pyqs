@@ -1,0 +1,359 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/design and analysis of algorithms/end/tcs409_endsem_2024_jun_25.pdf",
+  "sha256": "115466b3454eaab9b792e5967dafe57d094997d03a9d938c4f05564d386471e1",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-409",
+  "subject": "Design & Analysis of Algorithms",
+  "course": "B.Tech (CSE)",
+  "semester": 4,
+  "title": "END Term Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": 25,
+  "set": null,
+  "time": "3 Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All Questions are compulsory",
+  "Answer any two sub questions among a, b and c in each question.",
+  "Total marks in each main question are twenty.",
+  "Each question carries 10 marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the recurrence $T(n) = T(n/3) + T(2n/3) + n$ using recursion tree method."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Linear and Binary search. Write an efficient pseudo code for recursive binary search assuming that the given array elements are arranged in decreasing order."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Master's Theorem and Apply on following recurrences:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$T(n) = 7 T(n/3) + n^{\\wedge}2$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$T(n) = 3 T(n/3) + n/\\log n$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$T(n) = 4 T(n/2) + n^{\\wedge}(5/2)$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What are major differences between Merge sort and Quick Sort? Write an algorithm for Randomized Quick Sort & Analyze its complexity."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write an Algorithm for Insertion sort to sort an array in descending order and then apply it on the array $A[]=\\{6,1,0,4,5,2,3\\}$. Show the different steps involved."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do mean by external and stable sorting? Given an Array $A[]=\\{2,3,2,4,6,0,3,2,4,5\\}$. Sort the array using counting sort algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a directed acylic graph. Use any appropriate algorithm to sort the nodes in proper order (topological sort)."
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        661,
+        228,
+        839,
+        565
+       ],
+       "alt": "directed acyclic graph with labeled vertices",
+       "image": "tcs409_endsem_2024_jun_25-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a minimum spanning tree (MST)? What are the different methods to find the MST? Write any one algorithm to find the MST and apply it on the following graph."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        45,
+        131,
+        247,
+        468
+       ],
+       "alt": "weighted undirected graph with numbered vertices",
+       "image": "tcs409_endsem_2024_jun_25-fig2.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a directed graph. Apply an algorithm to find the strongly connected components."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        280,
+        145,
+        432,
+        678
+       ],
+       "alt": "directed graph with labeled vertices",
+       "image": "tcs409_endsem_2024_jun_25-fig3.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Dynamic and Greedy approach? Given s1 = \"abccba\", s2 = \"abddba\", find the longest common subsequence using dynamic approach."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A file contains the following characters with the frequencies as shown. If Huffman Coding is used for data compression, determine-"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Huffman Code for each character"
+        },
+        {
+         "label": "2.",
+         "md": "Average code length"
+        },
+        {
+         "label": "3.",
+         "md": "Length of Huffman encoded message (in bits)"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Character: A B C D E -"
+      },
+      {
+       "type": "text",
+       "md": "Probability: 0.5 0.35 0.5 0.1 0.4 0.2"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the following instance of 0-1 Knapsack problem using Dynamic programming:"
+      },
+      {
+       "type": "text",
+       "md": "$I1=(4,6)$, $I2=(2,4)$, $I3=(3,5)$, $I4=(1,3)$, $I5=(6,9)$ and $I6=(4,7)$ where $I=(w,v)$ represent item weight $w$ and value $v$. consider knapsack capacity $= 10$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Class P and NP problems? Given a set $S = \\{1,2,3,4,5,6\\}$ and sum $X=8$. Obtain the subset sum using backtracking approach."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do mean by hashing? What are different collision resolution techniques? Given $key=\\{43,135,72,23,99,19,82,72\\}$ use different collision resolution techniques to store the data. (use $h(K) = K \\bmod 10$)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "What do mean by string matching? What are different algorithms for string matching? Write an algorithm for Rabin Karp matching and apply on given string and pattern. Also find the number of spurious hits."
+      },
+      {
+       "type": "text",
+       "md": "String = ABCDDACEBCDA, Pattern = CDA, $q=13$"
+      },
+      {
+       "type": "text",
+       "md": "(Assume that A=1, B=2..... E=5)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "b81d108bb272f6dca7851b3651bfc67b9c92899cafc1cecb48ba597341e6f98d"
+ }
+}

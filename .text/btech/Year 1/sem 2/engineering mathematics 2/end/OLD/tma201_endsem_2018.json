@@ -1,0 +1,331 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/engineering mathematics 2/end/OLD/tma201_endsem_2018.pdf",
+  "sha256": "37e5d03d3a9ee124a964a62339ad29c685760320954fa7c616018e72f0d0bb1e",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMA-201",
+  "subject": "Engineering Mathematics–ii",
+  "course": "B. TECH. (All Branches)",
+  "semester": 2,
+  "title": "END SEMESTER EXAMINATION, 2018",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2018,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "This question paper contains five questions with alternative choice.",
+  "All questions are compulsory.",
+  "Instructions on how to attempt a question are mentioned against it.",
+  "Each part carries ten marks. Total marks assigned to each question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the differential equation of :"
+      },
+      {
+       "type": "math",
+       "tex": "(\\text{D}^4 + \\text{D}^2)y = 0"
+      },
+      {
+       "type": "math",
+       "tex": "y(0) = y'(0) = y''(0) = 0, y'''(0) = 1."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $\\frac{d^2y}{dx^2} + y = \\text{cosec}\\,x$ with the help of variation of parameter."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve :"
+      },
+      {
+       "type": "math",
+       "tex": "(\\text{D}^3 - 3\\text{D}^2\\text{D}' - 4\\text{DD}'^2 + \\text{D}'^3)z = \\sin(y + 2x)"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Express $f(t) = \\sin 2t, 2\\pi < t < 4\\pi$ and $f(t) = 0$ otherwise, in terms of unit step function and then find its Laplace transform."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the Laplace inverse of $\\log\\left(\\frac{s + 1}{s - 1}\\right)$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Applying convolution theorem, solve the following initial value problem :"
+      },
+      {
+       "type": "math",
+       "tex": "y'' + y = \\sin 3t"
+      },
+      {
+       "type": "text",
+       "md": "given $y(0) = 0, y'(0) = 0$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "To prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\text{J}_{-n}(x) = (-1)^n \\text{J}_n(x)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define orthogonally of Legendre polynomials and to prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\int_{-1}^{1} \\text{P}_m(x)\\text{P}_n(x)\\,dx = \\frac{2}{(2n + 1)}"
+      },
+      {
+       "type": "text",
+       "md": "if $m = n$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "\\text{P}_n(x) = \\frac{1}{n! 2^n} \\frac{d^n}{dx^n}(x^2 - 1)^n"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Prove that :"
+      },
+      {
+       "type": "math",
+       "tex": "x^2 = \\frac{\\pi^2}{3} + 4 \\sum_{n=1}^{\\infty} (-1)^n \\frac{\\cos nx}{n^2}, -\\pi < x < \\pi"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain Fourier series to represent the function $f(x) = |x|$ for $-\\pi < x < \\pi$ and deduce :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{\\pi^2}{8} = \\frac{1}{1^2} + \\frac{1}{3^2} + \\frac{1}{5^2} + \\dots\\dots"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Obtain the half range cosine series for $f(x) = x^2, 0 < x < \\pi$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2×10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using the method of separation of variables, solve $4\\frac{\\partial u}{\\partial x} + \\frac{\\partial u}{\\partial y} = 3u$ and $u = e^{-5y}$ when $x = 0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the solution of the wave equation :"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{\\partial^2 u}{\\partial t^2} = c^2 \\frac{\\partial^2 u}{\\partial x^2}"
+      },
+      {
+       "type": "text",
+       "md": "such that $y = \\text{P}_0 \\cos \\text{P}t$, ($\\text{P}_0$ is a const.) When $x = l$ and $y = 0$ when $x = 0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the solution of $\\frac{\\partial^2 u}{\\partial x^2} = h^2 \\frac{\\partial u}{\\partial t}$ for which $u(0, t) = u(l, t) = 0$, $u(x, 0) = \\sin \\frac{\\pi x}{l}$ by method of variables separable."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two questions of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "faa7a37cfad37eb27ed5469b35490c8cdc5627954e806c2f478491c76a76de03"
+ }
+}

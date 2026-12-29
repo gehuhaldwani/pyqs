@@ -1,0 +1,477 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 4/design and analysis of algorithms/mid/OLD/tcs502_midsem_2017.pdf",
+  "sha256": "78f2f42915f8a59b15eed41a67f854253b6d764ee841f9ec5c2d8c74e8814179",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-502/TIT-502",
+  "subject": "Design and Analysis of Algorithms",
+  "course": "B. Tech. (CS/IT)",
+  "semester": 5,
+  "title": "Mid Semester EXAMINATION, 2017",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2017,
+  "month": null,
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours ]",
+  "marks": 50
+ },
+ "instructions": [
+  "This question paper contains two Sections.",
+  "Both Sections are compulsory."
+ ],
+ "sections": [
+  {
+   "label": "A",
+   "title": null,
+   "body": []
+  },
+  {
+   "label": "B",
+   "title": null,
+   "body": []
+  }
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "1×5=5",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Time complexity of quick sort when array is reversely sorted $\\Theta(\\_\\_)$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $T(n)=27T(n/9)+n*\\lg n$ then $T(n)=\\Theta(\\_\\_)$"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "If $T(n)=2*n^2+\\lg n^n+8^{\\lg n}$ then $T(n)=\\Theta(\\_\\_)$"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Selection sort is best algorithm when array is already sorted. (True/False)"
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "no": "e",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Divide and conquer method follows recursive approach. (True/False)"
+      }
+     ],
+     "marks": 1
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Write True/False :"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "3×5=15",
+   "section": "A",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Algorithm. Write down its property."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give the time complexity of Brute Force String matching in best, Average and worst case."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between max Heap and min Heap with example."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $T(n)=T(n-1)+c$ when $n>1$ and $T(n)=c$ when $n=1$."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "e",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design bubble sort algorithm such that best case time complexity is $\\Theta(n)$."
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "no": "f",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive run time complexity of Merge Sort."
+      }
+     ],
+     "marks": 3
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any five parts :"
+    }
+   ],
+   "marks": 15,
+   "attempt": 5
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve $T(n)=4T(n/2)+n$ assume $T(1)=1$ using recursion tree method."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find out run time complexity of following code :"
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "for(i = 1 ; i < n ; i ++)\n{for(j = n ; j > i ; j --)\n{a[i] = a[j] * a[i];\nn --;}\n}"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain asymptotic notation with the help of example."
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the recurrence using Masters Method :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$T(n)=2T(n/4)+n^{1/2}$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$T(n)=8T(n/4)+n*\\lg n$"
+        }
+       ]
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Design the algorithm of Insertion Sort for sorting numbers in the decreasing order and derive the Time complexity for BEST Case."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Give Solution for following fractional-knapsack problem (knapsack Size = 72). If it is fractional knapsack then what is the solution ?"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Item",
+        "Cost",
+        "Weight"
+       ],
+       "rows": [
+        [
+         "1",
+         "20",
+         "40"
+        ],
+        [
+         "2",
+         "50",
+         "30"
+        ],
+        [
+         "3",
+         "70",
+         "30"
+        ],
+        [
+         "4",
+         "15",
+         "20"
+        ]
+       ]
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "5×2=10",
+   "section": "B",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Apply Heap Sort on the following sequence to sort and show intermediate steps :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "16",
+        "4",
+        "10",
+        "14",
+        "7",
+        "9",
+        "3",
+        "2",
+        "8",
+        "1"
+       ],
+       "rows": []
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "body": [
+      {
+       "type": "text",
+       "md": "Derive the run time complexity for Quick sort for Best Case and Worst Case."
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "body": [
+      {
+       "type": "text",
+       "md": "Illustrate activity selection problem for following set of activities :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Activities",
+        "Si",
+        "Fi"
+       ],
+       "rows": [
+        [
+         "a",
+         "1",
+         "2"
+        ],
+        [
+         "b",
+         "3",
+         "4"
+        ],
+        [
+         "c",
+         "2",
+         "5"
+        ],
+        [
+         "d",
+         "5",
+         "7"
+        ],
+        [
+         "e",
+         "6",
+         "8"
+        ],
+        [
+         "f",
+         "6",
+         "12"
+        ],
+        [
+         "g",
+         "7",
+         "15"
+        ],
+        [
+         "h",
+         "9",
+         "11"
+        ],
+        [
+         "i",
+         "8",
+         "15"
+        ],
+        [
+         "j",
+         "10",
+         "13"
+        ],
+        [
+         "k",
+         "9",
+         "17"
+        ]
+       ]
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "body": [
+    {
+     "type": "text",
+     "md": "Attempt any two parts of choice from (a), (b) and (c)."
+    }
+   ],
+   "marks": 10,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "f3eb7894d5b4c4c565ac3cc8eabfdd987074f5e3a947fc9721fd64883e2b520b"
+ }
+}

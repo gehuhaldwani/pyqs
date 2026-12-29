@@ -1,0 +1,362 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/CSE/sem 7/advanced computer architecture/end/tcs704_endsem_2024_dec.pdf",
+  "sha256": "c5bf42472eaca0316d236570fda63e9da45d7bb21eec647fc21d898e5da257e8",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-704",
+  "subject": "Advanced Computer Architecture",
+  "course": "BTECH CSE",
+  "semester": 7,
+  "title": "End Term (Odd) Semester Examination December 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Analyze the implications of Amdahl’s Law in the optimization of parallel systems. How does it influence design decisions for high-performance computing?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Moore’s Law has been a driving force in computer architecture. Discuss its current relevance and challenges. Predict its role in the next decade with supporting arguments."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A processor is tested using two benchmark standards: Benchmark A (measures integer performance) and Benchmark B (measures floating-point performance). The results are as follows:"
+      },
+      {
+       "type": "text",
+       "md": "Benchmark A: 1.5× speed improvement compared to a previous generation."
+      },
+      {
+       "type": "text",
+       "md": "Benchmark B: 2.0× speed improvement compared to the same previous generation."
+      },
+      {
+       "type": "text",
+       "md": "Analyze the processor’s performance based on these benchmarks and discuss the reliability of these metrics in performance evaluation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the memory hierarchy of a modern computer system, highlighting its different levels and characteristics."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A CPU has a 32-bit address space and a cache that uses a block size of 16 bytes. Calculate the number of cache blocks for a direct-mapped cache with a size of 64 KB. Describe the address breakdown into tag, index, and block offset."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss various techniques for fast address translation in virtual memory systems. Explain how these techniques affect system performance."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the design principles of a RISC ISA and how they support efficient pipelining. Compare RISC and CISC architectures in terms of pipelining performance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Processor has a five-stage pipeline (Fetch, Decode, Execute, Memory, Write-back)."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Assume the following instructions are executed sequentially:\no Instruction 1: Load R1, 100(R2)"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "o Instruction 2: Add R3, R1, R4"
+      },
+      {
+       "type": "text",
+       "md": "o Instruction 3: Store R3, 200(R2)"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Identify any potential hazards that may occur during execution."
+        },
+        {
+         "label": "-",
+         "md": "Suggest ways to resolve the identified hazards to ensure efficient pipeline operation."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe pipelining in computer architecture. Describe the five stages of the classic RISC pipeline, explaining the purpose of each stage."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the concept of hierarchical branch predictors. How do multi-level predictors, such as the global-local predictor, work to improve prediction accuracy? Compare and contrast hierarchical predictors with single-level predictors in terms of design complexity and performance."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Identify and describe the types of data dependencies that limit ILP. How can compiler techniques and processor mechanisms mitigate these dependencies to maximize parallelism?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A program contains 5,000 branch instructions, of which 1,000 are simple conditional branches. Replacing the conditional branches with conditional move instructions eliminates the branch penalty (3 cycles). Calculate the total cycle savings if each branch misprediction occurs 10% of the time."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate on the structure and working of distributed shared-memory architecture. Compare it with centralized shared-memory systems."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compare the performance of message-passing systems and shared-memory systems for solving a matrix multiplication problem involving large datasets. Illustrate with suitable examples and calculations."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "A message-passing system has:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Bandwidth = 200 MB/s."
+        },
+        {
+         "label": "-",
+         "md": "Total data transfer = 10 GB."
+        },
+        {
+         "label": "-",
+         "md": "Network latency = 5 ms."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Calculate the total time required to transfer the data."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "2aa071b7fd239132923fa901761fc12f838083c429aecaee3385b7025d2f7549"
+ }
+}

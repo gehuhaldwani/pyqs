@@ -1,0 +1,255 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 1/discrete structures and combinatorics/mid/tmc104_midsem_2023_jan.pdf",
+  "sha256": "a3bada76f78607a6232c0cad2b19e75c92d1e057b1f0bdb46159e81e39679af9",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TMC-104",
+  "subject": "Discrete Structure and Combinatorics",
+  "course": "MCA",
+  "semester": 1,
+  "title": "Mid Semester Examination 2023",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "jan",
+  "day": null,
+  "set": null,
+  "time": "1:30 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions.",
+  "Each question contains two parts (i) & (ii). Attempt any one part of choice from each question."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "i",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Let us assume that R be a relation on the set of ordered pairs of positive integers such that $((a, b), (c, d)) \\in R$ if and only if $ad = bc$. Is R an equivalence relation?"
+      }
+     ]
+    },
+    {
+     "no": "ii",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Let $R = \\{(1,2), (2,3), (3,1)\\}$ and $A = \\{1,2,3\\}$ then find transitive closure of R."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "i",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that $p \\lor (q \\land r) \\equiv (p \\lor q) \\land (p \\lor r)$, using Truth table."
+      }
+     ]
+    },
+    {
+     "no": "ii",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that $\\sqrt{2}$ is irrational by giving a proof by contradiction."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "i",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "If $f(x) = x^3$ and $g(x) = x^{1/3}$, for all $x \\in \\mathbb{R}$ then find $g \\circ f$ and $f \\circ g$."
+      }
+     ]
+    },
+    {
+     "no": "ii",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that"
+      },
+      {
+       "type": "math",
+       "tex": "\\frac{1}{1.2} + \\frac{1}{2.3} + \\cdots + \\frac{1}{n(n+1)} = \\frac{n}{n(n+1)}"
+      },
+      {
+       "type": "text",
+       "md": "by mathematical induction."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "i",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the function f defined by $f: \\mathbb{R} \\to \\mathbb{R}$ such that $f(x) = 5x^3 - 1$ is invertible and also find its inverse."
+      }
+     ]
+    },
+    {
+     "no": "ii",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the set $Z^+$ of all positive integers under divisibility relation forms a poset. Let $A = \\{1, 2, 3, 4, 5, 6\\}$ be partial ordered by the relation “$x$ divides $y$” then draw the Hasse Diagram of $(A, /)$."
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "i",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a.",
+         "md": "Define Tautologies and prove that the proposition $p \\lor \\sim p$ is tautology."
+        },
+        {
+         "label": "b.",
+         "md": "Define contradictions and verify that the proposition $p \\land (q \\land \\sim p)$ is a contradiction."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "no": "ii",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Using rule of inference, determine whether the following inference pattern are valid or not"
+      },
+      {
+       "type": "math",
+       "tex": "\\sim t \\Rightarrow \\sim r"
+      },
+      {
+       "type": "math",
+       "tex": "\\sim s"
+      },
+      {
+       "type": "math",
+       "tex": "t \\Rightarrow w"
+      },
+      {
+       "type": "math",
+       "tex": "\\therefore \\frac{(r \\lor s)}{w}"
+      }
+     ]
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "0dd7f5b2934d16eb1c53e8dbe5b304d30749c855fad4d7e4ee75d419b92a2cb6"
+ }
+}

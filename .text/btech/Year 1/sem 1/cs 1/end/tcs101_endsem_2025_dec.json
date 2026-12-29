@@ -1,0 +1,400 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 1/cs 1/end/tcs101_endsem_2025_dec.pdf",
+  "sha256": "b64c62b42e2d32f00a8d192c31f37d7edade75d30d64f7cf07926f623add5b23",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-101",
+  "subject": "Fundamentals of Computers & Introduction to Programming",
+  "course": "B.Tech",
+  "semester": 1,
+  "title": "END SEMESTER EXAMINATION-2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b and c in each main question.",
+  "Total marks assigned in each main question are twenty.",
+  "Each question carries 10 Marks"
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Briefly discuss the types of Computer Networks with an example for each. Ram transferred a file from Node P to node Q at a transmission rate of 80 MBps (megabytes per second). The transfer was completed in 5 minutes. Calculate the total size of the file, assuming that all other potential network bottlenecks—such as noise, jitter, and packet loss—are negligible. Assume $1000$ Bytes $= 1$KB and so on."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Assume a videographer is recording a show for 20 hours. About how much data will be recorded in GB and TB? (Assume HD (1080p) video will use as much as 12MB per minute)."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "The memory hierarchy in a computer system ranges from registers to cloud storage. Explain each level of the memory hierarchy in terms of speed, cost and capacity. Why is the hierarchy designed in this way instead of having a single large fast memory?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain unary, binary, and ternary operators. Write a C program that takes three numbers from the user, finds the smallest number using the ternary operator, subtracts this smallest value from the total sum of the three numbers, and then divides the result by 2. What operation does the program finally achieve? Explain."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to read an integer number and check whether that number is perfect square number or not. (Note: Example of Perfect number: 4, 9, 16, 25)"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart to print following pattern till $n$ rows."
+      },
+      {
+       "type": "code",
+       "lang": null,
+       "text": "    @\n   @@@\n  @@@@@\n @@@@@@@"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Develop a ‘C’ code to input a 6-digit positive integer number and swap its first and last digit."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between Entry controlled & Exit Controlled loops with appropriate examples. Demonstrate the use of break & continue with a fragment of C code."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program using switch-statement to find the frequency of vowels in a stream of N characters accepted from the user."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain 1-D array initialization at compile time and run time with a relevant example in C. Develop a ‘C’ code to input $N$ integer elements in an array and print the final array by converting each positive number to negative and each negative number to positive."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input",
+        "Sample Output"
+       ],
+       "rows": [
+        [
+         "Number of elements: 5<br>Inputted Elements: 2 -3 0 5 -4",
+         "Final array: -2 3 0 -5 4"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw a flowchart and write a C program that performs a Binary Search to locate a user-entered key within an array of $N$ elements."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a ‘C’ program to read $n$ characters in an array. Display all the elements of array by displaying each digit into its equivalent number name."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input",
+        "Sample Output"
+       ],
+       "rows": [
+        [
+         "Total Number of characters: 30<br>Inputted Characters: Pin code of Dehradun is 248001.",
+         "Pin code of Dehradun is Two Four Eight Zero Zero One."
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is recursion? Explain how recursion works using the concept of activation record and function call stack. Write a C program to print first $n$ terms of Fibonacci series using a recursive function."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Sample Input",
+        "Sample Output"
+       ],
+       "rows": [
+        [
+         "Number of terms ($n$): 7",
+         "0 1 1 2 3 5 8"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2",
+      "CO4",
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Predict the output of the following C programs and justify your answer. Assume below programs are free from syntax errors."
+      },
+      {
+       "type": "text",
+       "md": "i)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main()\n{\n    int n = 0;\n    if(n--)\n        printf(\"Inside if\");\n    else\n        printf(\"Inside else\");\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "ii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main()\n{\n    char ch = '7';\n    ch = ch - '0';\n    printf(\"%d\", ch );\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "iii)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main()\n{"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "    int True=0;\n    while(!True)\n    {\n    printf(\"Welcome to the World of C\n\");\n    if ( !True )\n    {\n        True=1;\n    }\n    printf(\"\\n C is wonderful.\");\n    }\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "iv)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include<stdio.h>\nint Disp()\n{"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "    static int x=1;\n    printf(\"%d\\n\", x--);\n}\nint main()\n{\n    int i;\n    for(i=0;i<4;i++)\n        Disp();\n    return 0;\n}"
+      },
+      {
+       "type": "text",
+       "md": "v)"
+      },
+      {
+       "type": "code",
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main()\n{\n    int i;\n    for(i = 1; i <= 10; i++) {\n        if(i % 3 == 0)\n            continue;\n        if(i > 7)\n            break;\n        printf(\"%d \", i);\n    }\n    return 0;\n}"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What is the significance of storage classes in ‘C’? Explain all the storage classes available in ‘C’ with their characteristic and uses with suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "9fc4804e69d6bfec0c8e37954835aeb062c6cc7b104279d4765d021291ad0189"
+ }
+}

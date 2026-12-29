@@ -1,0 +1,300 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bca/sem 3/dbms/mid/tbc401_midsem_2022_apr.pdf",
+  "sha256": "fefbbbf55758bc7dc940a6b87919e85c9b64b35582419484d38316f082a26787",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TBC-401",
+  "subject": "Database Management System",
+  "course": "B. C. A.",
+  "semester": 4,
+  "title": "MID SEMESTER EXAMINATION, April/May, 2022",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2022,
+  "month": "apr",
+  "day": null,
+  "set": null,
+  "time": "1½ Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Database and Database Management System. Describe the advantages and disadvantages of using of DBMS."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw and explain the three level architecture of the database system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the different types of database end users ? Describe the responsibilities of the DBA and the database designer."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write difference between the following :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Logical vs. Physical Data Independence"
+        },
+        {
+         "label": "(ii)",
+         "md": "File System vs. DBMS Approach"
+        },
+        {
+         "label": "(iii)",
+         "md": "Composite key vs. Composite Attribute"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following with respect to an E-R diagram. Explain the manner in which each is mapped to a table. Illustrate with an example."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Relationship set."
+        },
+        {
+         "label": "(ii)",
+         "md": "Aggregation."
+        },
+        {
+         "label": "(iii)",
+         "md": "Multivalued attribute"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Draw an E-R diagram for banking system."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between entity integrity and referential integrity. Explain the terms primary key, candidate key and foreign key."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is a relation ? Differentiate between a relational schema and a relational instance. Define cardinality and degree of a relation."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the five basic operators of relational algebra with an example of each."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "printedMarks": "10",
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following relational schema :"
+      },
+      {
+       "type": "text",
+       "md": "EMPLOYEE(EMPLOYEE_NAME, STREET, CITY)"
+      },
+      {
+       "type": "text",
+       "md": "WORKS(EMPLOYEE_NAME, COMPANYNAME,SALARY)"
+      },
+      {
+       "type": "text",
+       "md": "COMPANY(COMPANY_NAME,CITY)"
+      },
+      {
+       "type": "text",
+       "md": "Give an expression in the relational algebra to express each of queries below :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the name of the employee who work for the First bank corporation."
+        },
+        {
+         "label": "(ii)",
+         "md": "Change the city of First bank corporation to “New Delhi”."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "attempt": 1,
+   "marks": 10
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "66706ebb159c55b00a36a266b28f97dac3a7390aa8bbc0ec9eb89ba354024666"
+ }
+}

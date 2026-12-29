@@ -1,0 +1,560 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/fundamentals of ai and ml/end/tcs364_endsem_2025_dec.pdf",
+  "sha256": "3a33429a1a603cf218677a3a35f5094459e7243b109f7abdef4306195b42a531",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TCS-364",
+  "subject": "Fundamentals of AI and ML",
+  "course": "B. Tech CSE AI&ML",
+  "semester": 3,
+  "title": "End Term (Odd) Semester Examination November 2025",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "3 hour",
+  "marks": 100
+ },
+ "instructions": [
+  "All the questions are compulsory.",
+  "Answer any two sub questions from a, b and c in each main question.",
+  "Total marks for each question is 20 (twenty).",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate the term artificial intelligence. Differentiate between machine learning and deep learning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss the Breadth First Search (BFS) algorithm. Apply BFS algorithm on following graph, show all operations to find the goal state ‘G’:"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        452,
+        369,
+        621,
+        777
+       ],
+       "alt": "tree graph for Breadth First Search with labeled nodes",
+       "image": "tcs364_endsem_2025_dec-fig1.webp"
+      },
+      {
+       "type": "text",
+       "md": "Find out the time complexity if node ‘G’ is goal node and node ‘A’ is start node."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "State and explain A* algorithm. Consider the following graph:"
+      },
+      {
+       "type": "figure",
+       "page": 1,
+       "box": [
+        666,
+        281,
+        869,
+        826
+       ],
+       "alt": "weighted graph with heuristic values for A* algorithm",
+       "image": "tcs364_endsem_2025_dec-fig2.webp"
+      },
+      {
+       "type": "text",
+       "md": "Find the most cost-effective path from start state A to final state using A* algorithm."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Translate following sentences in First order predicate logic (FOPL):"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Hari likes all kind of food."
+        },
+        {
+         "label": "ii.",
+         "md": "Bananas and Apples are food."
+        },
+        {
+         "label": "iii.",
+         "md": "Anything anyone eats and isn“t killed by food."
+        },
+        {
+         "label": "iv.",
+         "md": "Ajay eats peanuts and still alive."
+        },
+        {
+         "label": "v.",
+         "md": "Hari eats everything ram eats."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss different type of machine learning. Differentiate between supervised and unsupervised learning."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider following dataset:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Name",
+        "Age",
+        "Gender",
+        "Sport"
+       ],
+       "rows": [
+        [
+         "Ajay",
+         "32",
+         "M",
+         "Football"
+        ],
+        [
+         "Mark",
+         "40",
+         "M",
+         "Neither"
+        ],
+        [
+         "Sara",
+         "16",
+         "F",
+         "Cricket"
+        ],
+        [
+         "Zara",
+         "34",
+         "F",
+         "Cricket"
+        ],
+        [
+         "Sachin",
+         "55",
+         "M",
+         "Neither"
+        ],
+        [
+         "Rahul",
+         "40",
+         "M",
+         "Cricket"
+        ],
+        [
+         "Pooja",
+         "20",
+         "F",
+         "Neither"
+        ],
+        [
+         "Smith",
+         "15",
+         "M",
+         "Cricket"
+        ],
+        [
+         "Laxmi",
+         "55",
+         "F",
+         "Football"
+        ],
+        [
+         "Michael",
+         "15",
+         "M",
+         "Football"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Using K-Nearest Neighbor algorithm, Classify sample {Name = Angelina, Age=5, Gender =F}"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Discuss and draw the architecture of intelligent agent. Explain all type of agents in AI with suitable real-life examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Given a data set of height and weight of security staff. Classify them into 2 clusters. Take David and Dany as initial centroid. Make use of K-means algorithm."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Name",
+        "Height",
+        "Weight"
+       ],
+       "rows": [
+        [
+         "David",
+         "185",
+         "72"
+        ],
+        [
+         "Dany",
+         "170",
+         "56"
+        ],
+        [
+         "Dora",
+         "168",
+         "60"
+        ],
+        [
+         "Ana",
+         "179",
+         "68"
+        ],
+        [
+         "Kate",
+         "182",
+         "72"
+        ],
+        [
+         "Tom",
+         "188",
+         "77"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between supervised and unsupervised learning with suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO6"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Below are the three scatter plot (A,B,C left to right) and hand drawn decision boundaries for logistic regression."
+      },
+      {
+       "type": "figure",
+       "page": 3,
+       "box": [
+        226,
+        160,
+        382,
+        753
+       ],
+       "alt": "three scatter plots labeled A, B, and C with hand drawn decision boundaries",
+       "image": "tcs364_endsem_2025_dec-fig3.webp"
+      },
+      {
+       "type": "text",
+       "md": "Which of the following above figure shows that the decision boundary is overfitting the training data? What do you conclude after seeing this visualization? Suppose, above decision boundaries were generated for the different value of regularization. Which of the above decision boundary shows the maximum regularization?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by bias and variance? Explain bias and variance value for underfittting and overfitting problem? What show be value of bias and variance for an optimal model?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What do you mean by Apriori algorithm. How this algorithm is useful to make association rule. Explain with suitable example."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 3,
+   "printedMarks": "2X10=20",
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In the table below, the xi column shows scores on the aptitude test. Similarly, the yi column shows statistics grades. Determine the following:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Regression Equation"
+        },
+        {
+         "label": "2.",
+         "md": "Coefficient of Determination"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "head": [
+        "Student",
+        "xi",
+        "yi"
+       ],
+       "rows": [
+        [
+         "1",
+         "95",
+         "85"
+        ],
+        [
+         "2",
+         "85",
+         "95"
+        ],
+        [
+         "3",
+         "80",
+         "70"
+        ],
+        [
+         "4",
+         "70",
+         "65"
+        ],
+        [
+         "5",
+         "60",
+         "70"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the concept of Bayes decision theory. How you can make decision rule using this theory. Explain using appropriate example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain following terms:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a)",
+         "md": "Random forest algorithm"
+        },
+        {
+         "label": "b)",
+         "md": "Imbalance of dataset"
+        },
+        {
+         "label": "c)",
+         "md": "Outlier in dataset"
+        },
+        {
+         "label": "d)",
+         "md": "Bagging and boosting"
+        },
+        {
+         "label": "e)",
+         "md": "Performance measurement of machine learning model."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [],
+  "digest": "e0e76ffebdbf38ccc72eacc3c4ef51c62f20a36a4617ad485c4764ab639b6869"
+ }
+}

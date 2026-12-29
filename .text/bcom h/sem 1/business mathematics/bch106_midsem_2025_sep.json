@@ -1,0 +1,317 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "bcom h/sem 1/business mathematics/bch106_midsem_2025_sep.pdf",
+  "sha256": "6d1e85e5fddbe56e515e71014d35533fff31dd6e0ec29ce68ebce573c73cc625",
+  "pages": 2
+ },
+ "paper": {
+  "code": "BCH-106",
+  "subject": "Business Mathematics",
+  "course": "B. Com (H)",
+  "semester": 1,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 Hours",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions.",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the system of linear equations:"
+      },
+      {
+       "type": "math",
+       "tex": "2x-y+3z=9;\\quad x+y+z=6\\quad\\text{and}\\quad x-y+z=2."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that"
+      },
+      {
+       "type": "math",
+       "tex": "\\begin{vmatrix}-a^2&ab&ac\\\\ba&-b^2&bc\\\\ac&bc&-c^2\\end{vmatrix}=4a^2b^2c^2."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the inverse of the following matrix:"
+      },
+      {
+       "type": "math",
+       "tex": "A=\\begin{bmatrix}1&3&3\\\\1&4&3\\\\1&3&4\\end{bmatrix}."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that $A=\\begin{bmatrix}1&0&-2\\\\2&2&4\\\\0&0&2\\end{bmatrix}$ Satisfies the equation $A^2-3A+2I=0$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that,"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$\\begin{bmatrix}5&-1\\\\6&7\\end{bmatrix}\\begin{bmatrix}2&1\\\\3&4\\end{bmatrix}\\ne\\begin{bmatrix}2&1\\\\3&4\\end{bmatrix}\\begin{bmatrix}5&-1\\\\6&7\\end{bmatrix},$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$\\begin{bmatrix}1&2&3\\\\0&1&0\\\\1&1&0\\end{bmatrix}\\begin{bmatrix}-1&1&0\\\\0&-1&1\\\\2&3&4\\end{bmatrix}\\ne\\begin{bmatrix}-1&1&0\\\\0&-1&1\\\\2&3&4\\end{bmatrix}\\begin{bmatrix}1&2&3\\\\0&1&0\\\\1&1&0\\end{bmatrix}.$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the domain and range of a function:"
+      },
+      {
+       "type": "math",
+       "tex": "f(x)=\\begin{cases}x^2&x<0\\\\x&0\\le x\\le1\\\\1/x&x>1\\end{cases}"
+      },
+      {
+       "type": "text",
+       "md": "Also find $f(0), f(\\frac12), f(\\frac32), f(5)$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find the derivative of the following functions."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$e^x+\\sin x+x^2$,"
+        },
+        {
+         "label": "(ii)",
+         "md": "$x^{10}+5x+10$,"
+        },
+        {
+         "label": "(iii)",
+         "md": "$\\tan x$,"
+        },
+        {
+         "label": "(iv)",
+         "md": "$\\sin^2 x$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Find $\\frac{dy}{dx}$."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$x=e^t;\\ y=\\log t$,"
+        },
+        {
+         "label": "(ii)",
+         "md": "$x=a(t-\\sin t);\\ y=a(1-\\cos t)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Show that the function $x^5-5x^4+5x^3-1$ is Maximum at $x=1$ and Minimum at $x=3$ and neither Maximum nor Minimum at $x=0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain with Examples,"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Unit Matrix,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Diagonal Matrix,"
+        },
+        {
+         "label": "(iii)",
+         "md": "Scalar Matrix,"
+        },
+        {
+         "label": "(iv)",
+         "md": "Symmetric Matrix."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "f41e2958e4fdedaffead85fae60930cc38b431b9f7f8449321a7ae859b96fcc7"
+ }
+}

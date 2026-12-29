@@ -1,0 +1,342 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/ECE/sem 5/probability theory/tec505_midsem_2025_sep.pdf",
+  "sha256": "4befcac25ad47d4af0d620f50f43038c1e5a4258fae83f0a866cd5b1442dbaa9",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TEC-505",
+  "subject": "Probability Theory and Stochastic Processes",
+  "course": "B.Tech. ECE",
+  "semester": 5,
+  "title": "Term Evaluation (Odd) Semester Examination September 2025",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2025,
+  "month": "sep",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub-questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A husband and wife appear in an interview for two vacancies in the same post. The probability of the husband’s selection is $1/7$ and that of the wife’s selection is $1/5$. What is the probability that only one of them will be selected."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A coin is tossed three times. Find the chances of throwing"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Three heads."
+        },
+        {
+         "label": "(ii)",
+         "md": "Two heads and one tail."
+        },
+        {
+         "label": "(iii)",
+         "md": "Head and tail alternately."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A can hit a target 3 times in 5 shots, B can hit 2 times in 5 shots and C can hit 3 times in 4 shots. Find the probability of the target being hit when all of them try."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "A bag contains 6 white and 9 black balls. Four balls are drawn at a time. Find the probability for the first draw to give 4 white and the second to give 4 black balls in each of the following cases."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "The balls are not replaced before the second draw."
+        },
+        {
+         "label": "(ii)",
+         "md": "The balls are replaced before the second draw."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO1",
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Suppose an item is manufactured by 3 machines A, B and C. All the 3 machines have equal capacity and operate at the same rate. It is known that percentages of defective items produced by A, B and C are 3%, 8% and 10%, respectively. All the items produced by A, B and C are put into one bin. From this bin 1 item is drawn at random and found to be defective. What is the probability that this item was produced by B?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "The lifetime in hours of a component is represented by a random variable $X$ whose probability density function is given by $f_X(x) = 0.1\\, e^{-0.1x}, x \\ge 0$."
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "What is the cumulative distribution function of $X$."
+        },
+        {
+         "label": "(ii)",
+         "md": "What is the probability that the component will last atleast 5 hours."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 1,
+   "printedMarks": "10",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "A random variable $X$ has the following probability distribution:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "$X$",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ],
+       "rows": [
+        [
+         "$P(x=X)$",
+         "$k$",
+         "$3k$",
+         "$5k$",
+         "$7k$",
+         "$9k$",
+         "$12k$",
+         "$5k$",
+         "$8k$"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Find the value of $k$."
+        },
+        {
+         "label": "(ii)",
+         "md": "Find the expected mean (expectation) and variance of $X$."
+        },
+        {
+         "label": "(iii)",
+         "md": "Find $P(X < 3)$ and $P(2 < X < 6)$."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "In the long run 3 vessels out of every 100 are sunk. If 10 vessels are out, what is the probability that"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Exactly 6 will arrive safely, and"
+        },
+        {
+         "label": "(ii)",
+         "md": "Atleast 6 will arrive safely?"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "A car hire firm has two cars which it hires out day by day. The number of demands for a car on each day is distributed as Poisson variate with mean 1.5. Calculate the proportion of days"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 2,
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "$X$ is normally distributed with mean 12 and standard deviation 4. Find"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$P(X \\ge 20)$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$P(X \\le 20)$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$P(0 \\le X \\le 12)$"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Given $P(Z = 2) = 0.4772$, $P(Z = 20) = 0.0228$ and $P(Z = 3) = 0.49865$."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [
+   "Q4: parts are not in order: a, c",
+   "Q5: parts are not in order: a, d"
+  ],
+  "digest": "215d86a27b7e900e37b0087591527ba58b29c830296748fe81e56ff3283c06a9"
+ }
+}

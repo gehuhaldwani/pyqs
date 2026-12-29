@@ -1,0 +1,425 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "mca/sem 3/optimization techniques/tmc303_3_endsem_2023_dec.pdf",
+  "sha256": "d31db6ce591cdf39aabcad4044f75072788729bd325e1e86539d31239ad51e34",
+  "pages": 4
+ },
+ "paper": {
+  "code": "TMC-303(3)",
+  "subject": "Optimization Techniques",
+  "course": "M. C. A.",
+  "semester": 3,
+  "title": "END SEMESTER EXAMINATION, Dec., 2023",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2023,
+  "month": "dec",
+  "day": null,
+  "set": null,
+  "time": "Three Hours",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub-questions among (a), (b) and (c) in each main question.",
+  "Total marks in each main question are twenty.",
+  "Each sub-question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How is Operation Research integrated with Management Applications ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe interdisciplinary approach of Operation Research."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "How is a problem modeled in Operation Research ?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find solution of the following LP problem using Simplex Method :"
+      },
+      {
+       "type": "text",
+       "md": "Maximize :"
+      },
+      {
+       "type": "math",
+       "tex": "z = x_1 + 2x_2"
+      },
+      {
+       "type": "text",
+       "md": "subject to the constraints :"
+      },
+      {
+       "type": "math",
+       "tex": "x_1 + 2x_2 + <= 40,"
+      },
+      {
+       "type": "math",
+       "tex": "x_1 - 2x_3 <= 46"
+      },
+      {
+       "type": "text",
+       "md": "and $x_1, x_2 >= 0$."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Write mathematical formulation of Transportation Problem and prove that it is a Linear Programming Problem :"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Solve the system of equations by Matrix Inversion Method :"
+      },
+      {
+       "type": "math",
+       "tex": "x + y + z = 1"
+      },
+      {
+       "type": "math",
+       "tex": "x + 2y + 3z = 6"
+      },
+      {
+       "type": "math",
+       "tex": "x + 3y + 4z = 6"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 2,
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe the characteristics of Game Theory. Why is it called “as if” theory ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find if the following game has saddle point and apply the appropriate strategy for its solution :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "",
+        "Player B:",
+        "Player B:"
+       ],
+       "rows": [
+        [
+         "Player A",
+         "4",
+         "-3"
+        ],
+        [
+         "Player A",
+         "3",
+         "6"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 3,
+     "co": [
+      "CO3"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Maximin and Minimax Principle"
+        },
+        {
+         "label": "(ii)",
+         "md": "Saddle Points"
+        },
+        {
+         "label": "(iii)",
+         "md": "Value of Game"
+        },
+        {
+         "label": "(iv)",
+         "md": "Zero Sum Game"
+        },
+        {
+         "label": "(v)",
+         "md": "Pure strategy and Mixed Strategy"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 3,
+   "parts": [
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are various assumptions of Sequencing Problem ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 3,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Find sequence that minimizes the total elapsed time (in hours) required to complete that following job on three machines $M_1, M_2, M_3$ in the order M1, $M_2, M_3$ :"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Machines",
+        "Jobs: A",
+        "Jobs: B",
+        "Jobs: C",
+        "Jobs: D",
+        "Jobs: E"
+       ],
+       "rows": [
+        [
+         "$M_1$",
+         "6",
+         "8",
+         "7",
+         "10",
+         "6"
+        ],
+        [
+         "$M_2$",
+         "3",
+         "2",
+         "5",
+         "6",
+         "4"
+        ],
+        [
+         "$M_3$",
+         "4",
+         "8",
+         "6",
+         "7",
+         "8"
+        ]
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO4"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe different types of sequencing problems."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 4,
+   "parts": [
+    {
+     "no": "a",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "What are the basic steps in PERT/CPM Techniques ?"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain the following terms :"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Resource Allocation"
+        },
+        {
+         "label": "(ii)",
+         "md": "Project Monitoring"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 4,
+     "co": [
+      "CO5"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Give various applications of PERT/CPM Techniques."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-28",
+  "checked": false,
+  "flags": [],
+  "digest": "12070cfd25e809ef2ee34c4bf72268a9076bef7d9b187446a4d4fb7a07b197f4"
+ }
+}

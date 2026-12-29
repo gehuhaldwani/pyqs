@@ -1,0 +1,434 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/fundamentals of ai and ml/mid/tcs364_midsem_2024_oct.pdf",
+  "sha256": "e4233ec7277d4f11eae9572f1d2a242b2be6203a3bf19b5d1d3034a02e66158f",
+  "pages": 3
+ },
+ "paper": {
+  "code": "TCS-364",
+  "subject": "Fundamentals of Artificial Intelligence and Machine Learning",
+  "course": "B. Tech",
+  "semester": 3,
+  "title": "Mid Term (Odd) Semester Examination October 2024",
+  "exam": "midsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "oct",
+  "day": null,
+  "set": null,
+  "time": "1.5 hour",
+  "marks": 50
+ },
+ "instructions": [
+  "Answer all the questions by choosing any one of the sub questions",
+  "Each question carries 10 marks."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Elaborate the terms “Aritificial Intelligence”, “Machine Learning” and “Deep Learning”. Show how these terms are related to each other with appropriate justification and examples."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Highlight the applications of AI in Banking and Finance sectors and explain its impact on FinTech sector."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Enlist the different types of intelligent agents. With the help of an appropriate diagram, explain the detailed working of Goal-Based Intelligent Agents."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "d",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Describe “The Turing Test”. What would a computer need to pass the Turing test?"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Explain how the PEAS framework helps define an AI agent’s task. Assess whether the PEAS framework is sufficient for evaluating intelligent agents in dynamic environments like stock market prediction systems. Justify your answer. Design a PEAS framework for an AI-based personal assistant like Siri or Alexa."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO1"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Things that might come under the heading “AI” are increasing being incorporated into everyday systems and devices. Discuss the use of AI techniques in:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Photocopier Machines"
+        },
+        {
+         "label": "-",
+         "md": "Vacuum cleaning robot"
+        },
+        {
+         "label": "-",
+         "md": "Web-based shopping sites"
+        },
+        {
+         "label": "-",
+         "md": "A self-driving car"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Sketch the difference between, with example:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "Heuristic Search Vs Blind Search."
+        },
+        {
+         "label": "-",
+         "md": "Propositional Logic Vs Predicate Logic."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "With appropriate example of each, elaborate the techniques of knowledge representation in AI. Also, Test the validity of the following arguments:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "James is either a policeman or a footballer."
+        },
+        {
+         "label": "-",
+         "md": "If he is a policeman, then he has big feet."
+        },
+        {
+         "label": "-",
+         "md": "James has not got big feet, so he is a footballer."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "In the given graph, where edge values represent distance between the nodes and values on the nodes represent heuristic values. Calculate the optimal path between the node A and J using A* algorithm."
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        231,
+        252,
+        466,
+        774
+       ],
+       "alt": "weighted graph with heuristic values",
+       "image": "tcs364_midsem_2024_oct-fig1.webp"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the given start and goal states of 8-puzzle problem. By using hill climbing technique solve the given problem. Find a heuristic function that makes this work:"
+      },
+      {
+       "type": "figure",
+       "page": 2,
+       "box": [
+        514,
+        305,
+        695,
+        698
+       ],
+       "alt": "start and goal states of an 8-puzzle",
+       "image": "tcs364_midsem_2024_oct-fig2.webp"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10",
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Compute MGU of the following, to prove unification is possible or not:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "-",
+         "md": "$\\{p(f(a),g(X))$ and $p(Y,Y)\\}$"
+        },
+        {
+         "label": "-",
+         "md": "$\\{p(a,X,h(g(Z))); p(Z,h(Y),h(Y))\\}$"
+        },
+        {
+         "label": "-",
+         "md": "$\\{p(f(y),w,g(z,y))=p(x,x,g(z,A))\\}$"
+        },
+        {
+         "label": "-",
+         "md": "$\\{p(x,g(f(a),u))=p(g(u,v),x)\\}$"
+        },
+        {
+         "label": "-",
+         "md": "$\\{p(a,g(x,a),f(y))=p(a,g(f(b),a),x)\\}$"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "co": [
+      "CO2"
+     ],
+     "body": [
+      {
+       "type": "text",
+       "md": "Consider the following at sentences:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "i.",
+         "md": "Dogs likes bones"
+        },
+        {
+         "label": "ii.",
+         "md": "Dogs eat everything they like"
+        },
+        {
+         "label": "iii.",
+         "md": "Pasta is a dog"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "md": "Prove that Pasta eats bones, using resolution."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "a",
+     "page": 3,
+     "co": [
+      "CO2"
+     ],
+     "or": true,
+     "body": [
+      {
+       "type": "text",
+       "md": "Convert the following sentences into predicates:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Every city has a dogcatcher who has been bitten by every dog in the city."
+        },
+        {
+         "label": "(ii)",
+         "md": "It rained on Tuesday."
+        },
+        {
+         "label": "(iii)",
+         "md": "If it doesn't rain tomorrow. Tom will go to the mountains."
+        },
+        {
+         "label": "(iv)",
+         "md": "All person play football are tall."
+        },
+        {
+         "label": "(v)",
+         "md": "Some person like anchovies."
+        },
+        {
+         "label": "(vi)",
+         "md": "Every person who get married and have at least a child is called father"
+        },
+        {
+         "label": "(vii)",
+         "md": "John didn't study but is lucky."
+        },
+        {
+         "label": "(viii)",
+         "md": "Anyone who studies or is lucky can pass all their exams."
+        },
+        {
+         "label": "(ix)",
+         "md": "Anyone passing their exams and winning the lottery is happy."
+        },
+        {
+         "label": "(x)",
+         "md": "Anyone who is lucky wins the lottery."
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 10,
+   "attempt": 1
+  }
+ ],
+ "ocr": {
+  "model": "gpt-6.1-terra",
+  "date": "2026-12-29",
+  "checked": false,
+  "flags": [],
+  "digest": "72be3ad47e547baa3c2b3e18b096be70646591519cfa6023aae6153a6fab9b65"
+ }
+}

@@ -1,0 +1,405 @@
+{
+ "version": 1,
+ "pdf": {
+  "path": "btech/Year 1/sem 2/cs 2/end/tcs201_endsem_2024_jun.pdf",
+  "sha256": "0a1119460fc390719223dfa824378abf268ea4bbe4d9652fd35216a54a1062c0",
+  "pages": 2
+ },
+ "paper": {
+  "code": "TCS-201",
+  "subject": "Programming for Problem Solving",
+  "course": "B.Tech",
+  "semester": 2,
+  "title": "End Semester Examination 2024",
+  "exam": "endsem",
+  "number": null,
+  "back": false,
+  "year": 2024,
+  "month": "jun",
+  "day": null,
+  "set": null,
+  "time": "3 Hour's",
+  "marks": 100
+ },
+ "instructions": [
+  "All questions are compulsory.",
+  "Answer any two sub questions among a, b and c in each main question.",
+  "Total marks in each main question are twenty."
+ ],
+ "questions": [
+  {
+   "no": "1",
+   "page": 1,
+   "printedMarks": "10x2=20",
+   "co": [
+    "CO1"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is String? How is it different from an array? Write any five inbuilt strings functions with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program to accept records of employees. The structure should include employee name, age, and basic salary. Calculate total salary as the sum of basic salary, hra and da. da= 10% of basic salary hra=5% of basic salary. Display age, total salary of employee in descending order based on total salary. Create separate function for input and output."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define the following terms with an example for each:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Dangling pointers"
+        },
+        {
+         "label": "2.",
+         "md": "Null pointer"
+        },
+        {
+         "label": "3.",
+         "md": "Wild pointer"
+        },
+        {
+         "label": "4.",
+         "md": "Segmentation Fault"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "2",
+   "page": 1,
+   "printedMarks": "10x2=20",
+   "co": [
+    "CO2"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "What is dereferencing of pointer variable? Difference between $++*p$, $*p++$ and $*++p$ in C using an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Differentiate between call by value and call by reference parameter passing methods with an example."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Implement a C program to read an entire string in lowercase or uppercase from the keyboard then replace the character at the middle of the string by the character 'X'. If the string read is of even length, then ignore it. Display the modified string to the screen. Implement without using any in-built function. For Ex"
+      },
+      {
+       "type": "text",
+       "md": "Sample Input: PROGRAMMING"
+      },
+      {
+       "type": "text",
+       "md": "Sample Output: PROGRXMMING"
+      },
+      {
+       "type": "text",
+       "md": "Sample Input: merchandise"
+      },
+      {
+       "type": "text",
+       "md": "Sample Output: merchXndise"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "3",
+   "page": 1,
+   "printedMarks": "10x2=20",
+   "co": [
+    "CO3"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Define Dynamic memory allocation feature available in C? When does a memory leak problem arise? Briefly explain their functionality with their parameters:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "malloc"
+        },
+        {
+         "label": "2.",
+         "md": "calloc"
+        },
+        {
+         "label": "3.",
+         "md": "realloc"
+        },
+        {
+         "label": "4.",
+         "md": "free"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 1,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a short note on any two with an example in each:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a.",
+         "md": "Self-referential structure"
+        },
+        {
+         "label": "b.",
+         "md": "Structure and union."
+        },
+        {
+         "label": "c.",
+         "md": "c. Memory leak"
+        }
+       ]
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python script to read a string from the user and display it by capitalizing the alternate letter present in it to the console."
+      },
+      {
+       "type": "text",
+       "md": "Sample Input:"
+      },
+      {
+       "type": "text",
+       "md": "\"mountaineering\""
+      },
+      {
+       "type": "text",
+       "md": "Sample Output:"
+      },
+      {
+       "type": "text",
+       "md": "\"MoUnTaInEeRiNg\""
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "4",
+   "page": 2,
+   "printedMarks": "10x2=20",
+   "co": [
+    "CO4"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program in C to remove all whitespaces in a String and print it on the screen. For example given the following string as"
+      },
+      {
+       "type": "text",
+       "md": "Input: \"Keep Learning Dear Students\" and the program should generate: \"KeepLearningDearStudents\" as output"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a program in python to capitalize the first and last character of each word in a string."
+      },
+      {
+       "type": "text",
+       "md": "input: welcome to graphic era hill university"
+      },
+      {
+       "type": "text",
+       "md": "utput:WelcomE TO GraphiC ErA HilL UniversitY"
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python program that reads the content of a text file named 'input.txt' and performs text transformation operations based on user input. The supported operations include converting the entire content to uppercase, lowercase, or capitalizing the first letter of each word. Additionally, ensure that the program is user-friendly and provides clear instructions and prompts to the user."
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  },
+  {
+   "no": "5",
+   "page": 2,
+   "printedMarks": "10x2=20",
+   "co": [
+    "CO5"
+   ],
+   "parts": [
+    {
+     "no": "a",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a python program to replace space with a given character."
+      },
+      {
+       "type": "text",
+       "md": "Example : A user has provided the string \"D t C mpBl ckFrid ys le\" and the character \"a\", and the output will be \"DataCampBlackFridaySale\""
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "b",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a Python program that prompts the user to input a specific character or word to search for. The program should then search for the given context within the text and return the number of occurrences found to the console."
+      }
+     ],
+     "marks": 10
+    },
+    {
+     "no": "c",
+     "page": 2,
+     "body": [
+      {
+       "type": "text",
+       "md": "Write a C program that extracts the tokens from the string. Given a string as input, the program should print on the screen each token on a new line. For example, given the following string as"
+      },
+      {
+       "type": "text",
+       "md": "Input: \"Hello how are you friends.\""
+      },
+      {
+       "type": "text",
+       "md": "the program should generate:"
+      },
+      {
+       "type": "text",
+       "md": "Hello"
+      },
+      {
+       "type": "text",
+       "md": "how"
+      },
+      {
+       "type": "text",
+       "md": "are"
+      },
+      {
+       "type": "text",
+       "md": "You"
+      },
+      {
+       "type": "text",
+       "md": "friends"
+      }
+     ],
+     "marks": 10
+    }
+   ],
+   "body": [],
+   "marks": 20,
+   "attempt": 2
+  }
+ ],
+ "ocr": {
+  "model": "gemini-helium",
+  "date": "2026-12-27",
+  "checked": false,
+  "flags": [
+   "Oracle read this but Helium did not: p1: ameal Paper: Programming for"
+  ],
+  "digest": "610d57abe78704507737f3fda70068e73f58499ef27ecb17b8243368743e59d7"
+ }
+}
