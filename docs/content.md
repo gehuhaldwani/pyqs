@@ -8,7 +8,7 @@ The papers live on the `main` branch of [gehuhaldwani/pyqs](https://github.com/g
 | -------------------------------------- | ------------------------------------- |
 | A folder                               | A folder page listing its contents    |
 | `index.md` in a folder                 | Text below that folder's listing      |
-| A PDF that follows the naming scheme   | A paper, opened in the PDF viewer     |
+| A PDF that follows the naming scheme   | A paper, as text or in the PDF viewer |
 | Any other `.md` file                   | A doc page with the rendered markdown |
 | `README.md`                            | Nothing. It documents the repository. |
 | Anything else, including misnamed PDFs | Nothing. The build lists these files. |
@@ -90,6 +90,26 @@ Skipped 4 files that did not match the loader rules:
 ```
 
 The PDFs in this list don't follow the naming scheme. Renaming them puts them, and any folders left out because of them, back on the site.
+
+## Paper text
+
+A paper opens as text when `pyqs/.text/` has a JSON file at the same path as its PDF: `bca/x.pdf` uses `.text/bca/x.json`. Papers without one open in the PDF viewer. `src/lib/paper-text.ts` defines the fields the site reads:
+
+| Field                        | Holds                                                                                   |
+| ---------------------------- | --------------------------------------------------------------------------------------- |
+| `pdf`                        | The PDF's `path`, page count and `sha256`                                               |
+| `paper`                      | Code, subject, course, semester, time and marks                                         |
+| `instructions`               | The printed notes, one string each                                                      |
+| `sections`                   | Printed sections, with a `label`, a heading and a `body`                                |
+| `questions`                  | Questions with `no`, `page`, `marks`, `co`, a `body` and `parts`                        |
+| `lead`, on a question        | Directions printed above a group of questions, stored on the first of them              |
+| `or`, on a part              | The part is an alternative to the one before it                                         |
+
+A `body` is a list of blocks: `text`, `math`, `list`, `table`, `columns`, `code` or `figure`. Text uses light Markdown, with `$...$` for LaTeX and `<u>` for underlines. A figure names an image in the same folder, such as `x-fig1.webp`.
+
+`pdf.sha256` must match the PDF. If it doesn't, the build prints a warning and leaves the text out, so a changed PDF needs its text checked again.
+
+The text is made outside this repo, and hand corrections are made directly in the JSON files. Don't generate a finished file again.
 
 ## Thumbnails
 
