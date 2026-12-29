@@ -58,13 +58,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "< table border =1>"
-      },
-      {
-       "type": "code",
-       "lang": null,
-       "text": "<tr>\n<td rowspan=2> ab </td>\n<td colspan=2> cd </td>\n</tr>\n<tr>\n<td> ef </td>\n<td rowspan=2> gh </td>\n</tr>\n<tr> <td colspan=2> ik </td>\n</tr>\n</table>"
+       "lang": "html",
+       "text": "< table border =1>\n    <tr>\n        <td rowspan=2> ab </td>\n        <td colspan=2> cd </td>\n    </tr>\n    <tr>\n        <td> ef </td>\n        <td rowspan=2> gh </td>\n    </tr>\n    <tr> <td colspan=2> ik </td>\n    </tr>\n</table>"
       }
      ],
      "marks": 10
@@ -241,7 +236,7 @@
      "body": [
       {
        "type": "text",
-       "md": "There are many elements which are depreciated from HTML 5. Some of them are listed below. Explain with proper example how to use these deprecated elements in HTML5 :"
+       "md": "There are many elements which are deprecated from HTML 5. Some of them are listed below. Explain with proper example how to use these deprecated elements in HTML5 :"
       },
       {
        "type": "list",

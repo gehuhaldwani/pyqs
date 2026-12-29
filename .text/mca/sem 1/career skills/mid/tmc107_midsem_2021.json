@@ -26,8 +26,7 @@
   "Attempt all questions.",
   "Each question carries equal marks.",
   "There is no negative marking for incorrect responses.",
-  "Use of a Calculator is not allowed.",
-  "Directions : Identify the error in the given sentences and mark the part containing an error as your option. In case of no error, mark (d) as your answer."
+  "Use of a Calculator is not allowed."
  ],
  "questions": [
   {
@@ -40,7 +39,13 @@
      "md": "Three-fourths of (a) / the land (b) / have been ploughed (c) / No error (d)"
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions : Identify the error in the given sentences and mark the part containing an error as your option. In case of no error, mark (d) as your answer."
+    }
+   ]
   },
   {
    "no": "2",
@@ -146,10 +151,6 @@
     {
      "type": "text",
      "md": "If I had met (a) / you earlier, I would recommend (b) / your name for this position (c) / No error (d)."
-    },
-    {
-     "type": "text",
-     "md": "Direction : Choose the option which represents the best way of writing the underlined part of the sentence."
     }
    ],
    "marks": 1
@@ -185,7 +186,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Direction : Choose the option which represents the best way of writing the underlined part of the sentence."
+    }
+   ]
   },
   {
    "no": "12",
@@ -249,10 +256,6 @@
        "md": "Rita was lesser worried"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Direction : Choose the option which is grammatically correct and mark that as your answer."
     }
    ],
    "marks": 1
@@ -284,7 +287,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Direction : Choose the option which is grammatically correct and mark that as your answer."
+    }
+   ]
   },
   {
    "no": "15",
@@ -340,10 +349,6 @@
        "md": "This road is worse than any other road in Chennai but remains unrepaired."
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Choose the appropriate option to make the sentence grammatically correct :"
     }
    ],
    "marks": 1
@@ -379,7 +384,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Choose the appropriate option to make the sentence grammatically correct :"
+    }
+   ]
   },
   {
    "no": "18",
@@ -476,18 +487,6 @@
        "md": "will be"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Directions : Study the following information to answer the given questions :"
-    },
-    {
-     "type": "text",
-     "md": "Twelve Engineers are sitting in two parallel rows containing six people each, in such a way that there is an equal distance between adjacent persons. In row 1 P, Q, R, S, T and V are seated and all of them are facing north, while in row 2 A, B, C, D, E and F are seated facing south. Therefore, In the given seating arrangement each member seated in a row facing another member of the other row."
-    },
-    {
-     "type": "text",
-     "md": "P sits third to the left of T. Neither P nor T sits at an extreme end of the line. A sits second to the right of E. Neither A nor E faces T or P. A does not sit at an extreme end. R does not face A and R does not sit at an extreme end of the line. Only one person sits between F and C. Neither F nor C faces T. C does not sit at the extreme end. Only one person sits between V and Q. F is not an immediate neighbor of B and A does not face V."
     }
    ],
    "marks": 1
@@ -523,7 +522,21 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions : Study the following information to answer the given questions :"
+    },
+    {
+     "type": "text",
+     "md": "Twelve Engineers are sitting in two parallel rows containing six people each, in such a way that there is an equal distance between adjacent persons. In row 1 P, Q, R, S, T and V are seated and all of them are facing north, while in row 2 A, B, C, D, E and F are seated facing south. Therefore, In the given seating arrangement each member seated in a row facing another member of the other row."
+    },
+    {
+     "type": "text",
+     "md": "P sits third to the left of T. Neither P nor T sits at an extreme end of the line. A sits second to the right of E. Neither A nor E faces T or P. A does not sit at an extreme end. R does not face A and R does not sit at an extreme end of the line. Only one person sits between F and C. Neither F nor C faces T. C does not sit at the extreme end. Only one person sits between V and Q. F is not an immediate neighbor of B and A does not face V."
+    }
+   ]
   },
   {
    "no": "22",
@@ -756,14 +769,50 @@
        "md": "Cannot be determined"
       }
      ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "28",
+   "page": 11,
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Who is the Opening Batsman ?"
     },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "M"
+      },
+      {
+       "label": "(b)",
+       "md": "L"
+      },
+      {
+       "label": "(c)",
+       "md": "N"
+      },
+      {
+       "label": "(d)",
+       "md": "Cannot be determined"
+      }
+     ]
+    }
+   ],
+   "marks": 1,
+   "lead": [
     {
      "type": "text",
      "md": "Study the following information to answer the given questions (Q. Nos. 28-31) :"
     },
     {
      "type": "text",
-     "md": "6 new players L, M, N, Q, P and Q were selected to represent one of the teams for LPI. Their Skills were Fast Bowler, Opening Batsman, Wicket Keeper, Spinner, Middle Order Batsman and Medium Pace Bowler. Each one belonged to one of the states UP, MP, Gujarat, Delhi, Maharashtra and Bihar not necessarily in the same order. While the category Bowlers include all the 3 types, the category Batsman includes both the batsmen."
+     "md": "6 new players L, M, N, O, P and Q were selected to represent one of the teams for LPI. Their Skills were Fast Bowler, Opening Batsman, Wicket Keeper, Spinner, Middle Order Batsman and Medium Pace Bowler. Each one belonged to one of the states UP, MP, Gujarat, Delhi, Maharashtra and Bihar not necessarily in the same order. While the category Bowlers include all the 3 types, the category Batsman includes both the batsmen."
     },
     {
      "type": "text",
@@ -802,41 +851,7 @@
       }
      ]
     }
-   ],
-   "marks": 1
-  },
-  {
-   "no": "28",
-   "page": 11,
-   "parts": [],
-   "body": [
-    {
-     "type": "text",
-     "md": "Who is the Opening Batsman ?"
-    },
-    {
-     "type": "list",
-     "items": [
-      {
-       "label": "(a)",
-       "md": "M"
-      },
-      {
-       "label": "(b)",
-       "md": "L"
-      },
-      {
-       "label": "(c)",
-       "md": "N"
-      },
-      {
-       "label": "(d)",
-       "md": "Cannot be determined"
-      }
-     ]
-    }
-   ],
-   "marks": 1
+   ]
   },
   {
    "no": "29",
@@ -1160,26 +1175,6 @@
        "md": "7"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Study the information given below and answer the questions based on it :"
-    },
-    {
-     "type": "text",
-     "md": "A + B means A is the brother of B."
-    },
-    {
-     "type": "text",
-     "md": "A × B means A is the husband of B."
-    },
-    {
-     "type": "text",
-     "md": "A – B means A is the daughter of B."
-    },
-    {
-     "type": "text",
-     "md": "A / B means A is the wife of B."
     }
    ],
    "marks": 1
@@ -1215,7 +1210,29 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Study the information given below and answer the questions based on it :"
+    },
+    {
+     "type": "text",
+     "md": "A + B means A is the brother of B."
+    },
+    {
+     "type": "text",
+     "md": "A × B means A is the husband of B."
+    },
+    {
+     "type": "text",
+     "md": "A – B means A is the daughter of B."
+    },
+    {
+     "type": "text",
+     "md": "A / B means A is the wife of B."
+    }
+   ]
   },
   {
    "no": "39",
@@ -1246,14 +1263,6 @@
        "md": "None of these"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Study the following information carefully to answer the given questions :"
-    },
-    {
-     "type": "text",
-     "md": "A, B, C, D, E, F, G and H are the members of the group of husbands and wives. All are sitting around a circular table facing the center. No 2 males or females are immediate neighbor of each other. A sits third to the left of E and she is the spouse of H. F sits second to the right of D, who is not an immediate neighbor of E. H and C are immediate neighbor of each other. F is not an immediate neighbor of his wife B. E is husband of the one who sits second to the left of A, who is not an immediate neighbor of D."
     }
    ],
    "marks": 1
@@ -1289,7 +1298,17 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Study the following information carefully to answer the given questions :"
+    },
+    {
+     "type": "text",
+     "md": "A, B, C, D, E, F, G and H are the members of the group of husbands and wives. All are sitting around a circular table facing the center. No 2 males or females are immediate neighbor of each other. A sits third to the left of E and she is the spouse of H. F sits second to the right of D, who is not an immediate neighbor of E. H and C are immediate neighbor of each other. F is not an immediate neighbor of his wife B. E is husband of the one who sits second to the left of A, who is not an immediate neighbor of D."
+    }
+   ]
   },
   {
    "no": "41",
@@ -1386,14 +1405,6 @@
        "md": "None of these"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Study the information given below and answer the questions based on it :"
-    },
-    {
-     "type": "text",
-     "md": "There are six persons P, Q, R, S, T and U in a family. There are two fathers, three brothers and a mother in the family. R is the sister of U. Q is the brother of T’s husband. S is the father of P and grandfather of U."
     }
    ],
    "marks": 1
@@ -1429,7 +1440,17 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Study the information given below and answer the questions based on it :"
+    },
+    {
+     "type": "text",
+     "md": "There are six persons P, Q, R, S, T and U in a family. There are two fathers, three brothers and a mother in the family. R is the sister of U. Q is the brother of T’s husband. S is the father of P and grandfather of U."
+    }
+   ]
   },
   {
    "no": "45",

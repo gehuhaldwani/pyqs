@@ -27,8 +27,7 @@
   "Each question carries equal marks.",
   "Use of a calculator is not allowed.",
   "There is no negative marking.",
-  "It is compulsory to mention the SET in the OMR.",
-  "Direction: In questions 1, 2 & 3, two statements are given followed by two conclusions numbered I and II. Consider the two given statements to be true and then select the most logical answer option:"
+  "It is compulsory to mention the SET in the OMR."
  ],
  "questions": [
   {
@@ -87,7 +86,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Direction: In questions 1, 2 & 3, two statements are given followed by two conclusions numbered I and II. Consider the two given statements to be true and then select the most logical answer option:"
+    }
+   ]
   },
   {
    "no": "2",

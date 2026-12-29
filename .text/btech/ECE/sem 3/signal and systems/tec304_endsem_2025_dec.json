@@ -192,7 +192,20 @@
      "body": [
       {
        "type": "text",
-       "md": "Determine the complex exponential Fourier series representation for each of the following signals: (a) $x(t)=\\cos(\\omega_0t)$ (b) $x(t)=\\sin(\\omega_0t)$."
+       "md": "Determine the complex exponential Fourier series representation for each of the following signals:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(a)",
+         "md": "$x(t)=\\cos(\\omega_0t)$"
+        },
+        {
+         "label": "(b)",
+         "md": "$x(t)=\\sin(\\omega_0t)$."
+        }
+       ]
       }
      ],
      "marks": 10

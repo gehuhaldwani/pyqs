@@ -139,7 +139,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "#include <stdio.h>\nint main(){\n    int a = 10, b = 20, c = 30;\n    printf(\"%d\", a < b & b < c && a + b > c);\n    return 0;\n}"
       },
       {
@@ -175,8 +175,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main()\n{\n    int x = 17;\n    printf(\"%d\", x / 5 + x % 5);\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    int x = 17;\n    printf(\"%d\", x / 5 + x % 5);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -211,8 +211,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int a = 5;\n\n    if (a = 10)\n    printf(\"Yes\");\n    else\n    printf(\"No\");"
+       "lang": "c",
+       "text": "int a = 5;\nif(a = 10)\n    printf(\"Yes\");\nelse\n    printf(\"No\");"
       },
       {
        "type": "text",
@@ -247,7 +247,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "int a = 4, b = 3, c = 2;\nint x = a + b * c > 10;"
       },
       {
@@ -283,7 +283,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "int x = 10;\nx += 5 * 2;\nx /= 5;"
       },
       {
@@ -484,7 +484,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Write an algorithm ,flowchart and program to convert temperature from celcius to farahenite"
+       "md": "Write an algorithm ,flowchart and program to convert temperature from celsius to fahrenheit"
       }
      ],
      "marks": 5

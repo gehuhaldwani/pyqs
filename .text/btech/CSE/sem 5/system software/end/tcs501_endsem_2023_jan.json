@@ -164,9 +164,79 @@
        "md": "Apply the pass 1 and pass 2 assembler algorithm to assemble the following SIC source program :"
       },
       {
-       "type": "code",
-       "lang": null,
-       "text": "SUM    START  4000\nFIRST  LDX    ZERO\n       LDA    ZERO\nLOOP   ADD    TABLE,X\n       TIX    COUNT\n       JLT    LOOP\n       STA    TOTAL\n       RSUB\nTABLE  RESW   2000\nCOUNT  RESW   1\nZERO   WORD   0\nTOTAL  RESW   1\n       END    FIRST"
+       "type": "table",
+       "head": [
+        "",
+        "",
+        ""
+       ],
+       "rows": [
+        [
+         "SUM",
+         "START",
+         "4000"
+        ],
+        [
+         "FIRST",
+         "LDX",
+         "ZERO"
+        ],
+        [
+         "",
+         "LDA",
+         "ZERO"
+        ],
+        [
+         "LOOP",
+         "ADD",
+         "TABLE,X"
+        ],
+        [
+         "",
+         "TIX",
+         "COUNT"
+        ],
+        [
+         "",
+         "JLT",
+         "LOOP"
+        ],
+        [
+         "",
+         "STA",
+         "TOTAL"
+        ],
+        [
+         "",
+         "RSUB",
+         ""
+        ],
+        [
+         "TABLE",
+         "RESW",
+         "2000"
+        ],
+        [
+         "COUNT",
+         "RESW",
+         "1"
+        ],
+        [
+         "ZERO",
+         "WORD",
+         "0"
+        ],
+        [
+         "TOTAL",
+         "RESW",
+         "1"
+        ],
+        [
+         "",
+         "END",
+         "FIRST"
+        ]
+       ]
       }
      ],
      "marks": 10

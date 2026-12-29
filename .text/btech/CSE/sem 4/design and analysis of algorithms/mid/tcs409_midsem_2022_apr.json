@@ -110,7 +110,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Write the recursive psedudocode for Binary search along with the proper explanation of its time and space complexities. Mention what can be the place of the overflow situation in binary search algorithm/pseudocode and how to resolve it."
+       "md": "Write the recursive pseudocode for Binary search along with the proper explanation of its time and space complexities. Mention what can be the place of the overflow situation in binary search algorithm/pseudocode and how to resolve it."
       }
      ],
      "marks": 10
@@ -180,12 +180,7 @@
       {
        "type": "code",
        "lang": null,
-       "text": "foo (a [0, ....n -1]\n{\n    while (n > 1)\n    {\n        i = 0, j = n -1;\n        while (i < j)\n        {\n            a [i] = a [i] + a [j];\n            i++, j--;\n        }"
-      },
-      {
-       "type": "code",
-       "lang": null,
-       "text": "        n = (n + 1)/2;\n    }\n}"
+       "text": "foo (a[0, ....n -1]\n{\n    while (n > 1) {\n        i = 0, j = n -1;\n        while (i < j) {\n            a[i] = a[i] + a[j];\n            i++, j--;\n        }\n        n = (n + 1)/2;\n    }\n}"
       },
       {
        "type": "text",

@@ -233,7 +233,15 @@
        "items": [
         {
          "label": "i)",
-         "md": "Circular Queue   ii) Doubly Ended Queue   iii) Priority Queue"
+         "md": "Circular Queue"
+        },
+        {
+         "label": "ii)",
+         "md": "Doubly Ended Queue"
+        },
+        {
+         "label": "iii)",
+         "md": "Priority Queue"
         }
        ]
       }
@@ -264,12 +272,27 @@
        "md": "Explain Huffman's algorithm. Draw Huffman's tree using following data."
       },
       {
-       "type": "text",
-       "md": "Data Item: A   B   C   D   E   F"
-      },
-      {
-       "type": "text",
-       "md": "Weight:    1   2   1   3   4   2"
+       "type": "columns",
+       "rows": [
+        [
+         "Data Item:",
+         "A",
+         "B",
+         "C",
+         "D",
+         "E",
+         "F"
+        ],
+        [
+         "Weight:",
+         "1",
+         "2",
+         "1",
+         "3",
+         "4",
+         "2"
+        ]
+       ]
       }
      ],
      "marks": 10

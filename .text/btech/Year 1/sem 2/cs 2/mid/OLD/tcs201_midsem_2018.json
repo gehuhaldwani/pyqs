@@ -129,8 +129,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\n    int i;\n    int arr[5];\n    for(i=0; i<=6; i++)\n    {\n        scanf(\"%d\", &arr[i]);\n        printf(\"%d\", arr[i]);\n    }\n    return 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    int i;\n    int arr[5];\n    for(i=0; i<=6; i++) {\n        scanf(\"%d\", &arr[i]);\n        printf(\"%d\", arr[i]);\n    }\n    return 0;\n}"
       }
      ],
      "marks": 3
@@ -145,8 +145,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nint main()\n{\n    int list[5]={1,2,3,4};\n    int data[5];\n    printf(\"%d %d %d %d %d\", list [0], list [1], list [2], list [3], list [4]);\n    printf(\"%d %d\", data[0], data[3]);\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main() {\n    int list[5]={1,2,3,4};\n    int data[5];\n    printf(\"%d %d %d %d %d\", list[0], list[1], list[2], list[3], list[4]);\n    printf(\"%d %d\", data[0], data[3]);\n    return 0;\n}"
       }
      ],
      "marks": 3
@@ -161,8 +161,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nint main()\n{\n    float arr[] = {12.4, 2.3, 4.5, 6.7};\n    printf(\"%d\\n\", sizeof(arr)/sizeof(arr[0]));\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main() {\n    float arr[] = {12.4, 2.3, 4.5, 6.7};\n    printf(\"%d\\n\", sizeof(arr)/sizeof(arr[0]));\n    return 0;\n}"
       }
      ],
      "marks": 3
@@ -188,7 +188,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "int arr[]={1,2,3};\nint arr[2]={1,2,3};\nint arr[n]; //where n is a integer variable"
       }
      ],

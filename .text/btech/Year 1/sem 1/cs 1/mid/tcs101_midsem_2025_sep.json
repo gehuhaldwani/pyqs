@@ -300,7 +300,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include<stdio.h>\nint main()\n{\n    int a=-3;\n    a = - a - a + !a;\n    printf(\"%d\", a);\n    return 0;\n}"
+     "text": "#include<stdio.h>\nint main() {\n    int a=-3;\n    a = - a - a + !a;\n    printf(\"%d\", a);\n    return 0;\n}"
     },
     {
      "type": "text",
@@ -309,7 +309,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include <stdio.h>\nint main()\n{\n    int a = 5, b = 9;\n    printf(\"%d\\n\", (a & b) | (a ^ b));\n    return 0;\n}"
+     "text": "#include <stdio.h>\nint main() {\n    int a = 5, b = 9;\n    printf(\"%d\\n\", (a & b) | (a ^ b));\n    return 0;\n}"
     },
     {
      "type": "text",
@@ -318,7 +318,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "int main()\n{\n    int x=13,y=2;\n    float z=x/y;\n    float f = (float)x/y;\n    printf(\"z = %f\",z);\n    printf(\"\\nf = %f\", f);\n    return 0;\n}"
+     "text": "int main() {\n    int x=13,y=2;\n    float z=x/y;\n    float f = (float)x/y;\n    printf(\"z = %f\",z);\n    printf(\"\\nf = %f\", f);\n    return 0;\n}"
     },
     {
      "type": "text",
@@ -327,7 +327,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include <stdio.h>\nint main()\n{\n    int a = 100, b = 200, c = 300;\n    if(a < b < c)\n    printf(\"b lies between a and c\");\n    else\n    printf(\"b is an outlier\");\n    return 0;\n}"
+     "text": "#include <stdio.h>\nint main() {\n    int a = 100, b = 200, c = 300;\n    if(a < b < c)\n        printf(\"b lies between a and c\");\n    else\n        printf(\"b is an outlier\");\n    return 0;\n}"
     },
     {
      "type": "text",
@@ -336,7 +336,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include <stdio.h>\nint main()\n{\n    int n = 0;\n    if(n--)\n    printf(\"Inside if\");\n    else\n    printf(\"Inside else\");\n    return 0;\n}"
+     "text": "#include <stdio.h>\nint main() {\n    int n = 0;\n    if(n--)\n        printf(\"Inside if\");\n    else\n        printf(\"Inside else\");\n    return 0;\n}"
     }
    ],
    "marks": 10

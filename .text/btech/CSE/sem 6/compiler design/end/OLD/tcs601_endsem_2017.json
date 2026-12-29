@@ -61,7 +61,7 @@
         },
         {
          "label": "(ii)",
-         "md": "$L_2 = \\{ w | w \\text{ contains and even number of 0's and exactly two 1's}\\}$."
+         "md": "$L_2 = \\{ w | w \\text{ contains an even number of 0's and exactly two 1's}\\}$."
         }
        ]
       },
@@ -386,7 +386,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "Sum = 0;\nFor (i = 0, i <= 10; i++)\nSum = sum + a[i]"
+       "text": "Sum = 0;\nFor(i = 0, i <= 10; i++)\n    Sum = sum + a[i]"
       }
      ],
      "marks": 10

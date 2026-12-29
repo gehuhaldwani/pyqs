@@ -54,7 +54,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nvoid main()\n{\nint a = 6, b = 15;\nint *p = &a;\nint *q = &b;\np = q;\n*p = *p + *q;\n*q = *p-*q;\nprintf(\"%d %d\", a, b);\n}"
+       "text": "#include <stdio.h>\nvoid main() {\n    int a = 6, b = 15;\n    int *p = &a;\n    int *q = &b;\n    p = q;\n    *p = *p + *q;\n    *q = *p-*q;\n    printf(\"%d %d\", a, b);\n}"
       },
       {
        "type": "text",
@@ -63,7 +63,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nvoid main()\n{\nchar str[]=\"Quick brown fox\";\nchar *cstr=str;\nprintf(\"%c \", *(cstr++));\nprintf(\"%c \", *cstr);\nprintf(\"%c\", *(cstr+1));\n}"
+       "text": "#include <stdio.h>\nvoid main() {\n    char str[]=\"Quick brown fox\";\n    char *cstr=str;\n    printf(\"%c \", *(cstr++));\n    printf(\"%c \", *cstr);\n    printf(\"%c\", *(cstr+1));\n}"
       },
       {
        "type": "text",
@@ -72,7 +72,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main()\n{\n int a[3][3]={0,1,1,1,0,1,1,1,0},i,j;\n for(i=0;i<3;i++)\n {\n   for(j=0;j<3;j++)\n   {\n     a[i][j]=!a[i][j];\n   }\n }\n printf(\"%d\", a[0][0]+a[1][1]+a[2][2]);\n return 0;\n}"
+       "text": "#include <stdio.h>\nint main() {\n    int a[3][3]={0,1,1,1,0,1,1,1,0},i,j;\n    for(i=0;i<3;i++) {\n        for(j=0;j<3;j++) {\n            a[i][j]=!a[i][j];\n        }\n    }\n    printf(\"%d\", a[0][0]+a[1][1]+a[2][2]);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -81,7 +81,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main()\n{\n FILE *fp=fopen(\"data.txt\",\"w+\");\n char buf[]=\"It was raining cats and dogs\";\n fputs(buf,fp);\n rewind(fp);\n fseek(fp,-4,2);\n fscanf(fp,\"%s\",&buf);\n printf(\"%s\", buf);\n}"
+       "text": "#include <stdio.h>\nint main() {\n    FILE *fp=fopen(\"data.txt\",\"w+\");\n    char buf[]=\"It was raining cats and dogs\";\n    fputs(buf,fp);\n    rewind(fp);\n    fseek(fp,-4,2);\n    fscanf(fp,\"%s\",&buf);\n    printf(\"%s\", buf);\n}"
       },
       {
        "type": "text",
@@ -156,7 +156,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Write a ‘C’ program to input a matrix of size $m \\times n$ and print sum of all the boundry elements."
+       "md": "Write a ‘C’ program to input a matrix of size $m \\times n$ and print sum of all the boundary elements."
       },
       {
        "type": "table",

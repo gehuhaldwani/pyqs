@@ -181,7 +181,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "int x=10, y=12;\nprintf(\"%d\",x&y);\nprintf(\"%d\",x|y);\nprintf(\"%d\",x^y);\nprintf(\"%d\",x<<2);\nprintf(\"%d\",y>>2);"
       }
      ],
@@ -206,7 +206,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Discuss the role of Precedence and Associativity of operators in C Languageby taking suitable example."
+       "md": "Discuss the role of Precedence and Associativity of operators in C Language by taking suitable example."
       }
      ],
      "marks": 10
@@ -229,8 +229,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\nint b=052;\nprintf(\"%d\",b);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    int b=052;\n    printf(\"%d\",b);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -238,8 +238,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\nint a,b;\na=10,20,30,40,50;\nb=(10,20,30,40,50);\nprintf(\"%d\",a);\nprintf(\"%d\",b);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    int a,b;\n    a=10,20,30,40,50;\n    b=(10,20,30,40,50);\n    printf(\"%d\",a);\n    printf(\"%d\",b);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -247,8 +247,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "void main()\n{ int k;\nk=1;\nk--;\nk--;\nprintf(\"%d\",k);\nk=printf(\"GEHU\");\nprintf(\"%d\",k);\nk--;\n}"
+       "lang": "c",
+       "text": "void main() {\n    int k;\n    k=1;\n    k--;\n    k--;\n    printf(\"%d\",k);\n    k=printf(\"GEHU\");\n    printf(\"%d\",k);\n    k--;\n}"
       },
       {
        "type": "text",
@@ -256,8 +256,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\nint k=1,s=2;\nint t;\nt=k++ + s;\nprintf(\"%d%d%d\",t,k,s);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    int k=1,s=2;\n    int t;\n    t=k++ + s;\n    printf(\"%d%d%d\",t,k,s);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -265,8 +265,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\nint b=0,k=0;\nk= b++ + ++b + b++;\nprintf(\"%d%d\",k,b);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    int b=0,k=0;\n    k= b++ + ++b + b++;\n    printf(\"%d%d\",k,b);\n    return 0;\n}"
       }
      ],
      "marks": 10

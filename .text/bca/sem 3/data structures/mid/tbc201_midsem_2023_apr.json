@@ -84,8 +84,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main( )\n{\n  float arr[5] = {12.5, 10.0, 13.5, 90.5, 0.5};\n  float *ptr1 = &arr[0];\n  float *ptr2 = ptr1 + 3;\n  printf(\"%f\", *ptr2);\n  printf(\"%f\", *ptr2 - *ptr1);\n  return 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    float arr[5] = {12.5, 10.0, 13.5, 90.5, 0.5};\n    float *ptr1 = &arr[0];\n    float *ptr2 = ptr1 + 3;\n    printf(\"%f\", *ptr2);\n    printf(\"%f\", *ptr2 - *ptr1);\n    return 0;\n}"
       }
      ],
      "marks": 10
@@ -105,8 +105,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "Void fun(int n)\n{\n    if (n < 5)\n        printf(\"Hello world\");\n    else {\n        for (int i = 0; i < n; i++) {\n            printf(\"%d\", i);\n        }\n    }\n}"
+       "lang": "c",
+       "text": "Void fun(int n) {\n    if (n < 5)\n        printf(\"Hello world\");\n    else {\n        for (int i = 0; i < n; i++) {\n            printf(\"%d\", i);\n        }\n    }\n}"
       }
      ],
      "marks": 10
@@ -153,16 +153,18 @@
        "md": "Consider the following sequence of operations on an empty stack."
       },
       {
-       "type": "text",
-       "md": "push(54); push(52); pop(); push(55); push(62); s = pop();"
+       "type": "code",
+       "lang": null,
+       "text": "push(54); push(52); pop(); push(55);\npush(62); s = pop();"
       },
       {
        "type": "text",
        "md": "Consider the following sequence of operations on an empty queue."
       },
       {
-       "type": "text",
-       "md": "enqueue(21); enqueue(24); dequeue(); enqueue(28); enqueue(32); q = dequeue();"
+       "type": "code",
+       "lang": null,
+       "text": "enqueue(21); enqueue(24); dequeue();\nenqueue(28); enqueue(32); q = dequeue();"
       },
       {
        "type": "text",

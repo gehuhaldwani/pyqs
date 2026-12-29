@@ -74,7 +74,7 @@
        "items": [
         {
          "label": "(i)",
-         "md": "atmost three flags can be used for a signal."
+         "md": "at most three flags can be used for a signal."
         },
         {
          "label": "(ii)",
@@ -171,7 +171,20 @@
      "body": [
       {
        "type": "text",
-       "md": "There are ten points in a plane, no three of which are in the same straight line, excepting 4 points, which are collinear. Find the (i) number of straight lines obtained from the pairs of these points; (ii) number of triangles that can be formed with the vertices as these points."
+       "md": "There are ten points in a plane, no three of which are in the same straight line, excepting 4 points, which are collinear. Find the"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "number of straight lines obtained from the pairs of these points;"
+        },
+        {
+         "label": "(ii)",
+         "md": "number of triangles that can be formed with the vertices as these points."
+        }
+       ]
       }
      ],
      "marks": 10

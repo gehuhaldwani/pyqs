@@ -207,7 +207,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "def find_sum(x, y=2):\n    return x+y\nprint( find_sum (3))\nprint( find_sum (4, 3))"
       },
       {
@@ -216,7 +216,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "s = “I like Python”\nv = “aeiou”\nfor x in s:\n    if x not in v:\n        print(x)"
       },
       {
@@ -225,7 +225,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "for i in range(11):\n    if i%2==0:\n        print(2**i)"
       },
       {
@@ -234,7 +234,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "myfunc= lambda a,b: 2*(a+b)\nprint(myfunc(3,2))"
       },
       {
@@ -243,7 +243,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "def func(n):\n    if n==0:\n        return 0\n    return n+func(n-2)\nprint(func(5))"
       }
      ],

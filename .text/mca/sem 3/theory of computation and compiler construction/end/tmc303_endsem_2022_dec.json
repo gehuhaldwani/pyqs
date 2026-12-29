@@ -367,8 +367,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "for (i = 1; i <= 10; i ++)\n{\na [i] = x*5;"
+       "lang": "c",
+       "text": "for(i = 1; i <= 10; i ++) {\n    a[i] = x*5;"
       },
       {
        "type": "text",
@@ -376,8 +376,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "while (i < 10)\n{\nx = 0;\ni = i + 1;\n}"
+       "lang": "c",
+       "text": "while(i < 10) {\n    x = 0;\n    i = i + 1;\n}"
       }
      ],
      "marks": 10

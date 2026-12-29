@@ -61,8 +61,8 @@
      "body": [
       {
        "type": "code",
-       "lang": null,
-       "text": "# include <studio.h>\n# include <stdbool.h>\nint main ( )\n{\n    int a = 10, b = 4;\n    bool res = ((a = = b))&& cout\n                            <<\"Hello\");\n    cout <<res;\n    return 0;\n}"
+       "lang": "cpp",
+       "text": "#include <studio.h>\n#include <stdbool.h>\nint main()\n{\n    int a = 10, b = 4;\n    bool res = ((a = = b))&& cout\n                            <<\"Hello\");\n    cout <<res;\n    return 0;\n}"
       }
      ],
      "marks": 1
@@ -73,8 +73,8 @@
      "body": [
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<isotream>\nusing namespace std;\nint main ( ) // Hint : int is taking 4 byte\n{\n    int a[]= \\ {10, 15, 20, 25, 30};\n    int *p1, *p2;\n    p1 = a;\n    p2 = &a[3];\n    cout <<p2-p1;\n    return 0;\n}"
+       "lang": "cpp",
+       "text": "#include<isotream>\nusing namespace std;\nint main() // Hint : int is taking 4 byte\n{\n    int a[]= \\ {10, 15, 20, 25, 30};\n    int *p1, *p2;\n    p1 = a;\n    p2 = &a[3];\n    cout <<p2-p1;\n    return 0;\n}"
       }
      ],
      "marks": 1
@@ -85,8 +85,8 @@
      "body": [
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<iostream>\nusing namespace std;\nvoid show(int a, int b = 10)\n{\n    cout <<a + b;\n}\nint main ( )\n{\n    show (20, 30);\n    return 0;\n}"
+       "lang": "cpp",
+       "text": "#include<iostream>\nusing namespace std;\nvoid show(int a, int b = 10) {\n    cout <<a + b;\n}\nint main() {\n    show(20, 30);\n    return 0;\n}"
       }
      ],
      "marks": 1
@@ -97,8 +97,8 @@
      "body": [
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<iostream>\nusing namespace std;\nint n = 20;\nint main ( )\n{\n    int n = 40;\n    cout <<n;\n    cout<< \"\\n\"<<::n;\n    {\n        int n = 60;\n        cout<<n;\n        cout <<::n;\n    }\n    return 0;\n}"
+       "lang": "cpp",
+       "text": "#include<iostream>\nusing namespace std;\nint n = 20;\nint main() {\n    int n = 40;\n    cout <<n;\n    cout<< \"\\n\"<<::n; {\n        int n = 60;\n        cout<<n;\n        cout <<::n;\n    }\n    return 0;\n}"
       }
      ],
      "marks": 1
@@ -325,7 +325,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Define a class Time that has three integer data members for hours, minutes and seconds, define a number function to read the values, member function to add two time objects, member function to display time in HH : MM : SS format. Write a main function to create two time objects, add them and display the results in HH : MM : SS format."
+       "md": "Define a class Time that has three integer data members for hours, minutes and seconds, define a member function to read the values, member function to add two time objects, member function to display time in HH : MM : SS format. Write a main function to create two time objects, add them and display the results in HH : MM : SS format."
       }
      ],
      "marks": 5

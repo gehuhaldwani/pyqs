@@ -25,7 +25,7 @@
   "All questions are compulsory.",
   "Answer any two sub questions among a, b & c in each main question",
   "Total marks in each main question is twenty.",
-  "Each subquestion question carries 10 marks"
+  "Each subquestion carries 10 marks"
  ],
  "questions": [
   {
@@ -262,7 +262,7 @@
       },
       {
        "type": "text",
-       "md": "private int num1,num2`"
+       "md": "private int num1,num2"
       },
       {
        "type": "text",
@@ -299,8 +299,9 @@
        "md": "Create an abstract class ValidateData with following pure virtual function:"
       },
       {
-       "type": "text",
-       "md": "virtual void checkdata(string)=0;"
+       "type": "code",
+       "lang": "cpp",
+       "text": "virtual void checkdata(string)=0;"
       },
       {
        "type": "text",

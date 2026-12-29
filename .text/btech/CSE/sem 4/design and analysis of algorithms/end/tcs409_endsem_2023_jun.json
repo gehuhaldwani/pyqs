@@ -93,32 +93,37 @@
        "md": "You need not justify your answers. Some running times may be used multiple times or not at all."
       },
       {
-       "type": "text",
-       "md": "[ ] Bubble sort          A : $O(\\lg n)$"
-      },
-      {
-       "type": "text",
-       "md": "[ ] Heap sort            B : $O(n^2)$"
-      },
-      {
-       "type": "text",
-       "md": "[ ] BUILD-HEAP           C : $O(n \\lg n)$"
-      },
-      {
-       "type": "text",
-       "md": "[ ] Bellman-Ford         D : $O(n)$"
-      },
-      {
-       "type": "text",
-       "md": "[ ] Prim's               E : $O(E + V)$"
-      },
-      {
-       "type": "text",
-       "md": "[ ] Depth-first search   F : $O(n^{2.5})$"
-      },
-      {
-       "type": "text",
-       "md": "[ ] Floyd-Warshall       G : $O(n^3)$"
+       "type": "columns",
+       "rows": [
+        [
+         "[ ] Bubble sort",
+         "A : $O(\\lg n)$"
+        ],
+        [
+         "[ ] Heap sort",
+         "B : $O(n^2)$"
+        ],
+        [
+         "[ ] BUILD-HEAP",
+         "C : $O(n \\lg n)$"
+        ],
+        [
+         "[ ] Bellman-Ford",
+         "D : $O(n)$"
+        ],
+        [
+         "[ ] Prim's",
+         "E : $O(E + V)$"
+        ],
+        [
+         "[ ] Depth-first search",
+         "F : $O(n^{2.5})$"
+        ],
+        [
+         "[ ] Floyd-Warshall",
+         "G : $O(n^3)$"
+        ]
+       ]
       }
      ],
      "marks": 10
@@ -159,7 +164,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "cpp",
        "text": "int LCS(string s1, string s2, int m, int n);"
       },
       {
@@ -194,8 +199,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int matrixChainMultiplication (int *p, int i, j);"
+       "lang": "cpp",
+       "text": "int matrixChainMultiplication(int *p, int i, j);"
       },
       {
        "type": "text",
@@ -244,11 +249,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Solve each of the following recurrences for tight asymptotic upper bound"
-      },
-      {
-       "type": "text",
-       "md": "(O notation). Take base case as $T(1) = 1$, until specified otherwise."
+       "md": "Solve each of the following recurrences for tight asymptotic upper bound (O notation). Take base case as $T(1) = 1$, until specified otherwise."
       },
       {
        "type": "list",

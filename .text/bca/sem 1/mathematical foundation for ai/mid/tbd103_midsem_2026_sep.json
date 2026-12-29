@@ -361,7 +361,24 @@
      "body": [
       {
        "type": "text",
-       "md": "If $U = \\{x : x < 12, x \\in N\\}$, $A = \\{x : x = 1, 2, 3, 4\\}$, $B = \\{x : x < 11 \\text{ and } x \\text{ is even Natural Number}\\}$; and $C = \\{x : x \\in N, 2 < x < 7\\}$. Find (i). $A^C$, (ii). $B^C$, (iii). $(B - C)^C$."
+       "md": "If $U = \\{x : x < 12, x \\in N\\}$, $A = \\{x : x = 1, 2, 3, 4\\}$, $B = \\{x : x < 11 \\text{ and } x \\text{ is even Natural Number}\\}$; and $C = \\{x : x \\in N, 2 < x < 7\\}$. Find"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i).",
+         "md": "$A^C$,"
+        },
+        {
+         "label": "(ii).",
+         "md": "$B^C$,"
+        },
+        {
+         "label": "(iii).",
+         "md": "$(B - C)^C$."
+        }
+       ]
       }
      ],
      "marks": 5

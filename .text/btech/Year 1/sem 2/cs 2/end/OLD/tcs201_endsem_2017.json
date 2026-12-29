@@ -343,7 +343,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "void main( )\n{\nint x = 40;\n{\nint x = 20;\nprintf (\"%d\", x);\n}\n}"
+       "text": "void main() {\n    int x = 40; {\n        int x = 20;\n        printf(\"%d\", x);\n    }\n}"
       },
       {
        "type": "list",
@@ -357,7 +357,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "void main( )\n{\nint fun (int);\nint i = fun (10);\nprintf (\"% d\",--1);\n}\nint fun (int i)\n{\nreturn (i ++);\n}"
+       "text": "void main() {\n    int fun(int);\n    int i = fun(10);\n    printf(\"% d\",--1);\n}\n\nint fun(int i) {\n    return(i ++);\n}"
       },
       {
        "type": "list",
@@ -371,7 +371,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "void main( )\n{\nint a [3] [4] = {1, 12, 3, 4, 4, 13, 2, 1, 0, 18, 9, 0}\nprintf (\"%u%u\", a + 1, * (a + 2) + 3);\n}\n{assume that array begins at 35682}"
+       "text": "void main() {\n    int a[3][4] = {1, 12, 3, 4, 4, 13, 2, 1, 0, 18, 9, 0}\n    printf(\"%u%u\", a + 1, * (a + 2) + 3);\n} {assume that array begins at 35682}"
       },
       {
        "type": "list",
@@ -385,7 +385,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "void main( )\n{\nint x, a = 3e 1, b = 2e 2;\nx = a + b;\nprintf (\"% d\", x);\n}"
+       "text": "void main() {\n    int x, a = 3e 1, b = 2e 2;\n    x = a + b;\n    printf(\"% d\", x);\n}"
       }
      ],
      "marks": 10
@@ -451,7 +451,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "int main( )\n{\nchar str[ ] =\n{'H','E','L','P','\\0','\\n','M','E','\\0','\\0'};\nprintf (\"%s\\n\", str);\nprintf (\"% d % d/n\", str);\nprintf (\"% d % d\\ n\", strlen (str), sizeof (str));\nreturn 0;\n}"
+       "text": "int main() {\n    char str[] = {'H','E','L','P','\\0','\\n','M','E','\\0','\\0'};\n    printf(\"%s\\n\", str);\n    printf(\"% d % d/n\", str);\n    printf(\"% d % d\\ n\", strlen(str), sizeof(str));\n    return 0;\n}"
       },
       {
        "type": "list",
@@ -465,7 +465,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "int sum (int);\nint main( )\n{\nprintf (\"% d\", sum (146));\nprintf (\"% d\", sum (681));\n}\nint sum (int n)\n{\n    static int s;\n    while (r ! = 0)\n{\n    s = s + n %10;\n    n = n/10;\n}\n    return sum;\n}"
+       "text": "int sum(int);\nint main() {\n    printf(\"% d\", sum(146));\n    printf(\"% d\", sum(681));\n}\n\nint sum(int n) {\n    static int s;\n    while(r ! = 0) {\n        s = s + n %10;\n        n = n/10;\n    }\n    return sum;\n}"
       },
       {
        "type": "list",
@@ -479,7 +479,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "in main( )\n{\nenum value = {val 1 = 0, val 2, val 3, val 4, val 5} var;\nprintf (\"% d\", sizeof (var));\nreturn 0;\n}"
+       "text": "in main() {\n    enum value = {val 1 = 0, val 2, val 3, val 4, val 5} var;\n    printf(\"% d\", sizeof(var));\n    return 0;\n}"
       },
       {
        "type": "list",
@@ -493,7 +493,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "int main( )\n{\nstruct emp\n{\nchar n [20];\nint age\n};\nstruct emp e1 = {\"Dravid\", 23};\nstruct map e 2 = e 1;\nif (e 1 == e2)\nprintf(\"The structure variable are equal\");\n}"
+       "text": "int main() {\n    struct emp {\n        char n[20];\n        int age\n    };\n    struct emp e1 = {\"Dravid\", 23};\n    struct map e 2 = e 1;\n    if(e 1 == e2)\n        printf(\"The structure variable are equal\");\n}"
       }
      ],
      "marks": 10

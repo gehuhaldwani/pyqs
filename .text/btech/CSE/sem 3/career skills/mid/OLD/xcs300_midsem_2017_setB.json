@@ -22,9 +22,7 @@
   "marks": 50
  },
  "instructions": [
-  "Attempt all the fifty questions. Each question carries 1 mark. Calculator is not allowed.",
-  "**Direction** : In the following passage there are blanks, each of which has been numbered. These numbers are again printed below the passage and against each, four words are suggested, one of which fits the blank appropriately. Find out the appropriate word in each case.",
-  "After months of colder weather, the days get longer, the buds (1)...... in the trees, birds sing, and the world (2)...... a green dress. Spring passes (3)...... summer. Everyone knows that summer will not (4)...... . The power of all the wisest men and women in the world cannot keep it for us. The corn becomes ripe, the leaves turn brown and then drop to the ground. (5)........ the world changes its green dress for a dress of autumn colors."
+  "Attempt all the fifty questions. Each question carries 1 mark. Calculator is not allowed."
  ],
  "questions": [
   {
@@ -54,7 +52,17 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "**Direction** : In the following passage there are blanks, each of which has been numbered. These numbers are again printed below the passage and against each, four words are suggested, one of which fits the blank appropriately. Find out the appropriate word in each case."
+    },
+    {
+     "type": "text",
+     "md": "After months of colder weather, the days get longer, the buds (1)...... in the trees, birds sing, and the world (2)...... a green dress. Spring passes (3)...... summer. Everyone knows that summer will not (4)...... . The power of all the wisest men and women in the world cannot keep it for us. The corn becomes ripe, the leaves turn brown and then drop to the ground. (5)........ the world changes its green dress for a dress of autumn colors."
+    }
+   ]
   },
   {
    "no": "2",
@@ -168,10 +176,6 @@
        "md": "and"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "**Direction** : Choose the equivalent homophone of the given words."
     }
    ],
    "marks": 1
@@ -207,7 +211,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "**Direction** : Choose the equivalent homophone of the given words."
+    }
+   ]
   },
   {
    "no": "7",
@@ -337,10 +347,6 @@
        "md": "tame"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "**Direction** : Each sentence given below contains an idiom/phrase. From the given alternatives, choose the one that best expresses the meaning of this idiom/phrase."
     }
    ],
    "marks": 1
@@ -376,7 +382,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "**Direction** : Each sentence given below contains an idiom/phrase. From the given alternatives, choose the one that best expresses the meaning of this idiom/phrase."
+    }
+   ]
   },
   {
    "no": "12",
@@ -506,10 +518,6 @@
        "md": "None of the above."
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "**Direction** : Select the pair which has the same relationship as the first one."
     }
    ],
    "marks": 1
@@ -545,7 +553,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "**Direction** : Select the pair which has the same relationship as the first one."
+    }
+   ]
   },
   {
    "no": "17",
@@ -675,10 +689,6 @@
        "md": "voice : vibration"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Give the synonyms of the following words."
     }
    ],
    "marks": 1
@@ -714,7 +724,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Give the synonyms of the following words."
+    }
+   ]
   },
   {
    "no": "22",
@@ -745,10 +761,6 @@
        "md": "lethargic"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Give the antonyms of the following words."
     }
    ],
    "marks": 1
@@ -784,7 +796,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Give the antonyms of the following words."
+    }
+   ]
   },
   {
    "no": "24",
@@ -848,7 +866,43 @@
        "md": "spiritual"
       }
      ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "26",
+   "page": 7,
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Hema's husband is :"
     },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Abhishek"
+      },
+      {
+       "label": "(b)",
+       "md": "Deepak"
+      },
+      {
+       "label": "(c)",
+       "md": "Ranjan"
+      },
+      {
+       "label": "(d)",
+       "md": "Pritam"
+      }
+     ]
+    }
+   ],
+   "marks": 1,
+   "lead": [
     {
      "type": "text",
      "md": "**Directions (26-30)** :"
@@ -894,41 +948,7 @@
       }
      ]
     }
-   ],
-   "marks": 1
-  },
-  {
-   "no": "26",
-   "page": 7,
-   "parts": [],
-   "body": [
-    {
-     "type": "text",
-     "md": "Hema's husband is :"
-    },
-    {
-     "type": "list",
-     "items": [
-      {
-       "label": "(a)",
-       "md": "Abhishek"
-      },
-      {
-       "label": "(b)",
-       "md": "Deepak"
-      },
-      {
-       "label": "(c)",
-       "md": "Ranjan"
-      },
-      {
-       "label": "(d)",
-       "md": "Pritam"
-      }
-     ]
-    }
-   ],
-   "marks": 1
+   ]
   },
   {
    "no": "27",
@@ -1058,18 +1078,6 @@
        "md": "Geetika"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "**Directions (31-33)** :"
-    },
-    {
-     "type": "text",
-     "md": "Seven persons P, O, R, S, T, U and V are sitting around a circular table facing the centre, but not necessarily in the same order. The following information is given :"
-    },
-    {
-     "type": "text",
-     "md": "Q is sitting to the immediate left of V. S is sitting second to the right of T, who is not an immediate neighbour of V. Only two persons are sitting between R and P. Neither U nor P is an immediate neighbour of S."
     }
    ],
    "marks": 1
@@ -1105,7 +1113,21 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "**Directions (31-33)** :"
+    },
+    {
+     "type": "text",
+     "md": "Seven persons P, O, R, S, T, U and V are sitting around a circular table facing the centre, but not necessarily in the same order. The following information is given :"
+    },
+    {
+     "type": "text",
+     "md": "Q is sitting to the immediate left of V. S is sitting second to the right of T, who is not an immediate neighbour of V. Only two persons are sitting between R and P. Neither U nor P is an immediate neighbour of S."
+    }
+   ]
   },
   {
    "no": "32",
@@ -1169,31 +1191,6 @@
        "md": "SV"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "**Directions for questions 34-36** :"
-    },
-    {
-     "type": "text",
-     "md": "3 friends Aman, Bala and Chander go out for having food. Each friend will order exactly one of the following items from Pizza, Burger and Sandwich subject to the following conditions :"
-    },
-    {
-     "type": "list",
-     "items": [
-      {
-       "label": "(i)",
-       "md": "If Aman orders Burger, Bala will order the same item as ordered by Chander."
-      },
-      {
-       "label": "(ii)",
-       "md": "If Bala does not orders Pizza, Chander will order the same item as ordered by Aman."
-      },
-      {
-       "label": "(iii)",
-       "md": "If Chander orders Sandwich, all three of them will order different items."
-      }
-     ]
     }
    ],
    "marks": 1
@@ -1229,7 +1226,34 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "**Directions for questions 34-36** :"
+    },
+    {
+     "type": "text",
+     "md": "3 friends Aman, Bala and Chander go out for having food. Each friend will order exactly one of the following items from Pizza, Burger and Sandwich subject to the following conditions :"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(i)",
+       "md": "If Aman orders Burger, Bala will order the same item as ordered by Chander."
+      },
+      {
+       "label": "(ii)",
+       "md": "If Bala does not orders Pizza, Chander will order the same item as ordered by Aman."
+      },
+      {
+       "label": "(iii)",
+       "md": "If Chander orders Sandwich, all three of them will order different items."
+      }
+     ]
+    }
+   ]
   },
   {
    "no": "35",
@@ -1293,22 +1317,6 @@
        "md": "Any one of the three items"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "**Directions (Q. 37-39)** : Study the following information carefully and answer the given questions."
-    },
-    {
-     "type": "text",
-     "md": "A, B, C, D, E, F, G and H are sitting around a square table in such a way that four of them sit at four comers of the square while four sit in the middle of each of the four sides. The ones who sit at the four corners face the centre of the table while those who sit in the middle of the sides face outside. Each of them likes a different subject, viz. Mathematics, Hindi, English, Biology, Chemistry, Physics, History and Geography. (None of the information given is necessarily in the same order.) C sits third to the left of the one who likes Geography."
-    },
-    {
-     "type": "text",
-     "md": "The one who likes Geography faces outside. Only two persons sit between C and H. The one who likes Mathematics sits on the immediate right of H. The one who likes Chemistry sits second to the right of G. G is neither an immediate neighbour of H nor of C. G does not like Geography. Only one person sits between A and the one who likes Chemistry. D sits on the immediate left of the one who likes Physics. G does not like Physics. E likes History. E is not an immediate neighbour of A. The one who likes Hindi is an immediate neighbour of E."
-    },
-    {
-     "type": "text",
-     "md": "The one who likes Biology is an immediate neighbour of F."
     }
    ],
    "marks": 1
@@ -1344,7 +1352,25 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "**Directions (Q. 37-39)** : Study the following information carefully and answer the given questions."
+    },
+    {
+     "type": "text",
+     "md": "A, B, C, D, E, F, G and H are sitting around a square table in such a way that four of them sit at four corners of the square while four sit in the middle of each of the four sides. The ones who sit at the four corners face the centre of the table while those who sit in the middle of the sides face outside. Each of them likes a different subject, viz. Mathematics, Hindi, English, Biology, Chemistry, Physics, History and Geography. (None of the information given is necessarily in the same order.) C sits third to the left of the one who likes Geography."
+    },
+    {
+     "type": "text",
+     "md": "The one who likes Geography faces outside. Only two persons sit between C and H. The one who likes Mathematics sits on the immediate right of H. The one who likes Chemistry sits second to the right of G. G is neither an immediate neighbour of H nor of C. G does not like Geography. Only one person sits between A and the one who likes Chemistry. D sits on the immediate left of the one who likes Physics. G does not like Physics. E likes History. E is not an immediate neighbour of A. The one who likes Hindi is an immediate neighbour of E."
+    },
+    {
+     "type": "text",
+     "md": "The one who likes Biology is an immediate neighbour of F."
+    }
+   ]
   },
   {
    "no": "38",
@@ -1408,14 +1434,6 @@
        "md": "None of these"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "**Directions (40-42)** : Study the following information to answer the given questions."
-    },
-    {
-     "type": "text",
-     "md": "Eight friends E, F, G, H, L, M, N and O are seated in a straight line, facing North, but not necessarily in the same order. O sits at the extreme tight end of the line. Only four people sit between O and G. Both F and M are immediate neighbours of G. Only two people sit between M and L. L is not an immediate neighbour of O. N sits second to left of E."
     }
    ],
    "marks": 1
@@ -1451,7 +1469,17 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "**Directions (40-42)** : Study the following information to answer the given questions."
+    },
+    {
+     "type": "text",
+     "md": "Eight friends E, F, G, H, L, M, N and O are seated in a straight line, facing North, but not necessarily in the same order. O sits at the extreme right end of the line. Only four people sit between O and G. Both F and M are immediate neighbours of G. Only two people sit between M and L. L is not an immediate neighbour of O. N sits second to left of E."
+    }
+   ]
   },
   {
    "no": "41",
@@ -1515,30 +1543,6 @@
        "md": "None of these"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "**Directions (43-45)**"
-    },
-    {
-     "type": "text",
-     "md": "5 events were planned as a celebration of the F1 grand prix being conducted in India. The 5 events were Metallica Concert, Lakme Fashion Show, Laughter Mania, Quiz show and Dance night not in any order. The events were to be scheduled one on each day from Monday to Friday of the week subject to the following conditions :"
-    },
-    {
-     "type": "text",
-     "md": "The Metallica Concert should not be the last event scheduled."
-    },
-    {
-     "type": "text",
-     "md": "Dance night and Quiz show should not be on consecutive days."
-    },
-    {
-     "type": "text",
-     "md": "Lakme Fashion show was scheduled on Thursday."
-    },
-    {
-     "type": "text",
-     "md": "The number of events that followed Laughter Mania was more than the number of events that preceded it."
     }
    ],
    "marks": 1
@@ -1574,7 +1578,33 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "**Directions (43-45)**"
+    },
+    {
+     "type": "text",
+     "md": "5 events were planned as a celebration of the F1 grand prix being conducted in India. The 5 events were Metallica Concert, Lakme Fashion Show, Laughter Mania, Quiz show and Dance night not in any order. The events were to be scheduled one on each day from Monday to Friday of the week subject to the following conditions :"
+    },
+    {
+     "type": "text",
+     "md": "The Metallica Concert should not be the last event scheduled."
+    },
+    {
+     "type": "text",
+     "md": "Dance night and Quiz show should not be on consecutive days."
+    },
+    {
+     "type": "text",
+     "md": "Lakme Fashion show was scheduled on Thursday."
+    },
+    {
+     "type": "text",
+     "md": "The number of events that followed Laughter Mania was more than the number of events that preceded it."
+    }
+   ]
   },
   {
    "no": "44",
@@ -1638,7 +1668,43 @@
        "md": "5"
       }
      ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "46",
+   "page": 15,
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "The contestant from which school came 3rd in the contest ?"
     },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "Loyola"
+      },
+      {
+       "label": "(b)",
+       "md": "Little Flower"
+      },
+      {
+       "label": "(c)",
+       "md": "Convent"
+      },
+      {
+       "label": "(d)",
+       "md": "Cannot be determined"
+      }
+     ]
+    }
+   ],
+   "marks": 1,
+   "lead": [
     {
      "type": "text",
      "md": "**Directions for Qs. 46-47** : Three children won the prizes in the Bournvita Quiz contest. They are from the schools : Loyola, Convent and Little Flowers, which are located at different cities. Below are some of the facts about the schools, the children and the city they are from :"
@@ -1680,41 +1746,7 @@
       }
      ]
     }
-   ],
-   "marks": 1
-  },
-  {
-   "no": "46",
-   "page": 15,
-   "parts": [],
-   "body": [
-    {
-     "type": "text",
-     "md": "The contestant from which school came 3rd in the contest ?"
-    },
-    {
-     "type": "list",
-     "items": [
-      {
-       "label": "(a)",
-       "md": "Loyola"
-      },
-      {
-       "label": "(b)",
-       "md": "Little Flower"
-      },
-      {
-       "label": "(c)",
-       "md": "Convent"
-      },
-      {
-       "label": "(d)",
-       "md": "Cannot be determined"
-      }
-     ]
-    }
-   ],
-   "marks": 1
+   ]
   },
   {
    "no": "47",
@@ -1743,43 +1775,6 @@
       {
        "label": "(d)",
        "md": "Cannot be determined"
-      }
-     ]
-    },
-    {
-     "type": "text",
-     "md": "**Directions for Q. 48-50** : During the cultural week of an institute six competitions were conducted. The cultural week was inaugurated in the morning of 19th October, Wednesday and continued till 26th October. In the span of 8 days six competitions namely debate, folk dance, fash-p, street play, rock band and group song, were organized along with various other cultural programs. The information available from the institute is :"
-    },
-    {
-     "type": "list",
-     "items": [
-      {
-       "label": "(i)",
-       "md": "Only one competition was held in a day."
-      },
-      {
-       "label": "(ii)",
-       "md": "Rock band competition was not conducted on the closing day."
-      },
-      {
-       "label": "(iii)",
-       "md": "Fash-p was conducted on the day prior to debate competition."
-      },
-      {
-       "label": "(iv)",
-       "md": "Group song competition was conducted neither on Wednesday nor on Saturday."
-      },
-      {
-       "label": "(v)",
-       "md": "None of the competition was conducted on Thursday and Sunday."
-      },
-      {
-       "label": "(vi)",
-       "md": "Street play competition was held on Monday."
-      },
-      {
-       "label": "(vii)",
-       "md": "There was gap of two days between debate competition and group song competition."
       }
      ]
     }
@@ -1817,7 +1812,46 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "**Directions for Q. 48-50** : During the cultural week of an institute six competitions were conducted. The cultural week was inaugurated in the morning of 19th October, Wednesday and continued till 26th October. In the span of 8 days six competitions namely debate, folk dance, fash-p, street play, rock band and group song, were organized along with various other cultural programs. The information available from the institute is :"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(i)",
+       "md": "Only one competition was held in a day."
+      },
+      {
+       "label": "(ii)",
+       "md": "Rock band competition was not conducted on the closing day."
+      },
+      {
+       "label": "(iii)",
+       "md": "Fash-p was conducted on the day prior to debate competition."
+      },
+      {
+       "label": "(iv)",
+       "md": "Group song competition was conducted neither on Wednesday nor on Saturday."
+      },
+      {
+       "label": "(v)",
+       "md": "None of the competition was conducted on Thursday and Sunday."
+      },
+      {
+       "label": "(vi)",
+       "md": "Street play competition was held on Monday."
+      },
+      {
+       "label": "(vii)",
+       "md": "There was gap of two days between debate competition and group song competition."
+      }
+     ]
+    }
+   ]
   },
   {
    "no": "49",
@@ -1826,7 +1860,7 @@
    "body": [
     {
      "type": "text",
-     "md": "Row many days gap is there between rock band competition and group song competition ?"
+     "md": "How many days gap is there between rock band competition and group song competition ?"
     },
     {
      "type": "list",

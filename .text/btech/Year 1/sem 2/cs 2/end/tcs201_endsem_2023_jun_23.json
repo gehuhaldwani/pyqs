@@ -186,7 +186,7 @@
      "body": [
       {
        "type": "text",
-       "md": "How is structure different from union in C ? Illustrate with an example. Implement a C program to read the details of a device such as Device ID (assume it as an integer type), Device Name (assume character string of not more than 50 characters) and Device N umber (assume an integer type) as the union members. Display the amount of memory allocated in bytes by the union to the console. Justify your answer."
+       "md": "How is structure different from union in C ? Illustrate with an example. Implement a C program to read the details of a device such as Device ID (assume it as an integer type), Device Name (assume character string of not more than 50 characters) and Device Number (assume an integer type) as the union members. Display the amount of memory allocated in bytes by the union to the console. Justify your answer."
       }
      ],
      "marks": 10
@@ -275,8 +275,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nint main()\n{\n    char str[ ] = “Mindful”;\n    printf(”%c”, str[3] —3 );\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main() {\n    char str[] = “Mindful”;\n    printf(”%c”, str[3] —3 );\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -284,13 +284,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main()\n{\n    int x[ ]={10,15,20,25,30};\n    int i,*p=x;\n    for(i=0;i<4;i++) {"
-      },
-      {
-       "type": "code",
-       "lang": null,
-       "text": "        *p=*p+5\n        p=p+1;\n        p=20j\n        printf(”%d “,x[i];\n    }\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    int x[]={10,15,20,25,30};\n    int i,*p=x;\n    for(i=0;i<4;i++) {\n        *p=*p+5\n        p=p+1;\n        p=20j\n        printf(”%d “,x[i];\n    }\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -298,8 +293,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main()\n{\nchar str{50];\nFILE *fp=fopen(“para.txt”, “w+”);\nfprintf(fp,“Stitch in time saves nine”);\nfseek(fp, − 10L,2);\nfscanf(fp, “%5s”,str);\nprintf(“%s”,str);\nfclose(fp);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    char str{50];\n        FILE *fp=fopen(“para.txt”, “w+”);\n        fprintf(fp,“Stitch in time saves nine”);\n        fseek(fp, − 10L,2);\n        fscanf(fp, “%5s”,str);\n        printf(“%s”,str);\n        fclose(fp);\n        return 0;\n    }"
       },
       {
        "type": "list",
@@ -312,7 +307,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "words = “Tic Tac Toe”\nprint(words[ : : −1])\nprint(words[−3 :])"
       },
       {
@@ -321,7 +316,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "dt= { }\ncollection = [“A”, “BB”, “CCC”,\n              “DDDD”]\nfor w in collection[ : : − 1]:\nif w not in dt:\ndt [w] = len(w)*2\nprint(dt)"
       }
      ],

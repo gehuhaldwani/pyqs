@@ -18,7 +18,7 @@
   "month": "apr",
   "day": null,
   "set": null,
-  "time": "$1\\frac{1}{2}$ Hours",
+  "time": "1½ Hours",
   "marks": 50
  },
  "instructions": [
@@ -112,7 +112,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Demonstrate and briefly explain with a snippet of C code the use of library functions to find the length of a string, eopy a string to another string, and compare two strings."
+       "md": "Demonstrate and briefly explain with a snippet of C code the use of library functions to find the length of a string, copy a string to another string, and compare two strings."
       }
      ],
      "marks": 10
@@ -265,7 +265,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include<stdio.h>\nvoid main ()\n{\n    char str [] = \"peace\";\n    char *s = str;\n    printf (\"%s\\n\", ++s + 1);\n}"
+       "text": "#include<stdio.h>\nvoid main() {\n    char str[] = \"peace\";\n    char *s = str;\n    printf(\"%s\\n\", ++s + 1);\n}"
       },
       {
        "type": "text",
@@ -274,7 +274,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include<stdio.h>\nvoid main()\n{\n    char s[] = \"Program/0ming is fun\";\n    printf(\"\\n%s\", str + 3);\n}"
+       "text": "#include<stdio.h>\nvoid main() {\n    char s[] = \"Program/0ming is fun\";\n    printf(\"\\n%s\", str + 3);\n}"
       },
       {
        "type": "text",
@@ -283,12 +283,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include<stdio.h>"
-      },
-      {
-       "type": "code",
-       "lang": "c",
-       "text": "void main()\n{\n    int *ptr []= {11, 22, 33, 44};\n    int i = 1;\n    while (i < 4)\n    { printf(\"%d\\t\", * (ptr + (i -1)));\n      i++;\n    }\n}"
+       "text": "#include<stdio.h>\nvoid main() {\n    int *ptr[]= {11, 22, 33, 44};\n    int i = 1;\n    while(i < 4) {\n        printf(\"%d\\t\", * (ptr + (i -1)));\n        i++;\n    }\n}"
       },
       {
        "type": "text",
@@ -297,7 +292,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "char fun 1 (char s1 [])\n{\n    return (s1 [0]);\n}\nchar fun2 (char s2 [])\n{\n    return (s2 [4]);\n}\nvoid main()\n{\n    printf(\"%c%c\", ful 1 (\"Graphic\"),\n    fun 2 (\"Grafest\"));\n}"
+       "text": "char fun 1 (char s1[]) {\n    return(s1[0]);\n}\n\nchar fun2(char s2[]) {\n    return(s2[4]);\n}\n\nvoid main() {\n    printf(\"%c%c\", ful 1 (\"Graphic\"),\n    fun 2 (\"Grafest\"));\n}"
       },
       {
        "type": "text",
@@ -306,7 +301,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include<stdio.h>\ninclude<string.h>\nvoid main ()\n{\n    char *str={''Secretes are hidden like streasures\");\n    printf(\"%s+%d\",\n            str+12,strlen(str+12));\n}"
+       "text": "#include<stdio.h>\ninclude<string.h>\nvoid main() {\n    char *str={''Secretes are hidden like streasures\");\n    printf(\"%s+%d\",\n        str+12,strlen(str+12));\n    }"
       }
      ],
      "marks": 10

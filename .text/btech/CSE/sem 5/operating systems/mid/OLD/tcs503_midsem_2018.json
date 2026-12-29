@@ -204,7 +204,7 @@
      "body": [
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "fork();\nfork();\n(fork();"
       },
       {
@@ -251,8 +251,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "# include < stdio.h>\n# include < unistd.h>\nint main()\n{   fork();\n    fork() && fork() || fork();\n    fork();\n    printf (\"forked\\n\");\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\n#include <unistd.h>\nint main()\n{   fork();\n    fork() && fork() || fork();\n    fork();\n    printf(\"forked\\n\");\n    return 0;\n}"
       }
      ],
      "marks": 5

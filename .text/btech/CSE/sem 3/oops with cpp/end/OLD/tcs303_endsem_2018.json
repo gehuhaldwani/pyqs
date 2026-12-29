@@ -48,8 +48,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<iostream>\nusing namespace std;\n#define x 5+2 int main ()\n{\n    int i;\n    i = x*x*x;\n    cout <<i;\n    return 0;\n}"
+       "lang": "cpp",
+       "text": "#include<iostream>\nusing namespace std;\n#define x 5+2 int main()\n{\n    int i;\n    i = x*x*x;\n    cout <<i;\n    return 0;\n}"
       },
       {
        "type": "list",
@@ -62,8 +62,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main ()\n{\n    int a = 8;\n    cout <<(a>>3);\n    return 0;\n}"
+       "lang": "cpp",
+       "text": "int main() {\n    int a = 8;\n    cout <<(a>>3);\n    return 0;\n}"
       },
       {
        "type": "list",
@@ -76,8 +76,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main ()\n{\n    char * p;\n    cout << size of (*p);\n    cout <<size of (p);\n    return 0;\n}"
+       "lang": "cpp",
+       "text": "int main()\n{\n    char * p;\n    cout << size of(*p);\n    cout <<size of (p);\n    return 0;\n}"
       },
       {
        "type": "list",
@@ -90,8 +90,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "class Test\n{\n    static int a;\n};\nint main ()\n{\n    Test t1;\n    cout <<sizeof (t1);\n}"
+       "lang": "cpp",
+       "text": "class Test {\n    static int a;\n};\nint main() {\n    Test t1;\n    cout <<sizeof (t1);\n}"
       },
       {
        "type": "list",
@@ -104,8 +104,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main ()\n{\n    int a [5] = {10, 20, 30, 40, 50};\n    cout <<a [3];\n    cout <<3 [a];\n    return 0;\n}"
+       "lang": "cpp",
+       "text": "int main() {\n    int a[5] = {10, 20, 30, 40, 50};\n    cout <<a[3];\n    cout <<3[a];\n    return 0;\n}"
       }
      ],
      "marks": 10
@@ -185,8 +185,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "class date\n{\n};\nclass time\n{\n};\nclass train\n{\ndate ddate;\ntime dtime;\n};\nvoid main ()\n{\ndata d1;\ntime t1;\ntrain tr1;\n}"
+       "lang": "cpp",
+       "text": "class date {\n};\nclass time {\n};\nclass train {\n    date ddate;\n    time dtime;\n};\nvoid main() {\n    data d1;\n    time t1;\n    train tr1;\n}"
       },
       {
        "type": "list",
@@ -200,7 +200,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "cpp",
        "text": "Date D2 = D1;\nD2 = D1;"
       },
       {
@@ -208,7 +208,7 @@
        "items": [
         {
          "label": "(iii)",
-         "md": "Reusability of classess is one of the major properties of OOPs. How is it implemented in C++ ?",
+         "md": "Reusability of classes is one of the major properties of OOPs. How is it implemented in C++ ?",
          "marks": 2
         },
         {
@@ -546,7 +546,7 @@
       },
       {
        "type": "text",
-       "md": "umbreall and overcoat it."
+       "md": "umbrella and overcoat it."
       }
      ],
      "marks": 10

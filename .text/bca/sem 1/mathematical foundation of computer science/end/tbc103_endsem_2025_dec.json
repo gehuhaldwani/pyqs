@@ -421,7 +421,24 @@
       },
       {
        "type": "text",
-       "md": "Then find (i) $AB$ (ii) $BA$ (iii) $A+B$."
+       "md": "Then find"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$AB$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$BA$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$A+B$."
+        }
+       ]
       }
      ],
      "marks": 10

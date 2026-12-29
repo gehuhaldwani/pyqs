@@ -319,7 +319,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main()\n{\n    int n = 0;\n    if(n--)\n        printf(\"Inside if\");\n    else\n        printf(\"Inside else\");\n    return 0;\n}"
+       "text": "#include <stdio.h>\nint main() {\n    int n = 0;\n    if(n--)\n        printf(\"Inside if\");\n    else\n        printf(\"Inside else\");\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -328,7 +328,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include<stdio.h>\nint main()\n{\n    char ch = '7';\n    ch = ch - '0';\n    printf(\"%d\", ch );\n    return 0;\n}"
+       "text": "#include<stdio.h>\nint main() {\n    char ch = '7';\n    ch = ch - '0';\n    printf(\"%d\", ch );\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -365,7 +365,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main()\n{\n    int i;\n    for(i = 1; i <= 10; i++) {\n        if(i % 3 == 0)\n            continue;\n        if(i > 7)\n            break;\n        printf(\"%d \", i);\n    }\n    return 0;\n}"
+       "text": "#include <stdio.h>\nint main() {\n    int i;\n    for(i = 1; i <= 10; i++) {\n        if(i % 3 == 0)\n            continue;\n        if(i > 7)\n            break;\n        printf(\"%d \", i);\n    }\n    return 0;\n}"
       }
      ],
      "marks": 10

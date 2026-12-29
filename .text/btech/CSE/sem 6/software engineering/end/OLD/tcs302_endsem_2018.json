@@ -122,7 +122,7 @@
      "body": [
       {
        "type": "text",
-       "md": "What is the difference between Level-0 and Level-1DFD ? Draw a DFD for result preparation automation system of B. Tech. courses of your university. Clearly also mention all assumptions made by you."
+       "md": "What is the difference between Level-0 and Level-1 DFD ? Draw a DFD for result preparation automation system of B. Tech. courses of your university. Clearly also mention all assumptions made by you."
       }
      ],
      "marks": 10
@@ -256,8 +256,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "Void sort (int a[ ], int n)\n{\n  int i, j;\n  for (i = 0; i < n – 1; i++)\n    for(j j+ 1; j <n; j ++)\n    if(a[i]>a[j])\n    {\n      temp = a[i];\n      a[i] =a [j];\n      a[j]= temp;\n    }\n}"
+       "lang": "c",
+       "text": "Void sort(int a[], int n)\n{\n  int i, j;\n  for (i = 0; i < n – 1; i++)\n    for(j j+ 1; j <n; j ++)\n    if(a[i]>a[j])\n    {\n      temp = a[i];\n      a[i] =a[j];\n      a[j]= temp;\n    }\n}"
       },
       {
        "type": "list",

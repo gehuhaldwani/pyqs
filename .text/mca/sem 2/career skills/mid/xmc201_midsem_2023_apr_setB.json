@@ -27,12 +27,7 @@
   "Use of calculator is not allowed.",
   "There is no negative marking for incorrect responses.",
   "Each question carries equal marks.",
-  "It is compulsory to write the SET on the OMR.",
-  "Replace the underlined phrase with the right word choosing from the given options :",
-  "Choose the right answer using parallelism :",
-  "Replace the underlined phrase with the best option out of given choices :",
-  "Choose the best option to replace the given sentence :",
-  "Choose the best possible option/s to replace the given sentence :"
+  "It is compulsory to write the SET on the OMR."
  ],
  "questions": [
   {
@@ -383,6 +378,10 @@
     {
      "type": "text",
      "md": "Directions (Q. Nos. 10-14) : Each of the questions given below has an error of Parallel Construction Attempt these questions on the basis of given instructions."
+    },
+    {
+     "type": "text",
+     "md": "Replace the underlined phrase with the right word choosing from the given options :"
     }
    ],
    "parts": [],
@@ -446,7 +445,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Choose the right answer using parallelism :"
+    }
+   ]
   },
   {
    "no": "12",
@@ -479,7 +484,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Replace the underlined phrase with the best option out of given choices :"
+    }
+   ]
   },
   {
    "no": "13",
@@ -512,7 +523,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Choose the best option to replace the given sentence :"
+    }
+   ]
   },
   {
    "no": "14",
@@ -545,7 +562,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Choose the best possible option/s to replace the given sentence :"
+    }
+   ]
   },
   {
    "no": "15",

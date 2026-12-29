@@ -107,7 +107,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "int main()\n{\nint x=5,y=6,z;\nz=x++;\nprintf(\"\\n%d - %d\", x , z);\nz=++x;\nprintf(\"\\n%d - %d\", x , z);\nz=y--;\nprintf(\"\\n%d - %d\", y , z);\nz=--y;\nprintf(\"\\n%d - %d\", y , z);\nz=(x++) + (y++);\nprintf(\"\\n%d - %d - %d\" , x , y , z);\nreturn 0;\n}"
+       "text": "int main() {\n    int x=5,y=6,z;\n    z=x++;\n    printf(\"\\n%d - %d\", x , z);\n    z=++x;\n    printf(\"\\n%d - %d\", x , z);\n    z=y--;\n    printf(\"\\n%d - %d\", y , z);\n    z=--y;\n    printf(\"\\n%d - %d\", y , z);\n    z=(x++) + (y++);\n    printf(\"\\n%d - %d - %d\" , x , y , z);\n    return 0;\n}"
       },
       {
        "type": "list",
@@ -121,7 +121,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "int main()\n{\n  int n;\n  for(n = 7; n!=0; n--)\n{\n        printf(\"n = %d\", n--);\n}\n  return 0;\n}"
+       "text": "int main() {\n    int n;\n    for(n = 7; n!=0; n--) {\n        printf(\"n = %d\", n--);\n    }\n    return 0;\n}"
       },
       {
        "type": "list",
@@ -135,7 +135,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "# include <stdio.h>\nint main()\n{\n  int i=0;\n  for(i=0; i<20; i++)\n  {\n   switch(i)\n   {\n    case 0:\n     i+=5;\n    case 1:\n     i+=2;\n    case 5:\n     i+=5;\n    default:\n     i+=4;\n     break;\n   }\n   printf(\"%d  \", i);\n  }\n  return 0;\n}"
+       "text": "#include <stdio.h>\nint main() {\n    int i=0;\n    for(i=0; i<20; i++) {\n        switch(i) {\n            case 0:\n            i+=5;\n            case 1:\n            i+=2;\n            case 5:\n            i+=5;\n            default:\n            i+=4;\n            break;\n        }\n        printf(\"%d  \", i);\n    }\n    return 0;\n}"
       }
      ],
      "marks": 10
@@ -216,7 +216,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\n  void main()\n  {\n    int i = 0, j = 0;\n    for (i = 0;i < 2; i++)\n    {\n      for (j = 0;j < 2; j++)\n      {\n        if (i > 1)\n          break;\n\n        printf(\"Hello \\n\");\n      }\n      printf(\"Hi \\n\");\n    }\n  }"
+       "text": "#include <stdio.h>\nvoid main() {\n    int i = 0, j = 0;\n    for(i = 0;i < 2; i++) {\n        for(j = 0;j < 2; j++) {\n            if(i > 1)\n                break;\n            printf(\"Hello \\n\");\n        }\n        printf(\"Hi \\n\");\n    }\n}"
       },
       {
        "type": "list",
@@ -230,7 +230,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main()\n{int x=1;\nif(5 || ++x) {\n printf(\"%d\\n\",x);\n}\n  return 0;\n}"
+       "text": "#include <stdio.h>\nint main() {\n    int x=1;\n    if(5 || ++x) {\n        printf(\"%d\\n\",x);\n    }\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -239,7 +239,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "int main()\n{\nint i,j,sum=0;\nfor(i = 1;i<=5;i++)\nfor(j=1;j<=i;j++)\n{\n    sum=sum+j;\n    j++;\n}\n  printf(\"%d\",sum);\nreturn 0;\n}"
+       "text": "int main() {\n    int i,j,sum=0;\n    for(i = 1;i<=5;i++)\n        for(j=1;j<=i;j++) {\n        sum=sum+j;\n        j++;\n    }\n    printf(\"%d\",sum);\n    return 0;\n}"
       }
      ],
      "marks": 10

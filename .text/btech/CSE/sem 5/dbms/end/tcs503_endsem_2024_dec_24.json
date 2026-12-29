@@ -153,21 +153,30 @@
         },
         {
          "label": "-",
-         "md": "For each match we need to keep track of the following:\no The date on which the game is played"
+         "md": "For each match we need to keep track of the following:"
         }
        ]
       },
       {
-       "type": "text",
-       "md": "o The final result of the match"
-      },
-      {
-       "type": "text",
-       "md": "o The players participated in the match. For each player, how many goals he scored, whether or not he took yellow card, and whether or not he took red card."
-      },
-      {
-       "type": "text",
-       "md": "o During the match, one player may substitute another player. We want to capture this substitution and the time at which it took place."
+       "type": "list",
+       "items": [
+        {
+         "label": "o",
+         "md": "The date on which the game is played"
+        },
+        {
+         "label": "o",
+         "md": "The final result of the match"
+        },
+        {
+         "label": "o",
+         "md": "The players participated in the match. For each player, how many goals he scored, whether or not he took yellow card, and whether or not he took red card."
+        },
+        {
+         "label": "o",
+         "md": "During the match, one player may substitute another player. We want to capture this substitution and the time at which it took place."
+        }
+       ]
       },
       {
        "type": "list",
@@ -511,40 +520,33 @@
        "md": "A relation R (A , C , D , E , H) is having two functional dependencies sets F and G as shown-"
       },
       {
-       "type": "text",
-       "md": "Set F-"
+       "type": "columns",
+       "rows": [
+        [
+         "Set F-",
+         "Set G-"
+        ],
+        [
+         "$A \\to C$",
+         "$A \\to CD$"
+        ],
+        [
+         "$AC \\to D$",
+         "$E \\to AH$"
+        ],
+        [
+         "$E \\to AD$",
+         ""
+        ],
+        [
+         "$E \\to H$",
+         ""
+        ]
+       ]
       },
       {
        "type": "text",
-       "md": "$A \\to C$"
-      },
-      {
-       "type": "text",
-       "md": "$AC \\to D$"
-      },
-      {
-       "type": "text",
-       "md": "$E \\to AD$"
-      },
-      {
-       "type": "text",
-       "md": "$E \\to H$"
-      },
-      {
-       "type": "text",
-       "md": "Set G-"
-      },
-      {
-       "type": "text",
-       "md": "$A \\to CD$"
-      },
-      {
-       "type": "text",
-       "md": "$E \\to AH$"
-      },
-      {
-       "type": "text",
-       "md": "Show whether Fand G are equivalent or not."
+       "md": "Show whether F and G are equivalent or not."
       }
      ],
      "marks": 10
@@ -585,7 +587,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Consider the schema R(A,B,C,D) and the functional dependencies $A\\to B,C\\to D$. If the decomposition is made as R1(A,B)and R2(C,D)."
+       "md": "Consider the schema R(A,B,C,D) and the functional dependencies $A\\to B,C\\to D$. If the decomposition is made as R1(A,B) and R2(C,D)."
       },
       {
        "type": "text",

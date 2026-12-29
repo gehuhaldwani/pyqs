@@ -202,12 +202,17 @@
        ]
       },
       {
-       "type": "text",
-       "md": "$f=\\{(1,a),(2,d),(3,b)\\}$ $g=\\{(1,a),(2,a),(3,d)\\}$"
-      },
-      {
-       "type": "text",
-       "md": "$h=\\{(1,a),(1,b),(2,d),(3,c)\\}$ $j=\\{(1,a),(2,b)\\}$"
+       "type": "columns",
+       "rows": [
+        [
+         "$f=\\{(1,a),(2,d),(3,b)\\}$",
+         "$g=\\{(1,a),(2,a),(3,d)\\}$"
+        ],
+        [
+         "$h=\\{(1,a),(1,b),(2,d),(3,c)\\}$",
+         "$j=\\{(1,a),(2,b)\\}$"
+        ]
+       ]
       }
      ],
      "marks": 10
@@ -315,11 +320,23 @@
        "items": [
         {
          "label": "(i)",
-         "md": "Conjunction ($\\land$) (ii) Disjunction ($\\lor$) (iii) Negation ($\\sim$)"
+         "md": "Conjunction ($\\land$)"
+        },
+        {
+         "label": "(ii)",
+         "md": "Disjunction ($\\lor$)"
+        },
+        {
+         "label": "(iii)",
+         "md": "Negation ($\\sim$)"
         },
         {
          "label": "(iv)",
-         "md": "Conditional statement ($\\Rightarrow$) (v) Bi-Conditional ($\\Leftrightarrow$)"
+         "md": "Conditional statement ($\\Rightarrow$)"
+        },
+        {
+         "label": "(v)",
+         "md": "Bi-Conditional ($\\Leftrightarrow$)"
         }
        ]
       }
@@ -469,15 +486,7 @@
       },
       {
        "type": "math",
-       "tex": "x-y+2z=7"
-      },
-      {
-       "type": "math",
-       "tex": "3x+4y-5z=-5"
-      },
-      {
-       "type": "math",
-       "tex": "2x-y+3z=12"
+       "tex": "\\begin{aligned}x-y+2z&=7\\\\3x+4y-5z&=-5\\\\2x-y+3z&=12\\end{aligned}"
       }
      ],
      "marks": 10
@@ -492,7 +501,28 @@
       },
       {
        "type": "text",
-       "md": "Find (i) $A+B$ (ii) $A-B$ (iii) $A\\times B$ (iv) $B\\times A$"
+       "md": "Find"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "$A+B$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$A-B$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$A\\times B$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$B\\times A$"
+        }
+       ]
       }
      ],
      "marks": 10

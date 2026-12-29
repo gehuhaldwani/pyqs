@@ -110,7 +110,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include<stdio.h>\nint main()\n{\n    char str[]= \"how are you?\";\n    int i, j, t, len;\n    len = strlen(str);\n    for(i=0, j=len; i<j; i++, j--)\n    {\n        t = str[i];\n        str[i] = str[j];\n        str[j] = t;\n    }\n    printf(\"%s\", str);\n}"
+     "text": "#include<stdio.h>\nint main() {\n    char str[]= \"how are you?\";\n    int i, j, t, len;\n    len = strlen(str);\n    for(i=0, j=len; i<j; i++, j--) {\n        t = str[i];\n        str[i] = str[j];\n        str[j] = t;\n    }\n    printf(\"%s\", str);\n}"
     },
     {
      "type": "text",
@@ -119,7 +119,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include<stdio.h>\nint main()\n{\n    int arr[]={0, 1, 2, 3, 4, 5, 10};\n    static int x, y, k;\n    int *p = arr;\n    for(k=0; k<7; k++)\n    {\n        if(*(p+k)%2==0 && *(p+k)%5==0)\n            ++x;\n        else\n            ++y;\n    }\n    printf(\"%d %d %d\", x, y, x-y);\n    return 0;\n}"
+     "text": "#include<stdio.h>\nint main() {\n    int arr[]={0, 1, 2, 3, 4, 5, 10};\n    static int x, y, k;\n    int *p = arr;\n    for(k=0; k<7; k++) {\n        if(*(p+k)%2==0 && *(p+k)%5==0)\n            ++x;\n        else\n            ++y;\n    }\n    printf(\"%d %d %d\", x, y, x-y);\n    return 0;\n}"
     },
     {
      "type": "text",
@@ -128,7 +128,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include<stdio.h>\nint main()\n{\n    int a = 12, b = 4, *p1, *p2;\n    int x, y;\n    p1 = &a;\n    p2 = &b;\n    x = *p1 * *p2 - 6;\n    y = 4 * - (*p2) / *p1 + 10;\n    printf(\"%d %d\", x, y);\n    return 0;\n}"
+     "text": "#include<stdio.h>\nint main() {\n    int a = 12, b = 4, *p1, *p2;\n    int x, y;\n    p1 = &a;\n    p2 = &b;\n    x = *p1 * *p2 - 6;\n    y = 4 * - (*p2) / *p1 + 10;\n    printf(\"%d %d\", x, y);\n    return 0;\n}"
     },
     {
      "type": "text",
@@ -137,7 +137,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include<stdio.h>\nint main()\n{\n    char str[] = {'a', 'b', '\\0', 'x', 'y', '\\0'};\n    printf(\"%d\", strlen(str));\n    printf(\"%d\", sizeof(str));\n    return 0;\n}"
+     "text": "#include<stdio.h>\nint main() {\n    char str[] = {'a', 'b', '\\0', 'x', 'y', '\\0'};\n    printf(\"%d\", strlen(str));\n    printf(\"%d\", sizeof(str));\n    return 0;\n}"
     },
     {
      "type": "text",
@@ -146,7 +146,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include<stdio.h>\nint main()\n{\n    char str1[20] = \"Hello\";\n    char str2[20] = \"World\";\n    printf(\"%s\", strcpy(str2, strcat(str1, str2)));\n    return 0;\n}"
+     "text": "#include<stdio.h>\nint main() {\n    char str1[20] = \"Hello\";\n    char str2[20] = \"World\";\n    printf(\"%s\", strcpy(str2, strcat(str1, str2)));\n    return 0;\n}"
     }
    ],
    "marks": 10
@@ -243,16 +243,16 @@
         [
          "Inputted Matrix: 0 1 0 0 2 0 0 5 0 3 0 0",
          "Sparse Matrix"
+        ],
+        [
+         "0 0 0 0 7 2 0 0",
+         ""
+        ],
+        [
+         "Inputted Matrix: 0 1 8 6 2 4 0 5 9 3 0 0 0 0 6 0 7 2 0 0",
+         "Not a Sparse Matrix"
         ]
        ]
-      },
-      {
-       "type": "text",
-       "md": "| 0 0 0 0 7 2 0 0 | |"
-      },
-      {
-       "type": "text",
-       "md": "| Inputted Matrix: 0 1 8 6 2 4 0 5 9 3 0 0 0 0 6 0 7 2 0 0 | Not a Sparse Matrix |"
       }
      ],
      "marks": 10

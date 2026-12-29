@@ -116,19 +116,19 @@
        "items": [
         {
          "label": "i.",
-         "md": "status = 'Eligible to vote' if age >= 18 else 'Not eligible to vote'"
+         "md": "`status = 'Eligible to vote' if age >= 18 else 'Not eligible to vote'`"
         },
         {
          "label": "ii.",
-         "md": "if age >= 18: status = 'Eligible to vote' else: status = 'Not eligible to vote'"
+         "md": "`if age >= 18: status = 'Eligible to vote' else: status = 'Not eligible to vote'`"
         },
         {
          "label": "iii.",
-         "md": "status = age >= 18 ? 'Eligible to vote' : 'Not eligible to vote'"
+         "md": "`status = age >= 18 ? 'Eligible to vote' : 'Not eligible to vote'`"
         },
         {
          "label": "iv.",
-         "md": "status = 'Eligible to vote' else 'Not eligible to vote' if age >= 18"
+         "md": "`status = 'Eligible to vote' else 'Not eligible to vote' if age >= 18`"
         }
        ]
       }

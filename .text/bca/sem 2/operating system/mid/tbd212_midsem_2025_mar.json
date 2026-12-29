@@ -240,31 +240,34 @@
        "md": "Consider the following scenario of processes in a system:"
       },
       {
-       "type": "table",
-       "head": [
-        "Process",
-        "Arrival Time",
-        "Execution Time"
-       ],
+       "type": "columns",
        "rows": [
+        [
+         "Process",
+         "Arrival Time",
+         "Execution Time"
+        ],
         [
          "P1",
          "0",
          "3"
+        ],
+        [
+         "P2",
+         "1",
+         "4"
+        ],
+        [
+         "P3",
+         "2",
+         "4"
+        ],
+        [
+         "P4",
+         "3",
+         "6"
         ]
        ]
-      },
-      {
-       "type": "text",
-       "md": "| P2 | 1 | 4 |"
-      },
-      {
-       "type": "text",
-       "md": "| P3 | 2 | 4 |"
-      },
-      {
-       "type": "text",
-       "md": "| P4 | 3 | 6 |"
       },
       {
        "type": "text",

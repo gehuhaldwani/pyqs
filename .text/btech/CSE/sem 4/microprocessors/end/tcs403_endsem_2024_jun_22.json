@@ -42,7 +42,32 @@
      "body": [
       {
        "type": "text",
-       "md": "Explain the function of following pins of 8085 microprocessor: (i) ALE (ii) HOLD (iii)INTR (iv) READY (v) CLK OUT"
+       "md": "Explain the function of following pins of 8085 microprocessor:"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "ALE"
+        },
+        {
+         "label": "(ii)",
+         "md": "HOLD"
+        },
+        {
+         "label": "(iii)",
+         "md": "INTR"
+        },
+        {
+         "label": "(iv)",
+         "md": "READY"
+        },
+        {
+         "label": "(v)",
+         "md": "CLK OUT"
+        }
+       ]
       }
      ],
      "marks": 10
@@ -74,7 +99,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "asm",
        "text": "MVI A, 7FH\nMVI B,01H\nADD B\nHLT"
       },
       {
@@ -119,7 +144,19 @@
        "items": [
         {
          "label": "(i)",
-         "md": "LHLD (ii) SHLD (iii) DAD (iv) DAA"
+         "md": "LHLD"
+        },
+        {
+         "label": "(ii)",
+         "md": "SHLD"
+        },
+        {
+         "label": "(iii)",
+         "md": "DAD"
+        },
+        {
+         "label": "(iv)",
+         "md": "DAA"
         }
        ]
       }
@@ -172,7 +209,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "asm",
        "text": "ANI F0H"
       },
       {
@@ -238,13 +275,9 @@
         },
         {
          "label": "(ii)",
-         "md": "For the given figure below determine the $I_{OUT}$ and $V_{OUT}$ when digital input ,$D =$"
+         "md": "For the given figure below determine the $I_{OUT}$ and $V_{OUT}$ when digital input ,$D = 0000\\ 0001$."
         }
        ]
-      },
-      {
-       "type": "text",
-       "md": "$0000\\ 0001$."
       },
       {
        "type": "figure",

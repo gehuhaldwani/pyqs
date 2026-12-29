@@ -243,7 +243,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include<stdio.h>\nint main()\n{\n    int a = 5, b = 3;\n    printf(\"%d \", a++ + ++b);\n    printf(\"%d %d\", a, b);\n    return 0;\n}"
+     "text": "#include<stdio.h>\nint main() {\n    int a = 5, b = 3;\n    printf(\"%d \", a++ + ++b);\n    printf(\"%d %d\", a, b);\n    return 0;\n}"
     },
     {
      "type": "text",
@@ -252,7 +252,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include<stdio.h>\nint main()\n{\n    int x = 10, y = 5, z;\n    z = x > y > 2;\n    printf(\"%d\", z);\n    return 0;\n}"
+     "text": "#include<stdio.h>\nint main() {\n    int x = 10, y = 5, z;\n    z = x > y > 2;\n    printf(\"%d\", z);\n    return 0;\n}"
     },
     {
      "type": "text",
@@ -261,7 +261,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include<stdio.h>\nvoid Disp(int x)\n{\n    static int X=5;\n    printf(\"%d %d \\n\", x, X);\n    --X;\n}\nint main()\n{   int i;\n    static int x=4;\n    for(i=0;i<3;i++)\n        Disp(x--);\n    return 0;\n}"
+     "text": "#include<stdio.h>\nvoid Disp(int x) {\n    static int X=5;\n    printf(\"%d %d \\n\", x, X);\n    --X;\n}\n\nint main() {\n    int i;\n    static int x=4;\n    for(i=0;i<3;i++)\n        Disp(x--);\n    return 0;\n}"
     },
     {
      "type": "text",
@@ -270,7 +270,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include<stdio.h>\nint main()\n{\n    int n = 2;\n    switch(n)\n    {\n        case 1: printf(\"One \");\n        case 2: printf(\"Two \");\n        case 3: printf(\"Three \");\n        default: printf(\"Default\");\n    }\n    return 0;\n}"
+     "text": "#include<stdio.h>\nint main() {\n    int n = 2;\n    switch(n) {\n        case 1: printf(\"One \");\n        case 2: printf(\"Two \");\n        case 3: printf(\"Three \");\n        default: printf(\"Default\");\n    }\n    return 0;\n}"
     },
     {
      "type": "text",
@@ -279,7 +279,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include<stdio.h>\nint Mod(int x, int y)\n{\n    if(y == 0)\n        return x;\n    return(Mod(y, x%y));\n}\nint main()\n{\n    printf(\"%d\", Mod(10, 35));\n    return 0;\n}"
+     "text": "#include<stdio.h>\nint Mod(int x, int y) {\n    if(y == 0)\n        return x;\n    return(Mod(y, x%y));\n}\n\nint main() {\n    printf(\"%d\", Mod(10, 35));\n    return 0;\n}"
     }
    ],
    "marks": 10

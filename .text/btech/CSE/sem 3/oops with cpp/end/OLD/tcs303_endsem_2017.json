@@ -193,7 +193,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "cpp",
        "text": "class Shopping{\n    char item[20];\n    int qty;\n    float price;\n    ................\n};"
       },
       {
@@ -364,13 +364,13 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "class Media{\n    protected :\n    int id;\n    char name[20];\n    public :\n        void indata( );\n        void display( );\n};\nclass CD : public Media{\n    protected :"
+       "lang": "cpp",
+       "text": "class Media{\n    protected :\n    int id;\n    char name[20];\n    public :\n        void indata();\n        void display();\n};\nclass CD : public Media{\n    protected :"
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "    int time;\n    float price;\npublic :\n    void indata( );\n    void display( ){\n    }\n};\nclass Book :public Media{\nprotected :\n    int page;\n    float price;\n    public :\n        void indata( );\n        void display( );\n};"
+       "lang": "cpp",
+       "text": "    int time;\n    float price;\npublic :\n    void indata();\n    void display(){\n    }\n};\nclass Book :public Media{\nprotected :\n    int page;\n    float price;\n    public :\n        void indata();\n        void display();\n};"
       }
      ],
      "marks": 10

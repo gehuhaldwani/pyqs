@@ -43,13 +43,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "void main( )\n{\n    float x, y, z, avg, sum = 0;"
-      },
-      {
-       "type": "code",
-       "lang": null,
-       "text": "    scanf(“%f%f%f”, &x, &y, &z);\n    sum = x + y + z;\n    avg = sum/3.0;\n    printf(“average of numbers = %f”, avg);\n}"
+       "lang": "c",
+       "text": "void main()\n{\n    float x, y, z, avg, sum = 0;\n    scanf(“%f%f%f”, &x, &y, &z);\n    sum = x + y + z;\n    avg = sum/3.0;\n    printf(“average of numbers = %f”, avg);\n}"
       }
      ],
      "marks": 10
@@ -101,8 +96,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "insertion_procedure (int a[ ], int p[ ], int N)\n{\n    int i, j, k;\n    for (i = 0; i <= N; i ++) p [i] = i;\n    for (i = 2; i <= N; i ++)\n    {\n        k = p [i];\n        j = 1;\n        while (a[p[j − 1]] > a [k]) {p [j] =\n                                  p [j − 1]; j − −)\n        p [j] = k;\n    }\n}"
+       "lang": "c",
+       "text": "insertion_procedure(int a[], int p[], int N)\n{\n    int i, j, k;\n    for (i = 0; i <= N; i ++) p[i] = i;\n    for (i = 2; i <= N; i ++)\n    {\n        k = p[i];\n        j = 1;\n        while (a[p[j − 1]] > a[k]) {p[j] =\n                                  p[j − 1]; j − −)\n        p[j] = k;\n    }\n}"
       },
       {
        "type": "text",
@@ -208,7 +203,7 @@
      "body": [
       {
        "type": "text",
-       "md": "What are your views on the usage levels of the software development methodologies in the actual software industry ? Do you believe that developers and testers are really worried about the compliance with the standards of their software development methodoloy ? If yes, why and if no, then why not. Also, do these relevance standards differ for product based organizations and service based organizations. If yes, why and if no, why not ?"
+       "md": "What are your views on the usage levels of the software development methodologies in the actual software industry ? Do you believe that developers and testers are really worried about the compliance with the standards of their software development methodology ? If yes, why and if no, then why not. Also, do these relevance standards differ for product based organizations and service based organizations. If yes, why and if no, why not ?"
       }
      ],
      "marks": 10
@@ -234,7 +229,7 @@
      "body": [
       {
        "type": "text",
-       "md": "In a scenario where you are a job aspirant as a developer in a reputed software firm, you encounter a major MNC hiring for the role of a Software Tester at your campus. You face the question “Why Testing are not development ?” In such a scenario, explain in detail all possible arguments to convience the interviewer that being hired as a tester offers you more opportunities on the technical and financial front."
+       "md": "In a scenario where you are a job aspirant as a developer in a reputed software firm, you encounter a major MNC hiring for the role of a Software Tester at your campus. You face the question “Why Testing are not development ?” In such a scenario, explain in detail all possible arguments to convince the interviewer that being hired as a tester offers you more opportunities on the technical and financial front."
       }
      ],
      "marks": 10
@@ -252,7 +247,7 @@
        "items": [
         {
          "label": "(i)",
-         "md": "Sotware Re-Engineering"
+         "md": "Software Re-Engineering"
         },
         {
          "label": "(ii)",

@@ -112,31 +112,19 @@
        "md": "The following program consists of 3 concurrent processes and 3 binary semaphores. The semaphores are initialized as $S0=1$, $S1=0$ and $S2=0$."
       },
       {
-       "type": "text",
-       "md": "Process P0"
-      },
-      {
-       "type": "code",
-       "lang": null,
-       "text": "while (true)\n{\n  wait (S0);\n  print ‘0’\n  release (S1);\n  release (S2);\n}"
-      },
-      {
-       "type": "text",
-       "md": "Process P1"
-      },
-      {
-       "type": "code",
-       "lang": null,
-       "text": "wait (S1);\nrelease (S0);"
-      },
-      {
-       "type": "text",
-       "md": "Process P2"
-      },
-      {
-       "type": "code",
-       "lang": null,
-       "text": "wait (S2);\nrelease (S0);"
+       "type": "table",
+       "head": [
+        "Process P0",
+        "Process P1",
+        "Process P2"
+       ],
+       "rows": [
+        [
+         "while (true)\n{\n    wait (S0);\n    print ‘0’\n    release (S1);\n    release (S2);\n}",
+         "wait (S1);\nrelease (S0);",
+         "wait (S2);\nrelease (S0);"
+        ]
+       ]
       },
       {
        "type": "text",
@@ -374,7 +362,7 @@
       },
       {
        "type": "text",
-       "md": "Consider a single level aging scheme with a TLB. Assume no page fault occurs. It takes 100 ns to access the physical memory. If TLB hit ratio is 60% and effective memory access time is 160 ns, find TLB access time."
+       "md": "Consider a single level paging scheme with a TLB. Assume no page fault occurs. It takes 100 ns to access the physical memory. If TLB hit ratio is 60% and effective memory access time is 160 ns, find TLB access time."
       }
      ],
      "marks": 10
@@ -397,11 +385,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Suppose that a disk drive has 5,000 cylinders, numbered 0 to 4,999. The drive is currently serving a request at cylinder 2,150, and the previous was at cylinder 1,805. The queue of pending requests, in FIFO order, is"
-      },
-      {
-       "type": "text",
-       "md": "2069, 1212, 2296, 2800, 544, 1618, 356, 1523, 4965, 3681"
+       "md": "Suppose that a disk drive has 5,000 cylinders, numbered 0 to 4,999. The drive is currently serving a request at cylinder 2,150, and the previous was at cylinder 1,805. The queue of pending requests, in FIFO order, is 2069, 1212, 2296, 2800, 544, 1618, 356, 1523, 4965, 3681"
       },
       {
        "type": "text",
@@ -560,7 +544,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Explain Shell script and its execution. Write a shell script to check whether a file exits or not. If it exits check whether it is readable, writeable or both."
+       "md": "Explain Shell script and its execution. Write a shell script to check whether a file exists or not. If it exists check whether it is readable, writeable or both."
       }
      ],
      "marks": 10

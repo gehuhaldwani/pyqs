@@ -63,11 +63,7 @@
       },
       {
        "type": "math",
-       "tex": "5x - 7y = 2"
-      },
-      {
-       "type": "math",
-       "tex": "7x - 5y = 3"
+       "tex": "\\begin{aligned}5x-7y&=2\\\\7x-5y&=3\\end{aligned}"
       }
      ],
      "marks": 10
@@ -346,15 +342,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Define tautology and contradiction. Check whether the preposition :"
-      },
-      {
-       "type": "math",
-       "tex": "q \\vee [\\sim q \\wedge r) \\wedge \\sim q]"
-      },
-      {
-       "type": "text",
-       "md": "is a tautology or a contradiction."
+       "md": "Define tautology and contradiction. Check whether the proposition : $q \\vee [\\sim q \\wedge r) \\wedge \\sim q]$ is a tautology or a contradiction."
       }
      ],
      "marks": 10
@@ -385,7 +373,7 @@
        "items": [
         {
          "label": "(i)",
-         "md": "Obtain the Conjuctive Normal Form (CNF)."
+         "md": "Obtain the Conjunctive Normal Form (CNF)."
         }
        ]
       },

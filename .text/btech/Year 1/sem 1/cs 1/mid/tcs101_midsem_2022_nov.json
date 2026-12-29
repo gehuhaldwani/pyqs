@@ -211,7 +211,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main ()\n{\nint a = 1;\nint b = 1;\nint c = a || b;\nint d = a & & b;\nprintf(“a = %d, b = %d, c = %d, d = %d”,\na++, b, c, --d);\nreturn 0;\n}"
+       "text": "#include <stdio.h>\nint main() {\n    int a = 1;\n    int b = 1;\n    int c = a || b;\n    int d = a & & b;\n    printf(“a = %d, b = %d, c = %d, d = %d”,\n    a++, b, c, --d);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -220,7 +220,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main ()\n{\n    int x1, x2;\n    x1 = 5 > 8 ? 10 : 1;\n    x2 = x1 != 2 ? 20 : 30;\n    printf (“Value of x: %d”, x2);\n    return 0;\n}"
+       "text": "#include <stdio.h>\nint main() {\n    int x1, x2;\n    x1 = 5 > 8 ? 10 : 1;\n    x2 = x1 != 2 ? 20 : 30;\n    printf(“Value of x: %d”, x2);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -229,7 +229,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main ()\n{\nint a = 0, b = 0, x;\nx = 0 && (a || b);\nprintf(“%d%d %d\\n”, a, b, x);\nx = 0 || (a = ++ b);\nprintf (“%d %d %d d\\n”, a, b, x);\nreturn 0;\n}"
+       "text": "#include <stdio.h>\nint main() {\n    int a = 0, b = 0, x;\n    x = 0 && (a || b);\n    printf(“%d%d %d\\n”, a, b, x);\n    x = 0 || (a = ++ b);\n    printf(“%d %d %d d\\n”, a, b, x);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -238,7 +238,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main ()\n{\nunsigned char cl = ‘A’, R;\nR = cl + 5;\n    printf(“%c= =>%d\\n”, R, R);\nreturn 0;\n}"
+       "text": "#include <stdio.h>\nint main() {\n    unsigned char cl = ‘A’, R;\n    R = cl + 5;\n    printf(“%c= =>%d\\n”, R, R);\n    return 0;\n}"
       }
      ],
      "marks": 10

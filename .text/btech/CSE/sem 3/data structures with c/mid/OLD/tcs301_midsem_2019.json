@@ -151,8 +151,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\n  int x=50, *p=NULL, y=3, z=2;\n  p = &x;\n  *p = y + 3 + z;\n  x=x+y;\n  z = *p;\n  printf(\"%d %d %d\", x, y, z);\n}"
+       "lang": "c",
+       "text": "int main() {\n    int x=50, *p=NULL, y=3, z=2;\n    p = &x;\n    *p = y + 3 + z;\n    x=x+y;\n    z = *p;\n    printf(\"%d %d %d\", x, y, z);\n}"
       }
      ],
      "marks": 5

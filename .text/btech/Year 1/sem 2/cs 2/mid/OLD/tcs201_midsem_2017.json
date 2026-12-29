@@ -76,8 +76,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int fun ( int ar []);\nint fun ( int ar [2]);"
+       "lang": "c",
+       "text": "int fun( int ar[]);\nint fun( int ar[2]);"
       }
      ],
      "marks": 1
@@ -129,8 +129,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nvoid fun(int);\nint main ( )\n{\n  int a=3;\n  fun(a);\n  return 0;\n}\nvoid fun (int n)\n{\n    if (n>0)\n    {\n        fun(--n)\n        printf(“%d”,n);\n        fun(--n);\n    }\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nvoid fun(int);\nint main() {\n    int a=3;\n    fun(a);\n    return 0;\n}\n\nvoid fun(int n) {\n    if(n>0) {\n        fun(--n)\n        printf(“%d”,n);\n        fun(--n);\n    }\n}"
       }
      ],
      "marks": 3
@@ -141,8 +141,8 @@
      "body": [
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nint fun(int);\nint main ( )\n{\n  int k=35;\n  k=func(k=func(k=func(k)));\n}\nint func(intx)\n{\nx++;\nreturn x;\n{"
+       "lang": "c",
+       "text": "#include<stdio.h>\nint fun(int);\nint main() {\n    int k=35;\n    k=func(k=func(k=func(k)));\n}\n\nint func(intx) {\n    x++;\n    return x;\n    {"
       }
      ],
      "marks": 3
@@ -153,13 +153,8 @@
      "body": [
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nint addmult(int,int);\nint main ()\n{\n  int i=3, j=4,k, l;\n  k=addmult(i,j);\n  l=addmult(i,j);\n  printf(“%d%d”,k,l);\n  return 0;\n}\nint addmult(int ii, int jj)\n{\n    int kk ,ll;\n    kk=ii+jj;\n    ll=ii*jj;"
-      },
-      {
-       "type": "code",
-       "lang": null,
-       "text": "    return (kk,ll);\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nint addmult(int,int);\nint main() {\n    int i=3, j=4,k, l;\n    k=addmult(i,j);\n    l=addmult(i,j);\n    printf(“%d%d”,k,l);\n    return 0;\n}\n\nint addmult(int ii, int jj) {\n    int kk ,ll;\n    kk=ii+jj;\n    ll=ii*jj;\n    return(kk,ll);\n}"
       }
      ],
      "marks": 3
@@ -170,8 +165,8 @@
      "body": [
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nint fun();\nint i;\nint main ()\n{\n  while (i);\n  {\n  fun();\n  main ();\n  }\n  printf(“Hello”);\n  return 0;\n}\nint fun ( )\n{\n  printf(“Hi”);\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nint fun();\nint i;\nint main() {\n    while(i); {\n        fun();\n        main();\n    }\n    printf(“Hello”);\n    return 0;\n}\n\nint fun() {\n    printf(“Hi”);\n}"
       }
      ],
      "marks": 3
@@ -182,8 +177,8 @@
      "body": [
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nint main ( );\n{\n  char str 1 []=”Hello”;\n  char str 2 []=”Hello”;\n  if(str1==str2)\n      printf(“Equal”);\n  else\n      printf(“unequal”)\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main(); {\n    char str 1[]=”Hello”;\n    char str 2[]=”Hello”;\n    if(str1==str2)\n        printf(“Equal”);\n    else\n        printf(“unequal”)\n}"
       }
      ],
      "marks": 3
@@ -194,8 +189,8 @@
      "body": [
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nint main ( );\n{\n    int arr[5], i=0;\n    while(i<5)\n    arr[i]=++i;\n    for (i=0;i<5;i++)\n    printf(“%d”,arr[i]);\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main(); {\n    int arr[5], i=0;\n    while(i<5)\n        arr[i]=++i;\n    for(i=0;i<5;i++)\n        printf(“%d”,arr[i]);\n    return 0;\n}"
       }
      ],
      "marks": 3

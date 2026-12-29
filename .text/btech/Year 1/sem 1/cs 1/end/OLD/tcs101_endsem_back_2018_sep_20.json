@@ -241,20 +241,9 @@
        "md": "Write a C program to input five subject marks and calculate aggregate of marks and percentage of marks and print the grade according to following conditions-"
       },
       {
-       "type": "text",
-       "md": "if per>80 print A"
-      },
-      {
-       "type": "text",
-       "md": "if per>70 print B"
-      },
-      {
-       "type": "text",
-       "md": "if per>60 print C"
-      },
-      {
-       "type": "text",
-       "md": "otherwise fail"
+       "type": "code",
+       "lang": null,
+       "text": "if per>80 print A\nif per>70 print B\nif per>60 print C\notherwise fail"
       }
      ],
      "marks": 10
@@ -290,12 +279,17 @@
        "md": "Write a short note on the following?"
       },
       {
-       "type": "text",
-       "md": "1.Formatted input/output."
-      },
-      {
-       "type": "text",
-       "md": "2.For Loop"
+       "type": "list",
+       "items": [
+        {
+         "label": "1.",
+         "md": "Formatted input/output."
+        },
+        {
+         "label": "2.",
+         "md": "For Loop"
+        }
+       ]
       }
      ],
      "marks": 10
@@ -342,7 +336,7 @@
         },
         {
          "label": "8.",
-         "md": "Examples of qualifers."
+         "md": "Examples of qualifiers."
         },
         {
          "label": "9.",

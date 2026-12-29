@@ -239,7 +239,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "switch(a+b)\n  {\n    case 2: {x=y; break; }\n    case 5: {switch x\n           {\n             case 0: { a= b+1; break; }\n             case 1: {a= b+3; break; }\n             default: {a=2; break; }\n           }\n           break;\n          }\n    case 9: {x= y-1; break; }\n    default: {a=2; break; }\n  }"
       }
      ],
@@ -423,13 +423,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "void quicksort (m,n)\n    int m,n;\n    {\n      int i,j;"
-      },
-      {
-       "type": "code",
-       "lang": null,
-       "text": "      int v,x;\n      if (n <= m) return;\n      /* fragment begins here */\n      i = m-1; j = n; v = a[n];\n      while (1) {\n        do i = i+1; while (a[i] < v);\n        do j = j-1; while (a[j] > v);\n        if (i >= j) break;\n        x = a[i]; a[i] = a[j]; a[j] = x;\n      }\n      x = a[i]; a[i] = a[n]; a[n] = x;\n      /* fragment ends here */\n      quicksort (m,j); quicksort (i+1,n);\n    }"
+       "lang": "c",
+       "text": "void quicksort(m,n)\n    int m,n;\n{\n    int i,j;\n    int v,x;\n    if (n <= m) return;\n    /* fragment begins here */\n    i = m-1; j = n; v = a[n];\n    while (1) {\n        do i = i+1; while (a[i] < v);\n        do j = j-1; while (a[j] > v);\n        if (i >= j) break;\n        x = a[i]; a[i] = a[j]; a[j] = x;\n    }\n    x = a[i]; a[i] = a[n]; a[n] = x;\n    /* fragment ends here */\n    quicksort(m,j); quicksort(i+1,n);\n}"
       }
      ],
      "marks": 10

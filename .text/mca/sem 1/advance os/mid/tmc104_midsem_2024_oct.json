@@ -62,7 +62,23 @@
        "items": [
         {
          "label": "(i)",
-         "md": "directory and Sub directory (ii) Boot block, (iii) Inode block (iv) Super block (v) Group descriptor."
+         "md": "directory and Sub directory"
+        },
+        {
+         "label": "(ii)",
+         "md": "Boot block,"
+        },
+        {
+         "label": "(iii)",
+         "md": "Inode block"
+        },
+        {
+         "label": "(iv)",
+         "md": "Super block"
+        },
+        {
+         "label": "(v)",
+         "md": "Group descriptor."
         }
        ]
       }
@@ -127,7 +143,20 @@
      "body": [
       {
        "type": "text",
-       "md": "Differentiate between following (i) System Calls Vs Functions, (ii) Windows Vs Linux"
+       "md": "Differentiate between following"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "System Calls Vs Functions,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Windows Vs Linux"
+        }
+       ]
       }
      ],
      "marks": 10
@@ -236,7 +265,20 @@
      "body": [
       {
        "type": "text",
-       "md": "Write a short note on (i) Data Protection and security goals of operating system, (ii) Access permissions of files and directories."
+       "md": "Write a short note on"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "Data Protection and security goals of operating system,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Access permissions of files and directories."
+        }
+       ]
       }
      ],
      "marks": 10

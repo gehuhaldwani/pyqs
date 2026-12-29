@@ -87,8 +87,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "void main()\n{\n  int x=4, *p, *q ,y=5, z;\n  p = &x;\n  q =&y;\n  z = *p * 3;\n  y = *p * *q;\n  *p = y*2;\n  printf(\"%d %d %d\", x,y, z);\n}"
+       "lang": "c",
+       "text": "void main() {\n    int x=4, *p, *q ,y=5, z;\n    p = &x;\n    q =&y;\n    z = *p * 3;\n    y = *p * *q;\n    *p = y*2;\n    printf(\"%d %d %d\", x,y, z);\n}"
       }
      ],
      "marks": 1
@@ -103,7 +103,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "if(R! = -1)\n{ R=R-1;\n  X=Q[R];\n  printf(“%d”,X);\n}"
       }
      ],
@@ -232,7 +232,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "nodetype *fun(nodetype *x)\n{ ......\n  nodetype *p=NULL;\n\n  p=.....malloc();\n  ......\n\nif(p!=NULL)\n{\n  .....\n  ......\n\n}\n\n  return x;\n}"
       }
      ]
@@ -247,8 +247,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nvoid fun(int*, int*);\nint main()\n{\n  int i=6, j=4;\n  fun(&i, &j);\n  printf(\"%d, %d\", i, j);\n  return 0;\n}\nvoid fun(int *i, int *j)\n{\n  *i = *i * *i;\n  *j = *j * *j;\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nvoid fun(int*, int*);\nint main() {\n    int i=6, j=4;\n    fun(&i, &j);\n    printf(\"%d, %d\", i, j);\n    return 0;\n}\nvoid fun(int *i, int *j) {\n    *i = *i * *i;\n    *j = *j * *j;\n}"
       }
      ]
     }
@@ -334,7 +334,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Assume that we already have a doubly linked list, write a C function to print alternate nodes from both the sides i.e one form left other from right and so on without any overlapping."
+       "md": "Assume that we already have a doubly linked list, write a C function to print alternate nodes from both the sides i.e one from left other from right and so on without any overlapping."
       }
      ],
      "marks": 5

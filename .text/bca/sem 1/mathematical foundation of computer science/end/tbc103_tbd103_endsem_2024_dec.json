@@ -42,11 +42,15 @@
      "body": [
       {
        "type": "text",
-       "md": "Prove that (i) $A - (B \\cap C) = (A - B) \\cup (A - C)$"
+       "md": "Prove that"
       },
       {
        "type": "list",
        "items": [
+        {
+         "label": "(i)",
+         "md": "$A - (B \\cap C) = (A - B) \\cup (A - C)$"
+        },
         {
          "label": "(ii)",
          "md": "$(A - B) - C = (A - C) - (B - C)$"

@@ -76,7 +76,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "int main()\n{ int x=2,y=10,z;\nz=x*y;\nprintf(“%d”,z); return 0; }"
       }
      ],
@@ -266,7 +266,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "switch(i+j)\n{\ncase 1:\n  { A=(X+Y*Z) + (L+M*K)\n  break; }\ncase 2:\n  { Z=(X+Y+K) + (A+B*C)\n  break; }\ndefault:\n  { x=(y+z+a+b)\n  break; }\n}"
       },
       {
@@ -322,7 +322,7 @@
       },
       {
        "type": "text",
-       "md": "Covert the given expression into 3-address code and also eliminate the common sub-expression if any."
+       "md": "Convert the given expression into 3-address code and also eliminate the common sub-expression if any."
       }
      ],
      "marks": 10

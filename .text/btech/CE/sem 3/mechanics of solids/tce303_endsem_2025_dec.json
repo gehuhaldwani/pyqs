@@ -166,20 +166,25 @@
        "md": "The following observations were made during a tensile test on a mild steel specimen 40 mm in diameter and 200 mm long. Elongation with 40 kN load (within limit of proportionality), change in length = 0.0304 mm; Yield Load = 161 kN; Maximum Load = 242 kN; Length of specimen at fracture = 249 mm. Determine:"
       },
       {
-       "type": "text",
-       "md": "I. Young’s Modulus of Elasticity"
-      },
-      {
-       "type": "text",
-       "md": "II. Yield Point stress"
-      },
-      {
-       "type": "text",
-       "md": "III. Ultimate Stress"
-      },
-      {
-       "type": "text",
-       "md": "IV. Percentage elongation."
+       "type": "list",
+       "items": [
+        {
+         "label": "I.",
+         "md": "Young’s Modulus of Elasticity"
+        },
+        {
+         "label": "II.",
+         "md": "Yield Point stress"
+        },
+        {
+         "label": "III.",
+         "md": "Ultimate Stress"
+        },
+        {
+         "label": "IV.",
+         "md": "Percentage elongation."
+        }
+       ]
       }
      ],
      "marks": 10

@@ -227,7 +227,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "#include<stdio.h>\nvoid main()\n{\n    char ch=69;\n    while(1!=0)\n    {\n        if(ch < 'H')\n            ch++;\n        else\n            ch--;\n            break;\n    }\n    printf(\"%c\", ch);\n}"
       },
       {
@@ -236,8 +236,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nvoid func()\n{\n    static int x;\n    printf(\" %d\", x);\n    x++;\n}\nint main()\n{\n    func();\n    func();\n    func();\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nvoid func() {\n    static int x;\n    printf(\" %d\", x);\n    x++;\n}\nint main() {\n    func();\n    func();\n    func();\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -245,8 +245,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nint main()\n{\n    int i, j;\n    for(i=0; i<4; i++)\n    {\n        for(j=0; j<4; j++)\n        {\n            if (i==j)\n            {\n                break;\n            }\n            printf(\"%d %d\", i, j);\n        }\n    }\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main() {\n    int i, j;\n    for(i=0; i<4; i++) {\n        for(j=0; j<4; j++) {\n            if (i==j) {\n                break;\n            }\n            printf(\"%d %d\", i, j);\n        }\n    }\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -254,8 +254,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nvoid main()\n{\n    int i, j=4, sum=0;\n    int num[]={1, 0, 0, 1, 0};\n    for (i=0; j>0; i++, j--)\n    {\n        if(num[i]>num[j])\n        {\n            sum+=num[i];\n        }\n    }\n    printf(\"%d \", sum);\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nvoid main() {\n    int i, j=4, sum=0;\n    int num[]={1, 0, 0, 1, 0};\n    for (i=0; j>0; i++, j--) {\n        if(num[i]>num[j]) {\n            sum+=num[i];\n        }\n    }\n    printf(\"%d \", sum);\n}"
       },
       {
        "type": "text",
@@ -263,8 +263,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nvoid main()\n{\n    unsigned int a = 8;\n    int result = a << 2;\n    printf(\" %d\", result);\n    result = a>>1;\n    printf(\" %d\", result);\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nvoid main() {\n    unsigned int a = 8;\n    int result = a << 2;\n    printf(\" %d\", result);\n    result = a>>1;\n    printf(\" %d\", result);\n}"
       }
      ],
      "marks": 20

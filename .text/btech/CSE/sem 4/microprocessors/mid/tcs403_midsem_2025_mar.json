@@ -82,7 +82,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "asm",
        "text": "MVI A 79\nANI 0F\nRLC\nCMA\nMOV L, A\nXRI 78\nMOV H, A\nDAD H\nSPHL\nHLT"
       }
      ],
@@ -131,7 +131,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Write an ALP using 8085 instructions to determine the sum of series of even numbers in an array of 15 numbers. Store the result in a memory location starting at 3050H.Assume that numbers are stored from starting memory location 2050H."
+       "md": "Write an ALP using 8085 instructions to determine the sum of series of even numbers in an array of 15 numbers. Store the result in a memory location starting at 3050H. Assume that numbers are stored from starting memory location 2050H."
       }
      ],
      "marks": 10
@@ -162,7 +162,11 @@
        "items": [
         {
          "label": "i)",
-         "md": "LHLD 2050 & SHLD 2050 ii) RC & RRC"
+         "md": "LHLD 2050 & SHLD 2050"
+        },
+        {
+         "label": "ii)",
+         "md": "RC & RRC"
         }
        ]
       }

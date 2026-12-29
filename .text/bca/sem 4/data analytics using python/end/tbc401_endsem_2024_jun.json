@@ -88,7 +88,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Consider the following data set of experience and salary of five employees. Compute the y-intersect and slope of the best-fitting line for linear regression:"
+       "md": "Consider the following data set of experience and salary of five employees. Compute the y-intercept and slope of the best-fitting line for linear regression:"
       },
       {
        "type": "table",
@@ -278,7 +278,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "import numpy as np"
       },
       {
@@ -287,8 +287,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "import numpy as np\narr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]]])\n  for x in arr:\n    print(x)"
+       "lang": "python",
+       "text": "import numpy as np\narr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]]])\nfor x in arr:\n    print(x)"
       },
       {
        "type": "text",
@@ -296,8 +296,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "import numpy as np\narr = np.array([[1, 2, 3, 4], [5, 6, 7, 8]])\n  for x in np.nditer(arr[:, ::2]):\n    print(x)"
+       "lang": "python",
+       "text": "import numpy as np\narr = np.array([[1, 2, 3, 4], [5, 6, 7, 8]])\nfor x in np.nditer(arr[:, ::2]):\n    print(x)"
       },
       {
        "type": "text",
@@ -305,7 +305,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "import numpy as np\narr = np.array([1, 2, 3, 4, 5, 6])\nnewarr = np.array_split(arr, 4)\nprint(newarr)"
       },
       {
@@ -314,7 +314,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "import numpy as np\narr = np.array([1, 3, 5, 7])\nx = np.searchsorted(arr, [2, 4, 6])\nprint(x)"
       }
      ],

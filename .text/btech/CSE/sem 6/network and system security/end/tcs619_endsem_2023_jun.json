@@ -148,7 +148,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Calculate the value of Private and public key pair using RSA algorithm, given that $p = 19$; $q = 11$.Also show the Encryption and decryption steps using the plain text value of $M = 4$. Write all the steps involved."
+       "md": "Calculate the value of Private and public key pair using RSA algorithm, given that $p = 19$; $q = 11$. Also show the Encryption and decryption steps using the plain text value of $M = 4$. Write all the steps involved."
       }
      ],
      "marks": 10
@@ -199,7 +199,24 @@
      "body": [
       {
        "type": "text",
-       "md": "Users A and B want to establish a secret key using Diffie-Helimen key exchange protocol using a common prime $q = 353$, a primitive root $\\alpha = 3$, A's secret key $X_A = 97$ and B's secret key $X_B = 233$. Compute (i) A's public key, $Y_A$ (ii) B's public key, $Y_B$ (iii) A's and B's common secret key, $K$."
+       "md": "Users A and B want to establish a secret key using Diffie-Helimen key exchange protocol using a common prime $q = 353$, a primitive root $\\alpha = 3$, A's secret key $X_A = 97$ and B's secret key $X_B = 233$. Compute"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A's public key, $Y_A$"
+        },
+        {
+         "label": "(ii)",
+         "md": "B's public key, $Y_B$"
+        },
+        {
+         "label": "(iii)",
+         "md": "A's and B's common secret key, $K$."
+        }
+       ]
       }
      ],
      "marks": 10
@@ -236,7 +253,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Explain the working of \"ipsec\" in detail. Write about the two major phases and their importance. Write about the protocols which are used in \"ipses\". Write about the two modes in which \"ipsec\" is implemented."
+       "md": "Explain the working of \"ipsec\" in detail. Write about the two major phases and their importance. Write about the protocols which are used in \"ipsec\". Write about the two modes in which \"ipsec\" is implemented."
       }
      ],
      "marks": 10

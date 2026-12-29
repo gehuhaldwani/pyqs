@@ -112,15 +112,7 @@
       },
       {
        "type": "math",
-       "tex": "x - y + 2z = 3"
-      },
-      {
-       "type": "math",
-       "tex": "x + 2y + 3z = 5"
-      },
-      {
-       "type": "math",
-       "tex": "3x - 4y - 5z = -13"
+       "tex": "\\begin{aligned}x-y+2z&=3\\\\x+2y+3z&=5\\\\3x-4y-5z&=-13\\end{aligned}"
       }
      ],
      "marks": 10
@@ -185,15 +177,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Show that the matrix :"
-      },
-      {
-       "type": "math",
-       "tex": "A = \\begin{bmatrix} \\alpha + i\\gamma & -\\beta + i\\delta \\\\ \\beta + i\\delta & \\alpha - i\\gamma \\end{bmatrix}"
-      },
-      {
-       "type": "text",
-       "md": "is unitary matrix if $\\alpha^2 + \\beta^2 + \\gamma^2 + \\delta^2 = 1$."
+       "md": "Show that the matrix : $A = \\begin{bmatrix} \\alpha + i\\gamma & -\\beta + i\\delta \\\\ \\beta + i\\delta & \\alpha - i\\gamma \\end{bmatrix}$ is unitary matrix if $\\alpha^2 + \\beta^2 + \\gamma^2 + \\delta^2 = 1$."
       }
      ],
      "marks": 10
@@ -250,7 +234,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Use Karnaugh map to simply the following :"
+       "md": "Use Karnaugh map to simplify the following :"
       },
       {
        "type": "list",

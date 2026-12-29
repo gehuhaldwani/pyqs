@@ -55,7 +55,7 @@
      "body": [
       {
        "type": "text",
-       "md": "What do you mean byX.800 security architecture ? Write about the various security services and mechanisms stated in the X.800 architecture."
+       "md": "What do you mean by X.800 security architecture ? Write about the various security services and mechanisms stated in the X.800 architecture."
       }
      ],
      "marks": 10
@@ -92,7 +92,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Calculate the values of round keysK1, K2 using S-DES symmetric algorithm. Given that the value of key $K = 1111100000$ and the values of $P10 = \\{3, 5, 2, 7, 4, 10, 1, 9, 8, 6\\}$ and $P8 = \\{6, 3, 7, 4, 8, 5, 10, 9\\}$. Explain the steps involved and draw the block diagram."
+       "md": "Calculate the values of round keys K1, K2 using S-DES symmetric algorithm. Given that the value of key $K = 1111100000$ and the values of $P10 = \\{3, 5, 2, 7, 4, 10, 1, 9, 8, 6\\}$ and $P8 = \\{6, 3, 7, 4, 8, 5, 10, 9\\}$. Explain the steps involved and draw the block diagram."
       }
      ],
      "marks": 10
@@ -196,7 +196,24 @@
       },
       {
        "type": "text",
-       "md": "Compute (i) A's public key, $Y_A$ (ii) B's public key, $Y_B$ (iii) A's and B's common secret key, K."
+       "md": "Compute"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "A's public key, $Y_A$"
+        },
+        {
+         "label": "(ii)",
+         "md": "B's public key, $Y_B$"
+        },
+        {
+         "label": "(iii)",
+         "md": "A's and B's common secret key, K."
+        }
+       ]
       }
      ],
      "marks": 10

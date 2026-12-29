@@ -100,8 +100,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main( )\n{\nif (fork( ) && (!fork( ))) {\n    if (fork( ) || fork( )) {\n        fork( );\n    }\n}\nprintf(\"OPERATING SYSTEM\");\nreturn 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    if (fork() && (!fork())) {\n        if (fork() || fork()) {\n            fork();\n        }\n    }\n    printf(\"OPERATING SYSTEM\");\n    return 0;\n}"
       }
      ],
      "marks": 10
@@ -129,8 +129,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main( )\n{\n    Fork( );\n    Fork( ) && Fork( );\n}"
+       "lang": "c",
+       "text": "int main() {\n    Fork();\n    Fork() && Fork();\n}"
       }
      ],
      "marks": 10

@@ -52,8 +52,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "main()\n{\nint i=0;\nfor( ;i<20;i++)\n  {\n    switch(i)\n    {\n      case 0:i+=5;\n      case 1:i+=2;\n      case 5:i+=5;\n      default:i+=4;\n      break;\n    }\n    printf(\"%d\\n\",i);\n  }\n}"
+       "lang": "c",
+       "text": "main() {\n    int i=0;\n    for(;i<20;i++) {\n        switch(i) {\n            case 0:i+=5;\n            case 1:i+=2;\n            case 5:i+=5;\n            default:i+=4;\n            break;\n        }\n        printf(\"%d\\n\",i);\n    }\n}"
       },
       {
        "type": "list",
@@ -66,8 +66,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "main()\n{\nint a,b,c,d;\na=b=c=d=5;\na*=b+1;\nc+=d*=3;\nprintf(\"%d%d\",a,c);\n}"
+       "lang": "c",
+       "text": "main() {\n    int a,b,c,d;\n    a=b=c=d=5;\n    a*=b+1;\n    c+=d*=3;\n    printf(\"%d%d\",a,c);\n}"
       },
       {
        "type": "list",
@@ -80,13 +80,13 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int reset(void);\nint ret10(void);\nmain()\n{\n  auto int i = 0;\n  printf(\"%d\\n\",i);\n  {\n    int i = 2;\n    printf(\"%d\\n\",i);\n    {\n      i+=1;\n      printf(\"%d\\n\",i);\n    }\n    printf(\"%d\\n\",i);\n  }\n  printf(\"%d\\n\",i);\n  printf(\"%d\\n\",reset());\n  printf(\"%d\\n\",ret10());"
+       "lang": "c",
+       "text": "int reset(void);\nint ret10(void);\nmain() {\n    auto int i = 0;\n    printf(\"%d\\n\",i); {\n        int i = 2;\n        printf(\"%d\\n\",i); {\n            i+=1;\n            printf(\"%d\\n\",i);\n        }\n        printf(\"%d\\n\",i);\n    }\n    printf(\"%d\\n\",i);\n    printf(\"%d\\n\",reset());\n    printf(\"%d\\n\",ret10());"
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "  printf(\"%d\\n\",reset());\n  printf(\"%d\\n\",ret10());\n}\nint reset()\n{\nint j = 0;\nreturn(j);\n}\nint ret10()\n{\nstatic int i = 10;\ni+=1;\nreturn(i);\n}"
+       "lang": "c",
+       "text": "    printf(\"%d\\n\",reset());\n    printf(\"%d\\n\",ret10());\n}\n\nint reset() {\n    int j = 0;\n    return(j);\n}\n\nint ret10() {\n    static int i = 10;\n    i+=1;\n    return(i);\n}"
       }
      ],
      "marks": 10
@@ -256,13 +256,13 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\nint i=0;\nwhile(i<10)\n{  i++;\n   if(i==3)\n   continue;\n   printf(\"%d\",i);\n}\nreturn 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    int i=0;\n    while(i<10) {  i++;\n        if(i==3)\n            continue;\n        printf(\"%d\",i);\n    }\n    return 0;\n}"
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "void main()\n{\n  int i = 0, j = 0;\n  for (i = 0;i < 3; i++)\n  {\n    for (j = 0;j < 3; j++)\n    {\n      if (i > 1)\n        break;\n      printf(\"Hello \\n\");\n    }\n    printf(\"Hi \\n\");\n  }\n}"
+       "lang": "c",
+       "text": "void main() {\n    int i = 0, j = 0;\n    for(i = 0;i < 3; i++) {\n        for(j = 0;j < 3; j++) {\n            if(i > 1)\n                break;\n            printf(\"Hello \\n\");\n        }\n        printf(\"Hi \\n\");\n    }\n}"
       }
      ],
      "marks": 10
@@ -341,8 +341,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\n  int i = 0;\n  int a=5, b=6;\n  if (a/b && (++i < 50)) {\n    printf(\"Short Circuit and Logical AND\\n\");\n    printf(\"%d\\n\",i);\n  }\n  if (b/a || (++i < 50)) {\n    printf(\"Short Circuit and Logical OR\\n\");\n    printf(\"%d\\n\",i);\n  }\n  return 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    int i = 0;\n    int a=5, b=6;\n    if(a/b && (++i < 50)) {\n        printf(\"Short Circuit and Logical AND\\n\");\n        printf(\"%d\\n\",i);\n    }\n    if(b/a || (++i < 50)) {\n        printf(\"Short Circuit and Logical OR\\n\");\n        printf(\"%d\\n\",i);\n    }\n    return 0;\n}"
       }
      ],
      "marks": 10
@@ -374,8 +374,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\n  extern int i;\n  i=20;\n  printf(\"%d\\n\",sizeof(i));\n  return 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    extern int i;\n    i=20;\n    printf(\"%d\\n\",sizeof(i));\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -383,8 +383,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\n  int a;\n  a = (1,45,012);\n  printf(\"%d\", a);\n  return 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    int a;\n    a = (1,45,012);\n    printf(\"%d\", a);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -392,8 +392,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\n  int a= 0;int b = 20;char x =1;char y =10;\n  if(y,b,x,a)\n    printf(\"hello\");\n  else\n    printf(\"goodbye\");\n  return 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    int a= 0;\n    int b = 20;\n    char x =1;\n    char y =10;\n    if(y,b,x,a)\n        printf(\"hello\");\n    else\n        printf(\"goodbye\");\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -401,8 +401,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\n  int i=-3, j=2, k=0, m;\n  m = ++i && ++j && ++k;\n  printf(\"%d, %d, %d, %d\\n\", i, j, k, m);\n  return 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    int i=-3, j=2, k=0, m;\n    m = ++i && ++j && ++k;\n    printf(\"%d, %d, %d, %d\\n\", i, j, k, m);\n    return 0;\n}"
       },
       {
        "type": "list",
@@ -415,7 +415,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "int i=3, j=3, k=4, m=1;\nz1=i++ - j--;\nz2=++k % -- m;"
       }
      ],

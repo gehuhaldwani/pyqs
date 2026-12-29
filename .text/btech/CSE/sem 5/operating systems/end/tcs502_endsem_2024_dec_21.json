@@ -62,7 +62,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "main()\n{\n  fork();\n  printf(“Hello”);\n  fork();\n  printf(“Linux”);\n  fork();\n  printf(“RedHat”);\n}"
+       "text": "main() {\n    fork();\n    printf(“Hello”);\n    fork();\n    printf(“Linux”);\n    fork();\n    printf(“RedHat”);\n}"
       },
       {
        "type": "text",
@@ -241,25 +241,20 @@
       },
       {
        "type": "text",
-       "md": "semaphore mutex=1, empty=n, full=0; (n is the size of buffer)"
+       "md": "semaphore mutex=1, empty=n, full=0: (n is the size of buffer)"
       },
       {
-       "type": "text",
-       "md": "Producer"
-      },
-      {
-       "type": "code",
-       "lang": "c",
-       "text": "while(1)\n{\n  //produce item\n  wait (mutex);\n  //line 1\n  wait(empty);\n  //line 2\n  ……..\n  ……..\n  // add item to buffer\n  ……….\n  signal(mutex);\n  signal(full);\n}"
-      },
-      {
-       "type": "text",
-       "md": "Consumer"
-      },
-      {
-       "type": "code",
-       "lang": "c",
-       "text": "do\n{\n  wait (mutex);\n  //line 3\n  wait(full);\n  //line 4\n  ……….\n  // consume item from buffer\n  ……….\n  signal(mutex);\n  signal(empty);\n} while(1);"
+       "type": "columns",
+       "rows": [
+        [
+         "Producer",
+         "Consumer"
+        ],
+        [
+         "`while(1)`\n`{`\n`    //produce item`\n`    wait (mutex);`\n`    //line 1`\n`    wait(empty);`\n`    //line 2`\n`    ……..`\n`    ……..`\n`    // add item to buffer`\n`    ……….`\n`    signal(mutex);`\n`    signal(full);`\n`}`",
+         "`do`\n`{`\n`    wait (mutex);`\n`    //line 3`\n`    wait(full);`\n`    //line 4`\n`    ……….`\n`    ……….`\n`    // consume item from buffer`\n`    ……….`\n`    signal(mutex);`\n`    signal(empty);`\n`} while(1);`"
+        ]
+       ]
       },
       {
        "type": "text",

@@ -80,12 +80,29 @@
        "md": "Calculate the coefficient of correlation between $X$ and $Y$ for the following :"
       },
       {
-       "type": "text",
-       "md": "$X : 1\\ 3\\ 4\\ 5\\ 7\\ 8\\ 10$"
-      },
-      {
-       "type": "text",
-       "md": "$Y : 2\\ 6\\ 8\\ 10\\ 14\\ 16\\ 20$"
+       "type": "columns",
+       "rows": [
+        [
+         "$X$ :",
+         "$1$",
+         "$3$",
+         "$4$",
+         "$5$",
+         "$7$",
+         "$8$",
+         "$10$"
+        ],
+        [
+         "$Y$ :",
+         "$2$",
+         "$6$",
+         "$8$",
+         "$10$",
+         "$14$",
+         "$16$",
+         "$20$"
+        ]
+       ]
       }
      ],
      "marks": 10
@@ -112,12 +129,23 @@
        "md": "Find linear regression equation of $Y$ on $X$ for the following two sets of data:"
       },
       {
-       "type": "text",
-       "md": "$X : 2\\ 4\\ 6\\ 8$"
-      },
-      {
-       "type": "text",
-       "md": "$Y : 3\\ 7\\ 5\\ 10$"
+       "type": "columns",
+       "rows": [
+        [
+         "$X$ :",
+         "$2$",
+         "$4$",
+         "$6$",
+         "$8$"
+        ],
+        [
+         "$Y$ :",
+         "$3$",
+         "$7$",
+         "$5$",
+         "$10$"
+        ]
+       ]
       }
      ],
      "marks": 10
@@ -166,19 +194,42 @@
        "md": "A random variable $X$ has the following probability function:"
       },
       {
-       "type": "text",
-       "md": "$x : 0\\ 1\\ 2\\ 3\\ 4\\ 5\\ 6\\ 7$"
-      },
-      {
-       "type": "text",
-       "md": "$Y : 0\\ k\\ 2k\\ 2k\\ 3k\\ k2\\ 2k2\\ 7k2 + k$"
+       "type": "columns",
+       "rows": [
+        [
+         "$X$ :",
+         "$0$",
+         "$1$",
+         "$2$",
+         "$3$",
+         "$4$",
+         "$5$",
+         "$6$",
+         "$7$"
+        ],
+        [
+         "$Y$ :",
+         "$0$",
+         "$k$",
+         "$2k$",
+         "$2k$",
+         "$3k$",
+         "$k^2$",
+         "$2k^2$",
+         "$7k^2 + k$"
+        ]
+       ]
       },
       {
        "type": "list",
        "items": [
         {
          "label": "(i)",
-         "md": "Find $k$, (ii) Evaluate $P(X < 6)$, $P(X \\ge 6)$ and $P(0 < X < 5)$"
+         "md": "Find $k$,"
+        },
+        {
+         "label": "(ii)",
+         "md": "Evaluate $P(X < 6)$, $P(X \\ge 6)$ and $P(0 < X < 5)$"
         }
        ]
       }

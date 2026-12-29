@@ -146,7 +146,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main() {\n    int a = 3, b = 7, c = 5;\n    printf(\"%d %d %d\",\n        (a > b) ? (a > c ? a : c) : (b > c ? b : c),\n        (a < b) ? (a < c ? a : c) : (b < c ? b : c),\n        (a == b) ? (b == c ? a : b) : (c == a ? c : a));\n    return 0;\n}"
+       "text": "#include <stdio.h>\nint main() {\n    int a = 3, b = 7, c = 5;\n    printf(\"%d %d %d\",\n    (a > b) ? (a > c ? a : c) : (b > c ? b : c),\n    (a < b) ? (a < c ? a : c) : (b < c ? b : c),\n    (a == b) ? (b == c ? a : b) : (c == a ? c : a));\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -164,7 +164,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main()\n{\n    unsigned int x = 8;\n    int result = x << 2;\n    printf(\"%d \", result);\n    result = x >> 1;\n    printf(\"%d\", result);\n    return 0;\n}"
+       "text": "#include <stdio.h>\nint main() {\n    unsigned int x = 8;\n    int result = x << 2;\n    printf(\"%d \", result);\n    result = x >> 1;\n    printf(\"%d\", result);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -173,7 +173,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nvoid func() {\n    static int x;\n    printf(\"%d \", x);\n    x++;\n}\n\nint main() {\n    func();\n    func();\n    func();\n    return 0;\n}"
+       "text": "#include <stdio.h>\nvoid func() {\n    static int x;\n    printf(\"%d \", x);\n    x++;\n}\nint main() {\n    func();\n    func();\n    func();\n    return 0;\n}"
       }
      ],
      "marks": 10

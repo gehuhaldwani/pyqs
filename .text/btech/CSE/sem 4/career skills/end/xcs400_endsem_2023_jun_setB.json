@@ -27,7 +27,7 @@
   "Each question carries equal marks.",
   "Calculator is not allowed.",
   "There is no negative marking.",
-  "It is compulsory to mention the SET in the"
+  "It is compulsory to mention the SET in the OMR sheet."
  ],
  "questions": [
   {
@@ -197,10 +197,6 @@
        "md": "Floppy"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Directions for questions 6 - 15 : A sentence has been given in Active/Passive Voice. Out of the four alternatives suggested below, select the one which best expresses the same sentence in Passive/Active Voice :"
     }
    ],
    "marks": 1
@@ -236,7 +232,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions for questions 6 - 15 : A sentence has been given in Active/Passive Voice. Out of the four alternatives suggested below, select the one which best expresses the same sentence in Passive/Active Voice :"
+    }
+   ]
   },
   {
    "no": "7",
@@ -531,10 +533,6 @@
        "md": "An old shirt was gave to the beggar by Mohan."
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Directions for questions 16 - 20 : Choose the option which is in the proper parallel structure :"
     }
    ],
    "marks": 1
@@ -566,7 +564,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions for questions 16 - 20 : Choose the option which is in the proper parallel structure :"
+    }
+   ]
   },
   {
    "no": "17",
@@ -680,30 +684,6 @@
        "md": "Grandpa walked with care, haltingly and in a slow way."
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Directions for questions 21-30 : Read the following passages carefully and answer the questions given below them."
-    },
-    {
-     "type": "text",
-     "md": "PASSAGE"
-    },
-    {
-     "type": "text",
-     "md": "A few weeks ago, I ran into an old friend who is currently one of the mandarins deciding India’s economic and financial policies. He asked, “And so, how is IIT doing ?” As one can only indulge in friendly banter at such gatherings, I responded with, “Not so well actually. Your market-friendly policies have forced us to raise the fee, so we have 50% fewer Ph. D. applicants this year. Not batting an eyelid, he shot back : “Obviously. Your Ph. D. students don’t have any market value.” Taken aback, I shifted to a more serious tone and tried to start a discussion on the need for research in these **globalised** times. But he had already walked away. The last word on the imperatives of the ‘market’ had been spoken. Actually, this view of higher education should not have surprised me. Worthies who look at everything as consumer products classify higher education as a ‘non-merit’ good. Non-merit goods are those where only the individual benefits from acquiring them and not the society as a whole. Multilateral agencies like The World Bank have too been pushing countries like India to stop subsidies to higher education."
-    },
-    {
-     "type": "text",
-     "md": "When Ron Brown, former US commerce secretary visited India, a public meeting was organized at IIT Delhi. At that meeting I asked him : “I understand that since the 19th century all the way up to the 1970s, most land grant and state universities in the US virtually provided free education to state citizens. Was that good for the economy, or should they have charged high fees in the early 20th century ?” He replied, “It was great for the economy. It was one of the best things that the US government did at that particular time in American history—building institutions of higher education which were accessible to the **masses** of the people. I think it is one of the reasons why our economy grew and **prospered**, one of the ways in which the US was able to close some of its social gaps. So, people who lived in rural areas would have the same kind of access to higher education as people living in other parts of the country. It was one of the reasons for making America strong.”"
-    },
-    {
-     "type": "text",
-     "md": "Our policymakers seem **unaware** that their mentors in the US did not follow policies at home which they now prescribe for other countries. Ron Brown’s remarks summarize the importance of policymakers in the US place on higher education as a vehicle for upward mobility, for the poorer sectors of their population. Even today, a majority of Americans study in state-run institutions. Some of these institutions, like Berkeley and the Universities of Michigan, Illinois, Ohio, Wisconsin and Texas, are among the best in world. The annual tuition charged from state residents (about \\$ 5000 a year) is about a month’s salary paid to a lecturer. Even this fee is **waived** for most students. In addition, students receive stipends for books, food, and hostel charges. The basic principle is that no student who gets admission to a university should have to depend on parental support if it is not available."
-    },
-    {
-     "type": "text",
-     "md": "Ron Brown’s remarks went unnoticed in India. Every other day some luminary or the other opines that universities and technical education institutions should increase their charges and that such education should not be subsidized. Most editorials echo these sentiments. Eminent industrialists pontificate that we should run educational institutions like business houses. Visiting experts from the Bank and the IMF, in their newly emerging **concern** for the poor, advise us to divert funds from higher education to primary education."
     }
    ],
    "marks": 1
@@ -739,7 +719,33 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions for questions 21-30 : Read the following passages carefully and answer the questions given below them."
+    },
+    {
+     "type": "text",
+     "md": "PASSAGE"
+    },
+    {
+     "type": "text",
+     "md": "A few weeks ago, I ran into an old friend who is currently one of the mandarins deciding India’s economic and financial policies. He asked, “And so, how is IIT doing ?” As one can only indulge in friendly banter at such gatherings, I responded with, “Not so well actually. Your market-friendly policies have forced us to raise the fee, so we have 50% fewer Ph. D. applicants this year. Not batting an eyelid, he shot back : “Obviously. Your Ph. D. students don’t have any market value.” Taken aback, I shifted to a more serious tone and tried to start a discussion on the need for research in these **globalised** times. But he had already walked away. The last word on the imperatives of the ‘market’ had been spoken. Actually, this view of higher education should not have surprised me. Worthies who look at everything as consumer products classify higher education as a ‘non-merit’ good. Non-merit goods are those where only the individual benefits from acquiring them and not the society as a whole. Multilateral agencies like The World Bank have too been pushing countries like India to stop subsidies to higher education."
+    },
+    {
+     "type": "text",
+     "md": "When Ron Brown, former US commerce secretary visited India, a public meeting was organized at IIT Delhi. At that meeting I asked him : “I understand that since the 19th century all the way up to the 1970s, most land grant and state universities in the US virtually provided free education to state citizens. Was that good for the economy, or should they have charged high fees in the early 20th century ?” He replied, “It was great for the economy. It was one of the best things that the US government did at that particular time in American history—building institutions of higher education which were accessible to the **masses** of the people. I think it is one of the reasons why our economy grew and **prospered**, one of the ways in which the US was able to close some of its social gaps. So, people who lived in rural areas would have the same kind of access to higher education as people living in other parts of the country. It was one of the reasons for making America strong.”"
+    },
+    {
+     "type": "text",
+     "md": "Our policymakers seem **unaware** that their mentors in the US did not follow policies at home which they now prescribe for other countries. Ron Brown’s remarks summarize the importance of policymakers in the US place on higher education as a vehicle for upward mobility, for the poorer sectors of their population. Even today, a majority of Americans study in state-run institutions. Some of these institutions, like Berkeley and the Universities of Michigan, Illinois, Ohio, Wisconsin and Texas, are among the best in world. The annual tuition charged from state residents (about \\$ 5000 a year) is about a month’s salary paid to a lecturer. Even this fee is **waived** for most students. In addition, students receive stipends for books, food, and hostel charges. The basic principle is that no student who gets admission to a university should have to depend on parental support if it is not available."
+    },
+    {
+     "type": "text",
+     "md": "Ron Brown’s remarks went unnoticed in India. Every other day some luminary or the other opines that universities and technical education institutions should increase their charges and that such education should not be subsidized. Most editorials echo these sentiments. Eminent industrialists pontificate that we should run educational institutions like business houses. Visiting experts from the Bank and the IMF, in their newly emerging **concern** for the poor, advise us to divert funds from higher education to primary education."
+    }
+   ]
   },
   {
    "no": "22",
@@ -1042,10 +1048,6 @@
        "md": "Decentralised"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Directions for questions 31 - 35 : Choose the option which does not have a parallel structure :"
     }
    ],
    "marks": 1
@@ -1077,7 +1079,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions for questions 31 - 35 : Choose the option which does not have a parallel structure :"
+    }
+   ]
   },
   {
    "no": "32",
@@ -1191,10 +1199,6 @@
        "md": "No error"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Directions for questions 36-45 : Choose the correct option to complete the sentence :"
     }
    ],
    "marks": 1
@@ -1230,7 +1234,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions for questions 36-45 : Choose the correct option to complete the sentence :"
+    }
+   ]
   },
   {
    "no": "37",
@@ -1525,10 +1535,6 @@
        "md": "celebrate our success but it charges us hard work with dedication."
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Directions for questions 46 - 50 : In each of the following question pair there is a common relationship between two given words. Choose the correct alternatives to form the same relationship :"
     }
    ],
    "marks": 1
@@ -1564,7 +1570,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions for questions 46 - 50 : In each of the following question pair there is a common relationship between two given words. Choose the correct alternatives to form the same relationship :"
+    }
+   ]
   },
   {
    "no": "47",
@@ -1694,14 +1706,6 @@
        "md": "Nation"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Directions for questions 51-52 : Answer the questions based on the information given below :"
-    },
-    {
-     "type": "text",
-     "md": "A, B, C, D and E play a game of cards. A says to B “If you give me 5 cards, I will have as many cards as E has”. In reply, B says to A “If you give me 5 cards, I will have as many cards as D has”. A and E together have 20 cards more than what D and B have together. Also, B has 4 cards more than C and the total number of cards with all of them is 201."
     }
    ],
    "marks": 1
@@ -1737,7 +1741,17 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions for questions 51-52 : Answer the questions based on the information given below :"
+    },
+    {
+     "type": "text",
+     "md": "A, B, C, D and E play a game of cards. A says to B “If you give me 5 cards, I will have as many cards as E has”. In reply, B says to A “If you give me 5 cards, I will have as many cards as D has”. A and E together have 20 cards more than what D and B have together. Also, B has 4 cards more than C and the total number of cards with all of them is 201."
+    }
+   ]
   },
   {
    "no": "52",
@@ -1768,10 +1782,6 @@
        "md": "E"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Directions for questions 53-60 : Each of these questions contains statements followed by conclusions. Decide which of the given conclusions logically follow from the given statements."
     }
    ],
    "marks": 1
@@ -1852,7 +1862,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions for questions 53-60 : Each of these questions contains statements followed by conclusions. Decide which of the given conclusions logically follow from the given statements."
+    }
+   ]
   },
   {
    "no": "54",
@@ -2557,7 +2573,43 @@
        "md": "Friday"
       }
      ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "66",
+   "page": 31,
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Find the difference between the number of male employees in company C and the number of female employees in company A :"
     },
+    {
+     "type": "list",
+     "items": [
+      {
+       "label": "(a)",
+       "md": "140"
+      },
+      {
+       "label": "(b)",
+       "md": "125"
+      },
+      {
+       "label": "(c)",
+       "md": "105"
+      },
+      {
+       "label": "(d)",
+       "md": "95"
+      }
+     ]
+    }
+   ],
+   "marks": 1,
+   "lead": [
     {
      "type": "text",
      "md": "Directions for questions 66-70 : The table given below shows the number of male employees and the percentage of female employees in five different companies."
@@ -2601,41 +2653,7 @@
       ]
      ]
     }
-   ],
-   "marks": 1
-  },
-  {
-   "no": "66",
-   "page": 31,
-   "parts": [],
-   "body": [
-    {
-     "type": "text",
-     "md": "Find the difference between the number of male employees in company C and the number of female employees in company A :"
-    },
-    {
-     "type": "list",
-     "items": [
-      {
-       "label": "(a)",
-       "md": "140"
-      },
-      {
-       "label": "(b)",
-       "md": "125"
-      },
-      {
-       "label": "(c)",
-       "md": "105"
-      },
-      {
-       "label": "(d)",
-       "md": "95"
-      }
-     ]
-    }
-   ],
-   "marks": 1
+   ]
   },
   {
    "no": "67",
@@ -2765,10 +2783,6 @@
        "md": "8 : 15"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Directions for questions 71-73 : The questions given below consists of three statements numbered I, II and III below them. You have to decide whether the data provided in the statements are sufficient to answer the question. Read all the statements and give the answer :"
     }
    ],
    "marks": 1
@@ -2820,7 +2834,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions for questions 71-73 : The questions given below consists of three statements numbered I, II and III below them. You have to decide whether the data provided in the statements are sufficient to answer the question. Read all the statements and give the answer :"
+    }
+   ]
   },
   {
    "no": "72",
@@ -2908,30 +2928,6 @@
        "md": "Data in either statement I alone or statement III alone is sufficient to answer the question."
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Directions for questions 74-78 : Answer the questions based on the information given below :"
-    },
-    {
-     "type": "text",
-     "md": "The pie chart given below shows the percentage distribution of the number of toys manufactured by seven different toy manufacturing companies in 2016."
-    },
-    {
-     "type": "text",
-     "md": "Note : Number of toys manufactured by company B in 2016 = 6800."
-    },
-    {
-     "type": "figure",
-     "page": 36,
-     "box": [
-      397,
-      226,
-      698,
-      861
-     ],
-     "alt": "Pie chart of toys manufactured by seven companies",
-     "image": "xcs400_endsem_2023_jun_setB-fig1.webp"
     }
    ],
    "marks": 1
@@ -2967,7 +2963,33 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions for questions 74-78 : Answer the questions based on the information given below :"
+    },
+    {
+     "type": "text",
+     "md": "The pie chart given below shows the percentage distribution of the number of toys manufactured by seven different toy manufacturing companies in 2016."
+    },
+    {
+     "type": "text",
+     "md": "Note : Number of toys manufactured by company B in 2016 = 6800."
+    },
+    {
+     "type": "figure",
+     "page": 36,
+     "box": [
+      397,
+      226,
+      698,
+      861
+     ],
+     "alt": "Pie chart of toys manufactured by seven companies",
+     "image": "xcs400_endsem_2023_jun_setB-fig1.webp"
+    }
+   ]
   },
   {
    "no": "75",
@@ -3097,14 +3119,6 @@
        "md": "5600"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Directions for questions 79-81 : Answer the questions based on the information given below :"
-    },
-    {
-     "type": "text",
-     "md": "A cube of side 3 cms is taken and is painted red on all it’s faces. it is now cut into equal sized cubes of side 1 cm."
     }
    ],
    "marks": 1
@@ -3140,7 +3154,17 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions for questions 79-81 : Answer the questions based on the information given below :"
+    },
+    {
+     "type": "text",
+     "md": "A cube of side 3 cms is taken and is painted red on all it’s faces. it is now cut into equal sized cubes of side 1 cm."
+    }
+   ]
   },
   {
    "no": "80",
@@ -3204,26 +3228,6 @@
        "md": "4 : 3"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Directions for questions 82-86 : Answer the questions based on the information given below :"
-    },
-    {
-     "type": "text",
-     "md": "The given line graph shows the difference between number of males and females i.e. (male-female) and number of females, who visited five different types of exhibitions ?"
-    },
-    {
-     "type": "figure",
-     "page": 40,
-     "box": [
-      283,
-      130,
-      672,
-      915
-     ],
-     "alt": "Line graph of exhibition visitors",
-     "image": "xcs400_endsem_2023_jun_setB-fig2.webp"
     }
    ],
    "marks": 1
@@ -3259,7 +3263,29 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions for questions 82-86 : Answer the questions based on the information given below :"
+    },
+    {
+     "type": "text",
+     "md": "The given line graph shows the difference between number of males and females i.e. (male-female) and number of females, who visited five different types of exhibitions ?"
+    },
+    {
+     "type": "figure",
+     "page": 40,
+     "box": [
+      283,
+      130,
+      672,
+      915
+     ],
+     "alt": "Line graph of exhibition visitors",
+     "image": "xcs400_endsem_2023_jun_setB-fig2.webp"
+    }
+   ]
   },
   {
    "no": "83",
@@ -3389,7 +3415,30 @@
        "md": "720"
       }
      ]
+    }
+   ],
+   "marks": 1
+  },
+  {
+   "no": "87",
+   "page": 43,
+   "parts": [],
+   "body": [
+    {
+     "type": "text",
+     "md": "Seven athletes A, B, C, D, E, F and G are running in a marathon first. Which athlete finished the race first ?"
     },
+    {
+     "type": "text",
+     "md": "I : Only two athletes finished the race after C. A finished the race after D but finished before G. E finished at the second position. F finished at last position."
+    },
+    {
+     "type": "text",
+     "md": "II : The number of athletes finishing the race before A and the number of athletes finished after A is equal. G finished after C but finished before F. Only two athletes finished before D. E finished before A but not at the first place."
+    }
+   ],
+   "marks": 1,
+   "lead": [
     {
      "type": "text",
      "md": "Directions for questions 87-90 : In each of the following questions, a question stem is followed by two different statements. You need to decide whether the statements given are sufficient to answer the question asked. Mark your answer option as :"
@@ -3415,28 +3464,7 @@
       }
      ]
     }
-   ],
-   "marks": 1
-  },
-  {
-   "no": "87",
-   "page": 43,
-   "parts": [],
-   "body": [
-    {
-     "type": "text",
-     "md": "Seven athletes A, B, C, D, E, F and G are running in a marathon first. Which athlete finished the race first ?"
-    },
-    {
-     "type": "text",
-     "md": "I : Only two athletes finished the race after C. A finished the race after D but finished before G. E finished at the second position. F finished at last position."
-    },
-    {
-     "type": "text",
-     "md": "II : The number of athletes finishing the race before A and the number of athletes finished after A is equal. G finished after C but finished before F. Only two athletes finished before D. E finished before A but not at the first place."
-    }
-   ],
-   "marks": 1
+   ]
   },
   {
    "no": "88",
@@ -3659,26 +3687,6 @@
        "md": "95 degrees"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Directions for questions 96-100 : Answer the questions based on the information given below :"
-    },
-    {
-     "type": "text",
-     "md": "The bar graph given below shows the number of boys and girls in five different classes of a school."
-    },
-    {
-     "type": "figure",
-     "page": 46,
-     "box": [
-      594,
-      132,
-      955,
-      882
-     ],
-     "alt": "Bar graph of boys and girls in five classes",
-     "image": "xcs400_endsem_2023_jun_setB-fig3.webp"
     }
    ],
    "marks": 1
@@ -3714,7 +3722,29 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions for questions 96-100 : Answer the questions based on the information given below :"
+    },
+    {
+     "type": "text",
+     "md": "The bar graph given below shows the number of boys and girls in five different classes of a school."
+    },
+    {
+     "type": "figure",
+     "page": 46,
+     "box": [
+      594,
+      132,
+      955,
+      882
+     ],
+     "alt": "Bar graph of boys and girls in five classes",
+     "image": "xcs400_endsem_2023_jun_setB-fig3.webp"
+    }
+   ]
   },
   {
    "no": "97",

@@ -54,7 +54,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "fun(int m, int n)\n{int p = 0, q = 0;\nfor (i = 0; i < n; i ++)\nfor (j = i; j < m; J ++)\nif (n > m)\np++;\nelse\nq++; }"
       }
      ],
@@ -433,7 +433,7 @@
         },
         {
          "label": "(ii)",
-         "md": "Write down algorithm for minimum spanning tree using Kruskal’s method artd give order of time complexity.",
+         "md": "Write down algorithm for minimum spanning tree using Kruskal’s method and give order of time complexity.",
          "marks": 5
         }
        ]
@@ -490,16 +490,21 @@
        "md": "What is Set Covering Problem ? Solve set cover problem using Greedy approximation algorithm for following sets :"
       },
       {
-       "type": "text",
-       "md": "S1 = {1, 2, 5, 6, 9, 10}  S2 = {6, 7, 10, 11}"
-      },
-      {
-       "type": "text",
-       "md": "S3 = {1, 2, 3, 4}  S4 = {3, 5, 6, 7, 8}"
-      },
-      {
-       "type": "text",
-       "md": "S5 = {9, 10, 11, 12}  S6 = {4, 8}"
+       "type": "columns",
+       "rows": [
+        [
+         "S1 = {1, 2, 5, 6, 9, 10}",
+         "S2 = {6, 7, 10, 11}"
+        ],
+        [
+         "S3 = {1, 2, 3, 4}",
+         "S4 = {3, 5, 6, 7, 8}"
+        ],
+        [
+         "S5 = {9, 10, 11, 12}",
+         "S6 = {4, 8}"
+        ]
+       ]
       }
      ],
      "marks": 10

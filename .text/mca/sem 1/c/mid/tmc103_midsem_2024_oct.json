@@ -295,8 +295,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nint main () {\n    int m = 10;\n    int n, n1;\n    n = ++m;\n    n1 = m++;\n    n--;\n    --n1;\n    n-= n1;\n    printf (\"%d\",n);\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main() {\n    int m = 10;\n    int n, n1;\n    n = ++m;\n    n1 = m++;\n    n--;\n    --n1;\n    n-= n1;\n    printf(\"%d\",n);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -304,8 +304,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main(){\nint sum;\nfloat j = 1.0, i = 2.0;\nwhile (i/j > 0.0625)\n{\nj = j + j;\nsum = sum+1;\n}\nprintf(\"%d\",sum);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main(){\n    int sum;\n    float j = 1.0, i = 2.0;\n    while(i/j > 0.0625) {\n        j = j + j;\n        sum = sum+1;\n    }\n    printf(\"%d\",sum);\n    return 0;\n}"
       }
      ],
      "marks": 10

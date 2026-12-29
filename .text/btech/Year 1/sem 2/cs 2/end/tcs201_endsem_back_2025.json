@@ -265,8 +265,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nint main()\n{\n    char str[ ] = \"Mindful\";\n    printf (\"%c\", str[3] - 3 );\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nint main() {\n    char str[] = \"Mindful\";\n    printf(\"%c\", str[3] - 3 );\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -274,8 +274,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main()\n{\n    int x[ ]={10,15,20,25,30};\n    int i,*p=x;\n    for(i=0;i<4;i++){\n      *p=*p+5;\n      p=p+1;\n      *p=20;\n      printf(\"%d \",x[i]);\n     }\nreturn 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    int x[]={10,15,20,25,30};\n    int i,*p=x;\n    for(i=0;i<4;i++){\n        *p=*p+5;\n        p=p+1;\n        *p=20;\n        printf(\"%d \",x[i]);\n    }\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -283,8 +283,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main()\n{\nchar str[50];\nFILE *fp=fopen(\"Para.txt\",\"w+\");\nfprintf(fp,\"Stitch in time saves nine\");\nfseek(fp,-10L,2);\nfscanf(fp,\"%5s\",str);\nprintf(\"%s\",str);\nfclose(fp);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    char str[50];\n    FILE *fp=fopen(\"Para.txt\",\"w+\");\n    fprintf(fp,\"Stitch in time saves nine\");\n    fseek(fp,-10L,2);\n    fscanf(fp,\"%5s\",str);\n    printf(\"%s\",str);\n    fclose(fp);\n    return 0;\n}"
       },
       {
        "type": "list",
@@ -297,7 +297,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "words= \"Tic Tac Toe\"\nprint(words[ : : -1] )\nprint(words[-3: ] )"
       },
       {
@@ -306,7 +306,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "dt={}\ncollection=[\"A\",\"BB\",\"CCC\",\"DDDD\"]\nfor w in collection[ : : - 1]:\n    if w not in dt:\n        dt[w] = len(w)*2\nprint(dt)"
       }
      ],

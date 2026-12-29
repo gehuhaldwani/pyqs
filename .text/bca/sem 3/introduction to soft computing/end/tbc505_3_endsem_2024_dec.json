@@ -224,14 +224,46 @@
       },
       {
        "type": "text",
-       "md": "Find the following: (i) $A \\cup B$ (ii) $A \\cap B$ (iii) $A|B$ (iv) $\\overline{A \\cup B}$ (v) $A \\cap \\bar A$"
+       "md": "Find the following:"
       },
       {
        "type": "list",
        "items": [
         {
+         "label": "(i)",
+         "md": "$A \\cup B$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$A \\cap B$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$A|B$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$\\overline{A \\cup B}$"
+        },
+        {
          "label": "(v)",
-         "md": "Algebraic sum (vi) Algebraic product (vii) Bounded sum (viii) Bounded difference"
+         "md": "$A \\cap \\bar A$"
+        },
+        {
+         "label": "(v)",
+         "md": "Algebraic sum"
+        },
+        {
+         "label": "(vi)",
+         "md": "Algebraic product"
+        },
+        {
+         "label": "(vii)",
+         "md": "Bounded sum"
+        },
+        {
+         "label": "(viii)",
+         "md": "Bounded difference"
         }
        ]
       }

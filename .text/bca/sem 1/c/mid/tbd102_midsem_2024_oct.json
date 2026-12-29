@@ -250,8 +250,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main() {\nint x = 5, y = 3, z = 2;\nint result = x > y && y <= z;\nprintf(\"%d\\n\", result);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    int x = 5, y = 3, z = 2;\n    int result = x > y && y <= z;\n    printf(\"%d\\n\", result);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -259,8 +259,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main() {\nint a = 10;\nfloat b = 3.5;\nint result = a / b;\nprintf(\"%d\\n\", result);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    int a = 10;\n    float b = 3.5;\n    int result = a / b;\n    printf(\"%d\\n\", result);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -268,8 +268,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main() {\nint a = 10;\nfloat b = 3.5;\nint result = a<b?a:b;\nprintf(\"%d\\n\", result);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    int a = 10;\n    float b = 3.5;\n    int result = a<b?a:b;\n    printf(\"%d\\n\", result);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -277,8 +277,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main()\n{\n  char ch='A';\n  printf(\"%c-%d\",ch+32,ch+32);\n  return 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    char ch='A';\n    printf(\"%c-%d\",ch+32,ch+32);\n    return 0;\n}"
       }
      ],
      "marks": 10

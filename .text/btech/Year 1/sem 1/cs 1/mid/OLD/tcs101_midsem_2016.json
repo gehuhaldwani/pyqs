@@ -297,7 +297,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include<stdio.h>\n    int main( )\n    {\n        int x, y = 5, z = 5;\n        x = y = = z;\n        printf(“%d”, x);\n        return 0;\n    }"
+       "text": "#include<stdio.h>\nint main() {\n    int x, y = 5, z = 5;\n    x = y = = z;\n    printf(“%d”, x);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -306,7 +306,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include<stdio.h>\nint main( )\n    {\n        printf(“\\”GRAPHIC %% ERA\n        %% HILL %% UNIVERSITY\\“\n        ”);\n        return 0;\n    }"
+       "text": "#include<stdio.h>\nint main() {\n    printf(“\\”GRAPHIC %% ERA\n    %% HILL %% UNIVERSITY\\“\n        ”);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -315,7 +315,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include<stdio.h>\nint main( )\n    {\n        int a, b = 10;\n        a = – b – –;\n        printf(“a = % d, b = %d”, a, b);\n        return 0;\n    }"
+       "text": "#include<stdio.h>\nint main() {\n    int a, b = 10;\n    a = – b – –;\n    printf(“a = % d, b = %d”, a, b);\n    return 0;\n}"
       }
      ],
      "marks": 10

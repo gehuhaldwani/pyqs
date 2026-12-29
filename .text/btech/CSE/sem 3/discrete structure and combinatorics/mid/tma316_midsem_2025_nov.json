@@ -7,7 +7,7 @@
  },
  "paper": {
   "code": "TMA-316",
-  "subject": "Discrete Structures and Combinatrics",
+  "subject": "Discrete Structures and Combinatorics",
   "course": "Bachelor of Technology",
   "semester": 3,
   "title": "Term Evaluation (Odd) Semester Examination - November 2025",
@@ -125,7 +125,28 @@
       },
       {
        "type": "text",
-       "md": "Also find the element(s) which is/are (a) Greatest (b) Maximal (c) Minimal (d) Least."
+       "md": "Also find the element(s) which is/are"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(a)",
+         "md": "Greatest"
+        },
+        {
+         "label": "(b)",
+         "md": "Maximal"
+        },
+        {
+         "label": "(c)",
+         "md": "Minimal"
+        },
+        {
+         "label": "(d)",
+         "md": "Least."
+        }
+       ]
       }
      ],
      "marks": 10

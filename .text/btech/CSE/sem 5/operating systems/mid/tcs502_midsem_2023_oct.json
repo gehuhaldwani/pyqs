@@ -122,7 +122,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "#include <stdio.h>\n#include <unistd.h>\nint main()\n{\nif (fork()) {\n  if (!fork()) {\n    fork();\n    printf(\"1\");\n  }\n    else {\n      printf(\"2\");\n    }\n}\nelse {\n  printf(\"3\");\n}"
       }
      ],
@@ -265,11 +265,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Let us consider the two processes P1 and P2 for accessing critical section as given below. The initial values of shared"
-      },
-      {
-       "type": "text",
-       "md": "Boolean variables B1 and B2 are randomly assigned :"
+       "md": "Let us consider the two processes P1 and P2 for accessing critical section as given below. The initial values of shared Boolean variables B1 and B2 are randomly assigned :"
       },
       {
        "type": "table",

@@ -70,7 +70,20 @@
      "body": [
       {
        "type": "text",
-       "md": "In a cellular communication system with hexagonal cell geometry, the cell radius is $R=1.5$ km. The system initially uses a cluster size of $N=7$. Due to interference issues, the cluster size increased to $N=12$. Assume the path loss exponent $n=4$. Find the frequency reuse ratio Q, (b) the distance between co-channels cells D (c) The ratio of co-channel interference before and after increasing the cluster size."
+       "md": "In a cellular communication system with hexagonal cell geometry, the cell radius is $R=1.5$ km. The system initially uses a cluster size of $N=7$. Due to interference issues, the cluster size increased to $N=12$. Assume the path loss exponent $n=4$. Find the frequency reuse ratio Q,"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(b)",
+         "md": "the distance between co-channels cells D"
+        },
+        {
+         "label": "(c)",
+         "md": "The ratio of co-channel interference before and after increasing the cluster size."
+        }
+       ]
       }
      ],
      "marks": 10
@@ -226,7 +239,20 @@
      "body": [
       {
        "type": "text",
-       "md": "A transmitter radiates a power of 100 W, The transmitter and receiver antenna gains are $G_t = 2$ and $G_r = 3$. The distance between them is 5 km. The operating frequency is 600 MHz Assume free space propagation and system loss factor $L=1$, Find (a) Wavelength ($\\lambda$) (b) Received power ($P_r$)"
+       "md": "A transmitter radiates a power of 100 W, The transmitter and receiver antenna gains are $G_t = 2$ and $G_r = 3$. The distance between them is 5 km. The operating frequency is 600 MHz Assume free space propagation and system loss factor $L=1$, Find"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(a)",
+         "md": "Wavelength ($\\lambda$)"
+        },
+        {
+         "label": "(b)",
+         "md": "Received power ($P_r$)"
+        }
+       ]
       }
      ],
      "marks": 10

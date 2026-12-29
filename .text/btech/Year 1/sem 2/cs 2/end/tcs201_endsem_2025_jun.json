@@ -56,7 +56,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include<stdio.h>\nvoid main()\n{\n    int i = 15;\n    void *ptr = &i;\n    printf(\"%d\", *ptr);\n}"
+       "text": "#include<stdio.h>\nvoid main() {\n    int i = 15;\n    void *ptr = &i;\n    printf(\"%d\", *ptr);\n}"
       },
       {
        "type": "text",
@@ -65,7 +65,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include<stdio.h>\nvoid main()\n{\n    int *p, a = 10;\n    p = &a;\n    *p += 1;\n    printf(\"%d %d\", *p, a);\n}"
+       "text": "#include<stdio.h>\nvoid main() {\n    int *p, a = 10;\n    p = &a;\n    *p += 1;\n    printf(\"%d %d\", *p, a);\n}"
       },
       {
        "type": "text",
@@ -74,7 +74,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include<stdio.h>\nint main()\n{\n    struct forest\n    {\n        int trees;\n        int animals;\n    }F1,*F2;\n    F1.trees=1000;\n    F1.animals=20;\n    F2=&F1;\n    printf(\"%d \", F2.animals);\n    return 0;\n}"
+       "text": "#include<stdio.h>\nint main() {\n    struct forest {\n        int trees;\n        int animals;\n    }F1,*F2;\n    F1.trees=1000;\n    F1.animals=20;\n    F2=&F1;\n    printf(\"%d \", F2.animals);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -83,7 +83,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nvoid fun(int*);\nint main()\n{\n    int i = 10, *p = &i;\n    fun(p++);\n}\nvoid fun(int *p)\n{\n    printf(\"%d\\n\", *p);\n}"
+       "text": "#include <stdio.h>\nvoid fun(int*);\nint main() {\n    int i = 10, *p = &i;\n    fun(p++);\n}\n\nvoid fun(int *p) {\n    printf(\"%d\\n\", *p);\n}"
       },
       {
        "type": "text",
@@ -92,7 +92,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include<stdio.h>\nchar *func(char *pt)\n{\n    pt+=8;\n    return(pt);\n}\nvoid main()\n{\n    char *x, *y;\n    x = \"LIFE IS BEAUTIFUL\";\n    y = func(x);\n    printf(\"%s\", y);\n}"
+       "text": "#include<stdio.h>\nchar *func(char *pt) {\n    pt+=8;\n    return(pt);\n}\n\nvoid main() {\n    char *x, *y;\n    x = \"LIFE IS BEAUTIFUL\";\n    y = func(x);\n    printf(\"%s\", y);\n}"
       },
       {
        "type": "text",
@@ -101,7 +101,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include<stdio.h>\nint main()\n{\n    int a[20] = {10, 30, 80, 120}, i;\n    int *p = a;\n    for (i=0; i<4; i++)\n    {\n        *p = *p + 8;\n        p = p + 1;\n        *p = 100;\n        printf(\" %d\", a[i]);\n    }\n    return 0;\n}"
+       "text": "#include<stdio.h>\nint main() {\n    int a[20] = {10, 30, 80, 120}, i;\n    int *p = a;\n    for(i=0; i<4; i++) {\n        *p = *p + 8;\n        p = p + 1;\n        *p = 100;\n        printf(\" %d\", a[i]);\n    }\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -110,7 +110,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nstruct employee\n{\n    char *empname;\n    int salary;\n};\nint main()\n{\n    struct employee e1, e2;\n    e1.empname = \"Raj Gopal\";\n    e2 = e1;\n    printf(\"%s %s\", e1.empname, e2.empname);\n    return 0;\n}"
+       "text": "#include <stdio.h>\nstruct employee {\n    char *empname;\n    int salary;\n};\nint main() {\n    struct employee e1, e2;\n    e1.empname = \"Raj Gopal\";\n    e2 = e1;\n    printf(\"%s %s\", e1.empname, e2.empname);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -123,7 +123,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main()\n{\n    FILE *infile;\n    char c;\n    infile = fopen(\"sample.txt\", \"w+\");\n    for (c = 'E'; c <= 'P'; c++)\n    {\n        putc(c, infile);\n    }\n    fclose(infile);\n    return 0;\n}"
+       "text": "#include <stdio.h>\nint main() {\n    FILE *infile;\n    char c;\n    infile = fopen(\"sample.txt\", \"w+\");\n    for(c = 'E'; c <= 'P'; c++) {\n        putc(c, infile);\n    }\n    fclose(infile);\n    return 0;\n}"
       },
       {
        "type": "text",

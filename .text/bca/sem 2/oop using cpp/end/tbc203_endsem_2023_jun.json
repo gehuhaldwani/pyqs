@@ -131,8 +131,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "Int Area (int width, int length = 1);\nInt Area (int Size);"
+       "lang": "cpp",
+       "text": "Int Area(int width, int length = 1);\nInt Area(int Size);"
       },
       {
        "type": "text",
@@ -207,7 +207,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "cpp",
        "text": "class Alpha\n{\n    protected:\nint x, y;\n public:\nvoid PutValA();\n void GetValA();\n};\nclass Beta: private Alpha\n{\n int m, n;\nvoid PutValB();\npublic:\n void GetValB();\nclass Gamma: protected Beta\n{\n   int a:\n   public:\n     void GetData();\n     void ShowData();\n};"
       },
       {
@@ -243,15 +243,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Create a class named complex with two members real and imaginary of float data type. Show how we can perform the following operation :"
-      },
-      {
-       "type": "math",
-       "tex": "C_3 = C_1 + C_2"
-      },
-      {
-       "type": "text",
-       "md": "using operator overloading."
+       "md": "Create a class named complex with two members real and imaginary of float data type. Show how we can perform the following operation : $C_3 = C_1 + C_2$ using operator overloading."
       }
      ],
      "marks": 10

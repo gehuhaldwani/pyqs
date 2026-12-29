@@ -41,7 +41,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Discuss various instruction formats in SIC (XE) with example. Also discuss different dressing modes."
+       "md": "Discuss various instruction formats in SIC (XE) with example. Also discuss different addressing modes."
       }
      ],
      "marks": 10
@@ -87,8 +87,24 @@
          "003600"
         ],
         [
+         ".",
+         "."
+        ],
+        [
+         ".",
+         "."
+        ],
+        [
          "3600",
          "103000"
+        ],
+        [
+         ".",
+         "."
+        ],
+        [
+         ".",
+         "."
         ],
         [
          "6390",
@@ -110,20 +126,7 @@
       },
       {
        "type": "text",
-       "md": "Given : (B) = 006000"
-      },
-      {
-       "type": "text",
-       "md": "(PC) = 003000"
-      },
-      {
-       "type": "list",
-       "items": [
-        {
-         "label": "(X)",
-         "md": "= 000090"
-        }
-       ]
+       "md": "Given : (B) = 006000\n(PC) = 003000\n(X) = 000090"
       },
       {
        "type": "table",

@@ -289,7 +289,24 @@
      "body": [
       {
        "type": "text",
-       "md": "A die is thrown 8 times and it is required to find the probability that 3 will show (i) exactly 2 times, (ii) at least seven times and (iii) at least once."
+       "md": "A die is thrown 8 times and it is required to find the probability that 3 will show"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "exactly 2 times,"
+        },
+        {
+         "label": "(ii)",
+         "md": "at least seven times and"
+        },
+        {
+         "label": "(iii)",
+         "md": "at least once."
+        }
+       ]
       }
      ],
      "marks": 10

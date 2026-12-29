@@ -204,7 +204,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "void main()\n{\nint i = 3;\nfloat j;\nj = i/5;\nprintf(\"i=%d j=%f\", i, j);\n}"
+       "text": "void main() {\n    int i = 3;\n    float j;\n    j = i/5;\n    printf(\"i=%d j=%f\", i, j);\n}"
       },
       {
        "type": "list",
@@ -218,7 +218,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "void main()\n{\nint b=15, c=5, d=8, e=8, a;\na = b>c ? c>d ?12 : d>e ? 13 : 14 : 15;\nprintf(\"%d\", a);\n}"
+       "text": "void main() {\n    int b=15, c=5, d=8, e=8, a;\n    a = b>c ? c>d ?12 : d>e ? 13 : 14 : 15;\n    printf(\"%d\", a);\n}"
       }
      ],
      "marks": 3
@@ -256,7 +256,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Write a C program to input threeinteger numbers divide the largest no by the second smaller no. Need to take care of boundary conditions."
+       "md": "Write a C program to input three integer numbers divide the largest no by the second smaller no. Need to take care of boundary conditions."
       }
      ],
      "marks": 5
@@ -394,7 +394,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#define FUNCT(A) A*A*A+A*A+A\n#include<stdio.h>\nint main()\n{\nprintf(\"%d\\n\",FUNCT(5+1));\nreturn 0;\n}"
+       "text": "#define FUNCT(A) A*A*A+A*A+A\n#include<stdio.h>\nint main() {\n    printf(\"%d\\n\",FUNCT(5+1));\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -403,7 +403,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "int main()\n{\nint i=2;\n{\nint i=4,j=5;\nprintf(\"%d,%d\",i,j);\n}\nprintf(\"%d,%d\",i,j);\nreturn 0;\n}"
+       "text": "int main() {\n    int i=2; {\n        int i=4,j=5;\n        printf(\"%d,%d\",i,j);\n    }\n    printf(\"%d,%d\",i,j);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -412,7 +412,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "int main()\n{\nint a=0;\nif(a=0)\nprintf(\"a is Zero\");\nprintf(\"\\nEnd of If\");\nif(a==0)\nprintf(\"a is Value is Zero\");\nprintf(\"\\nEnd of Second If\");\nreturn 0;\n}"
+       "text": "int main() {\n    int a=0;\n    if(a=0)\n        printf(\"a is Zero\");\n    printf(\"\\nEnd of If\");\n    if(a==0)\n        printf(\"a is Value is Zero\");\n    printf(\"\\nEnd of Second If\");\n    return 0;\n}"
       }
      ],
      "marks": 5

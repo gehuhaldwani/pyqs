@@ -63,7 +63,24 @@
      "body": [
       {
        "type": "text",
-       "md": "Draw the architectural diagram of 8085 microprocessor and list out the following (i) General Purpose Registers (ii) Special Purpose registers with their functions (iii)Flags in the flag register with required explanation"
+       "md": "Draw the architectural diagram of 8085 microprocessor and list out the following"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "General Purpose Registers"
+        },
+        {
+         "label": "(ii)",
+         "md": "Special Purpose registers with their functions"
+        },
+        {
+         "label": "(iii)",
+         "md": "Flags in the flag register with required explanation"
+        }
+       ]
       }
      ],
      "marks": 10
@@ -99,7 +116,32 @@
      "body": [
       {
        "type": "text",
-       "md": "Explain the purpose of the following signals in 8085 (i) READY (ii) AD0-AD7 (iii)HOLD (iv) IO/ M (v) INTR"
+       "md": "Explain the purpose of the following signals in 8085"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "READY"
+        },
+        {
+         "label": "(ii)",
+         "md": "AD0-AD7"
+        },
+        {
+         "label": "(iii)",
+         "md": "HOLD"
+        },
+        {
+         "label": "(iv)",
+         "md": "IO/ M"
+        },
+        {
+         "label": "(v)",
+         "md": "INTR"
+        }
+       ]
       }
      ],
      "marks": 10

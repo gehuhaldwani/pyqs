@@ -362,7 +362,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include<stdio.h>\nint main( )\n{ char name [20] = \"graphic\";\n  puts(name+3);\n  puts(\"graphic\"+2);\n  return 0;\n}"
+       "text": "#include<stdio.h>\nint main() {\n    char name[20] = \"graphic\";\n    puts(name+3);\n    puts(\"graphic\"+2);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -371,7 +371,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main( )\n{ int arr[ ] = {1, 2, 3, 4, 5};"
+       "text": "#include <stdio.h>\nint main() {\n    int arr[] = {1, 2, 3, 4, 5};"
       },
       {
        "type": "text",
@@ -384,7 +384,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main( )\n{ char str1[20] = \"Hello\";\n  char *str2;\n  str2 = str1;\n  str2[4] ='O';\n  *str1='O';\n  printf(\"%s\", str2);\n}"
+       "text": "#include <stdio.h>\nint main() {\n    char str1[20] = \"Hello\";\n    char *str2;\n    str2 = str1;\n    str2[4] ='O';\n    *str1='O';\n    printf(\"%s\", str2);\n}"
       },
       {
        "type": "text",
@@ -393,7 +393,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "//Input String : Graphic Era\n#include<stdio.h>\nint main( )\n{\n  char name[50];\n  scanf(\"%s\", name);\n  printf(\"%s\", name);\n  return 0\n}"
+       "text": "//Input String : Graphic Era\n#include<stdio.h>\nint main() {\n    char name[50];\n    scanf(\"%s\", name);\n    printf(\"%s\", name);\n    return 0\n}"
       }
      ],
      "marks": 10

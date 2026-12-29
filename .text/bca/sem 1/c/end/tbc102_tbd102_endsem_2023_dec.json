@@ -68,8 +68,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\nchar* p= “Hello\\n”;\nprintf(p);\nprintf(“Hello” “Reader!”);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    char* p= “Hello\\n”;\n    printf(p);\n    printf(“Hello” “Reader!”);\n    return 0;\n}"
       }
      ],
      "marks": 10

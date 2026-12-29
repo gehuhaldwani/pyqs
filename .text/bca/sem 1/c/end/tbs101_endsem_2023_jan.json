@@ -202,7 +202,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "int a = 20;\nint main( )\n{\nint a = 10;\nprintf(“value of a is %d”,a);\nreturn 0;\n}"
+       "text": "int a = 20;\nint main() {\n    int a = 10;\n    printf(“value of a is %d”,a);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -211,7 +211,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "int main( )\n{\nint i = 5;\nprintf(“%d %d %d”, i++, i++, i++);\nreturn 0;\n}"
+       "text": "int main() {\n    int i = 5;\n    printf(“%d %d %d”, i++, i++, i++);\n    return 0;\n}"
       }
      ],
      "marks": 10

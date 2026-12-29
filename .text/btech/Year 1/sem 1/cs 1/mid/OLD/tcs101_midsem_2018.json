@@ -183,8 +183,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\nint x, y = 5, z = 5;\nx = y==z;\nprintf(\"%d\", x);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    int x, y = 5, z = 5;\n    x = y==z;\n    printf(\"%d\", x);\n    return 0;\n}"
       },
       {
        "type": "list",
@@ -197,8 +197,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "void main()\n{\nprintf(\" \\\"HI %% BYE %% HI\\\"\");\n}"
+       "lang": "c",
+       "text": "void main() {\n    printf(\" \\\"HI %% BYE %% HI\\\"\");\n}"
       }
      ],
      "marks": 3
@@ -424,8 +424,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\nint a=0,b=0,c=0;\n    if( (a=5) || (b=10))\n    {\n    printf(\"%d %d\",++a,b++);\n    }\n    return 0;\n    }"
+       "lang": "c",
+       "text": "int main() {\n    int a=0,b=0,c=0;\n    if( (a=5) || (b=10)) {\n        printf(\"%d %d\",++a,b++);\n    }\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -433,8 +433,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\nchar a = 40;\nchar b = 40;\nchar c = 10;\nchar d = (a * b) / c;\nprintf (\"%d \", d);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    char a = 40;\n    char b = 40;\n    char c = 10;\n    char d = (a * b) / c;\n    printf(\"%d \", d);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -442,8 +442,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\nfloat a=23.3;\nif(a==23.3)\n{\nprintf(\"EQ\");\n}\nelse\n{\nprintf(\"NQ\");\n}\nreturn 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    float a=23.3;\n    if(a==23.3) {\n        printf(\"EQ\");\n    }\n    else {\n        printf(\"NQ\");\n    }\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -451,8 +451,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\nint a;\nchar c='9';\na=c-9;\nprintf (\"%d\\t%c\", a,a);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    int a;\n    char c='9';\n    a=c-9;\n    printf(\"%d\\t%c\", a,a);\n    return 0;\n}"
       }
      ],
      "marks": 5

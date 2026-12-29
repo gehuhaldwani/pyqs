@@ -76,8 +76,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main(void)\n{\n    int i = 10 > 9 > 7 < 8;\n    printf(“%d”, i);\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main(void) {\n    int i = 10 > 9 > 7 < 8;\n    printf(“%d”, i);\n    return 0;\n}"
       }
      ],
      "marks": 10
@@ -151,8 +151,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main()\n{\n    printf(“before continue”);\n    continue;\n    printf(“after continue\\n”);\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    printf(“before continue”);\n    continue;\n    printf(“after continue\\n”);\n}"
       }
      ],
      "marks": 10
@@ -175,8 +175,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main()\n{\n    int i = 0;\n    int x = i++, y = ++i;\n    printf(“%d % d\\n”, x, y);\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    int i = 0;\n    int x = i++, y = ++i;\n    printf(“%d % d\\n”, x, y);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -184,8 +184,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nvoid main()\n{\n    int x = 4, y, z;\n    y = --x;\n    z = x--;\n    printf(“%d%d%d”, x, y, z);\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nvoid main() {\n    int x = 4, y, z;\n    y = --x;\n    z = x--;\n    printf(“%d%d%d”, x, y, z);\n}"
       }
      ],
      "marks": 10
@@ -221,8 +221,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main()\n{\n    int a = 15, b = 2;\n    char x = ‘a’;\n    double div;\n    div = (double)a/b;\n    x = x + 3;\n    printf(“ %c\\n”, x);\n    printf(“ %f”, div);\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    int a = 15, b = 2;\n    char x = ‘a’;\n    double div;\n    div = (double)a/b;\n    x = x + 3;\n    printf(“ %c\\n”, x);\n    printf(“ %f”, div);\n    return 0;\n}"
       }
      ],
      "marks": 10

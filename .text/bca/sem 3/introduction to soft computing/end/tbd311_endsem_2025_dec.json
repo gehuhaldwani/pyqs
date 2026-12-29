@@ -254,7 +254,31 @@
        "items": [
         {
          "label": "(i)",
-         "md": "$B1\\cup B2$ (ii) $B1\\cap\\overline{B2}$ (iii) $B1|B2$ (iv) $\\overline{B1\\cup B2}$ (iv) $B1\\cup B2$ (v) Algebraic Sum (vi) Bounded Difference"
+         "md": "$B1\\cup B2$"
+        },
+        {
+         "label": "(ii)",
+         "md": "$B1\\cap\\overline{B2}$"
+        },
+        {
+         "label": "(iii)",
+         "md": "$B1|B2$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$\\overline{B1\\cup B2}$"
+        },
+        {
+         "label": "(iv)",
+         "md": "$B1\\cup B2$"
+        },
+        {
+         "label": "(v)",
+         "md": "Algebraic Sum"
+        },
+        {
+         "label": "(vi)",
+         "md": "Bounded Difference"
         }
        ]
       }
@@ -364,8 +388,13 @@
        "md": "Describe the key elements of a Genetic Algorithm: encoding, crossover, and mutation. Illustrate a crossover and a mutation operation on two binary strings:"
       },
       {
-       "type": "text",
-       "md": "$P1: 1100101$    $P2: 0011100$"
+       "type": "columns",
+       "rows": [
+        [
+         "$P1: 1100101$",
+         "$P2: 0011100$"
+        ]
+       ]
       }
      ],
      "marks": 10

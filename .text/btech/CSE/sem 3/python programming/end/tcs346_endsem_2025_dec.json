@@ -505,7 +505,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "data = [3, 7]\ndata.insert(1, [9, 8])\ndata += [10, 11]\nprint(data)"
       },
       {
@@ -514,7 +514,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "t = (\"A\", \"B\", \"C\", \"D\", \"E\")\nprint(t[0:3])\nprint(t[-4:-1])\nprint(t[::-1])"
       },
       {
@@ -523,7 +523,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "import numpy as np\narr = np.array([2, 4, 6, 8, 10])\nprint(arr + 3)\nprint(arr[1:4])"
       },
       {
@@ -532,7 +532,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "import pandas as pd\ndf = pd.DataFrame([1, 2, 3, 4])\nf = lambda x: x**3\nprint(f(df))"
       }
      ],

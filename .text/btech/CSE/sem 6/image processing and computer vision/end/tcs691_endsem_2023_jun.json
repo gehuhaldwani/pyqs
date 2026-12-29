@@ -55,7 +55,24 @@
      "body": [
       {
        "type": "text",
-       "md": "Give a gray scale image on paper whose physical dimension in $12.5\\text{ inch} \\times 12.5\\text{ inch}$, scanned at the rate of 300 dpi. Then calculate (i) How many bits are required to represent the image, (ii) How much time is required to transmit the image if the modem is 128 kbps, (iii) Estimate these two values if it were a binary image."
+       "md": "Give a gray scale image on paper whose physical dimension in $12.5\\text{ inch} \\times 12.5\\text{ inch}$, scanned at the rate of 300 dpi. Then calculate"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "(i)",
+         "md": "How many bits are required to represent the image,"
+        },
+        {
+         "label": "(ii)",
+         "md": "How much time is required to transmit the image if the modem is 128 kbps,"
+        },
+        {
+         "label": "(iii)",
+         "md": "Estimate these two values if it were a binary image."
+        }
+       ]
       }
      ],
      "marks": 10

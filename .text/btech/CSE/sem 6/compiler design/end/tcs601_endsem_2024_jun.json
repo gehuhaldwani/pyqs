@@ -60,7 +60,19 @@
        "items": [
         {
          "label": "i.",
-         "md": "Bootstrapping  ii. CFG  iii. Token with their types  iv. Single pass and Multi-pass compiler."
+         "md": "Bootstrapping"
+        },
+        {
+         "label": "ii.",
+         "md": "CFG"
+        },
+        {
+         "label": "iii.",
+         "md": "Token with their types"
+        },
+        {
+         "label": "iv.",
+         "md": "Single pass and Multi-pass compiler."
         }
        ]
       }
@@ -76,52 +88,24 @@
        "md": "With suitable example explain the problems arises by left recursive and non-deterministic grammar. Remove the left recursion (if any) from the following grammar productions:"
       },
       {
-       "type": "text",
-       "md": "i."
-      },
-      {
-       "type": "math",
-       "tex": "S \\to Aa/b"
-      },
-      {
-       "type": "math",
-       "tex": "A \\to Sd/c"
-      },
-      {
-       "type": "math",
-       "tex": "B \\to cd/e"
-      },
-      {
-       "type": "text",
-       "md": "ii."
-      },
-      {
-       "type": "math",
-       "tex": "S \\to Sda/ca/b"
-      },
-      {
-       "type": "math",
-       "tex": "S \\to Sab/Scd/a/b/c"
-      },
-      {
-       "type": "math",
-       "tex": "A \\to Aa/Acd/d/a"
-      },
-      {
-       "type": "text",
-       "md": "iii."
-      },
-      {
-       "type": "math",
-       "tex": "E \\to E - T/T"
-      },
-      {
-       "type": "math",
-       "tex": "T \\to T * F/F"
-      },
-      {
-       "type": "math",
-       "tex": "F \\to (E)/a/b/c/id"
+       "type": "columns",
+       "rows": [
+        [
+         "i. $S \\to Aa/b$",
+         "ii. $S \\to Sda/ca/b$",
+         "iii. $E \\to E - T/T$"
+        ],
+        [
+         "$A \\to Sd/c$",
+         "$S \\to Sab/Scd/a/b/c$",
+         "$T \\to T * F/F$"
+        ],
+        [
+         "$B \\to cd/e$",
+         "$A \\to Aa/Acd/d/a$",
+         "$F \\to (E)/a/b/c/id$"
+        ]
+       ]
       }
      ],
      "marks": 10
@@ -318,7 +302,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "switch(i+j)\n{\n  case (1): if(a<b)\n            { L=M+N*P }\n            else { X=A+B*C }\n            break;\n  case (2): X=A+B*C\n            break;\n  default: X=(a+b)*(c+d)\n           break;\n}"
       }
      ],
@@ -349,8 +333,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\nint main() {\n  int a = 10;\n  int b = 5;\n  int X;\n  int Z;\n  for(i=1;i<=100;i++)\n  {\n    X= a*b+i;\n  }\n  printf(\"The output is: %d\\n\", X);\n  return 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\nint main() {\n    int a = 10;\n    int b = 5;\n    int X;\n    int Z;\n    for(i=1;i<=100;i++) {\n        X= a*b+i;\n    }\n    printf(\"The output is: %d\\n\", X);\n    return 0;\n}"
       }
      ],
      "marks": 10
@@ -389,8 +373,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "fact(n)\n{\nint f=1;\nfor(i=2; i≤n; i++)\nf=f*i;\nreturn f;\n}"
+       "lang": "c",
+       "text": "fact(n) {\n    int f=1;\n    for(i=2; i≤n; i++)\n        f=f*i;\n    return f;\n}"
       },
       {
        "type": "text",

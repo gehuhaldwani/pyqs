@@ -397,13 +397,13 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "c",
        "text": "int x= 10, y 5;\n(i)  y (x==10) && (x>y || (x++) -y)\n     >=5) ;\n     printf(“x=%d y=%d”, x, y) ;\n(ii) x (x < 10) ? x : (y>=5) ? x++ :--y;\n     printf(“x=%d y=%d”, x, y) ;\n(iii) x (++x) - (y++) - (x- -) ;\n      printf(“x=%d y=%d”, x, y) ;"
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "(iv) x= x>>1 | (y<<2) ;\n     y y & x;\n     printf(“x=%d y=%d”, x, y) ;\n(v) x= x^y;\n    y=x^y;\n    x= x^y;\n    printf(“x=%d y=%d”, x, y);"
+       "lang": "c",
+       "text": "(iv) x= x>>1 | (y<<2);\ny y & x;\nprintf(“x=%d y=%d”, x, y);\n(v) x= x^y;\ny=x^y;\nx= x^y;\nprintf(“x=%d y=%d”, x, y);"
       }
      ],
      "marks": 10

@@ -184,7 +184,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main( )\n{   char ch = '5';\n    ch=ch-'0';\n    printf(\"%d\",ch);\n  return 0;\n}"
+       "text": "#include <stdio.h>\nint main()\n{   char ch = '5';\n    ch=ch-'0';\n    printf(\"%d\",ch);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -193,7 +193,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main( )\n{   int n1 = 55, n2 = 3;\n    if (n1 < n2);\n        printf(\"%d\", n1%n2);\nreturn 0;\n}"
+       "text": "#include <stdio.h>\nint main()\n{   int n1 = 55, n2 = 3;\n    if (n1 < n2);\n        printf(\"%d\", n1%n2);\nreturn 0;\n}"
       },
       {
        "type": "text",
@@ -202,7 +202,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\nint main( )\n{   int True = 0;\n    while (True)\n    {\n      printf (\"Welcome to the C\n                World.\");\n    }\n    prinft(\"C is wonderful.\");\nreturn 0;\n}"
+       "text": "#include <stdio.h>\nint main()\n{   int True = 0;\n    while (True)\n    {\n      printf(\"Welcome to the C\n                World.\");\n    }\n    prinft(\"C is wonderful.\");\nreturn 0;\n}"
       },
       {
        "type": "text",
@@ -211,7 +211,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "# include <studio.h>\nint main( )\n{   int x = 10;\n    for (;x;)\n    }   x = x-2;\n        printf(\"%d\\n\", x);\n    }\nreturn 0;\n}"
+       "text": "#include <studio.h>\nint main()\n{   int x = 10;\n    for (;x;)\n    }   x = x-2;\n        printf(\"%d\\n\", x);\n    }\nreturn 0;\n}"
       }
      ],
      "marks": 10

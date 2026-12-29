@@ -164,7 +164,7 @@
         },
         {
          "label": "ii.",
-         "md": "Perform Union, Intersection and Set Difference Operation on the following relations R1and R2 :"
+         "md": "Perform Union, Intersection and Set Difference Operation on the following relations R1 and R2 :"
         }
        ]
       },
@@ -308,8 +308,13 @@
        ]
       },
       {
-       "type": "text",
-       "md": "v.Can you delete the record from the parent table if the record exists in child table."
+       "type": "list",
+       "items": [
+        {
+         "label": "v.",
+         "md": "Can you delete the record from the parent table if the record exists in child table."
+        }
+       ]
       },
       {
        "type": "list",
@@ -394,7 +399,7 @@
        "items": [
         {
          "label": "i)",
-         "md": "Find the names of all persons who live in the cityBangalore."
+         "md": "Find the names of all persons who live in the city Bangalore."
         },
         {
          "label": "ii)",
@@ -501,8 +506,13 @@
        ]
       },
       {
-       "type": "text",
-       "md": "V.Lossless join"
+       "type": "list",
+       "items": [
+        {
+         "label": "V.",
+         "md": "Lossless join"
+        }
+       ]
       }
      ],
      "marks": 10
@@ -540,7 +550,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Why concurrency execution of transaction is required? Explain conflict Serializability. Define when the schedules are said to be conflict seriaziable."
+       "md": "Why concurrency execution of transaction is required? Explain conflict Serializability. Define when the schedules are said to be conflict serializable."
       }
      ],
      "marks": 10

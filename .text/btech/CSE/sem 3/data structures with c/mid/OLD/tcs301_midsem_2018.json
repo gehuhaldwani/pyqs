@@ -81,8 +81,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "void main()\n{\n  float a=3.4, b=5.5, c=2.6, *x, *y;\n  x = &a;\n  y = &b;\n  *x = *y+*x;\n  *y=*x-c;\n  c=*x+b;\n  printf(\"%f %f %f\", a,b, c);\n}"
+       "lang": "c",
+       "text": "void main() {\n    float a=3.4, b=5.5, c=2.6, *x, *y;\n    x = &a;\n    y = &b;\n    *x = *y+*x;\n    *y=*x-c;\n    c=*x+b;\n    printf(\"%f %f %f\", a,b, c);\n}"
       }
      ],
      "marks": 1
@@ -168,8 +168,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "for(i=1;i<=n;i++)\n{\n  S++;\n  for(j=1;j<=n;j++)\n  {\n    p++;\n  }\n}"
+       "lang": "c",
+       "text": "for(i=1;i<=n;i++) {\n    S++;\n    for(j=1;j<=n;j++) {\n        p++;\n    }\n}"
       }
      ],
      "marks": 3

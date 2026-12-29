@@ -439,7 +439,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "nums = [5, 4, 9]\nnums.append([-1, -2])\nnums.extend([8, 0])\nprint(nums)"
       },
       {
@@ -448,7 +448,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "data = (50, 60, 70, 80, 90, 100)\nprint(data[1:4])\nprint(data[-5:-2])\nprint(data[::-2])"
       },
       {
@@ -457,7 +457,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "import numpy as np\narr = np.array([5, 15, 25, 35, 45])\nprint(arr * 2)\nprint(arr[2:5])"
       },
       {
@@ -466,7 +466,7 @@
       },
       {
        "type": "code",
-       "lang": null,
+       "lang": "python",
        "text": "import pandas as pd\ndf=pd.DataFrame([5,7,1,2,3])\nfun= lambda x: x+2\nprint(fun(df))"
       }
      ],

@@ -227,7 +227,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\n\nint main(void) {\n    int i = 1, sum = 0;\n\n    while (i <= 5) {\n        if (i == 3) {\n            i++;\n            continue;\n        }\n        sum += i;\n        i++;\n    }\n\n    printf(\"%d\", sum);\n    return 0;\n}"
+       "text": "#include <stdio.h>\nint main(void) {\n    int i = 1, sum = 0;\n    while (i <= 5) {\n        if (i == 3) {\n            i++;\n            continue;\n        }\n        sum += i;\n        i++;\n    }\n    printf(\"%d\", sum);\n    return 0;\n}"
       },
       {
        "type": "list",
@@ -241,7 +241,7 @@
       {
        "type": "code",
        "lang": "c",
-       "text": "#include <stdio.h>\n#define OFFSET 1\n\nint main(void) {\n    int x = 7, y = 3;\n\n    printf(\"%d \", x & y);\n    printf(\"%d \", (x > y) ? x - y : y - x);\n    printf(\"%.2f\", (float)(x + OFFSET) / y);\n\n    return 0;\n}"
+       "text": "#include <stdio.h>\n#define OFFSET 1\nint main(void) {\n    int x = 7, y = 3;\n    printf(\"%d \", x & y);\n    printf(\"%d \", (x > y) ? x - y : y - x);\n    printf(\"%.2f\", (float)(x + OFFSET) / y);\n    return 0;\n}"
       }
      ],
      "marks": 10

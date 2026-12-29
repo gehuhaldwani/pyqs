@@ -24,10 +24,7 @@
  "instructions": [
   "This question paper has 50 questions. Attempt all questions. Each question carries equal marks.",
   "It is compulsory to write the SET on the OMR.",
-  "Calculator is not allowed.",
-  "Directions : Identify the error in the given sentences and mark the part containing the error as your option.",
-  "Write the letter of the answer choice in which the underlined section of the sentence is written incorrectly.",
-  "Choose the correct option to make the sentence grammatically correct :"
+  "Calculator is not allowed."
  ],
  "questions": [
   {
@@ -40,7 +37,13 @@
      "md": "Every pale tomato slice (a) / wilted pickle and brown lettuce leaf cost (b) / an extra 25 cents at Bernie's Burger Emporium. (c) No error (d)"
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Directions : Identify the error in the given sentences and mark the part containing the error as your option."
+    }
+   ]
   },
   {
    "no": "2",
@@ -121,7 +124,7 @@
    "body": [
     {
      "type": "text",
-     "md": "One should (a) /do your duty (b) / honestly ad sincerely. (c) / No error (d)"
+     "md": "One should (a) /do your duty (b) / honestly and sincerely. (c) / No error (d)"
     }
    ],
    "marks": 1
@@ -208,7 +211,13 @@
      "md": "Beaming satellite images (a) <u>from</u> Jupiter, a planet (b) <u>notoriously difficult</u> to photograph, (c) <u>was</u> a remarkable feat for a team of scientists, who, for the first (d) <u>time ever, were</u> able to depict parts of the planet's atmosphere that were hitherto unknown."
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Write the letter of the answer choice in which the underlined section of the sentence is written incorrectly."
+    }
+   ]
   },
   {
    "no": "16",
@@ -289,7 +298,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Choose the correct option to make the sentence grammatically correct :"
+    }
+   ]
   },
   {
    "no": "21",

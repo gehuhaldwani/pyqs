@@ -400,7 +400,7 @@
       },
       {
        "type": "text",
-       "md": "The first part of the first word indicates that this instruction loads a value into an accumulator. The mode field specifies an addressing mode or source register R1 which has a value 400. There is a base register that contains the value 100. The value 500 n location 201, may be the part of address calculation. Assume that location 399 contains the value 999, location 400 contains the value 1000 and so on."
+       "md": "The first part of the first word indicates that this instruction loads a value into an accumulator. The mode field specifies an addressing mode or source register R1 which has a value 400. There is a base register that contains the value 100. The value 500 in location 201, may be the part of address calculation. Assume that location 399 contains the value 999, location 400 contains the value 1000 and so on."
       },
       {
        "type": "list",
@@ -507,8 +507,9 @@
        ]
       },
       {
-       "type": "text",
-       "md": "For $(i = 1$ to $2)$ {I1, I2, I3, I4}"
+       "type": "code",
+       "lang": null,
+       "text": "For (i = 1 to 2) {I1, I2, I3, I4}"
       },
       {
        "type": "text",

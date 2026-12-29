@@ -217,8 +217,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "for(i = 1 ; i < n ; i ++)\n{for(j = n ; j > i ; j --)\n{a[i] = a[j] * a[i];\nn --;}\n}"
+       "lang": "c",
+       "text": "for(i = 1; i < n; i ++)\n{for(j = n; j > i; j --)\n{a[i] = a[j] * a[i];\nn --;}\n}"
       }
      ],
      "marks": 5

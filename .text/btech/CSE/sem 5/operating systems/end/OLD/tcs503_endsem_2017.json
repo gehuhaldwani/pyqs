@@ -164,7 +164,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Five philosophers are sitting at round table. In the center of the table is a bowl of rice. Between each pair of philosophers is a single chopstick. A philosopher is in one of three states : thinking, hungry or eating. At various times, a thinking philosopher gets hungry. A hungry philosopher attempts to pick up one of the adjacent chopsticks, then the other (not both at the same time). If the philosopher eats for a period of time. After eating, the philosopher puts the chopstick down and returns to thinking. Write a monitor for the dinning philosopher problem."
+       "md": "Five philosophers are sitting at round table. In the center of the table is a bowl of rice. Between each pair of philosophers is a single chopstick. A philosopher is in one of three states : thinking, hungry or eating. At various times, a thinking philosopher gets hungry. A hungry philosopher attempts to pick up one of the adjacent chopsticks, then the other (not both at the same time). If the philosopher eats for a period of time. After eating, the philosopher puts the chopstick down and returns to thinking. Write a monitor for the dining philosopher problem."
       }
      ],
      "marks": 10
@@ -285,8 +285,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "Void main()\n{\nshared_Buffer*buffer;\nResult*results;\nresults=make_observation();\nadd_observation( buffer, results);\n}"
+       "lang": "c",
+       "text": "Void main() {\n    shared_Buffer*buffer;\n    Result*results;\n    results=make_observation();\n    add_observation( buffer, results);\n}"
       },
       {
        "type": "text",
@@ -294,8 +294,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "Void main()\n{\nshared_buffer * buffer;\nResults *results1, *results2, *results3;\nget_results(buffer, results1, results2,\nresults3);\ncalculate(results1, results2, results3);\n}"
+       "lang": "c",
+       "text": "Void main() {\n    shared_buffer * buffer;\n    Results *results1, *results2, *results3;\n    get_results(buffer, results1, results2,\n    results3);\n    calculate(results1, results2, results3);\n}"
       },
       {
        "type": "text",

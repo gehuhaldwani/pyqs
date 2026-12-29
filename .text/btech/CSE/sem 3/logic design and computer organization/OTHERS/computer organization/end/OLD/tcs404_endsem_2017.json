@@ -275,27 +275,12 @@
      "body": [
       {
        "type": "text",
-       "md": "A basic computer is starting to perform instruction ADD 100 I. Given preconditions are (values are hex decimals) :"
+       "md": "A basic computer is starting to perform instruction ADD 100 I. Given preconditions are (values are hexadecimals) :"
       },
       {
-       "type": "text",
-       "md": "PC = 190"
-      },
-      {
-       "type": "text",
-       "md": "AC = 3"
-      },
-      {
-       "type": "text",
-       "md": "M[100] = 200"
-      },
-      {
-       "type": "text",
-       "md": "M[190] = 9100"
-      },
-      {
-       "type": "text",
-       "md": "M[200] = FFFE"
+       "type": "code",
+       "lang": null,
+       "text": "PC = 190\nAC = 3\nM[100] = 200\nM[190] = 9100\nM[200] = FFFE"
       },
       {
        "type": "text",

@@ -197,16 +197,21 @@
        "md": "Write C functions to perform the following operations:"
       },
       {
-       "type": "text",
-       "md": "I. Print the length of the linked list."
-      },
-      {
-       "type": "text",
-       "md": "II. Insert a new node at the end of the linked list."
-      },
-      {
-       "type": "text",
-       "md": "III. Delete a node from the beginning of the linked list."
+       "type": "list",
+       "items": [
+        {
+         "label": "I.",
+         "md": "Print the length of the linked list."
+        },
+        {
+         "label": "II.",
+         "md": "Insert a new node at the end of the linked list."
+        },
+        {
+         "label": "III.",
+         "md": "Delete a node from the beginning of the linked list."
+        }
+       ]
       }
      ],
      "marks": 10

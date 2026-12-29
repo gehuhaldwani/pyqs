@@ -24,9 +24,7 @@
  "instructions": [
   "This question paper has 50 questions. Attempt all questions. Each question carries equal marks.",
   "It is compulsory to write the SET on the OMR.",
-  "Calculator is not allowed.",
-  "SET-B",
-  "DIRECTIONS : B is the daughter of A. A is married to C. D is the brother of A. E is the only son of D. F is the grandmother of E. F has no daughter."
+  "Calculator is not allowed."
  ],
  "questions": [
   {
@@ -60,7 +58,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "DIRECTIONS : B is the daughter of A. A is married to C. D is the brother of A. E is the only son of D. F is the grandmother of E. F has no daughter."
+    }
+   ]
   },
   {
    "no": "2",
@@ -124,30 +128,6 @@
        "md": "Grandmother"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "DIRECTIONS : There are 8 houses in a line and in each house only one boy lives with the conditions as given below :"
-    },
-    {
-     "type": "text",
-     "md": "Jack is not the neighbour of Simon."
-    },
-    {
-     "type": "text",
-     "md": "Harry is just next to the left of Larry."
-    },
-    {
-     "type": "text",
-     "md": "There is at least one to the left of Larry."
-    },
-    {
-     "type": "text",
-     "md": "Paul lives in one of the two houses in the middle."
-    },
-    {
-     "type": "text",
-     "md": "Mike lives in between Paul and Larry."
     }
    ],
    "marks": 1
@@ -183,7 +163,33 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "DIRECTIONS : There are 8 houses in a line and in each house only one boy lives with the conditions as given below :"
+    },
+    {
+     "type": "text",
+     "md": "Jack is not the neighbour of Simon."
+    },
+    {
+     "type": "text",
+     "md": "Harry is just next to the left of Larry."
+    },
+    {
+     "type": "text",
+     "md": "There is at least one to the left of Larry."
+    },
+    {
+     "type": "text",
+     "md": "Paul lives in one of the two houses in the middle."
+    },
+    {
+     "type": "text",
+     "md": "Mike lives in between Paul and Larry."
+    }
+   ]
   },
   {
    "no": "5",
@@ -352,10 +358,6 @@
        "md": "None of these"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "DIRECTIONS : Six friends P Q, R, S, T and U are sitting around the hexagonal table each at one corner and are facing the centre of the hexagonal. P is second to the left of U. Q is neighbour of R and S. T is second to the left of S."
     }
    ],
    "marks": 1
@@ -391,7 +393,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "DIRECTIONS : Six friends P Q, R, S, T and U are sitting around the hexagonal table each at one corner and are facing the centre of the hexagonal. P is second to the left of U. Q is neighbour of R and S. T is second to the left of S."
+    }
+   ]
   },
   {
    "no": "10",
@@ -488,38 +496,6 @@
        "md": "S"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "DIRECTIONS : Study the following information carefully and answer the questions given :"
-    },
-    {
-     "type": "text",
-     "md": "Z, Y, X, W, V, U, T and S are sitting around a circle facing the center but not necessarily in the same order."
-    },
-    {
-     "type": "text",
-     "md": "Y sits second to the left of S's husband. No female is an immediate neighbor of Y."
-    },
-    {
-     "type": "text",
-     "md": "W's daughter sits second to the right of U. U is the sister of T. U is not an immediate neighbor of S's husband."
-    },
-    {
-     "type": "text",
-     "md": "Only one person sits between Z and U. Z is father of T."
-    },
-    {
-     "type": "text",
-     "md": "S's brother W sits on the immediate left of S's mother."
-    },
-    {
-     "type": "text",
-     "md": "Only one person sits between S's mother and V."
-    },
-    {
-     "type": "text",
-     "md": "Only one person sits between S's and T. T is the mother of X. T is not an immediate neighbor of V."
     }
    ],
    "marks": 1
@@ -555,7 +531,41 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "DIRECTIONS : Study the following information carefully and answer the questions given :"
+    },
+    {
+     "type": "text",
+     "md": "Z, Y, X, W, V, U, T and S are sitting around a circle facing the center but not necessarily in the same order."
+    },
+    {
+     "type": "text",
+     "md": "Y sits second to the left of S's husband. No female is an immediate neighbor of Y."
+    },
+    {
+     "type": "text",
+     "md": "W's daughter sits second to the right of U. U is the sister of T. U is not an immediate neighbor of S's husband."
+    },
+    {
+     "type": "text",
+     "md": "Only one person sits between Z and U. Z is father of T."
+    },
+    {
+     "type": "text",
+     "md": "S's brother W sits on the immediate left of S's mother."
+    },
+    {
+     "type": "text",
+     "md": "Only one person sits between S's mother and V."
+    },
+    {
+     "type": "text",
+     "md": "Only one person sits between S's and T. T is the mother of X. T is not an immediate neighbor of V."
+    }
+   ]
   },
   {
    "no": "14",
@@ -747,22 +757,6 @@
        "md": "E"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "DIRECTIONS : An artist has exactly seven paintings T, U, V, W, X, Y and Z from which she must choose exactly five to be in an exhibit. Any combination is acceptable provided it meets the following conditions :"
-    },
-    {
-     "type": "text",
-     "md": "* If T is chosen, X cannot be chosen"
-    },
-    {
-     "type": "text",
-     "md": "* If U is chosen, Y must also be chosen"
-    },
-    {
-     "type": "text",
-     "md": "* If V is chosen, X must also be chosen"
     }
    ],
    "marks": 1
@@ -798,7 +792,25 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "DIRECTIONS : An artist has exactly seven paintings T, U, V, W, X, Y and Z from which she must choose exactly five to be in an exhibit. Any combination is acceptable provided it meets the following conditions :"
+    },
+    {
+     "type": "text",
+     "md": "* If T is chosen, X cannot be chosen"
+    },
+    {
+     "type": "text",
+     "md": "* If U is chosen, Y must also be chosen"
+    },
+    {
+     "type": "text",
+     "md": "* If V is chosen, X must also be chosen"
+    }
+   ]
   },
   {
    "no": "20",
@@ -895,22 +907,6 @@
        "md": "Q - S % P"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "DIRECTIONS (Q. 23-Q. 24) : A is the father of C. But C is not his son."
-    },
-    {
-     "type": "text",
-     "md": "E is the daughter of C. F is the spouse of A."
-    },
-    {
-     "type": "text",
-     "md": "B is the brother of C. D is the son of B."
-    },
-    {
-     "type": "text",
-     "md": "G is the spouse of B. H is the father of G."
     }
    ],
    "marks": 1
@@ -946,7 +942,25 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "DIRECTIONS (Q. 23-Q. 24) : A is the father of C. But C is not his son."
+    },
+    {
+     "type": "text",
+     "md": "E is the daughter of C. F is the spouse of A."
+    },
+    {
+     "type": "text",
+     "md": "B is the brother of C. D is the son of B."
+    },
+    {
+     "type": "text",
+     "md": "G is the spouse of B. H is the father of G."
+    }
+   ]
   },
   {
    "no": "24",
@@ -1010,10 +1024,6 @@
        "md": "Niece"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Choose the correct option from the choices given below, which matches with the definition :"
     }
    ],
    "marks": 1
@@ -1049,7 +1059,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Choose the correct option from the choices given below, which matches with the definition :"
+    }
+   ]
   },
   {
    "no": "27",
@@ -1146,10 +1162,6 @@
        "md": "Banal"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Choose the correct option from the choices given below :"
     }
    ],
    "marks": 1
@@ -1185,7 +1197,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Choose the correct option from the choices given below :"
+    }
+   ]
   },
   {
    "no": "31",
@@ -1249,10 +1267,6 @@
        "md": "Both (a) and (b)"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Write the synonyms of the following underlined words given in the statement :"
     }
    ],
    "marks": 1
@@ -1288,7 +1302,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Write the synonyms of the following underlined words given in the statement :"
+    }
+   ]
   },
   {
    "no": "34",
@@ -1352,10 +1372,6 @@
        "md": "Superannuate"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Pick the odd one out :"
     }
    ],
    "marks": 1
@@ -1387,7 +1403,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Pick the odd one out :"
+    }
+   ]
   },
   {
    "no": "37",
@@ -1472,10 +1494,6 @@
        "md": "None of these"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Find the correct meaning of the idioms and phrases from the choices given below :"
     }
    ],
    "marks": 1
@@ -1511,7 +1529,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Find the correct meaning of the idioms and phrases from the choices given below :"
+    }
+   ]
   },
   {
    "no": "41",
@@ -1674,10 +1698,6 @@
        "md": "None of these"
       }
      ]
-    },
-    {
-     "type": "text",
-     "md": "Give the antonyms of the following :"
     }
    ],
    "marks": 1
@@ -1713,7 +1733,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "Give the antonyms of the following :"
+    }
+   ]
   },
   {
    "no": "47",

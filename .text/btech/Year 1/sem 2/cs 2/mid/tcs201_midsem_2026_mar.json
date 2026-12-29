@@ -97,7 +97,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include <stdio.h>\nvoid main()\n{\n    int i, m, n, s=0;\n    int mat[][3]={1,2,3,4,5,6,7,8,9};\n    for(i=0;i<3;i++)\n        s=s+mat[i][i];\n    printf(\"The sum is %d\", s);\n}"
+     "text": "#include <stdio.h>\nvoid main() {\n    int i, m, n, s=0;\n    int mat[][3]={1,2,3,4,5,6,7,8,9};\n    for(i=0;i<3;i++)\n        s=s+mat[i][i];\n    printf(\"The sum is %d\", s);\n}"
     },
     {
      "type": "text",
@@ -106,7 +106,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include <stdio.h>\nint main()\n{\n    int a[] = {10, 20, 30, 40};\n    int *p = &a[3];\n    int *q = &a[1];\n    printf(\"%ld\", p - q);\n    return 0;\n}"
+     "text": "#include <stdio.h>\nint main() {\n    int a[] = {10, 20, 30, 40};\n    int *p = &a[3];\n    int *q = &a[1];\n    printf(\"%ld\", p - q);\n    return 0;\n}"
     },
     {
      "type": "text",
@@ -115,7 +115,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include <stdio.h>\nint main()\n{\n    int a[] = {1, 2, 3};\n    int *p = a;\n    printf(\"%d %d\", ++*p, *p);\n    return 0;\n}"
+     "text": "#include <stdio.h>\nint main() {\n    int a[] = {1, 2, 3};\n    int *p = a;\n    printf(\"%d %d\", ++*p, *p);\n    return 0;\n}"
     },
     {
      "type": "text",
@@ -124,7 +124,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include <stdio.h>\nint main()\n{\n    char str[] = \"abcdef\";\n    printf(\"%s\", str + 2);\n    return 0;\n}"
+     "text": "#include <stdio.h>\nint main() {\n    char str[] = \"abcdef\";\n    printf(\"%s\", str + 2);\n    return 0;\n}"
     },
     {
      "type": "text",
@@ -133,7 +133,7 @@
     {
      "type": "code",
      "lang": "c",
-     "text": "#include <stdio.h>\nvoid modify(char *p)\n{\n    p = \"Programming\";\n    printf(\"%s \",p);\n}\nint main()\n{\n    char str[] = \"Hello\";\n    modify(str);\n    printf(\"%s\", str);\n    return 0;\n}"
+     "text": "#include <stdio.h>\nvoid modify(char *p) {\n    p = \"Programming\";\n    printf(\"%s \",p);\n}\n\nint main() {\n    char str[] = \"Hello\";\n    modify(str);\n    printf(\"%s\", str);\n    return 0;\n}"
     }
    ],
    "marks": 10

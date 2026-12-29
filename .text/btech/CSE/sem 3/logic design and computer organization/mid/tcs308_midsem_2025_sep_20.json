@@ -94,7 +94,7 @@
      "body": [
       {
        "type": "text",
-       "md": "Design the Boolean expression $F(A,B,C)=\\Sigma m(1,3,6,7)$ by using 4X1 MUX and 2X1MUX."
+       "md": "Design the Boolean expression $F(A,B,C)=\\Sigma m(1,3,6,7)$ by using 4X1 MUX and 2X1 MUX."
       }
      ],
      "marks": 10
@@ -157,7 +157,20 @@
      "body": [
       {
        "type": "text",
-       "md": "Explain the difference between a) Latch and Flip flop b) combinational and sequential circuits."
+       "md": "Explain the difference between"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "label": "a)",
+         "md": "Latch and Flip flop"
+        },
+        {
+         "label": "b)",
+         "md": "combinational and sequential circuits."
+        }
+       ]
       }
      ],
      "marks": 10

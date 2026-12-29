@@ -240,8 +240,8 @@
      "body": [
       {
        "type": "code",
-       "lang": null,
-       "text": "For(i=0; i<n ; i++)\nFork( );"
+       "lang": "c",
+       "text": "For(i=0; i<n; i++)\n    Fork();"
       },
       {
        "type": "text",
@@ -374,8 +374,8 @@
      "body": [
       {
        "type": "code",
-       "lang": null,
-       "text": "#include <stdio.h>\n#include <unistd. h>\nint main ( )\n{\n    fork ( );\n    fork ( ) && fork ( ) || fork ( );\n    fork ( );\n    printf(\"forked\\n\");\n    return 0;\n}"
+       "lang": "c",
+       "text": "#include <stdio.h>\n#include <unistd.h>\nint main() {\n    fork();\n    fork() && fork() || fork();\n    fork();\n    printf(\"forked\\n\");\n    return 0;\n}"
       },
       {
        "type": "text",

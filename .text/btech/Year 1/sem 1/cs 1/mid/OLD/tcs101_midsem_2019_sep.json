@@ -125,7 +125,7 @@
      "body": [
       {
        "type": "text",
-       "md": "List important characteristics of an Algorithm. Write an algorithm to convert & display the temperature in degrees Centigrade by accepting the temperature in degrees Farenheit from the keyboard."
+       "md": "List important characteristics of an Algorithm. Write an algorithm to convert & display the temperature in degrees Centigrade by accepting the temperature in degrees Fahrenheit from the keyboard."
       }
      ],
      "marks": 3
@@ -173,13 +173,13 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nvoid main()\n{\n    int x,y = 5, z = 5;\n    printf(\"%d\", x=y);\n    printf(\"%d\", y==z);\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nvoid main() {\n    int x,y = 5, z = 5;\n    printf(\"%d\", x=y);\n    printf(\"%d\", y==z);\n}"
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "#include<stdio.h>\nvoid main()\n{\n    int x = 11, y=2;\n    float z = x/y;\n    float f = (float) x/y;\n    printf(\"z = %f\", z);\n    printf(\"f = %f\", f);\n}"
+       "lang": "c",
+       "text": "#include<stdio.h>\nvoid main() {\n    int x = 11, y=2;\n    float z = x/y;\n    float f = (float) x/y;\n    printf(\"z = %f\", z);\n    printf(\"f = %f\", f);\n}"
       }
      ],
      "marks": 3
@@ -341,8 +341,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "void main()\n{\nfloat a=15,b=8;\nint c;\nc=a%b;\nprintf(\"%d\", c);\n}"
+       "lang": "c",
+       "text": "void main() {\n    float a=15,b=8;\n    int c;\n    c=a%b;\n    printf(\"%d\", c);\n}"
       },
       {
        "type": "text",
@@ -350,8 +350,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\nfloat x=9.8356;\nprintf(\"%.2f \\n\", x);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    float x=9.8356;\n    printf(\"%.2f \\n\", x);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -359,8 +359,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "int main()\n{\nint p=10,q,s;\nq=p++;\ns=p+q;\nprintf(\"\\n%d%d\",q,s);\nreturn 0;\n}"
+       "lang": "c",
+       "text": "int main() {\n    int p=10,q,s;\n    q=p++;\n    s=p+q;\n    printf(\"\\n%d%d\",q,s);\n    return 0;\n}"
       },
       {
        "type": "text",
@@ -368,8 +368,8 @@
       },
       {
        "type": "code",
-       "lang": null,
-       "text": "void main()\n{\nint x =-5, y=-8, z;\n\nz= !(x>y) && (y< -10 || x!=5)\nprintf(\"%d\",z)\n}"
+       "lang": "c",
+       "text": "void main() {\n    int x =-5, y=-8, z;\n    z= !(x>y) && (y< -10 || x!=5)\n    printf(\"%d\",z)\n}"
       }
      ],
      "marks": 5

@@ -26,8 +26,7 @@
   "Each question is of 1 mark.",
   "Use of calculator is prohibited.",
   "No negative marking.",
-  "It is mandatory to write the correct SET in your OMR sheet.",
-  "[illegible] (11-20) : Identify the sentence with the appropriate article out of the four sentences given in each question and mark that option as your answer :"
+  "It is mandatory to write the correct SET in your OMR sheet."
  ],
  "questions": [
   {
@@ -353,7 +352,13 @@
      ]
     }
    ],
-   "marks": 1
+   "marks": 1,
+   "lead": [
+    {
+     "type": "text",
+     "md": "[illegible] (11-20) : Identify the sentence with the appropriate article out of the four sentences given in each question and mark that option as your answer :"
+    }
+   ]
   },
   {
    "no": "12",
@@ -1796,7 +1801,7 @@
    "body": [
     {
      "type": "text",
-     "md": "In a certain code anguage :"
+     "md": "In a certain code language :"
     },
     {
      "type": "list",

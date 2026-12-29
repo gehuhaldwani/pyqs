@@ -124,7 +124,7 @@
      "body": [
       {
        "type": "text",
-       "md": "What is Space Space representation? Illustrate the various components of A.I. Program.?"
+       "md": "What is State Space representation? Illustrate the various components of A.I. Program.?"
       }
      ],
      "marks": 10
@@ -171,16 +171,21 @@
        ]
       },
       {
-       "type": "text",
-       "md": "Still alive at 65"
-      },
-      {
-       "type": "text",
-       "md": "Married men → 90%"
-      },
-      {
-       "type": "text",
-       "md": "Unmarried men → 70%"
+       "type": "columns",
+       "rows": [
+        [
+         "Still alive at 65",
+         ""
+        ],
+        [
+         "Married men →",
+         "90%"
+        ],
+        [
+         "Unmarried men →",
+         "70%"
+        ]
+       ]
       }
      ],
      "marks": 10
