@@ -1,4 +1,5 @@
 import { comparePyqs, parsePyqName } from "@/lib/pyqs";
+import { readPaperText } from "./read-paper-text";
 import type { LoaderRules } from "./rules";
 import { isPyqFile } from "./schema";
 
@@ -30,4 +31,5 @@ export const pyqRules: LoaderRules = {
 					.slice(0, MAX_RELATED)
 					.map(({ name, path, pyq }) => ({ name, path, pyq }))
 			: [],
+	text: (entry, root) => readPaperText(root, entry.path),
 };

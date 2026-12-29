@@ -1,0 +1,58 @@
+---
+// Copies `text` to the clipboard. Shows a tick and tells screen readers when it is done.
+import { Icon } from "astro-icon/components";
+import { Button } from "@/components/starwind/button";
+
+interface Props {
+	text: string;
+	label: string;
+	// Shows only the icon, with the label for screen readers.
+	iconOnly?: boolean;
+}
+
+const { text, label, iconOnly = false } = Astro.props;
+---
+
+<span class="inline-flex items-center gap-2" data-copy>
+	<Button
+		type="button"
+		variant="ghost"
+		size={iconOnly ? "icon" : "sm"}
+		class:list={["press group", !iconOnly && "h-11 border bg-card px-3 font-semibold"]}
+		data-copy-text={text}
+		aria-label={iconOnly ? label : undefined}
+		title={iconOnly ? label : undefined}
+	>
+		<Icon name="mdi:content-copy" class="size-5 group-data-copied:hidden" aria-hidden="true" />
+		<Icon name="mdi:check" class="hidden size-5 group-data-copied:block" aria-hidden="true" />
+		{!iconOnly && label}
+	</Button>
+	<span role="status" class:list={[iconOnly ? "sr-only" : "text-sm text-muted-foreground empty:hidden"]}></span>
+</span>
+
+<script>
+	const COPIED_MS = 2000;
+	const timers = new WeakMap<Element, ReturnType<typeof setTimeout>>();
+
+	document.addEventListener("click", async (event) => {
+		if (!(event.target instanceof Element)) return;
+		const button = event.target.closest<HTMLElement>("[data-copy-text]");
+		const status = button?.closest("[data-copy]")?.querySelector('[role="status"]');
+		if (!button || !status) return;
+		clearTimeout(timers.get(button));
+		try {
+			await navigator.clipboard.writeText(button.dataset.copyText ?? "");
+			button.setAttribute("data-copied", "");
+			status.textContent = "Copied";
+		} catch {
+			status.textContent = "Couldn't copy";
+		}
+		timers.set(
+			button,
+			setTimeout(() => {
+				button.removeAttribute("data-copied");
+				status.textContent = "";
+			}, COPIED_MS),
+		);
+	});
+</script>

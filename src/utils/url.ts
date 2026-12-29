@@ -43,6 +43,11 @@ function uploaderUrl(path: string, title: string): string {
 	return `${UPLOADER_URL}?path=${encodeURIComponent(path)}&title=${encodeURIComponent(title)}`;
 }
 
+// Opens GitHub's new issue form with the title and text filled in.
+function newIssueUrl(repo: string, title: string, body: string): string {
+	return `https://github.com/${repo}/issues/new?${new URLSearchParams({ title, body })}`;
+}
+
 function sitemapIndexUrl(site: URL | string, base: string): URL {
 	return new URL(joinBase(base, "sitemap-index.xml"), site);
 }
@@ -54,6 +59,7 @@ export {
 	encodePath,
 	githubRawUrl,
 	joinBase,
+	newIssueUrl,
 	pdfThumbnailPath,
 	sitemapIndexUrl,
 	uploaderUrl,

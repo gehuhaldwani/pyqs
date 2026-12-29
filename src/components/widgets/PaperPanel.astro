@@ -4,10 +4,9 @@
 import { Icon } from "astro-icon/components";
 import { Button } from "@/components/starwind/button";
 import NavLink from "@/components/ui/NavLink.astro";
-import { displayName, type RelatedFile } from "@/lib/content/schema";
-import { formatPyqDate, formatPyqExam, formatPyqSubjects } from "@/lib/pyqs";
+import type { RelatedFile } from "@/lib/content/schema";
 import type { Crumb } from "@/lib/seo";
-import { EXAM_TYPE_COLORS } from "@/lib/sticky";
+import RelatedPapers from "./RelatedPapers.astro";
 
 interface Props {
 	summary: string;
@@ -55,28 +54,7 @@ const { summary, crumbs, related = [], downloadUrl } = Astro.props;
 		related.length > 0 && (
 			<>
 				<h2 class="mt-4 text-lg font-bold">In this folder</h2>
-				<ul class="mt-1 -mx-2">
-					{related.map((file) => (
-						<li>
-							<NavLink
-								href={file.path}
-								class="flex min-h-11 flex-wrap items-center gap-x-2 gap-y-1 rounded-xl px-2 py-1.5 hover:bg-accent hover:no-underline"
-							>
-								{file.pyq ? (
-									<>
-										<span class="font-semibold" translate="no">{formatPyqSubjects(file.pyq)}</span>
-										<span class:list={["pill-tag text-sticky-ink", EXAM_TYPE_COLORS[file.pyq.type]]}>
-											{formatPyqExam(file.pyq)}
-										</span>
-										<span class="text-sm text-muted-foreground">{formatPyqDate(file.pyq)}</span>
-									</>
-								) : (
-									displayName(file)
-								)}
-							</NavLink>
-						</li>
-					))}
-				</ul>
+				<RelatedPapers files={related} class="mt-1 -mx-2" />
 			</>
 		)
 	}

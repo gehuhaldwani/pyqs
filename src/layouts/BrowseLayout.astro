@@ -25,6 +25,10 @@ interface Props {
 	heading?: boolean;
 	// False on the home page, which opens with the program grid and has an ad right after it instead.
 	banner?: boolean;
+	// False on paper pages, which show no ads.
+	ads?: boolean;
+	// Share image, if not the site's own.
+	ogImageUrl?: URL;
 }
 
 const {
@@ -37,10 +41,12 @@ const {
 	current,
 	heading = true,
 	banner = true,
+	ads = true,
+	ogImageUrl,
 } = Astro.props;
 ---
 
-<PageLayout {...meta} crumbs={folderCrumbs(folderPath)}>
+<PageLayout {...meta} {ads} {ogImageUrl} crumbs={folderCrumbs(folderPath)}>
 	{
 		crumbs && (
 			// Nothing sits above the crumbs, so they are at the same spot on every page, scrolled or not.
@@ -58,7 +64,7 @@ const {
 
 	{heading && <h1 class="sr-only">{title}</h1>}
 
-	{banner && <EntryListContentBlock format="banner" class="mb-10" />}
+	{ads && banner && <EntryListContentBlock format="banner" class="mb-10" />}
 
 	<slot />
 </PageLayout>

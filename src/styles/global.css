@@ -88,6 +88,19 @@
 		--pdf: var(--color-red-600);
 		--doc: var(--color-sky-600);
 		--support: var(--color-green-600);
+
+		/* Code colors, read by Shiki's css-variables theme. */
+		--astro-code-foreground: var(--foreground);
+		--astro-code-background: transparent;
+		--astro-code-token-keyword: #2341c2;
+		--astro-code-token-string: #0b6b3a;
+		--astro-code-token-string-expression: #0b6b3a;
+		--astro-code-token-constant: #a8321f;
+		--astro-code-token-function: #7a2f9c;
+		--astro-code-token-parameter: var(--foreground);
+		--astro-code-token-comment: #5f6270;
+		--astro-code-token-punctuation: var(--muted-foreground);
+		--astro-code-token-link: var(--primary);
 	}
 
 	/* The board dims at night, but the notes keep their colors so they stay easy to tell apart. */
@@ -126,6 +139,13 @@
 		--sticky-blue: #bccff0;
 
 		--support: var(--color-green-400);
+
+		--astro-code-token-keyword: #9aaeff;
+		--astro-code-token-string: #8fd6a4;
+		--astro-code-token-string-expression: #8fd6a4;
+		--astro-code-token-constant: #ffb4a8;
+		--astro-code-token-function: #d9b8ff;
+		--astro-code-token-comment: #a0a3ad;
 	}
 
 	body {

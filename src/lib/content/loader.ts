@@ -140,14 +140,32 @@ async function storeEntry(
 	});
 }
 
+// A paper whose text can't be used still gets its page, with only the scan.
+async function withText(
+	context: LoaderContext,
+	entry: FileEntry,
+	root: string,
+	rules?: LoaderRules,
+): Promise<FileEntry> {
+	try {
+		const text = await rules?.text?.(entry, root);
+		return text ? { ...entry, text } : entry;
+	} catch (error) {
+		context.logger.warn(`Leaving out the text of ${entry.path}: ${error}`);
+		return entry;
+	}
+}
+
 // Returns undefined if the directory was skipped or left out as empty.
 async function processDirectory({
+	root,
 	dirPath,
 	relativePath,
 	context,
 	rules,
 	state,
 }: {
+	root: string;
 	dirPath: string;
 	// POSIX path from the loader root, or "" for the root.
 	relativePath: string;
@@ -185,6 +203,7 @@ async function processDirectory({
 		// Subdirectories go first so the empty-directory check below knows what they kept.
 		for (const entry of visibleEntries.filter((e) => e.isDirectory())) {
 			const subDirEntry = await processDirectory({
+				root,
 				dirPath: path.join(dirPath, entry.name),
 				relativePath: path.posix.join(relativePath, entry.name),
 				context,
@@ -252,7 +271,12 @@ async function processDirectory({
 		for (const { data, filePath, markdown } of files) {
 			await storeEntry(context, state, {
 				id: data.path,
-				data: withRelated(data, directoryEntry.files, rules),
+				data: await withText(
+					context,
+					withRelated(data, directoryEntry.files, rules),
+					root,
+					rules,
+				),
 				filePath,
 				markdown,
 			});
@@ -300,6 +324,7 @@ export function filesystemLoader(options: {
 			};
 
 			await processDirectory({
+				root: options.root,
 				dirPath: options.root,
 				relativePath: "",
 				context,

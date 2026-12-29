@@ -1,0 +1,27 @@
+---
+// Code with its language, a copy button and colors. Shiki runs at build time, and the colors come from the --astro-code-* variables in global.css.
+import { Code } from "astro:components";
+import { CODE_LANGUAGES, codeLanguage } from "@/lib/code-languages";
+import CopyButton from "./CopyButton.astro";
+
+interface Props {
+	code: string;
+	lang?: string | null;
+}
+
+const { code, lang } = Astro.props;
+const language = codeLanguage(lang);
+---
+
+<div class="overflow-hidden rounded-xl border bg-muted text-base">
+	<div class="flex h-11 items-center justify-between border-b pl-4 text-sm text-muted-foreground">
+		{language ? CODE_LANGUAGES[language] : "Code"}
+		<CopyButton text={code} label="Copy code" iconOnly />
+	</div>
+	<Code
+		{code}
+		lang={language ?? "plaintext"}
+		theme="css-variables"
+		class="focus-ring p-4 font-mono text-sm leading-relaxed"
+	/>
+</div>

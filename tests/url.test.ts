@@ -5,6 +5,7 @@ import {
 	encodePath,
 	githubRawUrl,
 	joinBase,
+	newIssueUrl,
 	pdfThumbnailPath,
 	sitemapIndexUrl,
 	uploaderUrl,
@@ -123,4 +124,11 @@ describe("sitemapIndexUrl", () => {
 			"https://example.com/sitemap-index.xml",
 		);
 	});
+});
+
+test("newIssueUrl fills in the title and body", () => {
+	const url = new URL(newIssueUrl("a/b", "Mistake in x & y", "Line 1\nLine 2"));
+	expect(url.pathname).toBe("/a/b/issues/new");
+	expect(url.searchParams.get("title")).toBe("Mistake in x & y");
+	expect(url.searchParams.get("body")).toBe("Line 1\nLine 2");
 });

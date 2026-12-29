@@ -1,3 +1,4 @@
+import type { PaperText } from "@/lib/paper-text";
 import type { DirEntry, FileEntry, RelatedFile } from "./schema";
 
 // Returns false to skip the directory and everything inside it.
@@ -9,11 +10,18 @@ type FileRule = (entry: FileEntry) => FileEntry | null;
 // Picks files from the same folder to link from a file's page. `siblings` leaves out the file itself.
 type RelatedRule = (entry: FileEntry, siblings: FileEntry[]) => RelatedFile[];
 
+// Reads the text kept for a file, if there is any. `root` is the folder the loader walks.
+type TextRule = (
+	entry: FileEntry,
+	root: string,
+) => Promise<PaperText | undefined>;
+
 type LoaderRules = {
 	directory?: DirectoryRule;
 	// Keyed by lower-case extension such as ".pdf". The "*" rule matches any other extension.
 	file?: Record<string, FileRule>;
 	related?: RelatedRule;
+	text?: TextRule;
 };
 
 function acceptDirectory(entry: DirEntry, rules?: LoaderRules): boolean {
@@ -36,5 +44,5 @@ function withRelated(
 	return related.length > 0 ? { ...entry, related } : entry;
 }
 
-export type { DirectoryRule, FileRule, LoaderRules, RelatedRule };
+export type { DirectoryRule, FileRule, LoaderRules, RelatedRule, TextRule };
 export { acceptDirectory, processFile, withRelated };

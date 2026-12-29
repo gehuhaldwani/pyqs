@@ -1,0 +1,37 @@
+---
+// Links to other papers, with their exam and date.
+import NavLink from "@/components/ui/NavLink.astro";
+import { displayName, type RelatedFile } from "@/lib/content/schema";
+import { formatPyqDate, formatPyqExam, formatPyqSubjects } from "@/lib/pyqs";
+import { EXAM_TYPE_COLORS } from "@/lib/sticky";
+
+interface Props {
+	files: RelatedFile[];
+	class?: string;
+}
+
+const { files, class: className } = Astro.props;
+---
+
+<ul class={className}>
+	{files.map((file) => (
+		<li>
+			<NavLink
+				href={file.path}
+				class="flex min-h-11 flex-wrap items-center gap-x-2 gap-y-1 rounded-xl px-2 py-1.5 hover:bg-accent hover:no-underline"
+			>
+				{file.pyq ? (
+					<>
+						<span class="font-semibold" translate="no">{formatPyqSubjects(file.pyq)}</span>
+						<span class:list={["pill-tag text-sticky-ink", EXAM_TYPE_COLORS[file.pyq.type]]}>
+							{formatPyqExam(file.pyq)}
+						</span>
+						<span class="text-sm text-muted-foreground">{formatPyqDate(file.pyq)}</span>
+					</>
+				) : (
+					displayName(file)
+				)}
+			</NavLink>
+		</li>
+	))}
+</ul>

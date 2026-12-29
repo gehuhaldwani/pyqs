@@ -1,0 +1,138 @@
+---
+// Page for a paper whose text is known. The text is the page, and the scan opens over it on request.
+import { Icon } from "astro-icon/components";
+import { Button } from "@/components/starwind/button";
+import NavLink from "@/components/ui/NavLink.astro";
+import CopyButton from "@/components/widgets/CopyButton.astro";
+import PaperScan from "@/components/widgets/PaperScan.svelte";
+import PaperText from "@/components/widgets/PaperText.astro";
+import ReadingProgress from "@/components/widgets/ReadingProgress.svelte";
+import RelatedPapers from "@/components/widgets/RelatedPapers.astro";
+import StarButton from "@/components/widgets/StarButton.svelte";
+import siteConfig from "@/configs/site.config";
+import { displayName, type FileEntry } from "@/lib/content/schema";
+import { plural, type PaperText as Text, toMarkdown } from "@/lib/paper-text";
+import {
+	formatPyqDate,
+	formatPyqExam,
+	formatPyqSubjects,
+	pyqExamTag,
+} from "@/lib/pyqs";
+import { fileMeta } from "@/lib/seo";
+import { EXAM_TYPE_COLORS } from "@/lib/sticky";
+import { addForwardSlashAndBaseUrl } from "@/utils/site-url";
+import { githubRawUrl, newIssueUrl, pdfThumbnailPath } from "@/utils/url";
+import BrowseLayout from "./BrowseLayout.astro";
+
+interface Props {
+	entry: FileEntry;
+	text: Text;
+}
+
+const { entry, text } = Astro.props;
+const { githubRepo, contentBranch, thumbnailsBranch } = siteConfig.site;
+const { paper } = text;
+const { pyq } = entry;
+
+const pdfUrl = githubRawUrl(githubRepo, contentBranch, entry.path);
+const thumbnail = githubRawUrl(
+	githubRepo,
+	thumbnailsBranch,
+	pdfThumbnailPath(entry.path),
+);
+const meta = fileMeta(entry);
+// The star saves the same text a paper's card shows in a folder.
+const star = {
+	path: entry.path,
+	title: pyq ? formatPyqSubjects(pyq) : displayName(entry),
+	exam: pyq && pyqExamTag(pyq),
+};
+const facts = [
+	paper.course,
+	paper.semester && `Semester ${paper.semester}`,
+	paper.time,
+	paper.marks && plural(paper.marks, "mark"),
+].filter(Boolean);
+const reportUrl = newIssueUrl(
+	githubRepo,
+	`Mistake in the text of ${displayName(entry)}`,
+	`Paper: ${new URL(Astro.url.pathname, Astro.site).href}\n\nWhich question, and what does the scan say?\n\n`,
+);
+---
+
+<BrowseLayout
+	title={meta.title}
+	{meta}
+	folderPath={entry.parentPath}
+	path={addForwardSlashAndBaseUrl(entry.path)}
+	current={star.title}
+	heading={false}
+	ads={false}
+	ogImageUrl={new URL(thumbnail)}
+>
+	<ReadingProgress client:idle />
+
+	<article class="paper-card mx-auto max-w-3xl px-5 py-6 leading-relaxed wrap-break-word sm:px-10 sm:py-10 sm:text-lg">
+		<header>
+			<div class="flex items-start justify-between gap-2">
+				<h1 class="min-w-0 text-2xl leading-tight font-extrabold tracking-tight text-balance hyphens-auto sm:text-3xl">
+					<span translate="no">{paper.code}</span>
+					{paper.subject}
+				</h1>
+				<StarButton client:idle {...star} class="-mt-1 -mr-2 shrink-0" />
+			</div>
+			{
+				pyq && (
+					<p class="mt-2 flex flex-wrap items-center gap-2 text-base">
+						<span class:list={["pill-tag text-sticky-ink", EXAM_TYPE_COLORS[pyq.type]]}>
+							{formatPyqExam(pyq)}
+						</span>
+						<span class="font-semibold">{formatPyqDate(pyq)}</span>
+						{pyq.set && <span class="font-semibold">Set {pyq.set}</span>}
+					</p>
+				)
+			}
+			<p class="mt-2 text-base text-muted-foreground">{facts.join(" · ")}</p>
+			<div class="mt-5 flex flex-wrap items-center gap-2">
+				<Button href="#scan" size="sm" class="press h-11 px-4 font-semibold">
+					<Icon name="mdi:file-document-outline" class="size-5" aria-hidden="true" />
+					View scan
+				</Button>
+				<CopyButton text={toMarkdown(text, meta.title, pdfUrl)} label="Copy for AI" />
+			</div>
+			<p class="mt-5 rounded-xl bg-sticky-yellow px-4 py-3 text-base text-sticky-ink">
+				Read from the scan by a computer, with obvious misprints corrected. Check the scan before
+				you rely on it.
+			</p>
+		</header>
+
+		<PaperText {text} folder={entry.parentPath} />
+
+		<footer class="mt-10 border-t pt-6 text-base">
+			Found a mistake?
+			<NavLink href={reportUrl} external class="font-semibold text-primary underline">
+				Report it on GitHub
+			</NavLink>
+		</footer>
+	</article>
+
+	{
+		entry.related && (
+			<section class="mx-auto mt-10 max-w-3xl">
+				<h2 class="section-title">More papers</h2>
+				<RelatedPapers files={entry.related} class="paper-card mt-4 grid p-3 sm:grid-cols-2" />
+			</section>
+		)
+	}
+
+	<PaperScan client:idle src={pdfUrl} {...star}>
+		<img
+			src={thumbnail}
+			alt=""
+			width="363"
+			height="512"
+			onerror="this.remove()"
+			class="size-full object-contain object-top"
+		/>
+	</PaperScan>
+</BrowseLayout>

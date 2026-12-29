@@ -8,6 +8,7 @@ import { addForwardSlashAndBaseUrl } from "@/utils/site-url";
 import { githubRawUrl } from "@/utils/url";
 import BrowseLayout from "./BrowseLayout.astro";
 import DocLayout from "./DocLayout.astro";
+import PaperLayout from "./PaperLayout.astro";
 import PdfLayout from "./PdfLayout.astro";
 
 interface Props {
@@ -24,7 +25,9 @@ const downloadUrl = githubRawUrl(
 );
 ---
 
-{file.kind === "pdf" && <PdfLayout entry={file} />}
+{file.kind === "pdf" && !file.text && <PdfLayout entry={file} />}
+
+{file.kind === "pdf" && file.text && <PaperLayout entry={file} text={file.text} />}
 
 {file.kind === "doc" && <DocLayout {entry} doc={file} />}
 

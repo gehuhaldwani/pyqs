@@ -1,0 +1,136 @@
+---
+// A paper's instructions and questions. Each question has its own link, such as #q3.
+import {
+	formatMarks,
+	groupBySection,
+	type PaperText,
+	questionFacts,
+	questionIds,
+	sectionTitle,
+} from "@/lib/paper-text";
+import { inlineHtml } from "@/lib/paper-text-html";
+import PaperTextBlocks from "./PaperTextBlocks.astro";
+import "temml/dist/Temml-Local.css";
+import "@fontsource/stix-two-math/index.css";
+
+interface Props {
+	text: PaperText;
+	// The paper's folder, which its figures are stored under.
+	folder: string;
+}
+
+const { text, folder } = Astro.props;
+const { paper, instructions, questions } = text;
+
+const ids = questionIds(questions);
+const blockProps = {
+	folder,
+	starIsRepeat: /automata|formal lang|theory of comp/i.test(paper.subject),
+};
+---
+
+{
+	instructions.length > 0 && (
+		<section class="mt-8">
+			<h2 class="text-lg font-bold">Instructions</h2>
+			<ul class="mt-1 list-disc space-y-1 pl-5">
+				{instructions.map((line) => (
+					<li set:html={inlineHtml(line)} />
+				))}
+			</ul>
+		</section>
+	)
+}
+
+{
+	questions.length > 1 && (
+		<nav aria-label="Questions" class="mt-8">
+			<ul class="flex flex-wrap gap-2">
+				{questions.map((question) => (
+					<li>
+						<a
+							href={`#${ids.get(question)}`}
+							class="focus-ring press grid h-11 min-w-11 place-items-center rounded-full border bg-card px-3 text-base font-semibold hover:bg-accent"
+							aria-label={`Question ${question.no}${question.section ? `, section ${question.section}` : ""}`}
+						>
+							{question.no}
+						</a>
+					</li>
+				))}
+			</ul>
+		</nav>
+	)
+}
+
+{
+	groupBySection(text).map(({ section, questions }) => {
+		const Heading = section ? "h3" : "h2";
+		const PartHeading = section ? "h4" : "h3";
+		return (
+			<>
+				{section && (
+					<div class="mt-12 space-y-3">
+						<h2 class="text-2xl font-extrabold tracking-tight">{sectionTitle(section)}</h2>
+						<PaperTextBlocks blocks={section.body} place={sectionTitle(section)} {...blockProps} />
+					</div>
+				)}
+				{questions.map((question) => {
+					const place = `question ${question.no}`;
+					const facts = questionFacts(question);
+					return (
+						<>
+							{question.lead && (
+								<div class="mt-8 border-t pt-8">
+									<div class="space-y-3 rounded-2xl bg-muted p-4 sm:p-5">
+										<PaperTextBlocks blocks={question.lead} place={`the directions before ${place}`} {...blockProps} />
+									</div>
+								</div>
+							)}
+							<section id={ids.get(question)} class:list={["space-y-3 pt-6", !question.lead && "mt-8 border-t"]}>
+								<div>
+									<Heading class="text-xl font-extrabold tracking-tight">Question {question.no}</Heading>
+									{facts.length > 0 && (
+										<p class="text-base text-muted-foreground">{facts.join(" · ")}</p>
+									)}
+								</div>
+								<PaperTextBlocks blocks={question.body} {place} {...blockProps} />
+								{question.parts.map((part) => {
+									const partFacts = [formatMarks(part), ...(part.co ?? [])].filter(Boolean);
+									return (
+										<>
+											{part.or && (
+												<p class="flex items-center gap-4 font-semibold text-muted-foreground before:h-px before:flex-1 before:bg-border after:h-px after:flex-1 after:bg-border">OR</p>
+											)}
+											<section class="grid grid-cols-[2rem_minmax(0,1fr)] py-1">
+												<PartHeading class="font-bold text-primary">
+													<span class="sr-only">Part </span>
+													{part.no}
+												</PartHeading>
+												<div class="space-y-3">
+													<PaperTextBlocks blocks={part.body} place={`${place} ${part.no}`} {...blockProps} />
+													{partFacts.length > 0 && (
+														<p class="text-sm text-muted-foreground">{partFacts.join(" · ")}</p>
+													)}
+												</div>
+											</section>
+										</>
+									);
+								})}
+							</section>
+						</>
+					);
+				})}
+			</>
+		);
+	})
+}
+
+<style is:global>
+	/* Phones and computers use the maths font they come with. The site's copy of STIX only downloads when there is none. */
+	article math {
+		font-family:
+			"Cambria Math", "STIXTwoMath-Regular", "Noto Sans Math", "STIX Two Math",
+			math;
+		font-size: 1.1em;
+	}
+</style>

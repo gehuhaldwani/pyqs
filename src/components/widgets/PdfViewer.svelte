@@ -22,9 +22,11 @@ interface Props {
 	exam?: ExamTag;
 	// A picture of the first page, shown until the paper opens.
 	children?: Snippet;
+	// Runs instead of going up a folder when the viewer is closed.
+	onclose?: () => void;
 }
 
-const { src, path, title, exam, children }: Props = $props();
+const { src, path, title, exam, children, onclose }: Props = $props();
 
 const CLOSE_COMMAND_ID = "site:close";
 const STAR_COMMAND_ID = "site:star";
@@ -82,7 +84,8 @@ const commands: CommandDefinition<AppState>[] = [
 		label: "Close",
 		icon: "x",
 		run: () => {
-			void navigate("../");
+			if (onclose) onclose();
+			else void navigate("../");
 		},
 	},
 ];

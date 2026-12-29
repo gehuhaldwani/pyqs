@@ -1,0 +1,126 @@
+---
+// Paragraphs, equations, lists, tables, code and figures from a paper's text.
+import Table from "@/components/starwind/table";
+import siteConfig from "@/configs/site.config";
+import { TEXT_FOLDER } from "@/lib/content/read-paper-text";
+import { plural, type TextBlock } from "@/lib/paper-text";
+import { inlineHtml, mathHtml } from "@/lib/paper-text-html";
+import { githubRawUrl } from "@/utils/url";
+import CodeBlock from "./CodeBlock.astro";
+
+interface Props {
+	blocks: TextBlock[];
+	// Where the blocks are, such as "question 3", to name tables for screen readers.
+	place: string;
+	// The paper's folder, which its figures are stored under.
+	folder: string;
+	starIsRepeat: boolean;
+}
+
+const { blocks, place, folder, starIsRepeat } = Astro.props;
+
+const { githubRepo, contentBranch } = siteConfig.site;
+const imageUrl = (image: string) =>
+	githubRawUrl(githubRepo, contentBranch, `/${TEXT_FOLDER}${folder}${image}`);
+const html = (md: string) => inlineHtml(md, starIsRepeat);
+---
+
+{
+	blocks.map((block) => {
+		switch (block.type) {
+			case "text":
+				return <p class="whitespace-pre-wrap" set:html={html(block.md)} />;
+			case "math":
+				return (
+					<div
+						class="focus-ring overflow-x-auto py-1"
+						tabindex="0"
+						role="group"
+						aria-label="Equation"
+						set:html={mathHtml(block.tex, { display: true, starIsRepeat })}
+					/>
+				);
+			case "list":
+				return (
+					<ul role="list" class="space-y-1.5">
+						{block.items.map(({ label, md, marks }) => (
+							<li class="grid grid-cols-[minmax(2rem,max-content)_minmax(0,1fr)] gap-x-2">
+								<span>{label === "-" ? "•" : label}</span>
+								<span>
+									<Fragment set:html={html(md)} />
+									{marks && (
+										<span class="text-sm whitespace-nowrap text-muted-foreground">
+											{plural(marks, "mark")}
+										</span>
+									)}
+								</span>
+							</li>
+						))}
+					</ul>
+				);
+			case "table":
+				return (
+					<div class="focus-ring overflow-x-auto rounded-xl border" tabindex="0" role="region" aria-label={`Table in ${place}`}>
+						<Table.Root class="w-auto min-w-full text-base tabular-nums">
+							{block.head.some(Boolean) && (
+								<Table.Header class="bg-muted">
+									<Table.Row>
+										{block.head.map((cell) =>
+											cell ? (
+												<Table.Head scope="col" class="border-r whitespace-normal last:border-r-0" set:html={html(cell)} />
+											) : (
+												<Table.Cell class="border-r last:border-r-0" />
+											),
+										)}
+									</Table.Row>
+								</Table.Header>
+							)}
+							<Table.Body>
+								{block.rows.map((row) => (
+									<Table.Row>
+										{row.map((cell) => (
+											<Table.Cell class="border-r whitespace-normal last:border-r-0" set:html={html(cell)} />
+										))}
+									</Table.Row>
+								))}
+							</Table.Body>
+						</Table.Root>
+					</div>
+				);
+			case "columns":
+				return (
+					<div class="focus-ring overflow-x-auto" tabindex="0" role="region" aria-label={`Columns in ${place}`}>
+						<table>
+							<tbody>
+								{block.rows.map((row) => (
+									<tr>
+										{row.map((cell) => (
+											<td class="py-1 pr-6 align-baseline last:pr-0 sm:pr-12" set:html={html(cell)} />
+										))}
+									</tr>
+								))}
+							</tbody>
+						</table>
+					</div>
+				);
+			case "code":
+				return <CodeBlock code={block.text} lang={block.lang} />;
+			case "figure":
+				return (
+					<figure>
+						<img
+							src={imageUrl(block.image)}
+							alt={`Figure from the scan: ${block.alt}`}
+							width={block.width}
+							height={block.height}
+							loading="lazy"
+							class="h-auto max-w-full rounded-xl border bg-white p-2 sm:max-w-md"
+						/>
+						<figcaption class="mt-1 text-sm text-muted-foreground">
+							From page {block.page} of the scan
+						</figcaption>
+					</figure>
+				);
+		}
+	})
+}

@@ -29,8 +29,11 @@ Every entry has a `type` of `dir` or `file`, and a `path` that is also its URL, 
 | `pyq`                  | `file` | Details parsed from a paper's file name, such as subjects, exam type and year  |
 | `title`                | `file` | A display name, taken from a markdown file's frontmatter                       |
 | `related`              | `file` | Up to eight other papers in the folder, on the file's own page only            |
+| `text`                 | `file` | The paper as text, on the file's own page only                                 |
 
 `related` comes from the `related` rule. It is part of the digest, so adding a paper also rebuilds the pages of the papers beside it.
+
+`text` comes from the `text` rule, which reads `pyqs/.text/`. That folder mirrors the archive: the text of `bca/x.pdf` is `.text/bca/x.json`, with its figures beside it as `x-fig1.webp`. Each JSON file records the SHA-256 of the PDF it was read from. If the PDF has changed since, the loader prints a warning and leaves the text out. Papers without text open in the PDF viewer.
 
 The loader also:
 
@@ -47,17 +50,30 @@ flowchart TD
     S["[...slug].astro"] -->|type dir| X[ExplorerLayout]
     S -->|type file| F[FileLayout]
     F -->|kind pdf| P[PdfLayout]
+    F -->|kind pdf with text| T[PaperLayout]
     F -->|kind doc| D[DocLayout]
     F -->|kind file| L[download page]
     X --> B[BrowseLayout]
     D --> B
+    T --> B
 ```
 
 `src/lib/seo.ts` builds each page's title, description and breadcrumbs from its entry. `Head.astro` prints them with a canonical link and `BreadcrumbList` data. The 404 and offline pages set `noindex`.
 
-`BrowseLayout` is the shared frame for folder and doc pages. It shows an ad slot, the path crumbs and the page content. `ExplorerLayout` adds the entry list and the folder's `index.md`. `DocLayout` adds the rendered markdown.
+`BrowseLayout` is the shared frame for folder, doc and paper text pages. It shows the path crumbs and the page content, with an ad slot above them unless `ads` or `banner` is off. `ExplorerLayout` adds the entry list and the folder's `index.md`. `DocLayout` adds the rendered markdown.
 
 `PdfLayout` uses `BaseLayout` without the header and footer. It embeds the [EmbedPDF](https://www.embedpdf.com/) viewer, which loads the PDF from `raw.githubusercontent.com`, and floats `PaperPanel` in the bottom-right corner. The panel links to the folders above and to the `related` papers, and its links are in the HTML even while it is closed. The paper's thumbnail covers the canvas until the PDF opens.
+
+A PDF with `text` gets `PaperLayout` instead, where the text is the page. Nothing of the viewer or the PDF loads with it. "View scan" links to `#scan`, and `PaperScan.svelte` then opens a `<dialog>`, imports `PdfViewer.svelte` and loads the PDF. The hash makes the back button close the scan and gives it a link of its own. Each question has a link too, such as `#q3`. These pages show no ads.
+
+`PaperText` and `PaperTextBlocks` render the text on the server:
+
+- `src/lib/paper-text-html.ts` turns the light markup into HTML, with equations as MathML from [Temml](https://temml.org).
+- `CodeBlock` colors code with Shiki when `src/lib/code-languages.ts` knows its language. The colors are the `--astro-code-*` variables in `global.css`, so they follow the theme.
+- `table` blocks were printed with rules or headings and use the Starwind table. `columns` blocks were printed side by side, as in a match-the-columns question.
+- Figures load from `raw.githubusercontent.com`.
+
+"Copy for AI" copies the paper as Markdown with LaTeX equations (`toMarkdown` in `src/lib/paper-text.ts`).
 
 `PdfViewer.svelte` maps the viewer's theme colors to the site's CSS variables and uses the site font. The theme option only covers colors, so a small stylesheet adopted into the viewer's open shadow root adds the dotted canvas and pill buttons. Annotations and panels are on, and panels are needed for the annotation style panel.
 
@@ -89,10 +105,10 @@ Use the `NavLink` component for links. It adds the base path to site paths, and 
 The site uses Astro's `ClientRouter`, so page changes happen without full reloads.
 
 - **Prefetching.** Links prefetch on hover by default. Folder and doc links prefetch when they scroll into view, because their pages are light. Chrome prerenders prefetched pages because of the `clientPrerender` flag.
-- **Svelte islands.** Interactive widgets are Svelte 5 components hydrated as Astro islands: `ReadingProgress`, `ExamFilter`, `StarButton`, `StarredFiles`, `SavedPapers`, `PdfViewer`, `SiteSearch`, and the footer's `FooterBuildTime` and `FooterSocials`. Islands that wrap Astro-only markup, such as icons, take it as children. Scripts that must run before paint or once per visit stay in `Head.astro`.
+- **Svelte islands.** Interactive widgets are Svelte 5 components hydrated as Astro islands: `ReadingProgress`, `ExamFilter`, `StarButton`, `StarredFiles`, `SavedPapers`, `PdfViewer`, `PaperScan`, `SiteSearch`, and the footer's `FooterBuildTime` and `FooterSocials`. Islands that wrap Astro-only markup, such as icons, take it as children. Scripts that must run before paint or once per visit stay in `Head.astro`.
 - **Footer refresh.** Incremental builds can reuse a page's HTML from an older build. The `FooterBuildTime` and `FooterSocials` islands fetch `/build-info.json` once per visit (`src/lib/load-build-info.ts`), which every build regenerates, and show its build time and social links.
-- **Search.** `SiteSearch` in the header opens with its button, `/` or `Ctrl+K`, and finds folders and files. Every typed word has to appear in an item's path or title, in any order. `src/pages/search-index.json.ts` writes the list on every build with `createSearchIndex`, and `src/lib/load-search-index.ts` fetches it once per visit, when the search first opens. Matching and ranking are in `src/lib/search.ts`. The index order breaks ties: shallow folders first, then the newest papers. PDF pages have no header, so they have no search.
-- **Ads.** An inline loader in `Head.astro` loads AdSense once per visit, on the first page whose `<meta name="ads">` is `on`. It fills each slot shortly before it scrolls into view, filling earlier slots first because AdSense fills them in page order. PDF pages set the meta to `off`. Slots come from `EntryListContentBlock.astro`: a short banner above the content, an in-feed slot in lists of six or more, and one at the end of papers and docs. Slots AdSense leaves unfilled are hidden.
+- **Search.** `SiteSearch` in the header opens with its button, `/` or `Ctrl+K`, and finds folders and files. Every typed word has to appear in an item's path or title, in any order. `src/pages/search-index.json.ts` writes the list on every build with `createSearchIndex`, and `src/lib/load-search-index.ts` fetches it once per visit, when the search first opens. Matching and ranking are in `src/lib/search.ts`. The index order breaks ties: shallow folders first, then the newest papers. PDF viewer pages have no header, so they have no search.
+- **Ads.** An inline loader in `Head.astro` loads AdSense once per visit, on the first page whose `<meta name="ads">` is `on`. It fills each slot shortly before it scrolls into view, filling earlier slots first because AdSense fills them in page order. PDF and paper text pages set the meta to `off`. Slots come from `EntryListContentBlock.astro`: a short banner above the content, an in-feed slot in lists of six or more, and one at the end of papers and docs. Slots AdSense leaves unfilled are hidden.
 - **Path crumbs.** `BrowseLayout` pins the crumbs right under the fixed-height header (`--header-h`), with nothing above them. They sit at the same spot on every page, so their view transition only morphs the width instead of sliding from the old page's scroll position.
 - **Theme.** Starwind's theme script applies the stored or system theme before the page paints.
 
@@ -129,5 +145,5 @@ The default share image, `public/og.png`, comes from `scripts/og-image/banner.ht
 Study helpers aimed at short attention spans:
 
 - Folder pages group papers by year and offer exam-type filter chips.
-- Doc and post pages show a `ReadingProgress` bar.
-- Papers can be starred from their card in a folder (`StarButton`) or from the PDF viewer's toolbar. The home page lists them where the hero used to be (`StarredFiles`), with an empty card when there are none. Stars live in `localStorage` under `pyqs-starred`, so they stay on one device. `src/lib/starred.ts` holds the pure list logic and `src/lib/starred.svelte.ts` the store every island shares, synced across tabs.
+- Doc, post and paper text pages show a `ReadingProgress` bar.
+- Papers can be starred from their card in a folder (`StarButton`) from the paper's text page or from the PDF viewer's toolbar. The home page lists them where the hero used to be (`StarredFiles`), with an empty card when there are none. Stars live in `localStorage` under `pyqs-starred`, so they stay on one device. `src/lib/starred.ts` holds the pure list logic and `src/lib/starred.svelte.ts` the store every island shares, synced across tabs.

@@ -1,4 +1,5 @@
 import { z } from "astro/zod";
+import { paperTextSchema } from "@/lib/paper-text";
 import { type PyqData, pyqDataSchema } from "@/lib/pyqs";
 
 // The types below are inferred from these schemas, so change the schemas, not the types.
@@ -30,6 +31,8 @@ const fileSchema = baseSchema.extend({
 	pyq: pyqDataSchema.optional(),
 	// Set by the loader's related rule on the file's own page, not in its folder's listing.
 	related: z.array(relatedFileSchema).optional(),
+	// The paper as text, set by the loader's text rule on the file's own page only.
+	text: paperTextSchema.optional(),
 });
 
 // How a parent directory lists a child, without the child's contents.
