@@ -95,15 +95,15 @@ The PDFs in this list don't follow the naming scheme. Renaming them puts them, a
 
 A paper opens as text when `pyqs/.text/` has a JSON file at the same path as its PDF: `bca/x.pdf` uses `.text/bca/x.json`. Papers without one open in the PDF viewer. `src/lib/paper-text.ts` defines the fields the site reads:
 
-| Field                        | Holds                                                                                   |
-| ---------------------------- | --------------------------------------------------------------------------------------- |
-| `pdf`                        | The PDF's `path`, page count and `sha256`                                               |
-| `paper`                      | Code, subject, course, semester, time and marks                                         |
-| `instructions`               | The printed notes, one string each                                                      |
-| `sections`                   | Printed sections, with a `label`, a heading and a `body`                                |
-| `questions`                  | Questions with `no`, `page`, `marks`, `co`, a `body` and `parts`                        |
-| `lead`, on a question        | Directions printed above a group of questions, stored on the first of them              |
-| `or`, on a part              | The part is an alternative to the one before it                                         |
+| Field                 | Holds                                                                      |
+| --------------------- | -------------------------------------------------------------------------- |
+| `pdf`                 | The PDF's `path`, page count and `sha256`                                  |
+| `paper`               | Code, subject, course, semester, time and marks                            |
+| `instructions`        | The printed notes, one string each                                         |
+| `sections`            | Printed sections, with a `label`, a heading and a `body`                   |
+| `questions`           | Questions with `no`, `page`, `marks`, `co`, a `body` and `parts`           |
+| `lead`, on a question | Directions printed above a group of questions, stored on the first of them |
+| `or`, on a part       | The part is an alternative to the one before it                            |
 
 A `body` is a list of blocks: `text`, `math`, `list`, `table`, `columns`, `code` or `figure`. Text uses light Markdown, with `$...$` for LaTeX and `<u>` for underlines. A figure names an image in the same folder, such as `x-fig1.webp`.
 
